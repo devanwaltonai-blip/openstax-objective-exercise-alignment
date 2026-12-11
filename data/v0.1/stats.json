@@ -1,0 +1,76 @@
+{
+ "books_total": 87,
+ "books_by_language": {
+  "en": 70,
+  "es": 11,
+  "pl": 6
+ },
+ "books_by_license": {
+  "CC-BY-NC-SA-4.0": 72,
+  "CC-BY-4.0": 15
+ },
+ "books_license_sources_disagree": [
+  "introduction-business-2e",
+  "makroekonomia-podstawy",
+  "psychologia"
+ ],
+ "sections_total": 10184,
+ "objectives_total": 17285,
+ "objectives_by_language": {
+  "en": 14158,
+  "es": 2040,
+  "pl": 1087
+ },
+ "objectives_en_by_verb_heuristic": {
+  "remember": 2371,
+  "understand": 7108,
+  "apply": 2520,
+  "analyze": 656,
+  "no_leading_verb": 1018,
+  "create": 215,
+  "evaluate": 270
+ },
+ "items_total": 129600,
+ "items_by_language": {
+  "en": 97512,
+  "es": 25451,
+  "pl": 6637
+ },
+ "items_text_not_in_source": 18518,
+ "items_en_with_text": 78995,
+ "core_items": 68457,
+ "core_items_with_candidate_objectives": 59192,
+ "core_by_discipline": {
+  "social_science": 2864,
+  "life_science": 4410,
+  "physical_science": 12264,
+  "business": 3324,
+  "mathematics": 42575,
+  "humanities": 2888,
+  "health": 5,
+  "computing": 127
+ },
+ "core_by_role": {
+  "end_of_section_practice": 48289,
+  "in_text_check": 7015,
+  "end_of_chapter_practice": 6447,
+  "worked_example": 5077,
+  "other": 1616,
+  "chapter_review": 13
+ },
+ "core_by_format_rule": {
+  "multiple_choice": 7492,
+  "open_response": 60291,
+  "true_false": 41,
+  "fill_in_blank": 633
+ },
+ "core_by_license": {
+  "CC-BY-NC-SA-4.0": 63755,
+  "CC-BY-4.0": 4702
+ },
+ "core_with_solution": 37691,
+ "core_with_math": 41595,
+ "core_with_image": 3594,
+ "core_chars_total": 14122208,
+ "queue_chars_total": 70831233
+}

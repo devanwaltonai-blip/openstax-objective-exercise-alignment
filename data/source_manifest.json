@@ -1,0 +1,479 @@
+[
+ {
+  "repo": "openstax/osbooks-additive-manufacturing",
+  "status": "ok",
+  "commit": "461b9c36ac439a4797fbfe2e41d8f9b1dbf90610",
+  "commit_date": "2026-04-23T13:25:30-05:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:43:56+00:00",
+  "source_url": "https://github.com/openstax/osbooks-additive-manufacturing/tree/461b9c36ac439a4797fbfe2e41d8f9b1dbf90610"
+ },
+ {
+  "repo": "openstax/osbooks-american-government",
+  "status": "ok",
+  "commit": "a2677245241954039c7ebc996e82a8f3b0b4376f",
+  "commit_date": "2026-05-05T20:51:16+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:00+00:00",
+  "source_url": "https://github.com/openstax/osbooks-american-government/tree/a2677245241954039c7ebc996e82a8f3b0b4376f"
+ },
+ {
+  "repo": "openstax/osbooks-anatomy-physiology",
+  "status": "ok",
+  "commit": "f273762340768a5f50e833c876e40b5a9c565da1",
+  "commit_date": "2026-11-18T10:00:27-06:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:02+00:00",
+  "source_url": "https://github.com/openstax/osbooks-anatomy-physiology/tree/f273762340768a5f50e833c876e40b5a9c565da1"
+ },
+ {
+  "repo": "openstax/osbooks-astronomy",
+  "status": "ok",
+  "commit": "dff6acf8df597ceda73985308f838ed38417a606",
+  "commit_date": "2026-07-21T19:11:32+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:04+00:00",
+  "source_url": "https://github.com/openstax/osbooks-astronomy/tree/dff6acf8df597ceda73985308f838ed38417a606"
+ },
+ {
+  "repo": "openstax/osbooks-biology-bundle",
+  "status": "ok",
+  "commit": "2fd5e31e10427582a3d58614fd611c0401d7125e",
+  "commit_date": "2026-12-10T16:39:33+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:08+00:00",
+  "source_url": "https://github.com/openstax/osbooks-biology-bundle/tree/2fd5e31e10427582a3d58614fd611c0401d7125e"
+ },
+ {
+  "repo": "openstax/osbooks-business-ethics",
+  "status": "ok",
+  "commit": "37c6dbe07bd93b5ead10942092a348d60d5dfd30",
+  "commit_date": "2026-05-05T20:51:26+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:10+00:00",
+  "source_url": "https://github.com/openstax/osbooks-business-ethics/tree/37c6dbe07bd93b5ead10942092a348d60d5dfd30"
+ },
+ {
+  "repo": "openstax/osbooks-business-law",
+  "status": "ok",
+  "commit": "0502c9f293fdb7745b76c4d7855d49acdaf8098b",
+  "commit_date": "2026-06-09T15:04:52+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:12+00:00",
+  "source_url": "https://github.com/openstax/osbooks-business-law/tree/0502c9f293fdb7745b76c4d7855d49acdaf8098b"
+ },
+ {
+  "repo": "openstax/osbooks-calculo-bundle",
+  "status": "ok",
+  "commit": "ed042e9dd9c9b7fb7dc51359a5134e2150d4990e",
+  "commit_date": "2026-01-14T10:06:38-06:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:15+00:00",
+  "source_url": "https://github.com/openstax/osbooks-calculo-bundle/tree/ed042e9dd9c9b7fb7dc51359a5134e2150d4990e"
+ },
+ {
+  "repo": "openstax/osbooks-calculus-bundle",
+  "status": "ok",
+  "commit": "219f5591a38ffbe2fefd7316a4d65f923aa48572",
+  "commit_date": "2026-12-10T11:27:38-06:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:19+00:00",
+  "source_url": "https://github.com/openstax/osbooks-calculus-bundle/tree/219f5591a38ffbe2fefd7316a4d65f923aa48572"
+ },
+ {
+  "repo": "openstax/osbooks-chemistry-bundle",
+  "status": "ok",
+  "commit": "78b742a7fed1379705c5d882cee1ebfab7f58dc9",
+  "commit_date": "2026-11-12T19:45:50+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:22+00:00",
+  "source_url": "https://github.com/openstax/osbooks-chemistry-bundle/tree/78b742a7fed1379705c5d882cee1ebfab7f58dc9"
+ },
+ {
+  "repo": "openstax/osbooks-college-algebra-bundle",
+  "status": "ok",
+  "commit": "709c7417a68293f40a42531c727fbb41877afed5",
+  "commit_date": "2026-11-13T09:37:57-06:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:26+00:00",
+  "source_url": "https://github.com/openstax/osbooks-college-algebra-bundle/tree/709c7417a68293f40a42531c727fbb41877afed5"
+ },
+ {
+  "repo": "openstax/osbooks-college-physics-bundle",
+  "status": "ok",
+  "commit": "66fcef29596e3a32818162b837dd0c85b754cbad",
+  "commit_date": "2026-10-23T05:10:14+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:29+00:00",
+  "source_url": "https://github.com/openstax/osbooks-college-physics-bundle/tree/66fcef29596e3a32818162b837dd0c85b754cbad"
+ },
+ {
+  "repo": "openstax/osbooks-college-success-bundle",
+  "status": "ok",
+  "commit": "cca7cd1d4ab230f2e2cb6131ed7e161d50548f07",
+  "commit_date": "2026-05-05T20:51:38+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:32+00:00",
+  "source_url": "https://github.com/openstax/osbooks-college-success-bundle/tree/cca7cd1d4ab230f2e2cb6131ed7e161d50548f07"
+ },
+ {
+  "repo": "openstax/osbooks-contemporary-mathematics",
+  "status": "ok",
+  "commit": "2319ce22654c12c946a7faed3b135f4a2c6f613e",
+  "commit_date": "2026-05-05T20:51:40+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:34+00:00",
+  "source_url": "https://github.com/openstax/osbooks-contemporary-mathematics/tree/2319ce22654c12c946a7faed3b135f4a2c6f613e"
+ },
+ {
+  "repo": "openstax/osbooks-entrepreneurship",
+  "status": "ok",
+  "commit": "2ac8635c0711ea3754336ce8a4042bbe8a009801",
+  "commit_date": "2026-11-04T11:23:46-06:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:36+00:00",
+  "source_url": "https://github.com/openstax/osbooks-entrepreneurship/tree/2ac8635c0711ea3754336ce8a4042bbe8a009801"
+ },
+ {
+  "repo": "openstax/osbooks-fisica-universitaria-bundle",
+  "status": "ok",
+  "commit": "d2e11f5c0c713a7f7797306b3fdbeb56f1fbb584",
+  "commit_date": "2026-01-14T10:25:04-06:00",
+  "license_file_first_line": "Attribution 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:39+00:00",
+  "source_url": "https://github.com/openstax/osbooks-fisica-universitaria-bundle/tree/d2e11f5c0c713a7f7797306b3fdbeb56f1fbb584"
+ },
+ {
+  "repo": "openstax/osbooks-fizyka-bundle",
+  "status": "ok",
+  "commit": "bdf3158ca1f9ed7516626e7b0f39047d37b43719",
+  "commit_date": "2026-01-19T15:06:25+01:00",
+  "license_file_first_line": "Attribution 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:43+00:00",
+  "source_url": "https://github.com/openstax/osbooks-fizyka-bundle/tree/bdf3158ca1f9ed7516626e7b0f39047d37b43719"
+ },
+ {
+  "repo": "openstax/osbooks-foundations-information-systems",
+  "status": "ok",
+  "commit": "057882c68a7867af80c42e86937d3a2454bfd86a",
+  "commit_date": "2026-05-05T20:51:47+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:46+00:00",
+  "source_url": "https://github.com/openstax/osbooks-foundations-information-systems/tree/057882c68a7867af80c42e86937d3a2454bfd86a"
+ },
+ {
+  "repo": "openstax/osbooks-introduccion-estadistica-bundle",
+  "status": "ok",
+  "commit": "d240445975b5bb45aa0fd1eb8639f66fc3b1daac",
+  "commit_date": "2026-01-14T10:28:46-06:00",
+  "license_file_first_line": "Attribution 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:48+00:00",
+  "source_url": "https://github.com/openstax/osbooks-introduccion-estadistica-bundle/tree/d240445975b5bb45aa0fd1eb8639f66fc3b1daac"
+ },
+ {
+  "repo": "openstax/osbooks-introduction-anthropology",
+  "status": "ok",
+  "commit": "e466666414f1900a783141339dc5ef3106dba5dd",
+  "commit_date": "2026-05-05T20:52:27+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:50+00:00",
+  "source_url": "https://github.com/openstax/osbooks-introduction-anthropology/tree/e466666414f1900a783141339dc5ef3106dba5dd"
+ },
+ {
+  "repo": "openstax/osbooks-introduction-business",
+  "status": "ok",
+  "commit": "2a839877ab89a207c9b9e501df438173013fa45c",
+  "commit_date": "2026-05-20T09:13:36-05:00",
+  "license_file_first_line": "Attribution 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:52+00:00",
+  "source_url": "https://github.com/openstax/osbooks-introduction-business/tree/2a839877ab89a207c9b9e501df438173013fa45c"
+ },
+ {
+  "repo": "openstax/osbooks-introduction-intellectual-property",
+  "status": "ok",
+  "commit": "6dad5479f5a7974df9a2dcb01f4ce9a970658029",
+  "commit_date": "2026-04-23T13:25:56-05:00",
+  "license_file_first_line": "Attribution 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:54+00:00",
+  "source_url": "https://github.com/openstax/osbooks-introduction-intellectual-property/tree/6dad5479f5a7974df9a2dcb01f4ce9a970658029"
+ },
+ {
+  "repo": "openstax/osbooks-introduction-philosophy",
+  "status": "ok",
+  "commit": "a0dbb585086d0302a9e509c0aa50f2ef436c3613",
+  "commit_date": "2026-06-04T21:44:28+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:56+00:00",
+  "source_url": "https://github.com/openstax/osbooks-introduction-philosophy/tree/a0dbb585086d0302a9e509c0aa50f2ef436c3613"
+ },
+ {
+  "repo": "openstax/osbooks-introduction-political-science",
+  "status": "ok",
+  "commit": "61afbf50d27ba833feb64b66ba06a5384e9f371c",
+  "commit_date": "2026-05-05T20:51:53+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:44:58+00:00",
+  "source_url": "https://github.com/openstax/osbooks-introduction-political-science/tree/61afbf50d27ba833feb64b66ba06a5384e9f371c"
+ },
+ {
+  "repo": "openstax/osbooks-introduction-python-programming",
+  "status": "ok",
+  "commit": "d215dd3b99c33db855c49315152ebd5fbadc8534",
+  "commit_date": "2026-05-05T20:51:55+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:00+00:00",
+  "source_url": "https://github.com/openstax/osbooks-introduction-python-programming/tree/d215dd3b99c33db855c49315152ebd5fbadc8534"
+ },
+ {
+  "repo": "openstax/osbooks-introduction-sociology",
+  "status": "ok",
+  "commit": "1fb76e647756ae883bb4f3867b1c0b61a78461bd",
+  "commit_date": "2026-12-08T20:09:27+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:02+00:00",
+  "source_url": "https://github.com/openstax/osbooks-introduction-sociology/tree/1fb76e647756ae883bb4f3867b1c0b61a78461bd"
+ },
+ {
+  "repo": "openstax/osbooks-introductory-statistics-bundle",
+  "status": "ok",
+  "commit": "24e9884724b13baba2b8879d03103cccafc7e25d",
+  "commit_date": "2026-09-30T13:50:38-05:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:05+00:00",
+  "source_url": "https://github.com/openstax/osbooks-introductory-statistics-bundle/tree/24e9884724b13baba2b8879d03103cccafc7e25d"
+ },
+ {
+  "repo": "openstax/osbooks-life-liberty-and-pursuit-happiness",
+  "status": "ok",
+  "commit": "acb6fbe2744dd112187b6aff5946cfe969410fca",
+  "commit_date": "2025-12-04T14:36:24-06:00",
+  "license_file_first_line": "Attribution 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:07+00:00",
+  "source_url": "https://github.com/openstax/osbooks-life-liberty-and-pursuit-happiness/tree/acb6fbe2744dd112187b6aff5946cfe969410fca"
+ },
+ {
+  "repo": "openstax/osbooks-lifespan-development",
+  "status": "ok",
+  "commit": "ebed4ae43c261041030f752eb49d92d0411608db",
+  "commit_date": "2026-10-20T13:57:45-05:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:09+00:00",
+  "source_url": "https://github.com/openstax/osbooks-lifespan-development/tree/ebed4ae43c261041030f752eb49d92d0411608db"
+ },
+ {
+  "repo": "openstax/osbooks-makroekonomia",
+  "status": "ok",
+  "commit": "2d4336156ce55ad23c295bc3c2b90620a996710c",
+  "commit_date": "2026-10-05T11:15:18+02:00",
+  "license_file_first_line": "Attribution 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:11+00:00",
+  "source_url": "https://github.com/openstax/osbooks-makroekonomia/tree/2d4336156ce55ad23c295bc3c2b90620a996710c"
+ },
+ {
+  "repo": "openstax/osbooks-microbiology",
+  "status": "ok",
+  "commit": "ccd8e2339acd2a31c0008eef93bb9f71eb2e57c7",
+  "commit_date": "2026-11-18T13:27:00-06:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:13+00:00",
+  "source_url": "https://github.com/openstax/osbooks-microbiology/tree/ccd8e2339acd2a31c0008eef93bb9f71eb2e57c7"
+ },
+ {
+  "repo": "openstax/osbooks-mikroekonomia",
+  "status": "ok",
+  "commit": "caa92e67a1af003779a952a17593fe153ebddb20",
+  "commit_date": "2026-10-05T11:26:47+02:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T01:45:15+00:00",
+  "source_url": "https://github.com/openstax/osbooks-mikroekonomia/tree/caa92e67a1af003779a952a17593fe153ebddb20"
+ },
+ {
+  "repo": "openstax/osbooks-neuroscience",
+  "status": "ok",
+  "commit": "6164a769d700843059a11fdd5e505e1c0efe1443",
+  "commit_date": "2026-04-23T13:26:08-05:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:17+00:00",
+  "source_url": "https://github.com/openstax/osbooks-neuroscience/tree/6164a769d700843059a11fdd5e505e1c0efe1443"
+ },
+ {
+  "repo": "openstax/osbooks-nursing-external-bundle",
+  "status": "ok",
+  "commit": "128c6c3e0ee66850bd8cbb3aa02be736f10db74e",
+  "commit_date": "2026-05-05T20:52:38+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:20+00:00",
+  "source_url": "https://github.com/openstax/osbooks-nursing-external-bundle/tree/128c6c3e0ee66850bd8cbb3aa02be736f10db74e"
+ },
+ {
+  "repo": "openstax/osbooks-organic-chemistry",
+  "status": "ok",
+  "commit": "72cb625c8ffd62c4eecf04fbe2389ae4e8db2f14",
+  "commit_date": "2026-10-23T04:29:40+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:22+00:00",
+  "source_url": "https://github.com/openstax/osbooks-organic-chemistry/tree/72cb625c8ffd62c4eecf04fbe2389ae4e8db2f14"
+ },
+ {
+  "repo": "openstax/osbooks-physics",
+  "status": "ok",
+  "commit": "56e71824e73e371c0d20eb68a77611aa438b5f89",
+  "commit_date": "2026-10-13T09:02:43-05:00",
+  "license_file_first_line": "Attribution 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:25+00:00",
+  "source_url": "https://github.com/openstax/osbooks-physics/tree/56e71824e73e371c0d20eb68a77611aa438b5f89"
+ },
+ {
+  "repo": "openstax/osbooks-prealgebra-bundle",
+  "status": "ok",
+  "commit": "43e5463b9c546683778954a28270de92eb50796c",
+  "commit_date": "2026-12-01T15:20:49-06:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:29+00:00",
+  "source_url": "https://github.com/openstax/osbooks-prealgebra-bundle/tree/43e5463b9c546683778954a28270de92eb50796c"
+ },
+ {
+  "repo": "openstax/osbooks-precalculo",
+  "status": "ok",
+  "commit": "c4d6f6c0e5ed9c6a7c5d4a0b2e9c0d1cdf68c989",
+  "commit_date": "2026-01-14T10:36:19-06:00",
+  "license_file_first_line": "Attribution 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:33+00:00",
+  "source_url": "https://github.com/openstax/osbooks-precalculo/tree/c4d6f6c0e5ed9c6a7c5d4a0b2e9c0d1cdf68c989"
+ },
+ {
+  "repo": "openstax/osbooks-principles-accounting-bundle",
+  "status": "ok",
+  "commit": "2165bf6454c0279c1284e19ac7febc101f7956ad",
+  "commit_date": "2026-04-23T13:26:15-05:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:35+00:00",
+  "source_url": "https://github.com/openstax/osbooks-principles-accounting-bundle/tree/2165bf6454c0279c1284e19ac7febc101f7956ad"
+ },
+ {
+  "repo": "openstax/osbooks-principles-data-science",
+  "status": "ok",
+  "commit": "cc5a81d59c7d9b8b153a2297098e89dfaca7b2d3",
+  "commit_date": "2026-05-05T20:53:04+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:37+00:00",
+  "source_url": "https://github.com/openstax/osbooks-principles-data-science/tree/cc5a81d59c7d9b8b153a2297098e89dfaca7b2d3"
+ },
+ {
+  "repo": "openstax/osbooks-principles-economics-bundle",
+  "status": "ok",
+  "commit": "3a278d79f1e64a6b61e064a6902870bd6136b97e",
+  "commit_date": "2026-12-08T19:57:49+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:39+00:00",
+  "source_url": "https://github.com/openstax/osbooks-principles-economics-bundle/tree/3a278d79f1e64a6b61e064a6902870bd6136b97e"
+ },
+ {
+  "repo": "openstax/osbooks-principles-finance",
+  "status": "ok",
+  "commit": "e3e5135ae36e21282d7afb4cccd5ce09f421d830",
+  "commit_date": "2026-07-06T09:44:05-05:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:42+00:00",
+  "source_url": "https://github.com/openstax/osbooks-principles-finance/tree/e3e5135ae36e21282d7afb4cccd5ce09f421d830"
+ },
+ {
+  "repo": "openstax/osbooks-principles-marketing",
+  "status": "ok",
+  "commit": "d1a10f7b8fbadf4c91de66ed48c93c36210dffe0",
+  "commit_date": "2026-12-10T15:40:34+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:44+00:00",
+  "source_url": "https://github.com/openstax/osbooks-principles-marketing/tree/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0"
+ },
+ {
+  "repo": "openstax/osbooks-principles-of-management-bundle",
+  "status": "ok",
+  "commit": "f2b749648a176dbe114dbc4e35ec20c030be4713",
+  "commit_date": "2026-06-11T16:09:54+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:46+00:00",
+  "source_url": "https://github.com/openstax/osbooks-principles-of-management-bundle/tree/f2b749648a176dbe114dbc4e35ec20c030be4713"
+ },
+ {
+  "repo": "openstax/osbooks-psychologia",
+  "status": "ok",
+  "commit": "0579f2dc1ffb63853916ae3423d9b41e6abb08a2",
+  "commit_date": "2026-10-02T10:10:53+02:00",
+  "license_file_first_line": "Attribution 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:48+00:00",
+  "source_url": "https://github.com/openstax/osbooks-psychologia/tree/0579f2dc1ffb63853916ae3423d9b41e6abb08a2"
+ },
+ {
+  "repo": "openstax/osbooks-psychology",
+  "status": "ok",
+  "commit": "b4d9073301bf932b9f834a15ed0efbb41451f304",
+  "commit_date": "2026-12-08T19:50:15+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:50+00:00",
+  "source_url": "https://github.com/openstax/osbooks-psychology/tree/b4d9073301bf932b9f834a15ed0efbb41451f304"
+ },
+ {
+  "repo": "openstax/osbooks-quimica-bundle",
+  "status": "ok",
+  "commit": "755d386f196fdd7a308e0d9cecd1ff9fb1009241",
+  "commit_date": "2025-12-09T10:16:52-06:00",
+  "license_file_first_line": "Attribution 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:53+00:00",
+  "source_url": "https://github.com/openstax/osbooks-quimica-bundle/tree/755d386f196fdd7a308e0d9cecd1ff9fb1009241"
+ },
+ {
+  "repo": "openstax/osbooks-statistics",
+  "status": "ok",
+  "commit": "7dea80ae2800386d470b11f6528962f9c4992d15",
+  "commit_date": "2026-04-23T13:26:25-05:00",
+  "license_file_first_line": "Attribution 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:55+00:00",
+  "source_url": "https://github.com/openstax/osbooks-statistics/tree/7dea80ae2800386d470b11f6528962f9c4992d15"
+ },
+ {
+  "repo": "openstax/osbooks-university-physics-bundle",
+  "status": "ok",
+  "commit": "12ebc76dc68a2026b8f6a7b876234d438568836d",
+  "commit_date": "2026-12-08T21:45:31+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:45:59+00:00",
+  "source_url": "https://github.com/openstax/osbooks-university-physics-bundle/tree/12ebc76dc68a2026b8f6a7b876234d438568836d"
+ },
+ {
+  "repo": "openstax/osbooks-us-history",
+  "status": "ok",
+  "commit": "c05b860a035ff59a2ca1fd44339ef86694e09b57",
+  "commit_date": "2026-05-05T20:53:20+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:46:01+00:00",
+  "source_url": "https://github.com/openstax/osbooks-us-history/tree/c05b860a035ff59a2ca1fd44339ef86694e09b57"
+ },
+ {
+  "repo": "openstax/osbooks-workplace-software-skills",
+  "status": "ok",
+  "commit": "4ec59c186873eccfd21234586c6bfd9682532ead",
+  "commit_date": "2026-05-05T20:53:23+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:46:03+00:00",
+  "source_url": "https://github.com/openstax/osbooks-workplace-software-skills/tree/4ec59c186873eccfd21234586c6bfd9682532ead"
+ },
+ {
+  "repo": "openstax/osbooks-world-history",
+  "status": "ok",
+  "commit": "c0dd82697bc2c7cd355c942e778f215762768c43",
+  "commit_date": "2026-05-05T20:49:12+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:46:05+00:00",
+  "source_url": "https://github.com/openstax/osbooks-world-history/tree/c0dd82697bc2c7cd355c942e778f215762768c43"
+ },
+ {
+  "repo": "openstax/osbooks-writing-guide",
+  "status": "ok",
+  "commit": "7312ec11c4d7f95f2dc0565f9c52393903a4f677",
+  "commit_date": "2026-05-05T20:53:24+00:00",
+  "license_file_first_line": "Attribution-NonCommercial-ShareAlike 4.0 International",
+  "retrieved_at": "2026-12-11T01:46:07+00:00",
+  "source_url": "https://github.com/openstax/osbooks-writing-guide/tree/7312ec11c4d7f95f2dc0565f9c52393903a4f677"
+ }
+]

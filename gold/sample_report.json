@@ -1,0 +1,46 @@
+{
+ "seed": 20261211,
+ "items_sampled": 600,
+ "items_by_stratum": {
+  "business": 62,
+  "computing": 12,
+  "humanities": 58,
+  "life_science": 71,
+  "mathematics": 221,
+  "physical_science": 119,
+  "social_science": 57
+ },
+ "item_population_by_stratum": {
+  "social_science": 2848,
+  "life_science": 4393,
+  "physical_science": 12240,
+  "business": 3298,
+  "mathematics": 42547,
+  "humanities": 2886,
+  "computing": 125
+ },
+ "items_excluded_as_pilot": 120,
+ "objectives_sampled": 302,
+ "objectives_by_stratum": {
+  "business": 29,
+  "computing": 22,
+  "engineering_tech": 9,
+  "health": 33,
+  "humanities": 38,
+  "life_science": 45,
+  "mathematics": 41,
+  "physical_science": 44,
+  "social_science": 41
+ },
+ "objective_population_by_stratum": {
+  "engineering_tech": 94,
+  "social_science": 2149,
+  "life_science": 2589,
+  "physical_science": 2404,
+  "business": 1043,
+  "mathematics": 2107,
+  "computing": 597,
+  "humanities": 1805,
+  "health": 1370
+ }
+}
