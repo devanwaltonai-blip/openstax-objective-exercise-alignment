@@ -16,10 +16,10 @@ Credentials are read by the SDK from your own machine: run `ant auth login` once
 ANTHROPIC_API_KEY in your shell. Never put a key in this file or in the data folder.
 
 Examples
-  python3 04_annotate.py prepare --queue data/v0.2/annotation_queue.jsonl.gz --run runs/pilot --sample 400
+  python3 04_annotate.py prepare --queue data/v0.3/annotation_queue.jsonl.gz --run runs/pilot --sample 400
   python3 04_annotate.py submit  --run runs/pilot --max-usd 10
   python3 04_annotate.py collect --run runs/pilot
-  python3 04_annotate.py prepare --task objectives --objectives data/v0.2/objectives.jsonl.gz --run runs/objectives
+  python3 04_annotate.py prepare --task objectives --objectives data/v0.3/objectives.jsonl.gz --run runs/objectives
 """
 import argparse, collections, csv, gzip, json, pathlib, random, sys, time
 
@@ -84,6 +84,8 @@ def render(group):
         L.append({"chapter": "Learning objectives of this chapter (the section lists none of its own):",
                   "chapter_sections": "Learning objectives of the sections of this chapter (this part lists none of its own):",
                   }.get(g0.get("candidate_scope"), "Learning objectives of this section:"))
+        if g0.get("objectives_lead_in"):
+            L.append(f"(The book introduces them with: \"{g0['objectives_lead_in'][:300]}\")")
         L += [f"{o['n']}. {o['text']}" for o in g0["objectives"]]
     else:
         L.append("Learning objectives of this section: (none listed)")
@@ -106,6 +108,8 @@ def read_queue(path):
 
 def build_item_requests(a):
     queue = read_queue(a.queue)
+    if a.publisher:
+        queue = [q for q in queue if q.get("publisher", "OpenStax") == a.publisher]
     if a.ids:
         keep = {l.strip() for l in open(a.ids) if l.strip()}
         queue = [q for q in queue if q["item_id"] in keep]
@@ -140,6 +144,10 @@ def build_objective_requests(a):
         sys.exit("--task objectives needs --objectives data/<version>/objectives.jsonl.gz")
     d = pathlib.Path(a.objectives).parent
     objs = [o for o in read_queue(a.objectives) if o.get("language") == "en"]
+    if a.publisher:
+        objs = [o for o in objs if o.get("publisher", "OpenStax") == a.publisher]
+    if not a.ids:   # copies of an objective in other editions take the label of the first copy
+        objs = [o for o in objs if not o.get("duplicate_of_objective_id")]
     if a.ids:
         keep = {l.strip() for l in open(a.ids) if l.strip()}
         objs = [o for o in objs if o["objective_id"] in keep]
@@ -160,8 +168,9 @@ def build_objective_requests(a):
         L0 = [f"Book: {titles.get(slug, slug)} (subject: {by_book[slug][0]['subject']})", "", "Objectives:"]
         for k in range(0, len(by_book[slug]), a.per_request_objectives):
             grp = by_book[slug][k: k + a.per_request_objectives]
-            L = L0 + [f"{i}. [Section: {sec.get((o['repo'], o['module_id']), '(unknown)')}] {o['objective_text'][:500]}"
-                      for i, o in enumerate(grp, 1)]
+            L = L0 + [f"{i}. [Section: {sec.get((o['repo'], o['module_id']), '(unknown)')}] "
+                      + (f"[Introduced with: {o['objective_lead_in'][:200]}] " if o.get("objective_lead_in") else "")
+                      + o["objective_text"][:500] for i, o in enumerate(grp, 1)]
             reqs.append({"custom_id": f"r{len(reqs):06d}", "item_ids": [o["objective_id"] for o in grp], "user": "\n".join(L)})
     return reqs
 
@@ -280,6 +289,7 @@ def main():
     p.add_argument("--sample", type=int, default=0)
     p.add_argument("--max-per-section", type=int, default=8); p.add_argument("--seed", type=int, default=20261210)
     p.add_argument("--ids", help="file with item or objective ids to include (one per line)")
+    p.add_argument("--publisher", help="only rows of this publisher, e.g. \"OpenStax\" or \"Saylor Academy\"")
     p.add_argument("--out-tokens-per-item", type=float, default=0, help="override the output-token assumption used in the estimate")
     p.set_defaults(f=cmd_prepare)
     p = sub.add_parser("submit"); p.add_argument("--run", required=True); p.add_argument("--max-usd", type=float, required=True)

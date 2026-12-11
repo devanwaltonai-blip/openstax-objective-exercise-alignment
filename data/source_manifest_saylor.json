@@ -1,0 +1,821 @@
+[
+ {
+  "repo": "saylordotorg/text_a-history-of-the-united-states-vol-2",
+  "status": "ok",
+  "commit": "35e1dda844120deb595a954917421e84581b6c3e",
+  "commit_date": "2015-03-17T15:24:42-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:14+00:00",
+  "source_url": "https://github.com/saylordotorg/text_a-history-of-the-united-states-vol-2/tree/35e1dda844120deb595a954917421e84581b6c3e"
+ },
+ {
+  "repo": "saylordotorg/text_advanced-business-law-and-the-legal-environment",
+  "status": "ok",
+  "commit": "61117a1405abe884faf4808111a57fe96d1a0f95",
+  "commit_date": "2015-03-17T15:29:09-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:16+00:00",
+  "source_url": "https://github.com/saylordotorg/text_advanced-business-law-and-the-legal-environment/tree/61117a1405abe884faf4808111a57fe96d1a0f95"
+ },
+ {
+  "repo": "saylordotorg/text_american-government-and-politics-in-the-information-age",
+  "status": "ok",
+  "commit": "7ede1cdd9b5977340c5eb6cada66aa0ccceb8c51",
+  "commit_date": "2015-03-17T15:30:50-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:18+00:00",
+  "source_url": "https://github.com/saylordotorg/text_american-government-and-politics-in-the-information-age/tree/7ede1cdd9b5977340c5eb6cada66aa0ccceb8c51"
+ },
+ {
+  "repo": "saylordotorg/text_building-strategy-and-performance",
+  "status": "ok",
+  "commit": "d6f6a2461224b4aac430d6a04af33ba43e1b66d5",
+  "commit_date": "2015-03-17T15:32:10-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:19+00:00",
+  "source_url": "https://github.com/saylordotorg/text_building-strategy-and-performance/tree/d6f6a2461224b4aac430d6a04af33ba43e1b66d5"
+ },
+ {
+  "repo": "saylordotorg/text_business-communication-for-success",
+  "status": "ok",
+  "commit": "54faa96aee85472a7ac9363a144d091ef4bf0816",
+  "commit_date": "2018-10-29T07:25:37-06:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:21+00:00",
+  "source_url": "https://github.com/saylordotorg/text_business-communication-for-success/tree/54faa96aee85472a7ac9363a144d091ef4bf0816"
+ },
+ {
+  "repo": "saylordotorg/text_business-english-for-success",
+  "status": "ok",
+  "commit": "3d58ff85cd479e9b37b5bf900182e6e68ed7eac2",
+  "commit_date": "2015-03-17T15:40:27-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:23+00:00",
+  "source_url": "https://github.com/saylordotorg/text_business-english-for-success/tree/3d58ff85cd479e9b37b5bf900182e6e68ed7eac2"
+ },
+ {
+  "repo": "saylordotorg/text_business-information-systems-design-an-app-for-that",
+  "status": "ok",
+  "commit": "551304e721d250a997700b3342785e0720da1eec",
+  "commit_date": "2015-03-17T15:44:11-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:25+00:00",
+  "source_url": "https://github.com/saylordotorg/text_business-information-systems-design-an-app-for-that/tree/551304e721d250a997700b3342785e0720da1eec"
+ },
+ {
+  "repo": "saylordotorg/text_business-law-and-the-legal-environment-emba-edition",
+  "status": "ok",
+  "commit": "b436e7dfa9a05af7c21dd7df2a7adddd94b2bb49",
+  "commit_date": "2015-03-17T15:47:15-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:27+00:00",
+  "source_url": "https://github.com/saylordotorg/text_business-law-and-the-legal-environment-emba-edition/tree/b436e7dfa9a05af7c21dd7df2a7adddd94b2bb49"
+ },
+ {
+  "repo": "saylordotorg/text_business-law-and-the-legal-environment-macc-edition",
+  "status": "ok",
+  "commit": "5c26d638c0a949083d4ed825aa7ecacf3e92452b",
+  "commit_date": "2015-03-17T14:26:14-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:28+00:00",
+  "source_url": "https://github.com/saylordotorg/text_business-law-and-the-legal-environment-macc-edition/tree/5c26d638c0a949083d4ed825aa7ecacf3e92452b"
+ },
+ {
+  "repo": "saylordotorg/text_business-law-and-the-legal-environment-v1.0",
+  "status": "ok",
+  "commit": "5c15c798ca498fe5019080133bfc0832bcdd0966",
+  "commit_date": "2015-03-17T15:49:27-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:30+00:00",
+  "source_url": "https://github.com/saylordotorg/text_business-law-and-the-legal-environment-v1.0/tree/5c15c798ca498fe5019080133bfc0832bcdd0966"
+ },
+ {
+  "repo": "saylordotorg/text_business-law-and-the-legal-environment-v1.0-a",
+  "status": "ok",
+  "commit": "9796f7f1b8e6e0904bd5e5aa428646b750b3e8de",
+  "commit_date": "2019-01-30T09:40:18-08:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:32+00:00",
+  "source_url": "https://github.com/saylordotorg/text_business-law-and-the-legal-environment-v1.0-a/tree/9796f7f1b8e6e0904bd5e5aa428646b750b3e8de"
+ },
+ {
+  "repo": "saylordotorg/text_college-success",
+  "status": "ok",
+  "commit": "2c3093130f2cd15858c73c3525a03b5f05e35a26",
+  "commit_date": "2015-03-17T15:52:41-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:34+00:00",
+  "source_url": "https://github.com/saylordotorg/text_college-success/tree/2c3093130f2cd15858c73c3525a03b5f05e35a26"
+ },
+ {
+  "repo": "saylordotorg/text_corporate-governance",
+  "status": "ok",
+  "commit": "b209b061f6ccd0c92a1382a282b57ed15ec46ef6",
+  "commit_date": "2015-03-17T16:18:32-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:36+00:00",
+  "source_url": "https://github.com/saylordotorg/text_corporate-governance/tree/b209b061f6ccd0c92a1382a282b57ed15ec46ef6"
+ },
+ {
+  "repo": "saylordotorg/text_criminal-law",
+  "status": "ok",
+  "commit": "41cab1ff1d356aade134fcbecd6937b6583e6efd",
+  "commit_date": "2015-03-18T09:07:55-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:37+00:00",
+  "source_url": "https://github.com/saylordotorg/text_criminal-law/tree/41cab1ff1d356aade134fcbecd6937b6583e6efd"
+ },
+ {
+  "repo": "saylordotorg/text_developing-new-products-and-services",
+  "status": "ok",
+  "commit": "35434603dd2e89b473ffbafaa66ab107ecf099ba",
+  "commit_date": "2015-03-18T09:16:43-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:39+00:00",
+  "source_url": "https://github.com/saylordotorg/text_developing-new-products-and-services/tree/35434603dd2e89b473ffbafaa66ab107ecf099ba"
+ },
+ {
+  "repo": "saylordotorg/text_economics-theory-through-applications",
+  "status": "ok",
+  "commit": "9eaf52212351f93178878de81fad5a511d0a917c",
+  "commit_date": "2015-03-18T09:27:58-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:41+00:00",
+  "source_url": "https://github.com/saylordotorg/text_economics-theory-through-applications/tree/9eaf52212351f93178878de81fad5a511d0a917c"
+ },
+ {
+  "repo": "saylordotorg/text_emarketing-the-essential-guide-to-online-marketing",
+  "status": "ok",
+  "commit": "60b1a0db254aedc201ea606955f65b5824f30fe0",
+  "commit_date": "2015-03-18T09:49:11-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:43+00:00",
+  "source_url": "https://github.com/saylordotorg/text_emarketing-the-essential-guide-to-online-marketing/tree/60b1a0db254aedc201ea606955f65b5824f30fe0"
+ },
+ {
+  "repo": "saylordotorg/text_essentials-of-geographic-information-systems",
+  "status": "ok",
+  "commit": "3fe6c18d3100d68fe111d0d9bb6d0ffe2223b7fa",
+  "commit_date": "2019-02-07T07:45:32-05:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:44+00:00",
+  "source_url": "https://github.com/saylordotorg/text_essentials-of-geographic-information-systems/tree/3fe6c18d3100d68fe111d0d9bb6d0ffe2223b7fa"
+ },
+ {
+  "repo": "saylordotorg/text_essentials-of-nutrition-a-functional-approach",
+  "status": "ok",
+  "commit": "26ceaf74112234987ccaab61770e2e2f0a6261c6",
+  "commit_date": "2015-03-18T09:59:15-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:46+00:00",
+  "source_url": "https://github.com/saylordotorg/text_essentials-of-nutrition-a-functional-approach/tree/26ceaf74112234987ccaab61770e2e2f0a6261c6"
+ },
+ {
+  "repo": "saylordotorg/text_exploring-business",
+  "status": "ok",
+  "commit": "8535b8c3b4fd218e4958743a5c29d4950a3a93dc",
+  "commit_date": "2015-03-17T15:54:58-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:48+00:00",
+  "source_url": "https://github.com/saylordotorg/text_exploring-business/tree/8535b8c3b4fd218e4958743a5c29d4950a3a93dc"
+ },
+ {
+  "repo": "saylordotorg/text_exploring-business-v2.0",
+  "status": "ok",
+  "commit": "78ea1dfd062392e5eeb56a153beefc50749e1f6e",
+  "commit_date": "2019-03-18T09:43:52-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:50+00:00",
+  "source_url": "https://github.com/saylordotorg/text_exploring-business-v2.0/tree/78ea1dfd062392e5eeb56a153beefc50749e1f6e"
+ },
+ {
+  "repo": "saylordotorg/text_exploring-perspectives-a-concise-guide-to-analysis",
+  "status": "ok",
+  "commit": "f8696f59302c6fe8a308281154353b6a1f92ccc3",
+  "commit_date": "2017-09-06T06:04:09-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:52+00:00",
+  "source_url": "https://github.com/saylordotorg/text_exploring-perspectives-a-concise-guide-to-analysis/tree/f8696f59302c6fe8a308281154353b6a1f92ccc3"
+ },
+ {
+  "repo": "saylordotorg/text_financial-accounting",
+  "status": "ok",
+  "commit": "bb98a99cfec2c349d05a9d3bdb17e5cf917046a3",
+  "commit_date": "2015-03-18T11:08:17-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:53+00:00",
+  "source_url": "https://github.com/saylordotorg/text_financial-accounting/tree/bb98a99cfec2c349d05a9d3bdb17e5cf917046a3"
+ },
+ {
+  "repo": "saylordotorg/text_focusing-on-organizational-change",
+  "status": "ok",
+  "commit": "28ad79b8213fb541821c49085cfcc28c6c5e856a",
+  "commit_date": "2017-11-10T08:16:12-08:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:55+00:00",
+  "source_url": "https://github.com/saylordotorg/text_focusing-on-organizational-change/tree/28ad79b8213fb541821c49085cfcc28c6c5e856a"
+ },
+ {
+  "repo": "saylordotorg/text_foundations-of-business-law-and-the-legal-environment",
+  "status": "ok",
+  "commit": "f9fb2d0dd0b309856137c8043de55ed887cd0547",
+  "commit_date": "2015-03-18T12:28:45-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:57+00:00",
+  "source_url": "https://github.com/saylordotorg/text_foundations-of-business-law-and-the-legal-environment/tree/f9fb2d0dd0b309856137c8043de55ed887cd0547"
+ },
+ {
+  "repo": "saylordotorg/text_foundations-of-music-theory",
+  "status": "ok",
+  "commit": "0416c2239106c364e960ef77c8b91325861455b9",
+  "commit_date": "2015-03-18T12:39:59-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:38:58+00:00",
+  "source_url": "https://github.com/saylordotorg/text_foundations-of-music-theory/tree/0416c2239106c364e960ef77c8b91325861455b9"
+ },
+ {
+  "repo": "saylordotorg/text_fundamentals-of-global-strategy",
+  "status": "ok",
+  "commit": "7e9ada639cdc1ecd7db8fe5c1b51483625dfc9b3",
+  "commit_date": "2015-03-18T15:25:18-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:00+00:00",
+  "source_url": "https://github.com/saylordotorg/text_fundamentals-of-global-strategy/tree/7e9ada639cdc1ecd7db8fe5c1b51483625dfc9b3"
+ },
+ {
+  "repo": "saylordotorg/text_general-chemistry-principles-patterns-and-applications-v1.0",
+  "status": "ok",
+  "commit": "b4167d5c7b0b67893f0681a67f3fd14dadf89f59",
+  "commit_date": "2015-07-08T09:30:47-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:06+00:00",
+  "source_url": "https://github.com/saylordotorg/text_general-chemistry-principles-patterns-and-applications-v1.0/tree/b4167d5c7b0b67893f0681a67f3fd14dadf89f59"
+ },
+ {
+  "repo": "saylordotorg/text_general-chemistry-principles-patterns-and-applications-v1.0m",
+  "status": "ok",
+  "commit": "019add738c3d3e2fd0df7a3605826db88d19fa09",
+  "commit_date": "2020-08-10T12:43:01-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:12+00:00",
+  "source_url": "https://github.com/saylordotorg/text_general-chemistry-principles-patterns-and-applications-v1.0m/tree/019add738c3d3e2fd0df7a3605826db88d19fa09"
+ },
+ {
+  "repo": "saylordotorg/text_government-regulation-and-the-legal-environment-of-business",
+  "status": "ok",
+  "commit": "2098a5a3b8d78e1f14b085f8393ab1a4874bf7d6",
+  "commit_date": "2015-03-19T14:36:14-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:14+00:00",
+  "source_url": "https://github.com/saylordotorg/text_government-regulation-and-the-legal-environment-of-business/tree/2098a5a3b8d78e1f14b085f8393ab1a4874bf7d6"
+ },
+ {
+  "repo": "saylordotorg/text_growth-and-competitive-strategy-in-3-circles",
+  "status": "ok",
+  "commit": "f3758a1e56e0f17b4597e4b22eba41dee51cafe4",
+  "commit_date": "2015-03-19T14:44:34-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:15+00:00",
+  "source_url": "https://github.com/saylordotorg/text_growth-and-competitive-strategy-in-3-circles/tree/f3758a1e56e0f17b4597e4b22eba41dee51cafe4"
+ },
+ {
+  "repo": "saylordotorg/text_handbook-for-writers",
+  "status": "ok",
+  "commit": "d8f8485ddcb662d65c1e8f8c257bbe7a9bb76cd6",
+  "commit_date": "2015-03-19T16:14:05-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:17+00:00",
+  "source_url": "https://github.com/saylordotorg/text_handbook-for-writers/tree/d8f8485ddcb662d65c1e8f8c257bbe7a9bb76cd6"
+ },
+ {
+  "repo": "saylordotorg/text_how-to-use-microsoft-excel-v1.0",
+  "status": "ok",
+  "commit": "975843abe27431d674d5929fcb7e8abe5431e68e",
+  "commit_date": "2015-03-19T16:21:07-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:18+00:00",
+  "source_url": "https://github.com/saylordotorg/text_how-to-use-microsoft-excel-v1.0/tree/975843abe27431d674d5929fcb7e8abe5431e68e"
+ },
+ {
+  "repo": "saylordotorg/text_how-to-use-microsoft-excel-v1.1",
+  "status": "ok",
+  "commit": "94575c3846a1608cfec033a81970436ed4d34c63",
+  "commit_date": "2015-03-19T16:39:44-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:20+00:00",
+  "source_url": "https://github.com/saylordotorg/text_how-to-use-microsoft-excel-v1.1/tree/94575c3846a1608cfec033a81970436ed4d34c63"
+ },
+ {
+  "repo": "saylordotorg/text_human-relations",
+  "status": "ok",
+  "commit": "f05ece58fbc5c7f11c83b68df0e0f72ae99d1029",
+  "commit_date": "2015-03-19T16:53:31-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:22+00:00",
+  "source_url": "https://github.com/saylordotorg/text_human-relations/tree/f05ece58fbc5c7f11c83b68df0e0f72ae99d1029"
+ },
+ {
+  "repo": "saylordotorg/text_human-resource-management",
+  "status": "ok",
+  "commit": "6c5b1d35226e06ad5265ee1ccb75003a349eec10",
+  "commit_date": "2017-07-25T15:36:08-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:24+00:00",
+  "source_url": "https://github.com/saylordotorg/text_human-resource-management/tree/6c5b1d35226e06ad5265ee1ccb75003a349eec10"
+ },
+ {
+  "repo": "saylordotorg/text_information-systems-a-managers-guide-to-harnessing-technology-v1.0",
+  "status": "ok",
+  "commit": "611dc1763153977123623fd06f5fc409cfe23aa7",
+  "commit_date": "2015-03-20T09:04:34-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:25+00:00",
+  "source_url": "https://github.com/saylordotorg/text_information-systems-a-managers-guide-to-harnessing-technology-v1.0/tree/611dc1763153977123623fd06f5fc409cfe23aa7"
+ },
+ {
+  "repo": "saylordotorg/text_information-systems-a-managers-guide-to-harnessing-technology-v2.0",
+  "status": "ok",
+  "commit": "84b7740d4c4146c99ad08e15de848aade4ef4500",
+  "commit_date": "2015-03-20T09:08:17-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:27+00:00",
+  "source_url": "https://github.com/saylordotorg/text_information-systems-a-managers-guide-to-harnessing-technology-v2.0/tree/84b7740d4c4146c99ad08e15de848aade4ef4500"
+ },
+ {
+  "repo": "saylordotorg/text_intermediate-algebra",
+  "status": "ok",
+  "commit": "ef60b1221e79f4abd5fded15e45236ea3acd4560",
+  "commit_date": "2017-10-19T08:51:37-07:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:31+00:00",
+  "source_url": "https://github.com/saylordotorg/text_intermediate-algebra/tree/ef60b1221e79f4abd5fded15e45236ea3acd4560"
+ },
+ {
+  "repo": "saylordotorg/text_international-business",
+  "status": "ok",
+  "commit": "f52dcb72b2df510967be5b0977d570e89c31feea",
+  "commit_date": "2015-03-20T09:22:24-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:33+00:00",
+  "source_url": "https://github.com/saylordotorg/text_international-business/tree/f52dcb72b2df510967be5b0977d570e89c31feea"
+ },
+ {
+  "repo": "saylordotorg/text_international-economics-theory-and-policy",
+  "status": "ok",
+  "commit": "6b1bcf1de49e28a73c8c5e8f50891ba98ca8a8da",
+  "commit_date": "2015-03-20T09:26:37-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:34+00:00",
+  "source_url": "https://github.com/saylordotorg/text_international-economics-theory-and-policy/tree/6b1bcf1de49e28a73c8c5e8f50891ba98ca8a8da"
+ },
+ {
+  "repo": "saylordotorg/text_international-finance-theory-and-policy",
+  "status": "ok",
+  "commit": "93b39035adc46394f293ab00e12b13318f5fb6c5",
+  "commit_date": "2015-03-20T09:30:35-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:36+00:00",
+  "source_url": "https://github.com/saylordotorg/text_international-finance-theory-and-policy/tree/93b39035adc46394f293ab00e12b13318f5fb6c5"
+ },
+ {
+  "repo": "saylordotorg/text_international-trade-theory-and-policy",
+  "status": "ok",
+  "commit": "f9b1caa2dc3cde46e4021676190ebfbfef31c9e6",
+  "commit_date": "2015-03-20T09:33:33-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:38+00:00",
+  "source_url": "https://github.com/saylordotorg/text_international-trade-theory-and-policy/tree/f9b1caa2dc3cde46e4021676190ebfbfef31c9e6"
+ },
+ {
+  "repo": "saylordotorg/text_introduction-to-contracts-sales-and-product-liability",
+  "status": "ok",
+  "commit": "d59233a865a8ff4c06a8dd047d791b6ab4894a05",
+  "commit_date": "2018-04-25T15:23:51-07:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:39+00:00",
+  "source_url": "https://github.com/saylordotorg/text_introduction-to-contracts-sales-and-product-liability/tree/d59233a865a8ff4c06a8dd047d791b6ab4894a05"
+ },
+ {
+  "repo": "saylordotorg/text_introduction-to-economic-analysis",
+  "status": "ok",
+  "commit": "74bd2acaf1ab745c4bc4ccd307a9106af50e3074",
+  "commit_date": "2015-03-20T09:39:54-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:41+00:00",
+  "source_url": "https://github.com/saylordotorg/text_introduction-to-economic-analysis/tree/74bd2acaf1ab745c4bc4ccd307a9106af50e3074"
+ },
+ {
+  "repo": "saylordotorg/text_introduction-to-psychology",
+  "status": "ok",
+  "commit": "6ba3951ef12b96ca28acfaa7fec000d6ed066826",
+  "commit_date": "2015-03-20T09:43:13-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:43+00:00",
+  "source_url": "https://github.com/saylordotorg/text_introduction-to-psychology/tree/6ba3951ef12b96ca28acfaa7fec000d6ed066826"
+ },
+ {
+  "repo": "saylordotorg/text_introduction-to-the-law-of-property-estate-planning-and-insurance",
+  "status": "ok",
+  "commit": "146e5897fff2a8bf81eea6ec46053e48d9ebe86e",
+  "commit_date": "2015-03-20T09:49:56-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:44+00:00",
+  "source_url": "https://github.com/saylordotorg/text_introduction-to-the-law-of-property-estate-planning-and-insurance/tree/146e5897fff2a8bf81eea6ec46053e48d9ebe86e"
+ },
+ {
+  "repo": "saylordotorg/text_introductory-chemistry",
+  "status": "ok",
+  "commit": "2c6e4eddd66358a41dc7fdbd32dc06a7c3025711",
+  "commit_date": "2017-03-09T08:53:06-05:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:46+00:00",
+  "source_url": "https://github.com/saylordotorg/text_introductory-chemistry/tree/2c6e4eddd66358a41dc7fdbd32dc06a7c3025711"
+ },
+ {
+  "repo": "saylordotorg/text_introductory-statistics",
+  "status": "ok",
+  "commit": "3cf778571537f9aa37477fcbb4dff8b82f273e82",
+  "commit_date": "2016-02-16T10:17:49-05:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:48+00:00",
+  "source_url": "https://github.com/saylordotorg/text_introductory-statistics/tree/3cf778571537f9aa37477fcbb4dff8b82f273e82"
+ },
+ {
+  "repo": "saylordotorg/text_launch-advertising-and-promotion-in-real-time",
+  "status": "ok",
+  "commit": "56a88bbfd0699a8bc177437ba93158b930c6f105",
+  "commit_date": "2015-03-20T10:05:10-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:50+00:00",
+  "source_url": "https://github.com/saylordotorg/text_launch-advertising-and-promotion-in-real-time/tree/56a88bbfd0699a8bc177437ba93158b930c6f105"
+ },
+ {
+  "repo": "saylordotorg/text_law-for-entrepreneurs",
+  "status": "ok",
+  "commit": "2288e69c4e9744057d55da9a79656cddc5a5b651",
+  "commit_date": "2015-03-20T10:11:56-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:52+00:00",
+  "source_url": "https://github.com/saylordotorg/text_law-for-entrepreneurs/tree/2288e69c4e9744057d55da9a79656cddc5a5b651"
+ },
+ {
+  "repo": "saylordotorg/text_law-of-commercial-transactions",
+  "status": "ok",
+  "commit": "d5102d8883c0d7561c68a9359cec6a0868fc18d0",
+  "commit_date": "2015-03-20T10:25:36-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:54+00:00",
+  "source_url": "https://github.com/saylordotorg/text_law-of-commercial-transactions/tree/d5102d8883c0d7561c68a9359cec6a0868fc18d0"
+ },
+ {
+  "repo": "saylordotorg/text_leading-with-cultural-intelligence",
+  "status": "ok",
+  "commit": "21d18f4a381ffcfebd1c61549ee941b3aa6ea26e",
+  "commit_date": "2015-03-20T10:32:24-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:55+00:00",
+  "source_url": "https://github.com/saylordotorg/text_leading-with-cultural-intelligence/tree/21d18f4a381ffcfebd1c61549ee941b3aa6ea26e"
+ },
+ {
+  "repo": "saylordotorg/text_legal-aspects-of-corporate-management-and-finance",
+  "status": "ok",
+  "commit": "3d5ebb5ec7f0449336e145bc4b9dd302c0bb128b",
+  "commit_date": "2015-03-20T10:36:03-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:57+00:00",
+  "source_url": "https://github.com/saylordotorg/text_legal-aspects-of-corporate-management-and-finance/tree/3d5ebb5ec7f0449336e145bc4b9dd302c0bb128b"
+ },
+ {
+  "repo": "saylordotorg/text_legal-aspects-of-marketing-and-sales",
+  "status": "ok",
+  "commit": "3fbb44437229f2a57171788c378e22354830fa8a",
+  "commit_date": "2015-03-20T10:39:45-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:39:59+00:00",
+  "source_url": "https://github.com/saylordotorg/text_legal-aspects-of-marketing-and-sales/tree/3fbb44437229f2a57171788c378e22354830fa8a"
+ },
+ {
+  "repo": "saylordotorg/text_macroeconomics-theory-through-applications",
+  "status": "ok",
+  "commit": "dc9c2e339fc7028308cd3a58e57358d2b9428616",
+  "commit_date": "2015-03-20T10:49:40-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:01+00:00",
+  "source_url": "https://github.com/saylordotorg/text_macroeconomics-theory-through-applications/tree/dc9c2e339fc7028308cd3a58e57358d2b9428616"
+ },
+ {
+  "repo": "saylordotorg/text_managerial-accounting",
+  "status": "ok",
+  "commit": "6b8ed09bd60909a2b170cfe16897266020b2968f",
+  "commit_date": "2021-08-26T10:52:12-07:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:03+00:00",
+  "source_url": "https://github.com/saylordotorg/text_managerial-accounting/tree/6b8ed09bd60909a2b170cfe16897266020b2968f"
+ },
+ {
+  "repo": "saylordotorg/text_mastering-public-relations",
+  "status": "ok",
+  "commit": "504f234aa929c7316ca434e274f2e2bc33e00b28",
+  "commit_date": "2015-03-20T11:03:29-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:04+00:00",
+  "source_url": "https://github.com/saylordotorg/text_mastering-public-relations/tree/504f234aa929c7316ca434e274f2e2bc33e00b28"
+ },
+ {
+  "repo": "saylordotorg/text_mastering-strategic-management",
+  "status": "ok",
+  "commit": "00a90b19787f6df781486464c7ed1a0cc5c5f084",
+  "commit_date": "2015-03-20T11:06:29-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:06+00:00",
+  "source_url": "https://github.com/saylordotorg/text_mastering-strategic-management/tree/00a90b19787f6df781486464c7ed1a0cc5c5f084"
+ },
+ {
+  "repo": "saylordotorg/text_microeconomics-theory-through-applications",
+  "status": "ok",
+  "commit": "1e020efcaefcde6e2cb63005488fb1d5f4af3856",
+  "commit_date": "2015-03-20T11:14:05-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:08+00:00",
+  "source_url": "https://github.com/saylordotorg/text_microeconomics-theory-through-applications/tree/1e020efcaefcde6e2cb63005488fb1d5f4af3856"
+ },
+ {
+  "repo": "saylordotorg/text_money-and-banking-v2.0",
+  "status": "ok",
+  "commit": "c78e2ccd959c123ed275e5114ecac86a9ba87886",
+  "commit_date": "2015-03-20T11:20:07-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:10+00:00",
+  "source_url": "https://github.com/saylordotorg/text_money-and-banking-v2.0/tree/c78e2ccd959c123ed275e5114ecac86a9ba87886"
+ },
+ {
+  "repo": "saylordotorg/text_organizational-behavior-v1.1",
+  "status": "ok",
+  "commit": "5893a115528c67b85b542120705ec00a6a09de04",
+  "commit_date": "2015-03-20T11:37:58-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:11+00:00",
+  "source_url": "https://github.com/saylordotorg/text_organizational-behavior-v1.1/tree/5893a115528c67b85b542120705ec00a6a09de04"
+ },
+ {
+  "repo": "saylordotorg/text_personal-finance",
+  "status": "ok",
+  "commit": "bceb2f2a7ee49e454183610aeaf4ee85706fb3e6",
+  "commit_date": "2015-03-20T11:42:41-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:13+00:00",
+  "source_url": "https://github.com/saylordotorg/text_personal-finance/tree/bceb2f2a7ee49e454183610aeaf4ee85706fb3e6"
+ },
+ {
+  "repo": "saylordotorg/text_principles-of-economics-v2.0",
+  "status": "ok",
+  "commit": "74e12515047576c43efd04262b4a842ba1eb82fe",
+  "commit_date": "2015-03-20T11:47:19-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:15+00:00",
+  "source_url": "https://github.com/saylordotorg/text_principles-of-economics-v2.0/tree/74e12515047576c43efd04262b4a842ba1eb82fe"
+ },
+ {
+  "repo": "saylordotorg/text_principles-of-macroeconomics-v1.0",
+  "status": "ok",
+  "commit": "600324bf8b691e46584a9a0db08622cda442a45f",
+  "commit_date": "2015-03-24T11:01:56-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:16+00:00",
+  "source_url": "https://github.com/saylordotorg/text_principles-of-macroeconomics-v1.0/tree/600324bf8b691e46584a9a0db08622cda442a45f"
+ },
+ {
+  "repo": "saylordotorg/text_principles-of-macroeconomics-v1.1",
+  "status": "ok",
+  "commit": "dbb5192384f25d756fff0734d5e0918b575f90b3",
+  "commit_date": "2015-03-24T11:06:08-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:18+00:00",
+  "source_url": "https://github.com/saylordotorg/text_principles-of-macroeconomics-v1.1/tree/dbb5192384f25d756fff0734d5e0918b575f90b3"
+ },
+ {
+  "repo": "saylordotorg/text_principles-of-macroeconomics-v2.0",
+  "status": "ok",
+  "commit": "68679e901e187b4dc05053afd9888b10c0154510",
+  "commit_date": "2015-03-20T11:52:11-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:20+00:00",
+  "source_url": "https://github.com/saylordotorg/text_principles-of-macroeconomics-v2.0/tree/68679e901e187b4dc05053afd9888b10c0154510"
+ },
+ {
+  "repo": "saylordotorg/text_principles-of-management-v1.1",
+  "status": "ok",
+  "commit": "f83da7500e0beb86624ce1a173e0fbed03cea148",
+  "commit_date": "2015-03-20T12:36:48-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:20+00:00",
+  "source_url": "https://github.com/saylordotorg/text_principles-of-management-v1.1/tree/f83da7500e0beb86624ce1a173e0fbed03cea148"
+ },
+ {
+  "repo": "saylordotorg/text_principles-of-managerial-economics",
+  "status": "ok",
+  "commit": "3b00cf592e5d105935c6e50f28069579147795b7",
+  "commit_date": "2015-03-20T12:41:00-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:21+00:00",
+  "source_url": "https://github.com/saylordotorg/text_principles-of-managerial-economics/tree/3b00cf592e5d105935c6e50f28069579147795b7"
+ },
+ {
+  "repo": "saylordotorg/text_principles-of-marketing-v2.0",
+  "status": "ok",
+  "commit": "d06e6aead455887d4dbc5f252113c47593f4dc13",
+  "commit_date": "2017-07-27T15:56:29-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:23+00:00",
+  "source_url": "https://github.com/saylordotorg/text_principles-of-marketing-v2.0/tree/d06e6aead455887d4dbc5f252113c47593f4dc13"
+ },
+ {
+  "repo": "saylordotorg/text_principles-of-microeconomics-v2.0",
+  "status": "ok",
+  "commit": "4c1a18ff24289583ba7dccf11969d1a4ccf1c4b0",
+  "commit_date": "2016-02-03T15:01:43-05:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:25+00:00",
+  "source_url": "https://github.com/saylordotorg/text_principles-of-microeconomics-v2.0/tree/4c1a18ff24289583ba7dccf11969d1a4ccf1c4b0"
+ },
+ {
+  "repo": "saylordotorg/text_principles-of-social-psychology",
+  "status": "ok",
+  "commit": "effd195791bbc61323ec83cdee8a74da9e587d69",
+  "commit_date": "2017-01-31T11:50:46-05:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:27+00:00",
+  "source_url": "https://github.com/saylordotorg/text_principles-of-social-psychology/tree/effd195791bbc61323ec83cdee8a74da9e587d69"
+ },
+ {
+  "repo": "saylordotorg/text_principles-of-sociological-inquiry-qualitative-and-quantitative-methods",
+  "status": "ok",
+  "commit": "bb52a959ac2172fb623c401fff0588793a5ff218",
+  "commit_date": "2015-03-20T14:14:28-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:28+00:00",
+  "source_url": "https://github.com/saylordotorg/text_principles-of-sociological-inquiry-qualitative-and-quantitative-methods/tree/bb52a959ac2172fb623c401fff0588793a5ff218"
+ },
+ {
+  "repo": "saylordotorg/text_project-management-from-simple-to-complex-v1.1",
+  "status": "ok",
+  "commit": "abc267d54167204635b1858f9f53705add57b0ac",
+  "commit_date": "2015-03-20T14:20:01-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:30+00:00",
+  "source_url": "https://github.com/saylordotorg/text_project-management-from-simple-to-complex-v1.1/tree/abc267d54167204635b1858f9f53705add57b0ac"
+ },
+ {
+  "repo": "saylordotorg/text_research-methods-in-psychology",
+  "status": "ok",
+  "commit": "f0ba2870795b3be95d731b8f47f18b7361da9fdb",
+  "commit_date": "2015-03-20T14:28:01-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:32+00:00",
+  "source_url": "https://github.com/saylordotorg/text_research-methods-in-psychology/tree/f0ba2870795b3be95d731b8f47f18b7361da9fdb"
+ },
+ {
+  "repo": "saylordotorg/text_risk-management-for-enterprises-and-individuals",
+  "status": "ok",
+  "commit": "6e307b657fabd70bb1157b1f27aa19022220bddb",
+  "commit_date": "2015-03-20T14:33:11-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:34+00:00",
+  "source_url": "https://github.com/saylordotorg/text_risk-management-for-enterprises-and-individuals/tree/6e307b657fabd70bb1157b1f27aa19022220bddb"
+ },
+ {
+  "repo": "saylordotorg/text_six-steps-to-job-search-success",
+  "status": "ok",
+  "commit": "9d6ccd57941028be5c707b64d9f15de1f734dc42",
+  "commit_date": "2015-03-20T14:38:38-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:35+00:00",
+  "source_url": "https://github.com/saylordotorg/text_six-steps-to-job-search-success/tree/9d6ccd57941028be5c707b64d9f15de1f734dc42"
+ },
+ {
+  "repo": "saylordotorg/text_small-business-management-in-the-21st-century",
+  "status": "ok",
+  "commit": "8fde8266d1213d90876b9d67022b821140c44945",
+  "commit_date": "2015-03-20T14:44:29-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:37+00:00",
+  "source_url": "https://github.com/saylordotorg/text_small-business-management-in-the-21st-century/tree/8fde8266d1213d90876b9d67022b821140c44945"
+ },
+ {
+  "repo": "saylordotorg/text_social-problems-continuity-and-change",
+  "status": "ok",
+  "commit": "9ac61cebaaded42d16b49877ffce56bb2180d42f",
+  "commit_date": "2015-03-20T14:49:18-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:39+00:00",
+  "source_url": "https://github.com/saylordotorg/text_social-problems-continuity-and-change/tree/9ac61cebaaded42d16b49877ffce56bb2180d42f"
+ },
+ {
+  "repo": "saylordotorg/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition",
+  "status": "ok",
+  "commit": "651d441cffa53e6a69fa1338b0d003ded842e65d",
+  "commit_date": "2015-03-20T15:00:31-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:41+00:00",
+  "source_url": "https://github.com/saylordotorg/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/tree/651d441cffa53e6a69fa1338b0d003ded842e65d"
+ },
+ {
+  "repo": "saylordotorg/text_stand-up-speak-out-the-practice-and-ethics-of-public-speaking",
+  "status": "ok",
+  "commit": "2c7ba794c89e370d6bd7f5048a9d743065be2017",
+  "commit_date": "2015-03-20T15:16:41-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:42+00:00",
+  "source_url": "https://github.com/saylordotorg/text_stand-up-speak-out-the-practice-and-ethics-of-public-speaking/tree/2c7ba794c89e370d6bd7f5048a9d743065be2017"
+ },
+ {
+  "repo": "saylordotorg/text_sustainability-innovation-and-entrepreneurship",
+  "status": "ok",
+  "commit": "b77680868b1d9ad14dd7be5abc7700fb90cf0f48",
+  "commit_date": "2015-03-20T15:21:55-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:44+00:00",
+  "source_url": "https://github.com/saylordotorg/text_sustainability-innovation-and-entrepreneurship/tree/b77680868b1d9ad14dd7be5abc7700fb90cf0f48"
+ },
+ {
+  "repo": "saylordotorg/text_the-basics-of-general-organic-and-biological-chemistry",
+  "status": "ok",
+  "commit": "2aa4c6bcd3bac27c71a12644ffab16c01c0816a1",
+  "commit_date": "2017-05-01T11:22:39-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:46+00:00",
+  "source_url": "https://github.com/saylordotorg/text_the-basics-of-general-organic-and-biological-chemistry/tree/2aa4c6bcd3bac27c71a12644ffab16c01c0816a1"
+ },
+ {
+  "repo": "saylordotorg/text_the-business-ethics-workshop",
+  "status": "ok",
+  "commit": "b7747645e5ca88b4c69da89995b43aa3f1c16d2b",
+  "commit_date": "2020-09-09T15:29:13-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:48+00:00",
+  "source_url": "https://github.com/saylordotorg/text_the-business-ethics-workshop/tree/b7747645e5ca88b4c69da89995b43aa3f1c16d2b"
+ },
+ {
+  "repo": "saylordotorg/text_the-legal-and-ethical-environment-of-business",
+  "status": "ok",
+  "commit": "c26a84a394d432de62a09f20de2474d2e08ce195",
+  "commit_date": "2021-06-25T12:27:29-07:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:49+00:00",
+  "source_url": "https://github.com/saylordotorg/text_the-legal-and-ethical-environment-of-business/tree/c26a84a394d432de62a09f20de2474d2e08ce195"
+ },
+ {
+  "repo": "saylordotorg/text_the-power-of-selling",
+  "status": "ok",
+  "commit": "192c8f91439eb2ea884d4987f44b3a4f0b411635",
+  "commit_date": "2017-04-20T17:25:28-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:51+00:00",
+  "source_url": "https://github.com/saylordotorg/text_the-power-of-selling/tree/192c8f91439eb2ea884d4987f44b3a4f0b411635"
+ },
+ {
+  "repo": "saylordotorg/text_the-sustainable-business-case-book",
+  "status": "ok",
+  "commit": "4b576dafdaaafdaf39c3cb9083be7088dbbf4609",
+  "commit_date": "2015-03-20T15:44:09-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:53+00:00",
+  "source_url": "https://github.com/saylordotorg/text_the-sustainable-business-case-book/tree/4b576dafdaaafdaf39c3cb9083be7088dbbf4609"
+ },
+ {
+  "repo": "saylordotorg/text_understanding-media-and-culture-an-introduction-to-mass-communication",
+  "status": "ok",
+  "commit": "dc2b219f4d5d448d0e3969b5f9631756fd4d1679",
+  "commit_date": "2015-03-20T15:48:44-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:55+00:00",
+  "source_url": "https://github.com/saylordotorg/text_understanding-media-and-culture-an-introduction-to-mass-communication/tree/dc2b219f4d5d448d0e3969b5f9631756fd4d1679"
+ },
+ {
+  "repo": "saylordotorg/text_world-regional-geography-people-places-and-globalization",
+  "status": "ok",
+  "commit": "6aaa87dcf49ba0e664423b1cc9f29f35618f7124",
+  "commit_date": "2023-12-27T11:17:45-08:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:57+00:00",
+  "source_url": "https://github.com/saylordotorg/text_world-regional-geography-people-places-and-globalization/tree/6aaa87dcf49ba0e664423b1cc9f29f35618f7124"
+ },
+ {
+  "repo": "saylordotorg/text_writing-about-literature-through-theory",
+  "status": "ok",
+  "commit": "063e3a49b44339ee96a2f0a0ea134b6abfc9729c",
+  "commit_date": "2015-03-20T15:59:43-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:40:58+00:00",
+  "source_url": "https://github.com/saylordotorg/text_writing-about-literature-through-theory/tree/063e3a49b44339ee96a2f0a0ea134b6abfc9729c"
+ },
+ {
+  "repo": "saylordotorg/text_writing-for-success",
+  "status": "ok",
+  "commit": "1b4213b09c52b411b9c21897ef65e3435a489761",
+  "commit_date": "2015-03-17T15:56:23-04:00",
+  "license_file_first_line": "",
+  "retrieved_at": "2026-12-11T04:41:00+00:00",
+  "source_url": "https://github.com/saylordotorg/text_writing-for-success/tree/1b4213b09c52b411b9c21897ef65e3435a489761"
+ }
+]

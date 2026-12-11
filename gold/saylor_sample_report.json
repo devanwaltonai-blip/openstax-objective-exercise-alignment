@@ -1,0 +1,47 @@
+{
+ "seed": 20261211,
+ "publisher": "Saylor Academy",
+ "items_sampled": 240,
+ "items_by_stratum": {
+  "business": 51,
+  "college_success": 13,
+  "computing": 17,
+  "health": 9,
+  "humanities": 23,
+  "mathematics": 49,
+  "physical_science": 44,
+  "social_science": 34
+ },
+ "item_population_by_stratum": {
+  "humanities": 1821,
+  "business": 9368,
+  "social_science": 4156,
+  "computing": 1030,
+  "college_success": 595,
+  "health": 291,
+  "physical_science": 6975,
+  "mathematics": 8656
+ },
+ "items_excluded_as_pilot": 0,
+ "objectives_sampled": 121,
+ "objectives_by_stratum": {
+  "business": 33,
+  "college_success": 9,
+  "computing": 11,
+  "health": 6,
+  "humanities": 16,
+  "mathematics": 8,
+  "physical_science": 11,
+  "social_science": 27
+ },
+ "objective_population_by_stratum": {
+  "humanities": 1149,
+  "business": 4846,
+  "social_science": 3280,
+  "computing": 503,
+  "college_success": 355,
+  "health": 160,
+  "physical_science": 582,
+  "mathematics": 271
+ }
+}

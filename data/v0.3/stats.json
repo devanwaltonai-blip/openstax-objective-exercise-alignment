@@ -1,0 +1,235 @@
+{
+ "books_total": 169,
+ "books_by_language": {
+  "en": 152,
+  "es": 11,
+  "pl": 6
+ },
+ "books_by_publisher": {
+  "OpenStax": 87,
+  "Saylor Academy": 82
+ },
+ "sections_by_publisher": {
+  "OpenStax": 10184,
+  "Saylor Academy": 9654
+ },
+ "objectives_by_publisher": {
+  "OpenStax": 19824,
+  "Saylor Academy": 18917
+ },
+ "objectives_en_not_duplicates": {
+  "OpenStax": 15686,
+  "Saylor Academy": 11146
+ },
+ "objectives_with_lead_in": 3910,
+ "items_by_publisher": {
+  "OpenStax": 129600,
+  "Saylor Academy": 52403
+ },
+ "core_items_by_publisher": {
+  "OpenStax": 68401,
+  "Saylor Academy": 32892
+ },
+ "core_with_candidates_by_publisher": {
+  "OpenStax": 67867,
+  "Saylor Academy": 32887
+ },
+ "core_by_publisher_and_discipline": {
+  "OpenStax": {
+   "social_science": 2864,
+   "life_science": 4410,
+   "physical_science": 12260,
+   "business": 3324,
+   "mathematics": 42523,
+   "humanities": 2888,
+   "health": 5,
+   "computing": 127
+  },
+  "Saylor Academy": {
+   "humanities": 1821,
+   "business": 9368,
+   "social_science": 4156,
+   "computing": 1030,
+   "college_success": 595,
+   "health": 291,
+   "physical_science": 6975,
+   "mathematics": 8656
+  }
+ },
+ "core_by_subject": {
+  "political science": 619,
+  "anatomy and physiology": 1225,
+  "astronomy": 1016,
+  "biology": 2019,
+  "business ethics": 663,
+  "business law": 2154,
+  "calculus": 7667,
+  "chemistry": 8716,
+  "algebra and precalculus": 16490,
+  "physics": 9503,
+  "contemporary mathematics": 818,
+  "entrepreneurship": 715,
+  "sociology": 1056,
+  "statistics": 4604,
+  "US history": 3112,
+  "microbiology": 1166,
+  "nursing": 5,
+  "developmental mathematics": 21600,
+  "accounting": 4261,
+  "data science": 127,
+  "economics": 3584,
+  "finance": 671,
+  "marketing": 1317,
+  "psychology": 907,
+  "business communication": 447,
+  "writing": 621,
+  "information systems": 797,
+  "college success": 380,
+  "criminal law": 223,
+  "geographic information systems": 68,
+  "nutrition": 291,
+  "business": 690,
+  "music": 47,
+  "workplace software": 165,
+  "management": 1085,
+  "international business": 343,
+  "project management": 346,
+  "career planning": 215,
+  "communication": 674,
+  "geography": 631,
+  "literature": 255
+ },
+ "key_terms_by_publisher": {
+  "OpenStax": 32074,
+  "Saylor Academy": 28922
+ },
+ "items_duplicating_an_item_of_another_publisher": 28,
+ "books_by_license": {
+  "CC-BY-NC-SA-4.0": 72,
+  "CC-BY-4.0": 15,
+  "CC-BY-NC-SA-3.0": 82
+ },
+ "books_license_sources_disagree": [
+  "introduction-business-2e",
+  "makroekonomia-podstawy",
+  "psychologia"
+ ],
+ "sections_total": 19838,
+ "objectives_total": 38741,
+ "objectives_by_language": {
+  "en": 35100,
+  "es": 2097,
+  "pl": 1544
+ },
+ "objectives_en_by_verb_heuristic": {
+  "remember": 6472,
+  "understand": 16577,
+  "apply": 3640,
+  "analyze": 1341,
+  "no_leading_verb": 6359,
+  "create": 363,
+  "evaluate": 348
+ },
+ "items_total": 182003,
+ "items_by_language": {
+  "en": 149915,
+  "es": 25451,
+  "pl": 6637
+ },
+ "items_text_not_in_source": 18518,
+ "items_en_with_text": 131398,
+ "core_items": 101293,
+ "core_items_by_language": {
+  "en": 101293,
+  "es": 23789,
+  "pl": 6630
+ },
+ "core_items_with_candidate_objectives": 100754,
+ "core_by_candidate_scope": {
+  "section": 88873,
+  "chapter": 5039,
+  "chapter_sections": 6842,
+  "none": 539
+ },
+ "objectives_by_source": {
+  "section": 8553,
+  "chapter_note": 471,
+  "abstract": 9028,
+  "questions_to_consider": 284,
+  "titled_section": 223,
+  "leading_question": 263,
+  "inline_para": 326,
+  "note": 541,
+  "section_title": 135,
+  "learning_objectives_block": 18885,
+  "topics_block": 32
+ },
+ "objectives_by_scope": {
+  "section": 35038,
+  "chapter": 3703
+ },
+ "objectives_by_form": {
+  "statement": 35578,
+  "question": 2720,
+  "topic": 443
+ },
+ "objectives_linked_to_english": 2983,
+ "items_linked_to_english": {
+  "es": 19508,
+  "pl": 5924
+ },
+ "items_linked_to_english_with_text": {
+  "es": 19508,
+  "pl": 5924
+ },
+ "english_items_with_a_translation": 21062,
+ "core_with_lexical_best": 96025,
+ "core_with_two_or_more_candidates": 88687,
+ "core_by_instruction_kind": {
+  "none": 65354,
+  "shared_context": 2063,
+  "directive": 33876
+ },
+ "key_terms_total": 60996,
+ "key_terms_by_language": {
+  "en": 55546,
+  "es": 3044,
+  "pl": 2406
+ },
+ "sections_words_total": 46226215,
+ "core_by_discipline": {
+  "social_science": 7020,
+  "life_science": 4410,
+  "physical_science": 19235,
+  "business": 12692,
+  "mathematics": 51179,
+  "humanities": 4709,
+  "health": 296,
+  "computing": 1157,
+  "college_success": 595
+ },
+ "core_by_role": {
+  "end_of_section_practice": 71971,
+  "in_text_check": 10783,
+  "end_of_chapter_practice": 9127,
+  "worked_example": 6385,
+  "chapter_review": 2563,
+  "other": 464
+ },
+ "core_by_format_rule": {
+  "multiple_choice": 9066,
+  "open_response": 90851,
+  "true_false": 234,
+  "fill_in_blank": 1142
+ },
+ "core_by_license": {
+  "CC-BY-NC-SA-4.0": 63696,
+  "CC-BY-4.0": 4705,
+  "CC-BY-NC-SA-3.0": 32892
+ },
+ "core_with_solution": 46312,
+ "core_with_math": 50052,
+ "core_with_image": 4229,
+ "core_chars_total": 21925443,
+ "queue_chars_total": 130448707
+}

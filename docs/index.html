@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OpenStax Objective–Exercise Alignment Corpus</title>
-<meta name="description" content="68,457 practice exercises from open college textbooks, each paired with the learning objectives of its section.">
+<title>Open Textbook Objective–Exercise Alignment Corpus</title>
+<meta name="description" content="101,293 practice exercises from 169 open college textbooks of two publishers, each paired with the learning objectives of its section.">
 <style>
   :root { --bg:#fbfaf7; --fg:#1d1c1a; --muted:#6b6862; --line:#dedad2; --panel:#ffffff; --accent:#1f5f8b; --warn-bg:#fff6dc; --warn-line:#e6cf85; }
   @media (prefers-color-scheme: dark) {
@@ -42,8 +42,8 @@
 </head>
 <body>
 <main>
-  <h1>OpenStax Objective–Exercise Alignment Corpus</h1>
-  <p class="lead">Practice exercises from 87 open college textbooks, each paired with the learning objectives its section states, so that anyone can ask whether students practise the thinking the objectives promise.</p>
+  <h1>Open Textbook Objective–Exercise Alignment Corpus</h1>
+  <p class="lead">Practice exercises from 169 open college textbooks of two publishers, each paired with the learning objectives its section states, so that anyone can ask whether students practise the thinking the objectives promise.</p>
   <nav>
     <a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment">Repository</a>
     <a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/blob/main/docs/methods.md">Methods and data dictionary</a>
@@ -52,12 +52,12 @@
     <a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/blob/main/docs/limits_ethics_privacy.md">Limits and ethics</a>
   </nav>
 
-  <div class="status"><strong>Version 0.2, pre-release (11 December 2026).</strong> The text and structure are collected and cleaned. The cognitive-level and alignment labels are designed and piloted, and are not in this version yet.</div>
+  <div class="status"><strong>Version 0.3, pre-release (11 December 2026).</strong> The text and structure are collected and cleaned. The cognitive-level and alignment labels are designed and piloted, and are not in this version yet. Up to version 0.2 this was the OpenStax Objective–Exercise Alignment Corpus; it now holds a second publisher.</div>
 
   <div class="tiles">
-    <div class="tile"><b>68,401</b><span>unique English exercises with text (the core set)</span></div>
-    <div class="tile"><b>16,183</b><span>stated learning objectives in English</span></div>
-    <div class="tile"><b>87</b><span>books: 70 English, 11 Spanish, 6 Polish</span></div>
+    <div class="tile"><b>101,293</b><span>unique English exercises with text (the core set)</span></div>
+    <div class="tile"><b>26,832</b><span>stated learning objectives in English, not counting copies in other editions</span></div>
+    <div class="tile"><b>169</b><span>books: 87 from OpenStax, 82 from Saylor Academy</span></div>
     <div class="tile"><b>99%</b><span>of core exercises have objectives from their section or chapter</span></div>
   </div>
 
@@ -71,32 +71,33 @@
     <button id="next" type="button">Show another</button>
   </div>
   <div class="card" id="card" aria-live="polite"><div class="meta">Loading a sample…</div></div>
-  <p style="color:var(--muted);font-size:.9rem">A sample of 70 exercises. Mathematics is stored as plain linear text.</p>
+  <p style="color:var(--muted);font-size:.9rem">A sample of 123 exercises from both publishers. Mathematics is stored as plain linear text.</p>
 
   <h2>What is collected</h2>
   <table>
-    <tr><th>Discipline</th><th class="n">Core exercises</th><th class="n">English objectives</th></tr>
-    <tr><td>Mathematics</td><td class="n">42,523</td><td class="n">2,250</td></tr>
-    <tr><td>Physical science</td><td class="n">12,260</td><td class="n">2,599</td></tr>
-    <tr><td>Life science</td><td class="n">4,410</td><td class="n">2,778</td></tr>
-    <tr><td>Business</td><td class="n">3,324</td><td class="n">1,737</td></tr>
-    <tr><td>Humanities</td><td class="n">2,888</td><td class="n">2,131</td></tr>
-    <tr><td>Social science</td><td class="n">2,864</td><td class="n">2,149</td></tr>
-    <tr><td>Computing</td><td class="n">127</td><td class="n">791</td></tr>
-    <tr><td>Health</td><td class="n">5</td><td class="n">1,370</td></tr>
-    <tr><td>College success</td><td class="n">0</td><td class="n">284</td></tr>
-    <tr><td>Engineering and technology</td><td class="n">0</td><td class="n">94</td></tr>
+    <tr><th>Discipline</th><th class="n">Core exercises</th><th class="n">from OpenStax</th><th class="n">from Saylor Academy</th><th class="n">English objectives</th></tr>
+    <tr><td>Mathematics</td><td class="n">51,179</td><td class="n">42,523</td><td class="n">8,656</td><td class="n">2,240</td></tr>
+    <tr><td>Physical science</td><td class="n">19,235</td><td class="n">12,260</td><td class="n">6,975</td><td class="n">3,105</td></tr>
+    <tr><td>Business</td><td class="n">12,692</td><td class="n">3,324</td><td class="n">9,368</td><td class="n">6,571</td></tr>
+    <tr><td>Social science</td><td class="n">7,020</td><td class="n">2,864</td><td class="n">4,156</td><td class="n">5,429</td></tr>
+    <tr><td>Humanities</td><td class="n">4,709</td><td class="n">2,888</td><td class="n">1,821</td><td class="n">3,241</td></tr>
+    <tr><td>Life science</td><td class="n">4,410</td><td class="n">4,410</td><td class="n">0</td><td class="n">2,737</td></tr>
+    <tr><td>Computing</td><td class="n">1,157</td><td class="n">127</td><td class="n">1,030</td><td class="n">1,294</td></tr>
+    <tr><td>College success</td><td class="n">595</td><td class="n">0</td><td class="n">595</td><td class="n">591</td></tr>
+    <tr><td>Health</td><td class="n">296</td><td class="n">5</td><td class="n">291</td><td class="n">1,530</td></tr>
+    <tr><td>Engineering and technology</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">94</td></tr>
   </table>
-  <p>Newer books in health, computing and business keep most of their exercises in a separate exercise bank that is not part of this release, which is why those rows have many objectives and few exercises.</p>
+  <p>Objectives are counted once when several editions of a book repeat them. Newer OpenStax books in health, computing and business keep most of their exercises in a separate exercise bank that is not part of this release, which is why those rows have many objectives and few OpenStax exercises.</p>
 
-  <h2>New in version 0.2</h2>
+  <h2>New in version 0.3</h2>
   <ul>
-    <li><strong>More objectives recovered.</strong> Books state their objectives in nine different places. Reading all of them added 2,539 objectives and raised the share of core exercises with candidate objectives from 86% to 99%.</li>
-    <li><strong>Three languages, linked.</strong> 23,789 Spanish and 6,630 Polish exercises now form their own sets, and 25,432 of them carry the id of the English exercise they were translated from.</li>
-    <li><strong>A free baseline.</strong> Each exercise names the candidate objective whose wording it overlaps with most. On pilot exercises this matched a coder's choice 63% of the time, against 34% by chance.</li>
-    <li><strong>Key terms.</strong> 32,074 glossary terms with the book's definition, tied to their section.</li>
+    <li><strong>A second publisher.</strong> 82 books from Saylor Academy's 2012 archive of open textbooks add 32,892 unique English exercises and 11,146 objectives. The core set grows from 68,401 to 101,293.</li>
+    <li><strong>A better balance.</strong> The new books lean to business, law and social science. Mathematics falls from 62% of the core set to 51%, and business grows nearly fourfold.</li>
+    <li><strong>Publisher on every row.</strong> Any count can be split by publisher. The OpenStax rows are the same as in version 0.2.</li>
+    <li><strong>How a book introduces its objectives.</strong> Where a book prints its own sentence above a list of objectives, that sentence is kept beside them.</li>
+    <li><strong>Credit as the books ask.</strong> The Saylor Academy books are under CC BY-NC-SA 3.0 and ask not to be attributed to their original creators. The dataset credits them the way their licence page asks.</li>
   </ul>
-  <p>The full list of changes is in the <a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/blob/main/CHANGELOG.md">changelog</a>.</p>
+  <p>Earlier versions recovered objectives stated in nine different places, linked 25,432 Spanish and Polish exercises to their English originals, added a word-overlap baseline and collected the books' key terms. The full list of changes is in the <a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/blob/main/CHANGELOG.md">changelog</a>.</p>
 
   <h2>Labels planned for version 1.0</h2>
   <table>
@@ -107,24 +108,25 @@
     <tr><td>Objectives assessed</td><td>which of the section's objectives the exercise gives evidence for</td></tr>
     <tr><td>Alignment</td><td>direct, partial, none</td></tr>
   </table>
-  <p>Objectives get their own cognitive level and a flag for whether they name an observable behaviour. Labels will come from two language models working from a published codebook, checked against 600 exercises and 300 objectives coded independently by two people.</p>
-  <p>In a pilot, two independent runs of one AI model coded 120 exercises with the first codebook and agreed on cognitive level with Cohen's kappa 0.94. That shows the instructions are consistent. It does not yet show the labels are right; the human-coded sample will.</p>
+  <p>Objectives get their own cognitive level and a flag for whether they name an observable behaviour. Labels will come from language models working from a published codebook: one model over every exercise and a second over a large sample, checked against 840 exercises and 421 objectives coded independently by two people.</p>
+  <p>In a pilot, two independent runs of one AI model coded 120 OpenStax exercises with the first codebook and agreed on cognitive level with Cohen's kappa 0.94. That shows the instructions are consistent. It does not yet show the labels are right; the human-coded sample will.</p>
 
   <h2>Get the data</h2>
   <table>
     <tr><th>File</th><th class="n">Rows</th><th>One row is</th></tr>
-    <tr><td><a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/raw/main/data/v0.2/items.jsonl.gz">items.jsonl.gz</a></td><td class="n">129,600</td><td>an exercise (filter <code>in_core</code> for the English core set)</td></tr>
-    <tr><td><a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/raw/main/data/v0.2/objectives.jsonl.gz">objectives.jsonl.gz</a></td><td class="n">19,824</td><td>a stated learning objective</td></tr>
-    <tr><td><a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/raw/main/data/v0.2/sections.jsonl.gz">sections.jsonl.gz</a></td><td class="n">10,184</td><td>a book section</td></tr>
-    <tr><td><a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/raw/main/data/v0.2/key_terms.jsonl.gz">key_terms.jsonl.gz</a></td><td class="n">32,074</td><td>a key term with the book's definition</td></tr>
-    <tr><td><a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/raw/main/data/v0.2/books.csv">books.csv</a></td><td class="n">87</td><td>a book, with licence, source commit and attribution line</td></tr>
+    <tr><td><a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/raw/main/data/v0.3/items.jsonl.gz">items.jsonl.gz</a></td><td class="n">182,003</td><td>an exercise (filter <code>in_core</code> for the English core set)</td></tr>
+    <tr><td><a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/raw/main/data/v0.3/objectives.jsonl.gz">objectives.jsonl.gz</a></td><td class="n">38,741</td><td>a stated learning objective</td></tr>
+    <tr><td><a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/raw/main/data/v0.3/sections.jsonl.gz">sections.jsonl.gz</a></td><td class="n">19,838</td><td>a book section</td></tr>
+    <tr><td><a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/raw/main/data/v0.3/key_terms.jsonl.gz">key_terms.jsonl.gz</a></td><td class="n">60,996</td><td>a key term with the book's definition</td></tr>
+    <tr><td><a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/raw/main/data/v0.3/books.csv">books.csv</a></td><td class="n">169</td><td>a book, with publisher, licence, source commit and attribution line</td></tr>
   </table>
 
   <h2>Licence and credit</h2>
-  <p>The text is the work of OpenStax and its authors, taken from the public source files of the books at fixed commits. 72 books are under CC BY-NC-SA 4.0 and 15 under CC BY 4.0, and each row carries its licence. The dataset as a whole is shared under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. If you reuse it, credit OpenStax, name the book and link to its free version; <code>books.csv</code> has an attribution line for each book.</p>
+  <p>The text is the work of the books' publishers and authors, taken from public source files at fixed commits. Each row carries its licence: 72 OpenStax books are under CC BY-NC-SA 4.0 and 15 under CC BY 4.0, and all 82 Saylor Academy books are under CC BY-NC-SA 3.0. The dataset as a whole is shared under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p>
+  <p>If you reuse OpenStax rows, credit OpenStax, name the book and link to its free version. If you reuse Saylor Academy rows, credit the book by its title, Saylor Academy and 2012, and do not add the names of its original publisher or authors, who asked not to be named. <code>books.csv</code> has an attribution line for each book, and the <a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/blob/main/LICENSE.md">licence file</a> has the details.</p>
   <p>The dataset holds published textbook content only. It has no student data and no personal data.</p>
 
-  <footer>This project is not affiliated with or endorsed by OpenStax or Rice University.</footer>
+  <footer>This project is not affiliated with or endorsed by OpenStax, Rice University or Saylor Academy.</footer>
 </main>
 <script>
 (function () {
@@ -135,7 +137,7 @@
     var list = bySubject[sel.value] || []; if (!list.length) return;
     var q = list[(idx[sel.value] || 0) % list.length];
     card.textContent = '';
-    card.appendChild(el('div', q.book + ' · ' + (q.chapter ? q.chapter + ' · ' : '') + q.section + ' · ' + q.placement + ' · ' + q.license, 'meta'));
+    card.appendChild(el('div', (q.publisher ? q.publisher + ' · ' : '') + q.book + ' · ' + (q.chapter ? q.chapter + ' · ' : '') + q.section + ' · ' + q.placement + ' · ' + q.license, 'meta'));
     card.appendChild(el('h3', 'Objectives of the section'));
     var ol = el('ol'); q.objectives.forEach(function (o) { ol.appendChild(el('li', o)); }); card.appendChild(ol);
     if (q.instruction) { card.appendChild(el('h3', 'Shared instruction')); card.appendChild(el('pre', q.instruction)); }
@@ -145,7 +147,7 @@
     rows.forEach(function (q) { (bySubject[q.subject] = bySubject[q.subject] || []).push(q); });
     Object.keys(bySubject).sort().forEach(function (s) { var o = el('option', s.charAt(0).toUpperCase() + s.slice(1)); o.value = s; sel.appendChild(o); });
     sel.value = bySubject['biology'] ? 'biology' : sel.options[0].value; show();
-  }).catch(function () { card.textContent = 'The sample could not be loaded. See data/v0.2/sample_items.csv in the repository.'; });
+  }).catch(function () { card.textContent = 'The sample could not be loaded. See data/v0.3/sample_items.csv in the repository.'; });
   sel.addEventListener('change', show);
   btn.addEventListener('click', function () { idx[sel.value] = (idx[sel.value] || 0) + 1; show(); });
 })();

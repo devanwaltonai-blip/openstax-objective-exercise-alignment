@@ -1,6 +1,6 @@
-# OpenStax Objective–Exercise Alignment Corpus
+# Open Textbook Objective–Exercise Alignment Corpus
 
-**Version 0.2 (pre-release, 11 December 2026).** The text and structure are collected and cleaned. The labels described below are designed, piloted and costed, and have not been run yet. What changed since version 0.1 is in the [changelog](CHANGELOG.md).
+**Version 0.3 (pre-release, 11 December 2026).** The text and structure are collected and cleaned. The labels described below are designed, piloted and costed, and have not been run yet. What changed since earlier versions is in the [changelog](CHANGELOG.md). Up to version 0.2 this was the *OpenStax Objective–Exercise Alignment Corpus*; version 0.3 adds a second publisher, so the name no longer fits. The repository keeps its first name.
 
 This dataset pairs the stated learning objectives of open college textbooks with the practice exercises written for the same section. It is built to answer a question instructional designers have mostly studied one course at a time: do the exercises students practise on ask for the thinking the objectives promise?
 
@@ -8,38 +8,52 @@ This dataset pairs the stated learning objectives of open college textbooks with
 
 ## What is in it
 
-| | Count |
-|---|---:|
-| Books (70 English, 11 Spanish, 6 Polish) | 87 |
-| Book sections | 10,184 |
-| Stated learning objectives (16,183 English) | 19,824 |
-| Exercises found (97,512 English) | 129,600 |
-| **Core set: unique English exercises with text** | **68,401** |
-| Core exercises with candidate objectives (64,442 from their section, 3,425 from their chapter) | 67,867 |
-| Core exercises with the book's own solution | 37,662 |
-| Unique Spanish and Polish exercises with text | 23,789 and 6,630 |
-| Translated exercises linked to their English original | 25,432 |
-| Key terms with the book's definition (26,624 English) | 32,074 |
+| | All | OpenStax | Saylor Academy |
+|---|---:|---:|---:|
+| Books | 169 | 87 (70 English, 11 Spanish, 6 Polish) | 82 (English) |
+| Book sections | 19,838 | 10,184 | 9,654 |
+| Stated learning objectives | 38,741 | 19,824 | 18,917 |
+| English objectives, not counting copies in other editions | 26,832 | 15,686 | 11,146 |
+| Exercises found | 182,003 | 129,600 | 52,403 |
+| **Core set: unique English exercises with text** | **101,293** | **68,401** | **32,892** |
+| Core exercises with candidate objectives | 100,754 | 67,867 | 32,887 |
+| Core exercises with the book's own solution | 46,312 | 37,662 | 8,650 |
+| Key terms with the book's definition | 60,996 | 32,074 | 28,922 |
 
-Core exercises by discipline: mathematics 42,523; physical science 12,260; life science 4,410; business 3,324; humanities 2,888; social science 2,864; computing 127; health 5.
+Also in the OpenStax part: 23,789 Spanish and 6,630 Polish unique exercises with text, 25,432 of them linked to the English exercise they were translated from.
 
-Everything comes from the public source files of OpenStax textbooks at fixed commits (see [sources](docs/sources.md)). There is no student data and no personal data in the dataset.
+Core exercises by discipline:
+
+| Discipline | All | OpenStax | Saylor Academy |
+|---|---:|---:|---:|
+| Mathematics | 51,179 | 42,523 | 8,656 |
+| Physical science | 19,235 | 12,260 | 6,975 |
+| Business | 12,692 | 3,324 | 9,368 |
+| Social science | 7,020 | 2,864 | 4,156 |
+| Humanities | 4,709 | 2,888 | 1,821 |
+| Life science | 4,410 | 4,410 | 0 |
+| Computing | 1,157 | 127 | 1,030 |
+| College success | 595 | 0 | 595 |
+| Health | 296 | 5 | 291 |
+
+Everything comes from public source files at fixed commits: OpenStax's textbook repositories and Saylor Academy's archive of openly licensed textbooks from 2012 (see [sources](docs/sources.md)). There is no student data and no personal data in the dataset.
 
 ## Files
 
 | File | Rows | One row is |
 |---|---:|---|
-| `data/v0.2/books.csv` | 87 | a book, with licence, source commit and attribution line |
-| `data/v0.2/sections.jsonl.gz` | 10,184 | a section of a book, with its place in the chapter and its size |
-| `data/v0.2/objectives.jsonl.gz` | 19,824 | a stated learning objective, with where the book states it and a leading-verb baseline code |
-| `data/v0.2/items.jsonl.gz` | 129,600 | an exercise, with text, solution, placement, format, licence, duplicate group, candidate objectives, translation links and a word-overlap baseline |
-| `data/v0.2/key_terms.jsonl.gz` | 32,074 | a glossary term with the book's own definition |
-| `data/v0.2/annotation_queue.jsonl.gz` | 68,401 | a core exercise with its candidate objectives, ready for labelling |
-| `data/v0.2/sample_items.csv` | 227 | a small sample to open in a spreadsheet |
-| `data/v0.2/stats.json` | | the counts quoted on this page |
-| `data/v0.1/` | | the first version, kept for reference |
-| `data/source_manifest.json` | 53 | a source repository, with commit, date and licence file |
-| `gold/` | 600 + 300 | blank coder sheets for the human validation sample |
+| `data/v0.3/books.csv` | 169 | a book, with publisher, licence, source commit and attribution line |
+| `data/v0.3/sections.jsonl.gz` | 19,838 | a section of a book, with its place in the chapter and its size |
+| `data/v0.3/objectives.jsonl.gz` | 38,741 | a stated learning objective, with where the book states it and a leading-verb baseline code |
+| `data/v0.3/items.jsonl.gz` | 182,003 | an exercise, with text, solution, placement, format, licence, duplicate group, candidate objectives, translation links and a word-overlap baseline |
+| `data/v0.3/key_terms.jsonl.gz` | 60,996 | a glossary term with the book's own definition |
+| `data/v0.3/annotation_queue.jsonl.gz` | 101,293 | a core exercise with its candidate objectives, ready for labelling |
+| `data/v0.3/sample_items.csv` | 405 | a small sample to open in a spreadsheet |
+| `data/v0.3/stats.json` | | the counts quoted on this page |
+| `data/v0.1/`, `data/v0.2/` | | earlier versions, kept for reference |
+| `data/source_manifest.json` | 53 | an OpenStax source repository, with commit, date and licence file |
+| `data/source_manifest_saylor.json` | 91 | a Saylor Academy source repository, with commit and date |
+| `gold/` | 840 + 421 | blank coder sheets for the human validation sample (600 + 300 OpenStax, 240 + 121 Saylor Academy) |
 | `runs/pilot-insession/` | 120 | the two-coder pilot and its agreement report |
 
 ```python
@@ -49,9 +63,10 @@ def read(path):
     with gzip.open(path, "rt", encoding="utf-8") as f:
         return [json.loads(line) for line in f]
 
-rows = read("data/v0.2/items.jsonl.gz")
+rows = read("data/v0.3/items.jsonl.gz")
 items = [r for r in rows if r["in_core"]]            # English core set; use r["core_set"] == "es" or "pl" for the others
-objectives = {o["objective_id"]: o for o in read("data/v0.2/objectives.jsonl.gz")}
+saylor = [r for r in items if r["publisher"] == "Saylor Academy"]
+objectives = {o["objective_id"]: o for o in read("data/v0.3/objectives.jsonl.gz")}
 ex = items[0]
 print(ex["problem_text"])
 print(ex["candidate_scope"], [objectives[i]["objective_text"] for i in ex["candidate_objective_ids"]])
@@ -65,29 +80,40 @@ print(es["problem_text"], "|", by_id[es["translation_of_item_id"]]["problem_text
 ## What you can do before any labels exist
 
 - **Coverage and structure.** How many exercises each section offers per objective, where they sit, and how that differs by discipline.
-- **A free alignment baseline.** `lexical_best_objective_id` is the candidate objective whose wording overlaps most with the exercise (TF-IDF cosine). On the 79 pilot exercises with two or more candidates it picked the pilot coder's first objective 50 times (63%), against 34% expected by chance and 94% for a second coder. It is a floor for any model to beat.
+- **Compare publishers.** The same tables hold two publishers with different habits: `publisher` is on every row, so any count can be split.
+- **A free alignment baseline.** `lexical_best_objective_id` is the candidate objective whose wording overlaps most with the exercise (TF-IDF cosine). On the 79 pilot exercises (all OpenStax) with two or more candidates it picked the pilot coder's first objective 50 times (63%), against 34% expected by chance and 94% for a second coder. It is a floor for any model to beat.
 - **Cross-language work.** 25,432 Spanish and Polish exercises carry the id of the English exercise they were translated from, and 2,983 objectives are linked the same way, so labels made for English can be carried over or tested across languages.
-- **Vocabulary.** 32,074 key terms with definitions, tied to their section.
+- **Vocabulary.** 60,996 key terms with definitions, tied to their section.
 
 ## Labels (planned for v1.0)
 
 Each core exercise gets: cognitive level (revised Bloom, six levels), knowledge type, response format, the objectives it assesses, and how well it aligns with them. Each English objective gets its own cognitive level, knowledge type and a flag for whether it names an observable behaviour. The coding instructions are in `pipeline/codebook_prompt.md` and `pipeline/codebook_objectives_prompt.md`, and the same instructions go to the language models and to the human coders.
 
-A pilot on 120 exercises from 21 books, coded twice independently with the first version of the instructions, reached Cohen's kappa 0.94 for cognitive level (0.98 quadratic-weighted, every disagreement within one level), 0.97 for knowledge type, 0.98 for format and 0.87 for alignment. Both pilot coders were runs of the same AI model, so this shows the instructions are consistent, not that the labels are valid. Validity rests on the human-coded sample in `gold/`, which is not coded yet.
+A pilot on 120 exercises from 21 books, coded twice independently with the first version of the instructions, reached Cohen's kappa 0.94 for cognitive level (0.98 quadratic-weighted, every disagreement within one level), 0.97 for knowledge type, 0.98 for format and 0.87 for alignment. Both pilot coders were runs of the same AI model, so this shows the instructions are consistent, not that the labels are valid. The pilot used OpenStax exercises only. Validity rests on the human-coded sample in `gold/`, which is not coded yet.
 
 ## Rebuild it
 
 ```bash
+# OpenStax
 python3 pipeline/01_fetch_sources.py --repos pipeline/repos.txt --dest /tmp/openstax-src --manifest data/source_manifest.json
-python3 pipeline/02_parse_books.py --src /tmp/openstax-src --manifest data/source_manifest.json --out /tmp/parsed
-python3 pipeline/03_build_dataset.py --parsed /tmp/parsed --out data/v0.2
-python3 pipeline/07_report_tables.py --data data/v0.2 --docs docs
+python3 pipeline/02_parse_books.py --src /tmp/openstax-src --manifest data/source_manifest.json --out /tmp/parsed-openstax
+# Saylor Academy (HTML pages only; needs `pip install lxml`)
+python3 pipeline/01_fetch_sources.py --repos pipeline/repos_saylor.txt --dest /tmp/saylor-src --manifest data/source_manifest_saylor.json --patterns '/*.html' '/README.md'
+python3 pipeline/02b_parse_saylor.py --src /tmp/saylor-src --manifest data/source_manifest_saylor.json --out /tmp/parsed-saylor
+# both
+python3 pipeline/03_build_dataset.py --parsed /tmp/parsed-openstax /tmp/parsed-saylor --out data/v0.3
+python3 pipeline/07_report_tables.py --data data/v0.3 --docs docs
 ```
 
-Steps 1 to 3 need only Python 3 and git, and cost nothing. Step 4 (`pipeline/04_annotate.py`) is the labelling step that spends API credits; read the [run book](docs/credit_plan.md) first.
+Steps 1 to 3 need Python 3, git and, for the Saylor Academy pages, the `lxml` package. They cost nothing. Step 4 (`pipeline/04_annotate.py`) is the labelling step that spends API credits; read the [run book](docs/credit_plan.md) first.
 
 ## Licence and attribution
 
-The exercise and objective text is the work of OpenStax and its authors. 72 of the 87 books are under CC BY-NC-SA 4.0 and 15 under CC BY 4.0; each row carries its licence. Because most of the text is share-alike and non-commercial, the dataset as a whole is released under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). If you reuse it, credit OpenStax, name the book and link to its free version; `books.csv` has a ready attribution line for every book. Commercial use of the NC-licensed text needs OpenStax's permission. See [LICENSE.md](LICENSE.md).
+The exercise and objective text is the work of the books' publishers and authors. Each row carries its licence: 72 OpenStax books are under CC BY-NC-SA 4.0 and 15 under CC BY 4.0; all 82 Saylor Academy books are under CC BY-NC-SA 3.0. Because most of the text is share-alike and non-commercial, the dataset as a whole is released under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), which the 3.0 licence allows for adaptations. `books.csv` has a ready attribution line for every book.
 
-This project is not affiliated with or endorsed by OpenStax or Rice University.
+- **OpenStax rows:** credit OpenStax, name the book and link to its free version. Commercial use of the NC-licensed text needs OpenStax's permission.
+- **Saylor Academy rows:** each book's licence page says it "was adapted by Saylor Academy under a Creative Commons Attribution-NonCommercial-ShareAlike 3.0 License without attribution as requested by the work's original creator or licensor", and asks to be cited as "Publisher: Saylor Academy, Year Published: 2012". Credit them that way. This dataset does not name the original publisher or authors of those books, and reuse should not add those names.
+
+See [LICENSE.md](LICENSE.md).
+
+This project is not affiliated with or endorsed by OpenStax, Rice University or Saylor Academy.

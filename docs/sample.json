@@ -2,6 +2,7 @@
 {
 "item_id": "us-history:m50047:fs-idm141926624",
 "subject": "US history",
+"publisher": "OpenStax",
 "book": "U.S. History",
 "chapter": "Industrial Transformation in the North, 1800–1850",
 "section": "On the Move: The Transportation Revolution",
@@ -17,6 +18,7 @@
 {
 "item_id": "life-liberty-and-pursuit-happiness:m79372:fs-idm380173088",
 "subject": "US history",
+"publisher": "OpenStax",
 "book": "Life, Liberty, and the Pursuit of Happiness",
 "chapter": "1828–1844",
 "section": "✒️ Andrew Jackson, Bank Veto Message, 1832",
@@ -31,6 +33,7 @@
 {
 "item_id": "life-liberty-and-pursuit-happiness:m78833:fs-idm266025072",
 "subject": "US history",
+"publisher": "OpenStax",
 "book": "Life, Liberty, and the Pursuit of Happiness",
 "chapter": "1789–1800",
 "section": "✒️ Cartoon Analysis: Congressional Pugilists, 1798",
@@ -43,89 +46,95 @@
 "license": "CC-BY-4.0"
 },
 {
-"item_id": "principles-accounting-bundle:m67886:fs-idm188884864",
+"item_id": "principles-accounting-bundle:m68070:fs-idm460465856",
 "subject": "accounting",
-"book": "Principles of Accounting, Volume 1: Financial Accounting",
-"chapter": "Accounting for Receivables",
-"section": "Explain How Notes Receivable and Accounts Receivable Differ",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Mystic Magic issued a $120,250 note on January 1, 2018 to a customer, Amy Arnold, in exchange for merchandise. Terms of the note are 9-month maturity date on October 1, 2018 at a 9.6% annual interest rate. Amy Arnold does not pay on her account and dishonors the note. On November 10, 2018, Mystic Magic decides to sell the dishonored note to a collection agency for 25% of its value. Record the journal entries for Mystic Magic for the following transactions.\n\n(A) Initial sale on January 1, 2018\n(B) Dishonored note entry on October 1, 2018\n(C) Receivable sale on November 10, 2018",
-"objectives": [
-"Explain How Notes Receivable and Accounts Receivable Differ"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "principles-accounting-bundle:m67886:fs-idm212383200",
-"subject": "accounting",
-"book": "Principles of Accounting, Volume 1: Financial Accounting",
-"chapter": "Accounting for Receivables",
-"section": "Explain How Notes Receivable and Accounts Receivable Differ",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Record journal entries for the following transactions of Wind Solutions.\n\nJan. 1, 2018 | Issued a $2,350,100 note to customer Solar Plex as terms of a merchandise sale. The merchandise’s cost to Wind Solutions is $1,002,650. Note contract terms included a 24-month maturity date, and a 2.1% annual interest rate.\n\nDec. 31, 2018 | Wind Solutions records interest accumulated for 2018.\n\nDec. 31, 2019 | Wind Solutions converts Solar Plex’s dishonored note into account receivable. This includes accumulated interest for the 24-month period.\n\nMar. 8, 2020 | Wind Solutions sells the outstanding debt from Solar Plex to a collection agency at 25% of the accounts receivable value.",
-"objectives": [
-"Explain How Notes Receivable and Accounts Receivable Differ"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "principles-accounting-bundle:m68109:fs-idm227199056",
-"subject": "accounting",
+"publisher": "OpenStax",
 "book": "Principles of Accounting, Volume 2: Managerial Accounting",
-"chapter": "Building Blocks of Managerial Accounting",
-"section": "Distinguish between Merchandising, Manufacturing, and Service Organizations",
+"chapter": "Standard Costs and Variances",
+"section": "Explain How and Why a Standard Cost Is Developed",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Which of the following is the primary source of revenue for a service business?\n\n(A) the production of products from raw materials\n(B) the purchase and resale of finished products\n(C) providing intangible goods and services\n(D) the sale of raw materials to manufacturing firms",
+"problem": "This standard is set at a level that could be achieved if everything ran perfectly.\n\n(A) ideal standard\n(B) attainable standard\n(C) unattainable standard\n(D) variance from standard",
 "objectives": [
-"Distinguish between Merchandising, Manufacturing, and Service Organizations"
+"Explain How and Why a Standard Cost Is Developed"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "college-algebra-bundle:m49411:fs-id1165134205952",
+"item_id": "principles-accounting-bundle:m68070:fs-idm196536768",
+"subject": "accounting",
+"publisher": "OpenStax",
+"book": "Principles of Accounting, Volume 2: Managerial Accounting",
+"chapter": "Standard Costs and Variances",
+"section": "Explain How and Why a Standard Cost Is Developed",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Mateo makes gizmos. He would like to set up a system to help him manage his business. The gizmos are made in a standard process. There is a certain amount of material and labor that goes into each gizmo. The only difference between the gizmo is the color of the material. What information should Mateo collect, how should he format it, and what kind of reports should he prepare to help him run his business?",
+"objectives": [
+"Explain How and Why a Standard Cost Is Developed"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "principles-accounting-bundle:m68130:fs-idm367266048",
+"subject": "accounting",
+"publisher": "OpenStax",
+"book": "Principles of Accounting, Volume 2: Managerial Accounting",
+"chapter": "Process Costing",
+"section": "Explain and Identify Conversion Costs",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Why are there conversion costs in both job order costing and process costing?",
+"objectives": [
+"Explain and Identify Conversion Costs"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "saylor-intermediate-algebra:s04-04:ch01_s04_qs01_qa98",
 "subject": "algebra and precalculus",
+"publisher": "Saylor Academy",
+"book": "Intermediate Algebra, v. 1.0",
+"chapter": "Algebra Fundamentals",
+"section": "Algebraic Expressions and Formulas",
+"placement": "end of section practice",
+"instruction": "Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.",
+"problem": "The trip from Flagstaff, AZ to the Grand Canyon national park took 1 1/2 hours at an average speed of 54 mph. How far is the Grand Canyon national park from Flagstaff?",
+"objectives": [
+"Identify the parts of an algebraic expression.",
+"Apply the distributive property.",
+"Evaluate algebraic expressions.",
+"Use formulas that model common applications."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "college-algebra-bundle:m49368:fs-id1446674",
+"subject": "algebra and precalculus",
+"publisher": "OpenStax",
 "book": "Algebra and Trigonometry 2e",
-"chapter": "Further Applications of Trigonometry",
-"section": "Parametric Equations: Graphs",
+"chapter": "Exponential and Logarithmic Functions",
+"section": "Fitting Exponential Models to Data",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Why are parametric graphs important in understanding projectile motion?",
+"problem": "Use the one-to-one property of logarithms to find an exact solution for log_8 ( 7 ) + log_8 ( − 4 x ) = log_8 ( 5 ) . If there is no solution, write no solution.",
 "objectives": [
-"Graph plane curves described by parametric equations by plotting points.",
-"Graph parametric equations."
+"Build an exponential model from data.",
+"Build a logarithmic model from data.",
+"Build a logistic model from data."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "college-algebra-bundle:m49450:fs-id1435512",
+"item_id": "college-algebra-bundle:m49412:fs-id1165135179893",
 "subject": "algebra and precalculus",
-"book": "Algebra and Trigonometry 2e",
-"chapter": "Sequences, Probability, and Counting Theory",
-"section": "Probability",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Use summation notation to write the sum of terms 3 k^2 − 5/6 k from k = − 3 to k = 15.",
-"objectives": [
-"Construct probability models.",
-"Compute probabilities of equally likely outcomes.",
-"Compute probabilities of the union of two events.",
-"Use the complement rule to find probabilities.",
-"Compute probability using counting theory."
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "college-algebra-bundle:m49412:ti_08_08_03",
-"subject": "algebra and precalculus",
+"publisher": "OpenStax",
 "book": "Algebra and Trigonometry 2e",
 "chapter": "Further Applications of Trigonometry",
 "section": "Vectors",
-"placement": "in text check",
+"placement": "end of section practice",
 "instruction": "",
-"problem": "A vector travels from the origin to the point ( 3 , 5 ) . Write the vector in terms of magnitude and direction.",
+"problem": "Assume α is opposite side a , β is opposite side b , and γ is opposite side c . Solve the triangle, if possible, and round each answer to the nearest tenth, given β = 68° , b = 21 , c = 16.",
 "objectives": [
 "View vectors geometrically.",
 "Find magnitude and direction.",
@@ -138,43 +147,9 @@
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "anatomy-physiology:m46319:fs-id2155266",
-"subject": "anatomy and physiology",
-"book": "Anatomy and Physiology 2e",
-"chapter": "Development and Inheritance",
-"section": "Embryonic Development",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Approximately 3 weeks after her last menstrual period, a sexually active woman experiences a brief episode of abdominopelvic cramping and minor bleeding. What might be the explanation?",
-"objectives": [
-"Distinguish the stages of embryonic development that occur before implantation",
-"Describe the process of implantation",
-"List and describe four embryonic membranes",
-"Explain gastrulation",
-"Describe how the placenta is formed and identify its functions",
-"Explain how an embryo transforms from a flat disc of cells into a three-dimensional shape resembling a human",
-"Summarize the process of organogenesis"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "anatomy-physiology:m46398:fs-id1269346",
-"subject": "anatomy and physiology",
-"book": "Anatomy and Physiology 2e",
-"chapter": "Joints",
-"section": "Types of Body Movements",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Supination is the motion that moves the ________.\n\n(a) hand from the palm backward position to the palm forward position\n(b) foot so that the bottom of the foot faces the midline of the body\n(c) hand from the palm forward position to the palm backward position\n(d) scapula in an upward direction",
-"objectives": [
-"Define the different types of body movements",
-"Identify the joints that allow for these motions"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
 "item_id": "anatomy-physiology:m46574:fs-id2639955",
 "subject": "anatomy and physiology",
+"publisher": "OpenStax",
 "book": "Anatomy and Physiology 2e",
 "chapter": "The Somatic Nervous System",
 "section": "Motor Responses",
@@ -191,43 +166,50 @@
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "astronomy:m59914:fs-id1168047722986",
-"subject": "astronomy",
-"book": "Astronomy 2e",
-"chapter": "Between the Stars: Gas and Dust in Space",
-"section": "Interstellar Matter around the Sun",
+"item_id": "anatomy-physiology:m46394:fs-id2754272",
+"subject": "anatomy and physiology",
+"publisher": "OpenStax",
+"book": "Anatomy and Physiology 2e",
+"chapter": "Joints",
+"section": "Synovial Joints",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "A molecular cloud is about 1000 times denser than the average of the interstellar medium. Let’s compare this difference in densities to something more familiar. Air has a density of about 1 kg/m3, so something 1000 times denser than air would have a density of about 1000 kg/m3. How does this compare to the typical density of water? Of granite? (You can find figures for these densities on the internet.) Is the density difference between a molecular cloud and the interstellar medium larger or smaller than the density difference between air and water or granite?",
+"problem": "Which type of joint allows for only uniaxial movement?\n\n(a) saddle joint\n(b) hinge joint\n(c) condyloid joint\n(d) ball-and-socket joint",
 "objectives": [
-"Describe how interstellar matter is arranged around our solar system",
-"Explain why scientists think that the Sun is located in a hot bubble"
+"Describe the structural features of a synovial joint",
+"Discuss the function of additional structures associated with synovial joints",
+"List the six types of synovial joints and give an example of each"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "astronomy:m59982:fs-id1163975590978",
-"subject": "astronomy",
-"book": "Astronomy 2e",
-"chapter": "The Big Bang",
-"section": "The Anthropic Principle",
+"item_id": "anatomy-physiology:m46635:fs-id2727302",
+"subject": "anatomy and physiology",
+"publisher": "OpenStax",
+"book": "Anatomy and Physiology 2e",
+"chapter": "The Cardiovascular System: Blood Vessels and Circulation",
+"section": "Blood Flow, Blood Pressure, and Resistance",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Suppose the universe expands forever. Describe what will become of the radiation from the primeval fireball. What will the future evolution of galaxies be like? Could life as we know it survive forever in such a universe? Why?",
+"problem": "You measure a patient’s blood pressure at 130/85. Calculate the patient’s pulse pressure and mean arterial pressure. Determine whether each pressure is low, normal, or high.",
 "objectives": [
-"Name some properties of the universe that, if different, would have precluded the development of humans"
+"Distinguish between systolic pressure, diastolic pressure, pulse pressure, and mean arterial pressure",
+"Describe the clinical measurement of pulse and blood pressure",
+"Identify and discuss five variables affecting arterial blood flow and blood pressure",
+"Discuss several factors affecting blood flow in the venous system"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "astronomy:m59823:fs-id1170325033428",
+"item_id": "astronomy:m59823:fs-id1170324901493",
 "subject": "astronomy",
+"publisher": "OpenStax",
 "book": "Astronomy 2e",
 "chapter": "Other Worlds: An Introduction to the Solar System",
 "section": "Origin of the Solar System",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "If Earth was to be hit by an extraterrestrial object, where in the solar system could it come from and how would we know its source region?",
+"problem": "Earlier in this chapter, we modeled the solar system with Earth at a distance of about one city block from the Sun. If you were to make a model of the distances in the solar system to match your height, with the Sun at the top of your head and Pluto at your feet, which planet would be near your waist? How far down would the zone of the terrestrial planets reach?",
 "objectives": [
 "Describe the characteristics of planets that are used to create formation models of the solar system",
 "Describe how the characteristics of extrasolar systems help us to model our own solar system",
@@ -236,283 +218,727 @@
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "biology-bundle:m66497:fs-id889157",
-"subject": "biology",
-"book": "Biology 2e",
-"chapter": "Genes and Proteins",
-"section": "The Genetic Code",
+"item_id": "astronomy:m62195:fs-id1168047803401",
+"subject": "astronomy",
+"publisher": "OpenStax",
+"book": "Astronomy 2e",
+"chapter": "Galaxies",
+"section": "The Expanding Universe",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Discuss how degeneracy of the genetic code makes cells more robust to mutations.",
+"problem": "Was Hubble’s original estimate of the distance to the Andromeda galaxy correct? Explain.",
 "objectives": [
-"Explain the “central dogma” of DNA-protein synthesis",
-"Describe the genetic code and how the nucleotide sequence prescribes the amino acid and the protein sequence"
+"Describe the discovery that galaxies getting farther apart as the universe evolves",
+"Explain how to use Hubble’s law to determine distances to remote galaxies",
+"Describe models for the nature of an expanding universe",
+"Explain the variation in Hubble’s constant"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "biology-bundle:m62822:fs-id1167065774648",
-"subject": "biology",
-"book": "Biology for AP® Courses 2e",
-"chapter": "Modern Understandings of Inheritance",
-"section": "Chromosomal Basis of Inherited Disorders",
-"placement": "in text check",
+"item_id": "astronomy:m59955:fs-id1168047209932",
+"subject": "astronomy",
+"publisher": "OpenStax",
+"book": "Astronomy 2e",
+"chapter": "The Milky Way Galaxy",
+"section": "The Formation of the Galaxy",
+"placement": "end of section practice",
 "instruction": "",
-"problem": "Create a series of representations to show how nondisjunction can result in a trisomic zygote from a cell with 2n = 4.",
+"problem": "The Sun orbits the center of the Galaxy in 225 million years at a distance of 26,000 light-years. Given that a^3 = ( M_1 + M_2 ) × P^2 , where a is the semimajor axis and P is the orbital period, what is the mass of the Galaxy within the Sun’s orbit?",
 "objectives": [
-"What are the genetic consequences that result from nondisjunction and errors in chromosome structure through inversions and translocations?"
+"Describe the roles played by the collapse of a single cloud and mergers with other galaxies in building the Milky Way Galaxy we see today",
+"Provide examples of globular clusters and satellite galaxies affected by the Milky Way’s strong gravity."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "biology-bundle:m66621:fs-idm74849344",
+"item_id": "biology-bundle:m66613:fs-idm3729104",
 "subject": "biology",
+"publisher": "OpenStax",
+"book": "Biology 2e",
+"chapter": "The Animal Body: Basic Form and Function",
+"section": "Homeostasis",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Which is an example of negative feedback?\n\n(a) lowering of blood glucose after a meal\n(b) blood clotting after an injury\n(c) lactation during nursing\n(d) uterine contractions during labor",
+"objectives": [
+"Define homeostasis",
+"Describe the factors affecting homeostasis",
+"Discuss positive and negative feedback mechanisms used in homeostasis",
+"Describe thermoregulation of endothermic and ectothermic animals"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "biology-bundle:m66408:fs-idm49878656",
+"subject": "biology",
+"publisher": "OpenStax",
+"book": "Biology 2e",
+"chapter": "Sensory Systems",
+"section": "Vision",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "A person catching a ball must coordinate her hand and eyes. What part of the brain is helping to do this?\n\n(a) hypothalamus\n(b) pineal gland\n(c) thalamus\n(d) superior colliculus",
+"objectives": [
+"Explain how electromagnetic waves differ from sound waves",
+"Trace the path of light through the eye to the point of the optic nerve",
+"Explain tonic activity as it is manifested in photoreceptors in the retina"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "biology-bundle:m66620:fs-idp144948560",
+"subject": "biology",
+"publisher": "OpenStax",
 "book": "Biology 2e",
 "chapter": "The Nervous System",
-"section": "How Neurons Communicate",
+"section": "Neurons and Glial Cells",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "What is the term for protein channels that connect two neurons at an electrical synapse?\n\n(a) synaptic vesicles\n(b) voltage-gated ion channels\n(c) gap junction protein\n(d) sodium-potassium exchange pumps",
+"problem": "Neurons contain ________, which can receive signals from other neurons.\n\n(a) axons\n(b) mitochondria\n(c) dendrites\n(d) Golgi bodies",
 "objectives": [
-"Describe the basis of the resting membrane potential",
-"Explain the stages of an action potential and how action potentials are propagated",
-"Explain the similarities and differences between chemical and electrical synapses",
-"Describe long-term potentiation and long-term depression"
+"List and describe the functions of the structural components of a neuron",
+"List and describe the four main types of neurons",
+"Compare the functions of different types of glial cells"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "business-ethics:m66959:fs-idm343258608",
+"item_id": "saylor-exploring-business-v2.0:s07-06:ch03_s06_s03_n02",
+"subject": "business",
+"publisher": "Saylor Academy",
+"book": "Exploring Business, v. 2.0",
+"chapter": "Business in a Global Environment",
+"section": "Preparing for a Career in International Business",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "(AACSB) Analysis\nIf you had an opportunity to spend a summer working as an intern in a foreign country, which country would you select? Why? In what ways would the internship be valuable to your future career in business? How would you prepare for the internship?",
+"objectives": [
+"Understand how to prepare for a career in international business."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-the-sustainable-business-case-book:s17-02:ch13_s02_s02_n02-q1",
+"subject": "business",
+"publisher": "Saylor Academy",
+"book": "The Sustainable Business Case Book, v. 1.0",
+"chapter": "Case: Strategic Mission–Driven Sustainable Business: Stonyfield Yogurt",
+"section": "Stonyfield Farm: A Sustainability-Focused Start-Up",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Entrepreneurs must demonstrate a strong, genuine, continuous, and personal commitment to a cause-related mission and action plan. Why was Stonyfield started as a company? What roles did the two entrepreneurs play in taking Stonyfield to the company that it is today?",
+"objectives": [
+"Understand how the founders and their values shaped the development of Stonyfield.",
+"Understand the demands on the entrepreneurs when starting the business.",
+"Provide examples of how Stonyfield executed its business strategy."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-the-sustainable-business-case-book:s05-03:ch01_s03_s02_n05-q2",
+"subject": "business",
+"publisher": "Saylor Academy",
+"book": "The Sustainable Business Case Book, v. 1.0",
+"chapter": "Introduction to Sustainable Business and Sustainable Business Core Concepts and Frameworks",
+"section": "What Does It Mean to Be a Sustainable Business?",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "An industrial company with a history of violating its water discharge permit of pollutants decides to “go green.” It switches to a biodegradable cleaning detergent for cleaning its offices and starts a paper recycling program for its offices. The cost of the change is minimal to the company. However, the company does not change any of its water discharge practices. The company then commences a marketing campaign of national television and radio ads claiming that it is now a sustainable company. Do you think this is an example of greenwashing? Why or why not?",
+"objectives": [
+"Identify what it means to be a sustainable business.",
+"Define what constitutes sustainable business practices and provide examples.",
+"Describe the main motivations for engagement in sustainable business practices.",
+"Discuss the barriers that businesses can encounter in adopting sustainable business practices."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-business-communication-for-success:s08-03:ch04_s03_s02_n02-q3",
+"subject": "business communication",
+"publisher": "Saylor Academy",
+"book": "Business Communication for Success, v. 1.0",
+"chapter": "Effective Business Writing",
+"section": "Good Writing",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Identify the ethos, pathos, and logos in a document. Share and compare with classmates.",
+"objectives": [
+"Identify six basic qualities that characterize good business writing.",
+"Identify and explain the rhetorical elements and cognate strategies that contribute to good writing."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-business-communication-for-success:s19-09:ch15_s09_s01_n02-q2",
+"subject": "business communication",
+"publisher": "Saylor Academy",
+"book": "Business Communication for Success, v. 1.0",
+"chapter": "Business Presentations in Action",
+"section": "Viral Messages",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Identify a company that is relevant to your major or interests and locate an example of their marketing material about a specific product or service. Write a viral message as if you were an employee presenting to a potential client. Share and compare with classmates.",
+"objectives": [
+"Discuss the elements of viral messages.",
+"Understand strategies to develop effective viral messages."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-business-communication-for-success:s20-01:ch16_s01_n03-q3",
+"subject": "business communication",
+"publisher": "Saylor Academy",
+"book": "Business Communication for Success, v. 1.0",
+"chapter": "Intrapersonal and Interpersonal Business Communication",
+"section": "Intrapersonal Communication",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Take a few minutes and visualize what you would like your life to be like a year from now, or five years from now. Do you think this visualization exercise will influence your actions and decisions in the future? Compare your thoughts with those of your classmates.",
+"objectives": [
+"Discuss intrapersonal communication."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-the-business-ethics-workshop:s06-05:ch02_s05_s05_n01-q2",
 "subject": "business ethics",
-"book": "Business Ethics",
-"chapter": "The Impact of Culture and Time on Business Ethics",
-"section": "The Influence of Geography and Religion",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Values of Protestant Christianity were often used to justify ________.\n\n(A) mercantilism\n(B) Standard Oil’s overseas investments\n(C) business success during the Industrial Revolution\n(D) secular humanism",
-"objectives": [
-"Describe the impact of geography on global relationships and business ethics",
-"Explain how religion informs ethical business practice around the world"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "business-law:m78919:fs-2232531356",
-"subject": "business law",
-"book": "Business Law I Essentials 2e",
-"chapter": "Securities Regulation",
-"section": "Liability Under the Securities Act",
+"publisher": "Saylor Academy",
+"book": "The Business Ethics Workshop, v. 1.0",
+"chapter": "Theories of Duties and Rights: Traditional Tools for Making Decisions in Business When the Means Justify the Ends",
+"section": "Case Studies",
 "placement": "end of chapter practice",
 "instruction": "",
-"problem": "The following are examples of self-regulatory organizations that the SEC oversees:\n\n(a) The New York Stock Exchange.\n(b) The National Association of Securities Dealers.\n(c) The Chicago Board of Options.\n(d) All of the above.",
+"problem": "Kant’s categorical imperative prohibits killing. Can it be transformed into an argument against a gun shop in Oakland?",
 "objectives": [
-"Describe the Securities Exchange Act of 1934 and its impact on business."
+"Distinguish ethical theory centered on means from theory centered on ends.",
+"Define an ethical duty.",
+"Distinguish specific duties.",
+"Show how ethical duties work in business.",
+"Consider advantages and drawbacks of an ethics based on duties.",
+"Define Immanuel Kant’s categorical imperative.",
+"Show how the categorical imperative functions in business.",
+"Consider advantages and drawbacks of an ethics based on the categorical imperative.",
+"Define an ethical right.",
+"Distinguish specific rights.",
+"Show how ethical rights work in business.",
+"Consider advantages and drawbacks of an ethics based on rights."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "business-law:m78882:fs-2118",
-"subject": "business law",
-"book": "Business Law I Essentials 2e",
-"chapter": "Disputes and Dispute Settlement",
-"section": "Arbitration",
+"item_id": "saylor-the-business-ethics-workshop:s13-06:ch09_s06_s02_n01-q5",
+"subject": "business ethics",
+"publisher": "Saylor Academy",
+"book": "The Business Ethics Workshop, v. 1.0",
+"chapter": "Manager’s Ethics: Deciding on a Corporate Culture and Making It Work",
+"section": "Case Studies",
 "placement": "end of chapter practice",
 "instruction": "",
-"problem": "Explain the differences between binding and non-binding arbitration.",
+"problem": "Corporate culture provides an organization’s meaning; it defines what counts as success.\n\n- For Herschend, what counts as success?\n- For Saab, what counts as success?",
 "objectives": [
-"Explain the theory, practice, and law of disputes and resolution."
+"Define the concept of corporate culture or, more broadly, organizational culture.",
+"Learn to recognize and distinguish specific organizational cultures.",
+"Consider ways that a culture may be instilled in an organization.",
+"Delineate an ethically questionable organizational culture.",
+"Consider responses to an ethically questionable organizational culture.",
+"Define compliance in the business world.",
+"Discuss a way of measuring compliance.",
+"Consider how the organization’s values are reflected in dress codes and grooming codes.",
+"Show that different kinds of businesses and organizations lend themselves to distinct cultures and guiding values.",
+"List and describe questions that may help leaders choose an appropriate organizational culture.",
+"Show how specific aspects of an organizational culture may be founded on ethical theory.",
+"Define the concept of a leadership style.",
+"Consider what values underlie specific leadership styles.",
+"Investigate what kinds of enterprises may be suited to one or another leadership style."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "business-law:m78904:fs-2123253156",
-"subject": "business law",
-"book": "Business Law I Essentials 2e",
-"chapter": "Employment and Labor Law",
-"section": "Labor Law",
+"item_id": "saylor-the-business-ethics-workshop:s12-05:ch08_s05_s01_n01-q2",
+"subject": "business ethics",
+"publisher": "Saylor Academy",
+"book": "The Business Ethics Workshop, v. 1.0",
+"chapter": "Manager’s Ethics: Getting, Promoting, and Firing Workers",
+"section": "Case Studies",
 "placement": "end of chapter practice",
 "instruction": "",
-"problem": "What is the function of the National Labor Relations Board?\n\n(a) To monitor the conduct of the unions and employers during union elections.\n(b) To remedy and prevent unfair labor practices by unions or employers.\n(c) To establish rules interpreting the NLRA.\n(d) All of the above.",
+"problem": "Four standard filters for job applicants are\n\n- education level,\n- high-risk lifestyle,\n- criminal record,\n- flamboyant presence in social media.\n\nWhich of these might be used to winnow out applications for a job as a clothes designer? Explain in ethical terms.",
 "objectives": [
-"Analyze various laws governing employer/employee relationships."
+"Locate ethical tensions affecting the breadth of a hiring search.",
+"Define applicant screening and mark its ethical boundaries.",
+"Define applicant testing and consider what makes an appropriate test.",
+"Draw the lines of an ethical interview process.",
+"Explore the limits of wage confidentiality.",
+"Delineate the uses and ethics of wages as a work incentive.",
+"Distinguish criteria for promoting employees.",
+"Locate and define ethical issues relating to promotion.",
+"Define legal guidelines on firing employees.",
+"Elaborate justifiable reasons for deciding to fire.",
+"Set standards for the actual firing process.",
+"Consider ways of limiting the need to terminate employees."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "calculus-bundle:m53710:fs-id1170572440081",
-"subject": "calculus",
-"book": "Calculus Volume 2",
-"chapter": "Introduction to Differential Equations",
-"section": "The Logistic Equation",
+"item_id": "saylor-the-legal-and-ethical-environment-of-business:s15-03:ch12_s03_n04-q5",
+"subject": "business law",
+"publisher": "Saylor Academy",
+"book": "The Legal and Ethical Environment of Business, v. 1.0",
+"chapter": "Employment Discrimination",
+"section": "Other Federal Antidiscrimination Laws",
 "placement": "end of section practice",
-"instruction": "P ′ = 0.4 P ( 1 − P/10000 ) − k P .",
-"problem": "[T] Use software or a calculator to draw directional fields for k = 0.6 . What are the equilibria and their stabilities?",
+"instruction": "",
+"problem": "A person with a lifetime allergy to peanuts is probably disabled under the ADA, but a person with seasonal allergies to pollen is not. Does this distinction make sense to you? Why or why not?",
 "objectives": [
-"Describe the concept of environmental carrying capacity in the logistic model of population growth.",
-"Draw a direction field for a logistic equation and interpret the solution curves.",
-"Solve a logistic equation and interpret the results."
+"Explore the 1866 Civil Rights Act.",
+"Learn about the Equal Pay Act.",
+"Understand the Age Discrimination in Employment Act.",
+"Study the Americans with Disabilities Act."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "calculus-bundle:m53612:fs-id1165042595266",
-"subject": "calculus",
-"book": "Calculus Volume 1",
-"chapter": "Applications of Derivatives",
-"section": "The Mean Value Theorem",
-"placement": "end of section practice",
-"instruction": "For the following exercises, use a calculator to graph the function over the interval [ a , b ] and graph the secant line from a to b . Use the calculator to estimate all values of c as guaranteed by the Mean Value Theorem. Then, find the exact value of c , if possible, or write the final equation and use a calculator to estimate to four digits.",
-"problem": "At 10:17 a.m., you pass a police car at 55 mph that is stopped on the freeway. You pass a second police car at 55 mph at 10:53 a.m., which is located 39 mi from the first police car. If the speed limit is 60 mph, can the police cite you for speeding?",
+"item_id": "saylor-law-for-entrepreneurs:s27-04:ch42_s04_s02_n01-q3",
+"subject": "business law",
+"publisher": "Saylor Academy",
+"book": "Law for Entrepreneurs, v. 1.0",
+"chapter": "Hybrid Business Forms",
+"section": "Cases",
+"placement": "end of chapter practice",
+"instruction": "",
+"problem": "Seven months after the LLC’s existence was terminated by the state, the defendant hired a number of employees, did not pay them, and then avoided liability under the LLC shield. How else could the court have ruled here? It is possible that the legislature’s intent was simply to eliminate compulsory piercing (see Chapter 25 \"Corporation: General Characteristics and Formation\" under corporate law principles and leave the question of LLC piercing to the courts. If so was the court’s decision was correct? The current LLC act language is similar to the Model Business Corporation Act, which surely permits piercing (see Chapter 25 \"Corporation: General Characteristics and Formation\").",
 "objectives": [
-"Explain the meaning of Rolle’s theorem.",
-"Describe the significance of the Mean Value Theorem.",
-"State three important consequences of the Mean Value Theorem."
+"The limited partnership",
+"The limited liability company",
+"Other hybrid business forms: the sub-S corporation, limited liability partnerships, and limited liability limited partnerships"
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "calculus-bundle:m53943:fs-id1167794147324",
+"item_id": "saylor-advanced-business-law-and-the-legal-environment:s25-04:ch31_s04_s01_n01-q2",
+"subject": "business law",
+"publisher": "Saylor Academy",
+"book": "Advanced Business Law and the Legal Environment, v. 1.0",
+"chapter": "Introduction to Property: Personal Property and Fixtures",
+"section": "Case",
+"placement": "end of chapter practice",
+"instruction": "",
+"problem": "Who is Dwayne Bishop, and why is he a plaintiff here? Was it Bishop that put the $12,590 in US currency in a bottle in the landfill at the salvage yard? If not, then who did?",
+"objectives": [
+"The difference between personal property and other types of property",
+"How rights in personal property are acquired and maintained",
+"How some kinds of personal property can become real property, and how to determine who has rights in fixtures that are part of real property"
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "calculus-bundle:m54001:fs-id1167793838699",
 "subject": "calculus",
+"publisher": "OpenStax",
 "book": "Calculus Volume 3",
-"chapter": "Differentiation of Functions of Several Variables",
-"section": "Lagrange Multipliers",
-"placement": "worked example",
-"instruction": "",
-"problem": "Use the method of Lagrange multipliers to find the minimum value of f ( x , y ) = x^2 + 4 y^2 − 2 x + 8 y subject to the constraint x + 2 y = 7 .",
+"chapter": "Vector Calculus",
+"section": "The Divergence Theorem",
+"placement": "end of section practice",
+"instruction": "For the following exercises, use a computer algebraic system (CAS) and the divergence theorem to evaluate surface integral (∬)_S^() F · N d s for the given choice of F and the boundary surface S. For each closed surface, assume N is the outward unit normal vector.",
+"problem": "[T] F ( x , y , z ) = ( x^2 + y^2 − x^2 ) i + x^2 y j + 3 z k ; S is the surface of the unit cube 0 ≤ x ≤ 1 , 0 ≤ y ≤ 1 , 0 ≤ z ≤ 1 excluding the face z = 0 .",
 "objectives": [
-"Use the method of Lagrange multipliers to solve optimization problems with one constraint.",
-"Use the method of Lagrange multipliers to solve optimization problems with two constraints."
+"Explain the meaning of the divergence theorem.",
+"Use the divergence theorem to calculate the flux of a vector field.",
+"Apply the divergence theorem to an electrostatic field."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "chemistry-bundle:m68831:fs-idp187127952",
-"subject": "chemistry",
-"book": "Chemistry 2e",
-"chapter": "Representative Metals, Metalloids, and Nonmetals",
-"section": "Structure and General Properties of the Metalloids",
+"item_id": "calculus-bundle:m53653:fs-id1167793551980",
+"subject": "calculus",
+"publisher": "OpenStax",
+"book": "Calculus Volume 1",
+"chapter": "Applications of Integration",
+"section": "Calculus of the Hyperbolic Functions",
+"placement": "end of section practice",
+"instruction": "For the following exercises, use the requested method to determine the volume of the solid.",
+"problem": "x = 2 y^2 − y^3 , x = 0 , and y = 0 rotated around the x-axis using cylindrical shells",
+"objectives": [
+"Apply the formulas for derivatives and integrals of the hyperbolic functions.",
+"Apply the formulas for the derivatives of the inverse hyperbolic functions and their associated integrals.",
+"Describe the common applied conditions of a catenary curve."
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "calculus-bundle:m53489:fs-id1170571290233",
+"subject": "calculus",
+"publisher": "OpenStax",
+"book": "Calculus Volume 1",
+"chapter": "Limits",
+"section": "Continuity",
+"placement": "end of section practice",
+"instruction": "In the following exercises, use the Intermediate Value Theorem (IVT).",
+"problem": "Let f ( x ) = { [3 x , x > 1; x^3 , x < 1] .\n\n(a) Sketch the graph of f.\n(b) Is it possible to find a value k such that f ( 1 ) = k , which makes f ( x ) continuous for all real numbers? Briefly explain.",
+"objectives": [
+"Explain the three conditions for continuity at a point.",
+"Describe three kinds of discontinuities.",
+"Define continuity on an interval.",
+"State the theorem for limits of composite functions.",
+"Provide an example of the intermediate value theorem."
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "saylor-six-steps-to-job-search-success:s10-02:ch06_s02_s04_n02-q3",
+"subject": "career planning",
+"publisher": "Saylor Academy",
+"book": "Six Steps To Job Search Success, v. 1.0",
+"chapter": "Step 3: Conduct In-Depth Research",
+"section": "How Do You Find the Critical Information?",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Write a Lewis structure for each of the following molecules or ions. You may wish to review the chapter on chemical bonding.\n\n(a) H3BPH3\n\n(b) BF_4 ()^(−)\n\n(c) BBr3\n\n(d) B(CH3)3\n\n(e) B(OH)3",
+"problem": "Do you know how to access your current learning institution’s or your alma mater’s career services office?",
 "objectives": [
-"Describe the general preparation, properties, and uses of the metalloids",
-"Describe the preparation, properties, and compounds of boron and silicon"
+"Understand research resources for information about jobs, organizations, and industries.",
+"Get specific research ideas for background, as well as ongoing, research."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "chemistry-bundle:m68849:fs-idp8208496",
-"subject": "chemistry",
-"book": "Chemistry 2e",
-"chapter": "Organic Chemistry",
-"section": "Amines and Amides",
+"item_id": "saylor-six-steps-to-job-search-success:s08-06:ch04_s06_s02_n02-q1",
+"subject": "career planning",
+"publisher": "Saylor Academy",
+"book": "Six Steps To Job Search Success, v. 1.0",
+"chapter": "Step 2: Create a Compelling Marketing Campaign, Part I: Résumé",
+"section": "Other Résumé Formats, Including Functional Résumés",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Write two complete, balanced equations for each of the following reactions, one using condensed formulas and one using Lewis structures.\n\nEthylammonium chloride is added to a solution of sodium hydroxide.",
+"problem": "Think about how you would construct your résumé in a functional format versus a chronological format.",
 "objectives": [
-"Describe the structure and properties of an amine",
-"Describe the structure and properties of an amide"
+"A chronological résumé has the most-expected résumé format, and while it’s good to give a résumé reader what they expect, it’s also helpful to know about other types of résumé formats.",
+"A functional résumé highlights skills versus specific work experiences.",
+"A functional résumé can be used when you think employment gaps or the lack of employment can hurt your candidacy."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "chemistry-bundle:m68700:fs-idp69842848",
+"item_id": "saylor-six-steps-to-job-search-success:s16-03:ch12_s03_s04_n02-q3",
+"subject": "career planning",
+"publisher": "Saylor Academy",
+"book": "Six Steps To Job Search Success, v. 1.0",
+"chapter": "From Job Search Success to Career Success",
+"section": "How to Steer Your Career Advancement: Promotions, Raises, and Performance Reviews",
+"placement": "end of chapter practice",
+"instruction": "",
+"problem": "For the jobs you are targeting, talk to professional associations and people who have those jobs about what is customary regarding performance reviews, promotions, and raises.",
+"objectives": [
+"Learn strategies to practice good career management while still focusing on your day-to-day job.",
+"Understand the outline and learn how to maximize a performance review meeting.",
+"Understand when and how to ask for a promotion.",
+"Understand when and how to ask for a raise."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-the-basics-of-general-organic-and-biological-chemistry:s09-05:ch06_s05_qs04_qd01_qa09",
 "subject": "chemistry",
-"book": "Chemistry 2e",
-"chapter": "Composition of Substances and Solutions",
-"section": "Formula Mass and the Mole Concept",
+"publisher": "Saylor Academy",
+"book": "The Basics of General, Organic, and Biological Chemistry, v. 1.0",
+"chapter": "Quantities in Chemical Reactions",
+"section": "Mole-Mass and Mass-Mass Problems",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Which contains the greatest number of moles of oxygen atoms: 1 mol of ethanol (C2H5OH), 1 mol of formic acid (HCO2H), or 1 mol of water (H2O)? Explain why.",
+"problem": "A simplified version of the processing of iron ore into iron metal is as follows:\n\n2Fe_2O_3 + 3C → 4Fe + 3CO_2\n\nHow many grams of C are needed to produce 1.00 × 10^9 g of Fe?",
 "objectives": [
-"Calculate formula masses for covalent and ionic compounds",
-"Define the amount unit mole and the related quantity Avogadro’s number",
-"Explain the relation between mass, moles, and numbers of atoms or molecules, and perform calculations deriving these quantities from one another"
+"Convert from mass or moles of one substance to mass or moles of another substance in a chemical reaction."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "contemporary-mathematics:m00063:exer-00001",
+"item_id": "saylor-general-chemistry-principles-patterns-and-applications-v1.0:s10-07:ch06_s07_qs01_qd01_qa14",
+"subject": "chemistry",
+"publisher": "Saylor Academy",
+"book": "General Chemistry: Principles, Patterns, and Applications, v. 1.0",
+"chapter": "The Structure of Atoms",
+"section": "End-of-Chapter Material",
+"placement": "end of chapter practice",
+"instruction": "",
+"problem": "If you were living on a planet where there were three quantum numbers (n, l, m) instead of four, what would be the allowed combinations for an electron in a 3p orbital? How many electrons would this orbital contain assuming the Pauli exclusion principle were still in effect? How does this compare with the actual number of allowed combinations found on Earth?",
+"objectives": [
+"To know the characteristics of electromagnetic energy.",
+"To understand how energy is quantized.",
+"To know the relationship between atomic spectra and the electronic structure of atoms.",
+"To understand the wave–particle duality of matter.",
+"To apply the results of quantum mechanics to chemistry.",
+"To write the electron configuration of any element and relate its electron configuration to its position in the periodic table."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-introductory-chemistry:s18-04:ch14_s04_qs01_qd01_qa04",
+"subject": "chemistry",
+"publisher": "Saylor Academy",
+"book": "Introductory Chemistry, v. 1.0",
+"chapter": "Oxidation and Reduction",
+"section": "Electrolysis",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Write the half reactions for the electrolysis of the elements listed in Exercise 3.",
+"objectives": [
+"Describe electrolysis from a perspective of redox reactions.",
+"Give examples of electrolysis applications."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-college-success:s08-03:ch05_s03_s04_n01",
+"subject": "college success",
+"publisher": "Saylor Academy",
+"book": "College Success, v. 1.0",
+"chapter": "Reading to Learn",
+"section": "Dealing with Special Texts",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Go online and open a Web-based language translator such as Babel Fish (http://www.babelfish.yahoo.com). In the translation window, type in a phrase that you or your friends might say in your daily conversations, including any slang terms. Translate it to another language (any language will do) and then copy the translation. Then open a new translation window, paste the translated phrase, and translate back from that language to English. Does it match your original phrase? Try this with other languages to see if your results vary. What does this tell you about automated translation programs?",
+"objectives": [
+"Recognize strategies for reading special types of material and special situations, such as the following:\n\n- Mathematics texts\n- Science texts\n- Social studies texts\n- Primary sources\n- Foreign language texts\n- Integrating reading with your family life\n- Online reading"
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-college-success:s07-05:ch04_s05_s03_n01",
+"subject": "college success",
+"publisher": "Saylor Academy",
+"book": "College Success, v. 1.0",
+"chapter": "Listening, Taking Notes, and Remembering",
+"section": "Remembering Course Materials",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Create an acrostic to remember the noble gasses: helium (He), neon (Ne), argon (Ar), krypton (Kr), xenon (Xe), and the radioactive radon (Rn).\nCreate an acronym to remember the names of the G8 group of countries: France, the United States, the United Kingdom, Russia, Germany, Japan, Italy, and Canada. (Hint: Sometimes it helps to substitute terms with synonyms—“America” for the United States or “England” for the United Kingdom—to get additional options.)\nCreate a jingle to remember the names of the Seven Dwarfs: Bashful, Doc, Dopey, Grumpy, Happy, Sleepy, and Sneezy.",
+"objectives": [
+"Identify what is important to remember.",
+"Understand the difference between short- and long-term memory.",
+"Use a variety of strategies to build your memory power.",
+"Identify the four key types of mnemonic devices.",
+"Use mnemonics to remember lists of information."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-college-success:s08-05:ch05_s05_n03",
+"subject": "college success",
+"publisher": "Saylor Academy",
+"book": "College Success, v. 1.0",
+"chapter": "Reading to Learn",
+"section": "Chapter Activities",
+"placement": "end of chapter practice",
+"instruction": "",
+"problem": "Two things I will do to improve | Actions | By when I expect to take the action | How I will know I accomplished the action\n\nMy reading comprehension/understanding | 1. | |\n\n2. | |\n\nMy reading speed | 1. | |\n\n2. | |\n\nMy vocabulary | 1. | |\n\n2. | |",
+"objectives": [
+"Explain how reading in college is different from reading in high school.",
+"Understand the importance of reading for college learning.",
+"Understand the four steps of active learning.",
+"Develop strategies to help you read effectively and quickly.",
+"Recognize strategies for reading special types of material and special situations, such as the following:\n\n- Mathematics texts\n- Science texts\n- Social studies texts\n- Primary sources\n- Foreign language texts\n- Integrating reading with your family life\n- Online reading",
+"Recognize the importance of building your vocabulary.",
+"Master techniques for building your vocabulary."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-stand-up-speak-out-the-practice-and-ethics-of-public-speaking:s16-01:ch13_s01_s02_n02-q3",
+"subject": "communication",
+"publisher": "Saylor Academy",
+"book": "Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0",
+"chapter": "The Importance of Language",
+"section": "Oral versus Written Language",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Read a short newspaper article. Take that written article and translate it into language that would be orally appropriate. What changes did you make to adjust the newspaper article from written to oral language? Orally present the revised article to a classmate or friend. Were you successful in adapting your language to oral style?",
+"objectives": [
+"Understand the importance of language.",
+"Explain the difference between denotative and connotative definitions.",
+"Understand how denotative and connotative definitions can lead to misunderstandings.",
+"Differentiate between oral and written language."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-understanding-media-and-culture-an-introduction-to-mass-communication:s06-05:ch03_s05_s03_n04-q2",
+"subject": "communication",
+"publisher": "Saylor Academy",
+"book": "Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0",
+"chapter": "Books",
+"section": "The Influence of New Technology",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "If the Gutenberg Revolution was a time when advances in technology led to rapid changes in culture and society, will e-books and digital libraries lead to a similarly revolutionary change in the way we live our lives? Why or why not?",
+"objectives": [
+"Determine the benefits and drawbacks of digital libraries.",
+"Define print-on-demand and self-publishing."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-understanding-media-and-culture-an-introduction-to-mass-communication:s15-02:ch12_s02_s06_n05-q3",
+"subject": "communication",
+"publisher": "Saylor Academy",
+"book": "Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0",
+"chapter": "Advertising and Public Relations",
+"section": "Public Relations",
+"placement": "end of section practice",
+"instruction": "Advertising has had an enormous influence on the ways that people present and imagine themselves. Personal branding has become an industry, with consultants and coaches ready to help anyone find his or her own brand. Creating a personal brand is a useful way to assess your skills and feelings about the advertising or PR professions.\nResearch the term personal brand using a search engine. Look for strategies that would help you construct your own brand. Imagine that you are a brand and describe what that brand offers. This does not need to be limited to professional capacities, but should represent your personal philosophy and life experiences. In 15 words or less, write a description of your brand.\nAnswer the following questions about your brand description:",
+"problem": "How appealing do you think this brand would be to potential friends?",
+"objectives": [
+"Describe the four models of public relations and the four stages of a typical public relations campaign.",
+"Analyze the role of public relations in media and culture.",
+"Analyze the ways public relations is taking the place of traditional advertising.",
+"Explain the concept of branding.",
+"Describe the uses of public relations in politics, government, and news media."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "contemporary-mathematics:m00106:exer-00005",
 "subject": "contemporary mathematics",
+"publisher": "OpenStax",
 "book": "Contemporary Mathematics",
-"chapter": "Money Management",
-"section": "Investments",
+"chapter": "Algebra",
+"section": "Systems of Linear Equations in Two Variables",
 "placement": "worked example",
 "instruction": "",
-"problem": "Muriel purchases a $3,000 bond with a maturity of 4 years at a fixed coupon rate of 5.5% paid annually. How much is Muriel paid each year, and how much does she receive on the maturity date?",
+"problem": "Solve this system of linear equations by graphing.\n\n{ [2 x + y = 7; x − 2 y = 6]",
 "objectives": [
-"Distinguish between basic forms of investments including stocks, bonds, and mutual funds.",
-"Understand what bonds are and how bond investments work.",
-"Understand how stocks are purchased and gain or lose value.",
-"Read and derive information from a stock table.",
-"Define a mutual fund and how to invest.",
-"Compute return on investment for basic forms of investments.",
-"Compute future value of investments.",
-"Compute payment to reach a financial goal.",
-"Identify and distinguish between retirement savings accounts."
+"Determine and show whether an ordered pair is a solution to a system of equations.",
+"Solve systems of linear equations using graphical methods.",
+"Solve systems of linear equations using substitution.",
+"Solve systems of linear equations using elimination.",
+"Identify systems with no solution or infinitely many solutions.",
+"Solve applications of systems of linear equations."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "contemporary-mathematics:m00058:exer-00025",
+"item_id": "contemporary-mathematics:m00070:exer-00015",
 "subject": "contemporary mathematics",
-"book": "Contemporary Mathematics",
-"chapter": "Money Management",
-"section": "Discounts, Markups, and Sales Tax",
-"placement": "worked example",
-"instruction": "",
-"problem": "The sales tax in Kankakee, Illinois, is 8.25%. Find the sales tax and total price of items based on the purchase price listed.\n\n(1) Purchase price = $428.99\n(2) Purchase price = $34.88",
-"objectives": [
-"Calculate discounts.",
-"Solve application problems involving discounts.",
-"Calculate markups.",
-"Solve application problems involving markups.",
-"Compute sales tax.",
-"Solve application problems involving sales tax."
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "contemporary-mathematics:m00069:exer-00011",
-"subject": "contemporary mathematics",
+"publisher": "OpenStax",
 "book": "Contemporary Mathematics",
 "chapter": "Metric Measurement",
-"section": "The Metric System",
+"section": "Measuring Area",
 "placement": "worked example",
 "instruction": "",
-"problem": "Caroline and Aiyana are working on a chemistry experiment together and must perform calculations using measurements taken during the experiment. Due to miscommunication, Caroline took measurements in centigrams and Aiyana used milligrams. Convert Caroline’s measurement of 125 centigrams to milligrams.",
+"problem": "A national park has a land area in the shape of a rectangle. The park measures 2.2 kilometers long by 1,250 meters wide. What is the area of the park in square kilometers?",
 "objectives": [
-"Identify units of measurement in the metric system and their uses.",
-"Order the six common prefixes of the metric system.",
-"Convert between like unit values."
+"Identify reasonable values for area applications.",
+"Convert units of measures of area.",
+"Solve application problems involving area."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-data-science:m00062:exer-00002",
+"item_id": "contemporary-mathematics:m00099:exer-00015",
+"subject": "contemporary mathematics",
+"publisher": "OpenStax",
+"book": "Contemporary Mathematics",
+"chapter": "Algebra",
+"section": "Linear Equations in One Variable with Applications",
+"placement": "worked example",
+"instruction": "",
+"problem": "Solve the formula d = r t for t . This is the distance formula where d = distance, r = rate, and t = time.",
+"objectives": [
+"Solve linear equations in one variable using properties of equations.",
+"Construct a linear equation to solve applications.",
+"Determine equations with no solution or infinitely many solutions.",
+"Solve a formula for a given variable."
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "saylor-criminal-law:s11-01:ch07_s01_s03_s01_s01_n04-q1",
+"subject": "criminal law",
+"publisher": "Saylor Academy",
+"book": "Criminal Law, v. 1.0",
+"chapter": "Parties to Crime",
+"section": "Parties to Crime",
+"placement": "end of section practice",
+"instruction": "Answer the following questions. Check your answers using the answer key at the end of the chapter.",
+"problem": "Justin asks his girlfriend Penelope, a bank teller, to let him know what time the security guard takes his lunch break so that he can successfully rob the bank. Penelope tells Justin the security guard takes his break at 1:00. The next day, which is Penelope’s day off, Justin successfully robs the bank at 1:15. Has Penelope committed robbery? Why or why not?",
+"objectives": [
+"Identify the four parties to crime at early common law.",
+"Identify the parties to crime in modern times.",
+"Define the criminal act element required for accomplice liability.",
+"Define the criminal intent element required for accomplice liability.",
+"Define the natural and probable consequences doctrine.",
+"Discuss the consequences of accomplice liability.",
+"Determine whether an accomplice can be prosecuted when the principal is not prosecuted or acquitted."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-criminal-law:s13-03:ch09_s03_s02_s01_n03-q3",
+"subject": "criminal law",
+"publisher": "Saylor Academy",
+"book": "Criminal Law, v. 1.0",
+"chapter": "Criminal Homicide",
+"section": "First-Degree Murder",
+"placement": "end of section practice",
+"instruction": "Answer the following questions. Check your answers using the answer key at the end of the chapter.",
+"problem": "Read U.S. v. Downs, 56 F.3d 973 (1995). Identify motive, planning, and preconceived design in this case. The case is available at this link: http://ftp.resource.org/courts.gov/c/F3/56/56.F3d.973.94-3404.html.",
+"objectives": [
+"Ascertain the three types of murder that are typically first degree.",
+"Define premeditated murder.",
+"Explain the significance of the criminal act element of murder in premeditated murder.",
+"Define murder by a specified means.",
+"Give examples of specified means for first-degree murder.",
+"Analyze first-degree murder grading.",
+"Ascertain the circumstances that merit capital punishment."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-criminal-law:s07-06:ch03_s06_s03_s01_s02_n02-q4",
+"subject": "criminal law",
+"publisher": "Saylor Academy",
+"book": "Criminal Law, v. 1.0",
+"chapter": "Constitutional Protections",
+"section": "Excessive Punishment",
+"placement": "end of section practice",
+"instruction": "Answer the following questions. Check your answers using the answer key at the end of the chapter.",
+"problem": "Read Gall v. U.S., 128 S. Ct. 586 (2007). In Gall, the federal judge departed from the US Sentencing Guidelines and imposed a sentence of probation because the defendant had reformed and rejected his criminal lifestyle. Did the US Supreme Court uphold this sentence? Why or why not? The case is available at this link: http://scholar.google.com/scholar_case?case=5158806596650877502&q= Gall+v.+U.S.&hl=en&as_sdt=2,5&as_vis=1.",
+"objectives": [
+"Compare an inhumane procedure with disproportionate punishment under the Eighth Amendment.",
+"Identify the most prevalent method of execution pursuant to the death penalty.",
+"Ascertain crime(s) that merit capital punishment.",
+"Identify three classifications of criminal defendants who cannot be constitutionally punished by execution.",
+"Define three-strikes laws, and ascertain if they constitute cruel and unusual punishment pursuant to the Eighth Amendment.",
+"Ascertain the constitutionality of sentencing enhancements under the Sixth Amendment right to a jury trial."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "principles-data-science:m00027:exer-00009",
 "subject": "data science",
+"publisher": "OpenStax",
 "book": "Principles of Data Science",
-"chapter": "Collecting and Preparing Data",
-"section": "Handling Large Datasets",
+"chapter": "Inferential Statistics and Regression Analysis",
+"section": "Statistical Inference and Confidence Intervals",
 "placement": "worked example",
 "instruction": "",
-"problem": "What is the descending order of storage capacity in [ref], starting from highest to lowest, while maintaining the same cost and the same level of security?",
+"problem": "Repeat [ref] to calculate a 90% confidence interval, but use Python functions to calculate the confidence interval.\n\nRecall from [ref], the sample mean is 12.5 hours with a population standard deviation of 6.3 hours. The sample size is 50 students, and we are interested in calculating a 90% confidence interval.",
 "objectives": [
-"Recognize the challenges associated with large data, including storage, processing, and analysis limitations.",
-"Implement techniques for efficient storage and retrieval of large datasets, including compression, indexing, and chunking.",
-"Discuss database management systems and cloud computing and their key characteristics with regard to large datasets."
+"Estimate parameters, create confidence intervals, and calculate sample size requirements.",
+"Apply bootstrapping methods for parameter estimation.",
+"Use Python to calculate confidence intervals and conduct hypothesis tests."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-data-science:m00025:exer-00001",
+"item_id": "principles-data-science:m00025:exer-00006",
 "subject": "data science",
+"publisher": "OpenStax",
 "book": "Principles of Data Science",
 "chapter": "Descriptive Statistics: Statistical Measurements and Probability Distributions",
 "section": "Discrete and Continuous Probability Distributions",
 "placement": "worked example",
 "instruction": "",
-"problem": "A coin is flipped three times. Determine a possible random variable that can be assigned to represent the number of heads observed in this experiment.",
+"problem": "Suppose that at a software company, the mean employee salary is $60,000 with a standard deviation of $7,500. Assume salaries at this company follow a normal distribution. Use Python to calculate the probability that a random employee earns more than $68,000.",
 "objectives": [
 "Describe fundamental aspects of probability distributions.",
 "Apply discrete probability distributions including binomial and Poisson distributions.",
@@ -522,328 +948,718 @@
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-data-science:m00011:exer-00008",
+"item_id": "principles-data-science:m00040:exer-00003",
 "subject": "data science",
+"publisher": "OpenStax",
 "book": "Principles of Data Science",
-"chapter": "What Are Data and Data Science?",
-"section": "Data and Datasets",
+"chapter": "Decision-Making Using Machine Learning Basics",
+"section": "Decision Trees",
 "placement": "worked example",
 "instruction": "",
-"problem": "The Jeopardy dataset (ch1-jeopardy.json) is formatted in JSON. Download and open it with a code editor (e.g., Notepad, Sublime Text, Xcode, Visual Studio Code).\n\n- How many items are there in the dataset?\n- How many attributes are there in the dataset?\n- What is the third item in the dataset?",
+"problem": "Suppose that the three points from [ref] have known labels, as indicated in [ref]. How accurate is our decision tree model based on these test points?\n\nX | Y | Label | Predicted Label\n\n9.9 | 2.5 | Blue | Blue\n\n15.1 | 12.6 | Red | Red\n\n3.5 | 10.2 | Red | Blue\n\nTest Points",
 "objectives": [
-"Define data and dataset.",
-"Differentiate among the various data types used in data science.",
-"Identify the type of data used in a dataset.",
-"Discuss an item and attribute of a dataset.",
-"Identify the different data formats and structures used in data science."
+"Measure information using entropy.",
+"Understand how entropy can be used to classify data.",
+"Build a top-down decision tree classifier.",
+"Use decision trees to classify data and make predictions."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "prealgebra-bundle:m81381:fs-id1167835348571",
+"item_id": "prealgebra-bundle:m81293:fs-id2222104",
 "subject": "developmental mathematics",
-"book": "Intermediate Algebra 2e",
-"chapter": "Systems of Linear Equations",
-"section": "Solve Mixture Applications with Systems of Equations",
-"placement": "end of section practice",
-"instruction": "In the following exercises, translate to a system of equations and solve.",
-"problem": "Joy is preparing 15 liters of a 25% saline solution. She only has 40% and 10% solution in her lab. How many liters of the 40% and how many liters of the 10% should she mix to make the 25% solution?",
-"objectives": [
-"Solve mixture applications",
-"Solve interest applications",
-"Solve applications of cost and revenue functions"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "prealgebra-bundle:m81342:fs-id1527232",
-"subject": "developmental mathematics",
+"publisher": "OpenStax",
 "book": "Prealgebra 2e",
-"chapter": "Polynomials",
-"section": "Integer Exponents and Scientific Notation",
-"placement": "end of section practice",
-"instruction": "In the following exercises, convert each number to decimal form.",
-"problem": "The width of a proton is 1 × 10^(−5) of the width of an atom.",
+"chapter": "Decimals",
+"section": "Decimals",
+"placement": "worked example",
+"instruction": "",
+"problem": "Order the following decimals using < or >:\n\n(1) ⓐ 0.64 __ 0.6\n(2) ⓑ 0.83 __ 0.803",
 "objectives": [
-"Use the definition of a negative exponent",
-"Simplify expressions with integer exponents",
-"Convert from decimal notation to scientific notation",
-"Convert scientific notation to decimal form",
-"Multiply and divide using scientific notation"
+"Name decimals",
+"Write decimals",
+"Convert decimals to fractions or mixed numbers",
+"Locate decimals on the number line",
+"Order decimals",
+"Round decimals"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "prealgebra-bundle:m82552:fs-idm198214480",
+"item_id": "prealgebra-bundle:m81440:fs-id1167830701079",
 "subject": "developmental mathematics",
-"book": "Elementary Algebra 2e",
-"chapter": "Roots and Radicals",
-"section": "Higher Roots",
+"publisher": "OpenStax",
+"book": "Intermediate Algebra 2e",
+"chapter": "Rational Expressions and Functions",
+"section": "Simplify Complex Rational Expressions",
 "placement": "in text check",
-"instruction": "Before you get started, take this readiness quiz.",
-"problem": "Simplify: y^5 y^4 .\n\nIf you missed this problem, review [ref].",
+"instruction": "",
+"problem": "Simplify the complex rational expression by using the LCD: (1 + 1/(x − 1))/(3/(x + 1)) .",
 "objectives": [
-"Simplify expressions with higher roots",
-"Use the Product Property to simplify expressions with higher roots",
-"Use the Quotient Property to simplify expressions with higher roots",
-"Add and subtract higher roots"
+"Simplify a complex rational expression by writing it as division",
+"Simplify a complex rational expression by using the LCD"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-economics-bundle:m63904:ch14mod04_sques01",
+"item_id": "prealgebra-bundle:m81365:fs-id1167836615578",
+"subject": "developmental mathematics",
+"publisher": "OpenStax",
+"book": "Intermediate Algebra 2e",
+"chapter": "Solving Linear Equations",
+"section": "Solve Mixture and Uniform Motion Applications",
+"placement": "end of section practice",
+"instruction": "In the following exercises, solve.",
+"problem": "Ethan and Leo start riding their bikes at the opposite ends of a 65-mile bike path. After Ethan has ridden 1.5 hours and Leo has ridden two hours, they meet on the path. Ethan’s speed is six miles per hour faster than Leo’s speed. Find the speed of the two bikers.",
+"objectives": [
+"Solve coin word problems",
+"Solve ticket and stamp word problems",
+"Solve mixture word problems",
+"Solve uniform motion applications"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "saylor-introduction-to-economic-analysis:s03-05:ch02_s05_n03-q1",
 "subject": "economics",
-"book": "Principles of Economics 3e",
-"chapter": "Poverty and Economic Inequality",
-"section": "Income Inequality: Measurement and Causes",
+"publisher": "Saylor Academy",
+"book": "Introduction to Economic Analysis, v. 1.0",
+"chapter": "Supply and Demand",
+"section": "Changes in Demand and Supply",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "A group of 10 people have the following annual incomes: $24,000, $18,000, $50,000, $100,000, $12,000, $36,000, $80,000, $10,000, $24,000, $16,000. Calculate the share of total income that each quintile receives from this income distribution. Do the top and bottom quintiles in this distribution have a greater or larger share of total income than the top and bottom quintiles of the U.S. income distribution?",
+"problem": "Video games and music CDs are substitutes in demand. What is the effect of an increase in supply of video games on the price and quantity traded of music CDs? Illustrate your answer with diagrams for both markets.",
 "objectives": [
-"Explain the distribution of income, and analyze the sources of income inequality in a market economy",
-"Measure income distribution in quintiles",
-"Calculate and graph a Lorenz curve",
-"Show income inequality through demand and supply diagrams"
+"What are the effects of changes in demand and supply?"
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "principles-economics-bundle:m63811:ch24mod06_ctques03",
+"item_id": "principles-economics-bundle:m64138:fs-idm18593952",
 "subject": "economics",
+"publisher": "OpenStax",
 "book": "Principles of Economics 3e",
-"chapter": "The Aggregate Demand/Aggregate Supply Model",
-"section": "Keynes’ Law and Say’s Law in the AD/AS Model",
+"chapter": "Inflation",
+"section": "Indexing and Its Limitations",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Why might it be important for policymakers to know which in zone of the SRAS curve the economy is?",
+"problem": "Rosalie the Retiree knows that when she retires in 16 years, her company will give her a one-time payment of $20,000. However, if the inflation rate is 6% per year, how much buying power will that $20,000 have when measured in today’s dollars? Hint: Start by calculating the rise in the price level over the 16 years.",
 "objectives": [
-"Identify the neoclassical zone, the intermediate zone, and the Keynesian zone in the aggregate demand/aggregate supply model",
-"Use an aggregate demand/aggregate supply model as a diagnostic test to understand the current state of the economy"
+"Explain the relationship between indexing and inflation",
+"Identify three ways the government can control inflation through macroeconomic policy"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-economics-bundle:m63733:fs-idm40331136",
+"item_id": "saylor-principles-of-economics-v2.0:s35-04:ch17_s04_n02-q7",
 "subject": "economics",
-"book": "Principles of Economics 3e",
-"chapter": "The Macroeconomic Perspective",
-"section": "Comparing GDP among Countries",
-"placement": "end of section practice",
+"publisher": "Saylor Academy",
+"book": "Principles of Economics, v. 2.0",
+"chapter": "A Brief History of Macroeconomic Thought and Policy",
+"section": "Review and Practice",
+"placement": "chapter review",
 "instruction": "",
-"problem": "Ethiopia has a GDP of $8 billion (measured in U.S. dollars) and a population of 55 million. Costa Rica has a GDP of $9 billion (measured in U.S. dollars) and a population of 4 million. Calculate the per capita GDP for each country and identify which one is higher.",
+"problem": "If the economy is operating above its potential output, what kind of gap exists? What kinds of fiscal or monetary policies might you use to close this gap? Can you think of any objection to the use of such policies?",
 "objectives": [
-"Explain how we can use GDP to compare the economic welfare of different nations",
-"Calculate the conversion of GDP to a common currency by using exchange rates",
-"Calculate GDP per capita using population data"
+"Explain the basic assumptions of the classical school of thought that dominated macroeconomic thinking before the Great Depression, and tell why the severity of the Depression struck a major blow to this view.",
+"Compare Keynesian and classical macroeconomic thought, discussing the Keynesian explanation of prolonged recessionary and inflationary gaps as well as the Keynesian approach to correcting these problems.",
+"Briefly summarize the monetarist school of thought that emerged in the 1960s, and discuss how the experiences of the 1960s and 1970s seemed to be broadly consistent with it.",
+"Briefly summarize the new classical school of thought that emerged in the 1970s, and discuss how the experiences of the 1970s seemed to be broadly consistent with it.",
+"Summarize the lessons that economists learned from the decade of the 1970s.",
+"Discuss how the Fed incorporated a strong inflation constraint and lags into its policies from the 1980s onwards.",
+"Describe the fiscal policies that were undertaken from the 1980s onwards and their rationales.",
+"Discuss the challenges that events from the 1980s onwards raised for the monetarist and new classical schools of thought.",
+"Summarize the views and policy approaches of the new Keynesian school of economic thought."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "entrepreneurship:m71134:fs-idm403664128",
+"item_id": "entrepreneurship:m71178:fs-idm249355616",
 "subject": "entrepreneurship",
+"publisher": "OpenStax",
 "book": "Entrepreneurship",
-"chapter": "Creativity, Innovation, and Invention",
-"section": "Developing Ideas, Innovations, and Inventions",
+"chapter": "Business Model and Plan",
+"section": "Designing the Business Model",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Why does the section on invention focus so much on building a team? Aren’t most inventors and truly creative people famous for working solo?",
+"problem": "What are the advantages of using a lean model canvas compared to the traditional business model canvas?",
 "objectives": [
-"Describe and apply the five stages of creativity",
-"Discuss innovation as a system for problem solving and much more",
-"Outline the sequence of steps in developing an invention"
+"Define a business model and its purpose",
+"Describe a business model canvas",
+"Describe a lean model canvas",
+"Describe a social business model canvas"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "entrepreneurship:m71194:fs-idm208131088",
+"item_id": "saylor-small-business-management-in-the-21st-century:s17-06:ch13_s06_s03_n03-q3",
 "subject": "entrepreneurship",
-"book": "Entrepreneurship",
-"chapter": "Fundamentals of Resource Planning",
-"section": "Managing Resources over the Venture Life Cycle",
+"publisher": "Saylor Academy",
+"book": "Small Business Management in the 21st Century, v. 1.0",
+"chapter": "The Search for Efficiency and Effectiveness",
+"section": "The Three Threads",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Discuss the importance of having personal resources, such as a strong support system, when starting a venture.",
+"problem": "Assume you are a small manufacturer of hypodermic needles. You have sixty employees, and sales are $23 million. You are nervous about overseas competitors, whose products are getting better. You want to further improve your quality and may be interested in applying lean thinking to your operations. Evaluate several software packages and write a report specifying why you support the acquisition of this package.",
 "objectives": [
-"Explain how resource dependence theory helps a venture grow",
-"Understand typical resource needs through the life cycle",
-"Describe the basic steps in securing human resources",
-"Understand the importance of educational and personal resources to the entrepreneur"
+"Understand that in addition to quality management and lean thinking, creativity, time management, and well-executed meetings can improve value to customers.",
+"Understand that quality management and lean programs can produce significant increases in operational efficiency that increases positive cash flow.",
+"Learn about computer tools that can improve time management, creativity, quality management, and lean operations."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "entrepreneurship:m71192:fs-idm350542928",
+"item_id": "entrepreneurship:m71199:fs-idm216552912",
 "subject": "entrepreneurship",
+"publisher": "OpenStax",
 "book": "Entrepreneurship",
-"chapter": "Fundamentals of Resource Planning",
-"section": "Types of Resources",
+"chapter": "Next Steps",
+"section": "Making Difficult Business Decisions in Response to Challenges",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Which do you think are more difficult to protect: tangible or intangible resources and why?",
+"problem": "What can be done to avoid personnel problems that occur after the venture has opened?",
 "objectives": [
-"Distinguish between tangible and intangible resources",
-"Determine the venture’s tangible and intangible resource needs and how to attain them",
-"Describe the various funding resources available to entrepreneurs and discuss the pros and cons of each"
+"Recognize that cognitive biases can sabotage the success of the venture",
+"Identify key problem indicators",
+"Distinguish the emotional components involved in difficult decisions"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-finance:m00034:exer-00001",
+"item_id": "saylor-risk-management-for-enterprises-and-individuals:s08-02:ch04_s02_s01_s05_n02-q4",
 "subject": "finance",
-"book": "Principles of Finance 2e",
-"chapter": "Financial Statements",
-"section": "The Statement of Owner’s Equity",
-"placement": "in text check",
+"publisher": "Saylor Academy",
+"book": "Risk Management for Enterprises and Individuals, v. 1.0",
+"chapter": "Evolving Risk Management: Fundamental Tools",
+"section": "Beginning Steps: Communication and Identification",
+"placement": "end of section practice",
 "instruction": "",
-"problem": "Visit the Apple, Inc. Annual Report for 2020 and locate the company’s balance sheet (it begins on page 33). What types of equity accounts does it report?",
+"problem": "For the child-care company, do you see any speculative or opportunity risks? Explain.",
 "objectives": [
-"Explain the concept of owner’s equity.",
-"Outline the purpose and importance of the statement of owner’s equity.",
-"Identify the structure and key elements of the statement of owner’s equity."
+"In this section you will learn how to identify risks and create a risk map to communicate the importance of each risk on a severity and frequency grid."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "principles-finance:m00049:exer-00002",
+"item_id": "saylor-personal-finance:s08-03:ch04_s03_s02_n02-q2",
 "subject": "finance",
-"book": "Principles of Finance 2e",
-"chapter": "Time Value of Money I: Single Payment Value",
-"section": "Methods for Solving Time Value of Money Problems",
-"placement": "in text check",
+"publisher": "Saylor Academy",
+"book": "Personal Finance, v. 1.0",
+"chapter": "Evaluating Choices: Time, Risk, and Value",
+"section": "Valuing a Series of Cash Flows",
+"placement": "end of section practice",
 "instruction": "",
-"problem": "Here is another example of using a financial calculator to solve a common time value of money problem. You have just won a second-prize lottery jackpot that will pay a single total lump sum of $50,000 five years from now. How much value would this have in today’s dollars, assuming a 5% interest rate?",
+"problem": "How can you determine if a lump-sum payment or an annuity will have greater value for you?",
 "objectives": [
-"Explain how future dollar amounts are calculated.",
-"Explain how present dollar amounts are calculated.",
-"Describe how discount rates are calculated.",
-"Describe how growth rates are calculated.",
-"Illustrate how periods of time for specified growth are calculated.",
-"Use a financial calculator and Excel to solve TVM problems."
+"Discuss the importance of the idea of the time value of money in financial decisions.",
+"Define the present value of a series of cash flows.",
+"Define an annuity.",
+"Identify the factors you need to know to calculate the value of an annuity.",
+"Discuss the relationships of those factors to the annuity’s value.",
+"Define a perpetuity."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "principles-finance:m00079:exer-00001",
+"item_id": "saylor-risk-management-for-enterprises-and-individuals:s09-02:ch05_s02_s02_n02-q3",
 "subject": "finance",
-"book": "Principles of Finance 2e",
-"chapter": "Statistical Analysis in Finance",
-"section": "Measures of Spread",
-"placement": "in text check",
-"instruction": "",
-"problem": "A brokerage firm advertises a new financial analyst position and receives 210 applications. The ages of a sample of 10 applicants for the position are as follows:\n\n40 , 36 , 44 , 51 , 54 , 55 , 39 , 47 , 44 , 50\n\nThe brokerage firm is interested in determining the standard deviation and variance for this sample of 10 ages.",
-"objectives": [
-"Define and calculate standard deviation for a data set.",
-"Define and calculate variance for a data set.",
-"Explain the relationship between standard deviation and variance."
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "principles-marketing:m00107:exer-00003",
-"subject": "marketing",
-"book": "Principles of Marketing",
-"chapter": "Direct, Online, Social Media, and Mobile Marketing",
-"section": "Metrics Used to Evaluate the Success of Online Marketing",
-"placement": "in text check",
-"instruction": "",
-"problem": "Let’s suppose that Najja found our pet store website on a targeted ad, clicked through, and placed a $70 order for bird feeders that had a 10 percent profit margin for our pet store. Was the click-through rate a good investment?",
-"objectives": [
-"Discuss the role of marketing metrics in digital, online, social media, and mobile marketing.",
-"List and describe the metrics used to evaluate the success of online marketing."
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "principles-marketing:m00107:exer-00002",
-"subject": "marketing",
-"book": "Principles of Marketing",
-"chapter": "Direct, Online, Social Media, and Mobile Marketing",
-"section": "Metrics Used to Evaluate the Success of Online Marketing",
-"placement": "in text check",
-"instruction": "",
-"problem": "What additional information would we need to know to determine whether the cost per click for each product is a good investment?",
-"objectives": [
-"Discuss the role of marketing metrics in digital, online, social media, and mobile marketing.",
-"List and describe the metrics used to evaluate the success of online marketing."
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "principles-marketing:m00101:exer-00002",
-"subject": "marketing",
-"book": "Principles of Marketing",
-"chapter": "The Promotion Mix: Personal Selling and Sales Promotion",
-"section": "Sales Promotion and Its Role in the Promotion Mix",
-"placement": "in text check",
-"instruction": "In this formula, you will see an assumption that all customers are worth the same amount, but as savvy marketers, we know that this is untrue. This is why we need to use a variety of marketing metrics when evaluating campaigns.",
-"problem": "What additional information do you need to determine whether the cost of acquisition is appropriate for the product or service?",
-"objectives": [
-"Define sales promotion.",
-"Discuss the importance of sales promotion in the promotion mix."
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "microbiology:m58836:fs-id1172101621283",
-"subject": "microbiology",
-"book": "Microbiology",
-"chapter": "Biochemistry of the Genome",
-"section": "Structure and Function of DNA",
+"publisher": "Saylor Academy",
+"book": "Risk Management for Enterprises and Individuals, v. 1.0",
+"chapter": "The Evolution of Risk Management: Enterprise Risk Management",
+"section": "Risk Management and the Firm’s Financial Statement—Opportunities within the ERM",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "If a DNA strand contains the sequence 5ʹ-ATTCCGGATCGA-3ʹ, which of the following is the sequence of the complementary strand of DNA?\n\n(A) 5ʹ-TAAGGCCTAGCT-3ʹ\n(B) 5ʹ-ATTCCGGATCGA-3ʹ\n(C) 3ʹ-TAACCGGTACGT-5ʹ\n(D) 5ʹ-TCGATCCGGAAT-3ʹ",
+"problem": "Introduce the 2008–2009 credit crisis to both companies in questions 1 and 2. Explain the impact on the net worth of these companies. What actions you would suggest to incorporate in the ERM function?",
 "objectives": [
-"Describe the biochemical structure of deoxyribonucleotides",
-"Identify the base pairs used in the synthesis of deoxyribonucleotides",
-"Explain why the double helix of DNA is described as antiparallel"
+"In this section you will learn the tasks of the enterprise risk managers (ERM) function as it relates to the balance sheet of the firm annual statement.",
+"The ERM function manages and ensures sustainability by preventing losses and providing opportunities within the risk matrix.",
+"Using hypothetical balance sheets, the student learns the actual ERM functions of both financial and nonfinancial firms.",
+"Our exploration of financial firms uncovers some of the causes of the 2008–2009 financial crisis."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "microbiology:m58844:fs-id1167662907611",
-"subject": "microbiology",
-"book": "Microbiology",
-"chapter": "Mechanisms of Microbial Genetics",
-"section": "Mutations",
+"item_id": "saylor-essentials-of-geographic-information-systems:s10-03:ch06_s03_n03-q1",
+"subject": "geographic information systems",
+"publisher": "Saylor Academy",
+"book": "Essentials of Geographic Information Systems, v. 1.0",
+"chapter": "Data Characteristics and Visualization",
+"section": "Data Classification",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Which of the following is the type of DNA repair in which thymine dimers are directly broken down by the enzyme photolyase?\n\n(A) direct repair\n(B) nucleotide excision repair\n(C) mismatch repair\n(D) proofreading",
+"problem": "Given the choropleth maps presented in this chapter, which do you feel best represents the dataset? Why?",
 "objectives": [
-"Compare point mutations and frameshift mutations",
-"Describe the differences between missense, nonsense, and silent mutations",
-"Describe the differences between light and dark repair",
-"Explain how different mutagens act",
-"Explain why the Ames test can be used to detect carcinogens",
-"Analyze sequences of DNA and identify examples of types of mutations"
+"The objective of this section is to describe the methodologies available to parse data into various classes for visual representation in a map."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "microbiology:m58837:fs-id1172100980820",
-"subject": "microbiology",
-"book": "Microbiology",
-"chapter": "Biochemistry of the Genome",
-"section": "Structure and Function of RNA",
+"item_id": "saylor-essentials-of-geographic-information-systems:s07-03:ch03_s03_n03-q2",
+"subject": "geographic information systems",
+"publisher": "Saylor Academy",
+"book": "Essentials of Geographic Information Systems, v. 1.0",
+"chapter": "Data, Information, and Where to Find Them",
+"section": "Finding Data",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "If an antisense RNA has the sequence 5ʹAUUCGAAUGC3ʹ, what is the sequence of the mRNA to which it will bind? Be sure to label the 5ʹ and 3ʹ ends of the molecule you draw.",
+"problem": "Identify two sources for geographic data (boundary files) for Africa.",
 "objectives": [
-"Describe the biochemical structure of ribonucleotides",
-"Describe the similarities and differences between RNA and DNA",
-"Describe the functions of the three main types of RNA used in protein synthesis",
-"Explain how RNA can serve as hereditary information"
+"The objective of this section is to identify and evaluate key considerations when searching for data."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-essentials-of-geographic-information-systems:s05-01:ch01_s01_s02_n02-q2",
+"subject": "geographic information systems",
+"publisher": "Saylor Academy",
+"book": "Essentials of Geographic Information Systems, v. 1.0",
+"chapter": "Introduction",
+"section": "Spatial Thinking",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Draw a map of the world and compare it to a world map in an atlas. What similarities and differences are there? What explains the discrepancies between your map and the atlas?",
+"objectives": [
+"The objective of this section is to illustrate how we think geographically every day with mental maps and to highlight the importance of asking geographic questions."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-world-regional-geography-people-places-and-globalization:s09-01:ch06_s01_s04_n03",
+"subject": "geography",
+"publisher": "Saylor Academy",
+"book": "World Regional Geography: People, Places and Globalization, v. 1.0",
+"chapter": "South America",
+"section": "Introducing the Realm",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Identify the following key places on a map:\n- Altiplano\n- Amazon Basin\n- Amazon River\n- Andes Mountains\n- Atacama Desert\n- Brazilian Highlands\n- Cape Horn\n- Cerrado\n- Devil’s Island\n- Easter Island\n- European Commercial Region\n- Falkland Islands\n- Galapagos Islands\n- Guiana Highlands\n- Guianas\n- Lake Maracaibo\n- Lake Titicaca\n- Llanos\n- Madeira River\n- Mato Grosso Plateau\n- Mixed Mestizo Region\n- Orinoco River\n- Pampas\n- Paraguay River\n- Paraná River\n- Patagonia\n- Rio de la Plata\n- Rio Negro\n- Robinson Crusoe Island\n- Rural Amerindian Region\n- Sao Francisco River\n- Southern Cone\n- Tierra del Fuego\n- Tordesillas Line\n- Tropical Plantation Region\n- Xingu River",
+"objectives": [
+"Summarize the main physical features and characteristics of South America.",
+"Explain how European colonialism dominated the realm and divided up the continent.",
+"Describe the ethnic, economic, and political patterns in the Guianas.",
+"Outline the main cultural realms of South America. Describe each realm’s main ethnic majority and explain how colonialism impacted each region.",
+"Summarize how the South American countries are attempting to integrate their economies."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-world-regional-geography-people-places-and-globalization:s13-03:ch10_s03_s04_n02-q5",
+"subject": "geography",
+"publisher": "Saylor Academy",
+"book": "World Regional Geography: People, Places and Globalization, v. 1.0",
+"chapter": "East Asia",
+"section": "China’s Periphery",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Why is it that a US president or any cabinet-level US official cannot visit Taiwan but can visit Communist Beijing?",
+"objectives": [
+"Outline Hong Kong’s progression from a British colony through the transformation into a special autonomous region of China. Describe why Hong Kong and Shenzhen have been important to the development of the Chinese economy.",
+"Understand the development of and reasons for a government for Taiwan that is separate from the government of mainland China. Describe the current relationship between Taiwan and mainland China.",
+"Explain the challenges that Tibet has experienced in becoming an autonomous region of China. Understand who the Dalai Lama is and describe his traditional position within Tibet.",
+"Summarize the role Mongolia played during the Cold War and learn how that role is changing as Mongolia becomes more involved in the global economy.",
+"Explain why the peripheral regions of Tibet, Hong Kong, and Taiwan are important to the Chinese government and the vitality of the country."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-world-regional-geography-people-places-and-globalization:s10-05:ch07_s05_s09_n03",
+"subject": "geography",
+"publisher": "Saylor Academy",
+"book": "World Regional Geography: People, Places and Globalization, v. 1.0",
+"chapter": "Subsaharan Africa",
+"section": "East Africa",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Identify the following key places on a map:\n- Bab el-Mandeb Strait\n- Blue Nile\n- Bosaso\n- Dar es Salaam\n- Eastern Rift Valley\n- Ethiopian Plateau\n- Great Rift Valley\n- Lake Albert\n- Lake Edward\n- Lake Tana\n- Lake Turkana\n- Lake Victoria\n- Mombassa\n- Mt. Kenya\n- Mt. Kilimanjaro\n- Nile River\n- Ol Doinyo Lengai\n- Olduvai Gorge\n- Puntland\n- Rwenzori Mountains\n- Serengeti Plain\n- Somaliland\n- Virunga Mountains\n- Western Rift Valley\n- White Nile\n- Zanzibar",
+"objectives": [
+"Summarize the physical layout and features of East Africa, including the Great Rift Valley.",
+"Outline the significance that the wildlife and natural beauty of vast regions such as the Serengeti have for the economic activities of the region.",
+"Explain how each country in East Africa is different from the others and what geographic attributes they have in common.",
+"Analyze the affect the African Transition Zone has had on the Horn of Africa.",
+"Learn how and why the country of Somalia is divided into several political regions and what difficulties Somalia has to contend with."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-information-systems-a-managers-guide-to-harnessing-technology-v1.0:s13-06:ch09_s06_s01_n02-q8",
+"subject": "information systems",
+"publisher": "Saylor Academy",
+"book": "Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0",
+"chapter": "Understanding Software: A Primer for Managers",
+"section": "Total Cost of Ownership (TCO): Tech Costs Go Way beyond the Price Tag",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Perform an Internet search for “IBM Rational Portfolio Manager.” How might IBM’s Rational Portfolio Manager software help companies realize more benefit from their IT systems development project expenditures? What competing versions of this product offered by other organizations?",
+"objectives": [
+"List the different cost categories that comprise total cost of ownership.",
+"Understand that once a system is implemented, the costs of maintaining and supporting the system continue.",
+"List the reasons that technology development projects fail and the measures that can be taken to increase the probability of success."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-information-systems-a-managers-guide-to-harnessing-technology-v1.0:s12-08:ch08_s08_n04-q4",
+"subject": "information systems",
+"publisher": "Saylor Academy",
+"book": "Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0",
+"chapter": "Google: Search, Online Advertising, and Beyond…",
+"section": "Profiling and Privacy",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "What steps has Google taken to give users control over the ads they wish to see?",
+"objectives": [
+"Understand the privacy concerns that arise as a result of using tracking cookies to build user profiles.",
+"Be aware of the negative consequences that could result from the misuse of tracking cookies.",
+"Know the steps Google has taken to demonstrate its sensitivity to privacy issues.",
+"Know the kinds of user information that Google stores, and the steps Google takes to protect the privacy of that information."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-information-systems-a-managers-guide-to-harnessing-technology-v1.0:s14-03:ch10_s03_n03-q5",
+"subject": "information systems",
+"publisher": "Saylor Academy",
+"book": "Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0",
+"chapter": "Software in Flux: Partly Cloudy and Sometimes Free",
+"section": "Why Open Source?",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "The Web site NetCraft (http://www.netcraft.com) is one of many that provide a tool to see the kind of operating system and Web server software that a given site is running. Visit NetCraft or a similar site and enter the address of some of your favorite Web sites. How many run open source products (e.g., the Linux OS or Apache Web server)? Do some sites show their software as “unknown”? Why might a site be reluctant to broadcast the kind of software that it uses?",
+"objectives": [
+"Know the primary reasons firms choose to use OSS.",
+"Understand how OSS can beneficially impact industry and government."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-international-business:s16-07:ch12_s07_n01-q4",
+"subject": "international business",
+"publisher": "Saylor Academy",
+"book": "International Business, v. 1.0",
+"chapter": "Winning through Effective, Global Talent Management",
+"section": "End-of-Chapter Questions and Exercises",
+"placement": "end of chapter practice",
+"instruction": "(AACSB: Communication, Use of Information Technology, Analytical Skills)",
+"problem": "Pick a foreign country where you’d like to sign up for a job assignment. How well do you know the business practices in that country? To see how well you understand the ways of doing business in other countries, go to Kwintessential—Language and Cultural Specialists’ web page at http://www.kwintessential.co.uk/cultural-services/aims-and-objectives.html. Click on Tools and Resources. From here, you can choose several online quizzes to test your knowledge of business etiquette in a number of countries.",
+"objectives": [
+"What is the scope and changing role of global, strategic human resources management (SHRM) in international business?",
+"How can you visualize the battlefield in the global war for talent?",
+"How can you engage in effective selection and placement strategies?",
+"What are the roles of pay structure and pay for performance in effective talent management?",
+"How can you use the Workforce Scorecard to gauge and proactively manage human capital, including your own?"
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-international-business:s09-03:ch06_s03_s02_s01_n02-q2",
+"subject": "international business",
+"publisher": "Saylor Academy",
+"book": "International Business, v. 1.0",
+"chapter": "Global and Regional Economic Cooperation and Integration",
+"section": "The United Nations and the Impact on Trade",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "The Did You Know? sidebar on the UN Global Compact reviewed how the UN is partnering with global businesses. Visit http://www.unglobalcompact.org. List the ten principles to which businesses must agree. Select one global company and evaluate if you think the ten principles are reasonable and worthwhile for the company to follow.",
+"objectives": [
+"Understand how and why peace impacts business.",
+"Describe the role of the United Nations.",
+"Identify how global businesses benefit from political and economic stability"
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-international-business:s14-02:ch02_s02_s02_s03_s01_n02-q2",
+"subject": "international business",
+"publisher": "Saylor Academy",
+"book": "International Business, v. 1.0",
+"chapter": "Strategy and International Business",
+"section": "Generic Strategies",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "What are the three dimensions of corporate strategy and how are they different?",
+"objectives": [
+"Know the three business-level strategies.",
+"Understand the difference between the three dimensions of corporate strategy.",
+"Comprehend the importance of economies of scale and economies of scope in corporate strategy."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-writing-about-literature-through-theory:s13-09:ch09_s09_n04-q1",
+"subject": "literature",
+"publisher": "Saylor Academy",
+"book": "Writing about Literature through Theory, v. 1.0",
+"chapter": "Reading and Writing in the Digital Age",
+"section": "End-of-Chapter Assessment",
+"placement": "chapter review",
+"instruction": "",
+"problem": "Have students conduct peer review on one of the sample papers using the organizational peer-review guide found in Chapter 10 \"Appendix A: Peer Review Sheets\", Section 10.8 \"Chapter 9: Digital Project\":\n\n(a) Place students in groups of three to four and have them reread the paper for peer review and fill out the guide sheet\n(b) Have students discuss their feedback responses to the sample paper.\n(c) Have students list the major feedback they discussed.\n(d) Put the major issues on the blackboard or whiteboard.\n(e) Discuss these responses. Make certain that you let students know that any paper can be improved.",
+"objectives": [
+"Examine the ways literary scholars are using new technologies to investigate literary works.",
+"Contrast the conventions of writing for the web with the conventions of typical research-paper writing.",
+"Review the process of creating a thematic research collection.",
+"Explore the uses of geospatial technology in understanding literary works.",
+"Develop a plan for a digital research project focusing on a specific literary work."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-writing-about-literature-through-theory:s06-02:ch02_s02_s03_n01-q4",
+"subject": "literature",
+"publisher": "Saylor Academy",
+"book": "Writing about Literature through Theory, v. 1.0",
+"chapter": "Writing about Form: Developing the Foundations of Close Reading",
+"section": "The Foundations of New Criticism: An Overview",
+"placement": "in text check",
+"instruction": "",
+"problem": "Read Cleanth Brooks’s interpretation of the ending lines (http://www.mrbauld.com/keatsurn.html).",
+"objectives": [
+"Understand the theory of New Criticism as the foundation for close reading.",
+"Apply the New Critical methodology to works of literature.",
+"Engage in the writing process of a peer writer, including peer review.",
+"Review and evaluate a variety of New Critical papers by peer writers.",
+"Draft and revise a New Critical paper on a literary work."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-writing-about-literature-through-theory:s09-04:ch05_s03_n06-q2",
+"subject": "literature",
+"publisher": "Saylor Academy",
+"book": "Writing about Literature through Theory, v. 1.0",
+"chapter": "Writing about Racial, Ethnic, and Cultural Identity",
+"section": "Student Writer at Work: Ashley Eckhardt’s Postcolonial Paper in Action",
+"placement": "in text check",
+"instruction": "",
+"problem": "Have you read any criticism that you feel didn’t quite get the novel, story, poem, play, or essay you’re writing about right? Perhaps you didn’t disagree with the entire essay, but you did disagree with one or two points that it made. Jot down those areas of disagreement.",
+"objectives": [
+"Examine the concerns of scholars working with African American, ethnic, and postcolonial theories.",
+"Apply various cultural theories to works of literature.",
+"Review works of poetry and fiction that explore issues of racial, ethnic, and cultural identity.",
+"Learn how to respectfully disagree with other scholars within an academic argument.",
+"Draft and revise a critique of a work of literature based on racial, ethnic, or cultural issues within the work."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-organizational-behavior-v1.1:s18-01:ch14a_s01_n02-q3",
+"subject": "management",
+"publisher": "Saylor Academy",
+"book": "Organizational Behavior, v. 1.1",
+"chapter": "Organizational Structure and Change",
+"section": "Organizational Structure: The Case of Toyota",
+"placement": "other",
+"instruction": "",
+"problem": "What elements of business would you suggest remain the same and what elements might need revising?",
+"objectives": [
+"Define organizational structure.",
+"Identify the basic elements of structure.",
+"Explain the difference between mechanistic and organic structures and describe factors shaping an organization’s structure.",
+"Describe matrix, boundaryless, and learning organizations.",
+"Understand how structure affects ethics.",
+"Understand cross-cultural influences on structure and change."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-human-relations:s14-01:ch03_s01_s02_n03-q1",
+"subject": "management",
+"publisher": "Saylor Academy",
+"book": "Human Relations, v. 1.0",
+"chapter": "Manage Diversity at Work",
+"section": "Diversity and Multiculturalism",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Perform an Internet search to find a specific diversity policy for an organization. What is the policy? From what you know of the organization, do you believe they follow this policy in reality?",
+"objectives": [
+"Define, explain, and identify your own power and privilege.",
+"Provide reasoning as to why diversity is important to maintain good human relations skills."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-principles-of-management-v1.1:s05-04:ch01_s03_s04_n02-q1",
+"subject": "management",
+"publisher": "Saylor Academy",
+"book": "Principles of Management, v. 1.1",
+"chapter": "Introduction to Principles of Management",
+"section": "Planning, Organizing, Leading, and Controlling",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "What are the management functions that comprise the P-O-L-C framework?",
+"objectives": [
+"Know the dimensions of the planning-organizing-leading-controlling (P-O-L-C) framework.",
+"Know the general inputs into each P-O-L-C dimension."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-launch-advertising-and-promotion-in-real-time:s15-01:ch12_s01_s03_n03-q3",
+"subject": "marketing",
+"publisher": "Saylor Academy",
+"book": "Launch! Advertising and Promotion in Real Time, v. 1.0",
+"chapter": "Make the Message Sell: SS+K Ensures that All Components Tell the Brand Story",
+"section": "Keys to Superior Advertising",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "List and characterize each of the five factors that constitute an ad’s likeability.",
+"objectives": [
+"Define relevance and resonance.",
+"Explain why having an emotional connection is the common denominator for most successful ads.",
+"List and describe the five factors that constitute an ad’s likeability."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-emarketing-the-essential-guide-to-online-marketing:s22-05:ch18_s05_n01-q2",
+"subject": "marketing",
+"publisher": "Saylor Academy",
+"book": "eMarketing: The Essential Guide to Online Marketing, v. 1.0",
+"chapter": "eMarketing Strategy",
+"section": "Case Study: Barack Obama’s Strategic Use of the Internet",
+"placement": "other",
+"instruction": "",
+"problem": "Why is the Internet so well suited to a grassroots organizing strategy?",
+"objectives": [
+"Learn how the four Ps of marketing have been influenced by the Internet.",
+"Learn the steps in developing a marketing plan.",
+"Understand how eMarketing should fit into the overall marketing picture."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-principles-of-marketing-v2.0:s14-01:ch11_s01_n05-q2",
+"subject": "marketing",
+"publisher": "Saylor Academy",
+"book": "Principles of Marketing, v. 2.0",
+"chapter": "Integrated Marketing Communications and the Changing Media Landscape",
+"section": "Integrated Marketing Communications (IMC)",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "How is the media used by organizations changing? What age group is driving the change?",
+"objectives": [
+"Understand what integrated marketing communications (IMC) are.",
+"Understand why organizations may change their promotional strategies to reach different audiences."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "microbiology:m58828:fs-id1172099739651",
+"subject": "microbiology",
+"publisher": "OpenStax",
+"book": "Microbiology",
+"chapter": "Microbial Growth",
+"section": "How Microbes Grow",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Which of the following is the best definition of generation time in a bacterium?\n\n(A) the length of time it takes to reach the log phase\n(B) the length of time it takes for a population of cells to double\n(C) the time it takes to reach stationary phase\n(D) the length of time of the exponential phase",
+"objectives": [
+"Define the generation time for growth based on binary fission",
+"Identify and describe the activities of microorganisms undergoing typical phases of binary fission (simple cell division) in a growth curve",
+"Explain several laboratory methods used to determine viable and total cell counts in populations undergoing exponential growth",
+"Describe examples of cell division not involving binary fission, such as budding or fragmentation",
+"Describe the formation and characteristics of biofilms",
+"Identify health risks associated with biofilms and how they are addressed",
+"Describe quorum sensing and its role in cell-to-cell communication and coordination of cellular activities"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "nursing-external-bundle:m00103:exer-00004",
+"item_id": "microbiology:m58824:fs-id1167663968436",
+"subject": "microbiology",
+"publisher": "OpenStax",
+"book": "Microbiology",
+"chapter": "Microbial Metabolism",
+"section": "Photosynthesis",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Which of the following does not occur during cyclic photophosphorylation in cyanobacteria?\n\n(A) electron transport through an ETS\n(B) photosystem I use\n(C) ATP synthesis\n(D) NADPH formation",
+"objectives": [
+"Describe the function and locations of photosynthetic pigments in eukaryotes and prokaryotes",
+"Describe the major products of the light-dependent and light-independent reactions",
+"Describe the reactions that produce glucose in a photosynthetic cell",
+"Compare and contrast cyclic and noncyclic photophosphorylation"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "microbiology:m58848:fs-id1167740241643",
+"subject": "microbiology",
+"publisher": "OpenStax",
+"book": "Microbiology",
+"chapter": "Modern Applications of Microbial Genetics",
+"section": "Microbes and the Tools of Genetic Engineering",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "The process of introducing DNA molecules into eukaryotic cells is called ________.",
+"objectives": [
+"Identify tools of molecular genetics that are derived from microorganisms",
+"Describe the methods used to create recombinant DNA molecules",
+"Describe methods used to introduce DNA into prokaryotic cells",
+"List the types of genomic libraries and describe their uses",
+"Describe the methods used to introduce DNA into eukaryotic cells"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "saylor-foundations-of-music-theory:s08-05:ch03_s05_s02_s04_n03-q1",
+"subject": "music",
+"publisher": "Saylor Academy",
+"book": "Foundations of Music Theory, v. 1.0",
+"chapter": "The Foundations Scale-Steps and Scales",
+"section": "Other Commonly Used Scales",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "In your Scale Thesaurus:\n\n(a) Construct Pentatonic on C.\n(b) Using this as a model, construct the same on F, G, Eb, A, and B.",
+"objectives": [
+"Introduction to other commonly used scales.",
+"Pentatonic, Whole Tone, “Augmented,” Octatonic, Lydian-Mixolydian and “Nearly” Whole Tone."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-foundations-of-music-theory:s07-03:ch02_s03_n03-q3",
+"subject": "music",
+"publisher": "Saylor Academy",
+"book": "Foundations of Music Theory, v. 1.0",
+"chapter": "The Elements of Pitch:Sound, Symbol, and Tone",
+"section": "The Keyboard as a Visual Tool",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "As an Aural Skills drill, perform the following:\n\n(a) At the piano, play adjacent pitches (half steps) at random. Match and sing.\n(b) Play whole steps at random. Match and sing.\n(c) Repeat both tasks descending.\n(d) Play single notes at random. Sing a half step above and a whole step above.\n(e) Repeat this task descending.",
+"objectives": [
+"Familiarization with the layout of the keyboard.",
+"Recognition of note placement on the keyboard.",
+"Understanding the use of the keyboard as a visual tool."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-foundations-of-music-theory:s08-05:ch03_s05_s02_s04_n03-q2",
+"subject": "music",
+"publisher": "Saylor Academy",
+"book": "Foundations of Music Theory, v. 1.0",
+"chapter": "The Foundations Scale-Steps and Scales",
+"section": "Other Commonly Used Scales",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "In your Scale Thesaurus:\n\n(a) Construct WT I and WT II from F.\n(b) Oct I and Oct II from G.\n(c) Augmented I and II from Eb.",
+"objectives": [
+"Introduction to other commonly used scales.",
+"Pentatonic, Whole Tone, “Augmented,” Octatonic, Lydian-Mixolydian and “Nearly” Whole Tone."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "nursing-external-bundle:m00103:exer-00003",
 "subject": "nursing",
+"publisher": "OpenStax",
 "book": "Pharmacology for Nurses",
 "chapter": "Drug Administration",
 "section": "Dosage Calculations",
 "placement": "in text check",
-"instruction": "Solve for the dosage (X).",
-"problem": "(1) Ordered: Amoxicillin suspension 250 mg orally BID\n\nAvailable: Amoxicillin suspension 125 mg in 5 mL\n\n[125 mg : 5 mL, =, 250 mg : X mL; 125 X, =, 250 × 5; X, =, How many mL?]\n(2) Ordered: Potassium chloride PO 40 mEq BID\n\nAvailable: Potassium chloride elixir 20 mEq per 15 mL\n\n[20 mEq : 15 mL, =, 40 mEq : X mL; 20 X, =, 40 × 15; X, =, How many mL?]\n(3) Ordered: Furosemide 60 mg IVP now\n\nAvailable: Furosemide 20 mg in 2 mL\n\nIf solving by cross multiplying, using K/M = D/X :\n\n[20 mg : 2 mL, =, 60 mg : X mL; 20 X, =, 60 × 2; X, =, How many mL?]",
+"instruction": "",
+"problem": "Solve for the dosage (X).\n\n(1) Ordered: Amoxicillin suspension 250 mg orally BID\n\nAvailable: Amoxicillin suspension 125 mg in 5 mL\n\n(250 mg)/(125 mg) × 5 mL = X mL\n(2) Ordered: Potassium chloride orally 40 mEq BID\n\nAvailable: Potassium chloride elixir 20 mEq per 15 mL\n\n(40 mEq)/(20 mEq) × 15 mL = X mL\n(3) Ordered: Furosemide 60 mg IVP (intravenous push) now\n\nAvailable: Furosemide 20 mg in 2 mL\n\n(60 mg)/(20 mg) × 2 mL = X mL",
 "objectives": [
 "Explain systems of measurement and conversion factors.",
 "Interpret drug labels.",
@@ -854,6 +1670,7 @@
 {
 "item_id": "nursing-external-bundle:m00103:exer-00001",
 "subject": "nursing",
+"publisher": "OpenStax",
 "book": "Pharmacology for Nurses",
 "chapter": "Drug Administration",
 "section": "Dosage Calculations",
@@ -868,14 +1685,15 @@
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "nursing-external-bundle:m00103:exer-00002",
+"item_id": "nursing-external-bundle:m00103:exer-00004",
 "subject": "nursing",
+"publisher": "OpenStax",
 "book": "Pharmacology for Nurses",
 "chapter": "Drug Administration",
 "section": "Dosage Calculations",
 "placement": "in text check",
-"instruction": "",
-"problem": "Calculate the missing value. Use the table in Appendix C: Drug Conversion Tables for household equivalents.\n\n(1) 2.2 lb = _____ kg\n(2) 10 ounces = _____ mL\n(3) 3 tsp = _____ mL\n(4) 1/2 cup = _____ mL\n(5) _____ kg = 143 lb\n(6) _____ L = 4000 mL\n(7) 75 mg = _____ g\n(8) _____ mL = 4 Tbsp",
+"instruction": "Solve for the dosage (X).",
+"problem": "(1) Ordered: Amoxicillin suspension 250 mg orally BID\n\nAvailable: Amoxicillin suspension 125 mg in 5 mL\n\n[125 mg : 5 mL, =, 250 mg : X mL; 125 X, =, 250 × 5; X, =, How many mL?]\n(2) Ordered: Potassium chloride PO 40 mEq BID\n\nAvailable: Potassium chloride elixir 20 mEq per 15 mL\n\n[20 mEq : 15 mL, =, 40 mEq : X mL; 20 X, =, 40 × 15; X, =, How many mL?]\n(3) Ordered: Furosemide 60 mg IVP now\n\nAvailable: Furosemide 20 mg in 2 mL\n\nIf solving by cross multiplying, using K/M = D/X :\n\n[20 mg : 2 mL, =, 60 mg : X mL; 20 X, =, 60 × 2; X, =, How many mL?]",
 "objectives": [
 "Explain systems of measurement and conversion factors.",
 "Interpret drug labels.",
@@ -884,250 +1702,531 @@
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "university-physics-bundle:m58342:fs-id1163709817998",
-"subject": "physics",
-"book": "University Physics Volume 1",
-"chapter": "Static Equilibrium and Elasticity",
-"section": "Stress, Strain, and Elastic Modulus",
+"item_id": "saylor-essentials-of-nutrition-a-functional-approach:s19-07:ch15_s07_n01-q3",
+"subject": "nutrition",
+"publisher": "Saylor Academy",
+"book": "Essentials of Nutrition: A Functional Approach, v. 1.0",
+"chapter": "Achieving Optimal Health: Wellness and Nutrition",
+"section": "End-of-Chapter Exercises",
+"placement": "end of chapter practice",
+"instruction": "",
+"problem": "Write a short newspaper article about interesting, nutrition-related careers.",
+"objectives": [
+"Identify and describe the nutritional pros and cons of diets and food trends.",
+"Discuss the role of dietary supplements and the importance of using food as your primary nutritional source.",
+"Define fitness and explain the essential elements of physical fitness.",
+"List the physical, mental, and emotional benefits of physical activity.",
+"Discuss the roles of nutrition and lifestyle choices in the prevention and management of chronic disease.",
+"Describe the ideal environment for microorganisms to reproduce.",
+"Give examples of bacteria, viruses, parasites, and molds that have the potential to cause foodborne illness.",
+"Discuss government efforts to protect the health of the population, and precautions consumers can take to protect themselves.",
+"Discuss forms of activism in areas of food and nutrition.",
+"List steps individuals can take to support sustainable agriculture.",
+"List some of the jobs available to students who are interested in a career in food and nutrition."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-essentials-of-nutrition-a-functional-approach:s05-07:ch01_s07_n02-q1",
+"subject": "nutrition",
+"publisher": "Saylor Academy",
+"book": "Essentials of Nutrition: A Functional Approach, v. 1.0",
+"chapter": "Nutrition and You",
+"section": "End-of-Chapter Exercises",
+"placement": "end of chapter practice",
+"instruction": "",
+"problem": "Explore the nutritional and health information provided by the USDA, the HSS, and the IOM. Make a pros and cons list on how helpful the information from each of these sources was to you.",
+"objectives": [
+"Explain the terms nutrition, health, health promotion, and disease prevention.",
+"Define the word “nutrient” and identify the six classes of nutrients essential for health.",
+"List the three energy-yielding nutrients and their energy contribution.",
+"Provide an example of how the scientific method works to promote health and prevent disease.",
+"Explain the role that genetics, environment, life cycle, and lifestyle play in health status.",
+"Describe economic, social, cultural, and emotional determinants that affect personal choices of foods.",
+"Discuss ways of assessing your personal health status and your diet.",
+"Set a goal to adopt, maintain, or improve a nutrition-related practice.",
+"Formulate an effective, long-term, personal health and nutrition plan.",
+"Discuss some approaches to building a sustainable food system in your community."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-essentials-of-nutrition-a-functional-approach:s10-06:ch06_s06_s03_n03-q1",
+"subject": "nutrition",
+"publisher": "Saylor Academy",
+"book": "Essentials of Nutrition: A Functional Approach, v. 1.0",
+"chapter": "Proteins",
+"section": "Proteins, Diet, and Personal Choices",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "When water freezes, its volume increases by 9.05%. What force per unit area is water capable of exerting on a container when it freezes?",
+"problem": "What is the consensus in your class on how easy it is to follow a more plant-based diet?",
 "objectives": [
-"Explain the concepts of stress and strain in describing elastic deformations of materials",
-"Describe the types of elastic deformation of objects and materials"
+"Calculate your Recommended Dietary Allowance for protein.",
+"Plan a one-day diet for each of the following: vegetarian, lacto-ovo vegetarian, and vegan. For each, calculate nutrient intake, then assess for adequacy, balance, and variety.",
+"Decide whether to take protein or amino acid supplements based on nutrition science studies."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "university-physics-bundle:m58490:fs-id1172102068004",
+"subject": "physics",
+"publisher": "OpenStax",
+"book": "University Physics Volume 2",
+"chapter": "Alternating-Current Circuits",
+"section": "Power in an AC Circuit",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Calculate the rms currents for an ac source is given by v ( t ) = V_0 sin ω t , where V_0 = 100 V and ω = 200 π rad/s when connected across (a) a 20 - μ F capacitor, (b) a 20-mH inductor, and (c) a 50 - Ω resistor.",
+"objectives": [
+"Describe how average power from an ac circuit can be written in terms of peak current and voltage and of rms current and voltage",
+"Determine the relationship between the phase angle of the current and voltage and the average power, known as the power factor"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "college-physics-bundle:m42230:fs-id3596067",
+"item_id": "university-physics-bundle:m58453:fs-id1167583707099",
 "subject": "physics",
+"publisher": "OpenStax",
+"book": "University Physics Volume 2",
+"chapter": "Direct-Current Circuits",
+"section": "Electromotive Force",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "(a) What is the internal resistance of a voltage source if its terminal potential drops by 2.00 V when the current supplied increases by 5.00 A? (b) Can the emf of the voltage source be found with the information supplied?",
+"objectives": [
+"Describe the electromotive force (emf) and the internal resistance of a battery",
+"Explain the basic operation of a battery"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "college-physics-bundle:m42652:fs-id2595406",
+"subject": "physics",
+"publisher": "OpenStax",
 "book": "College Physics 2e",
-"chapter": "Heat and Heat Transfer Methods",
-"section": "Radiation",
+"chapter": "Medical Applications of Nuclear Physics",
+"section": "Biological Effects of Ionizing Radiation",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Suppose you walk into a sauna that has an ambient temperature of 50 .0ºC . (a) Calculate the rate of heat transfer to you by radiation given your skin temperature is 37 .0ºC , the emissivity of skin is 0.98, and the surface area of your body is 1 .50 m^2 . (b) If all other forms of heat transfer are balanced (the net heat transfer is zero), at what rate will your body temperature increase if your mass is 75.0 kg?",
+"problem": "What radioisotope could be a problem in homes built of cinder blocks made from uranium mine tailings? (This is true of homes and schools in certain regions near uranium mines.)",
 "objectives": [
-"Discuss heat transfer by radiation.",
-"Explain the power of different materials."
+"Define various units of radiation.",
+"Describe RBE."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "university-physics-bundle:m58300:fs-id1165038377577",
-"subject": "physics",
-"book": "University Physics Volume 1",
-"chapter": "Newton's Laws of Motion",
-"section": "Common Forces",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Show that, as explained in the text, a force F_(⊥) exerted on a flexible medium at its center and perpendicular to its length (such as on the tightrope wire in [ref]) gives rise to a tension of magnitude T = F_(⊥) / 2 sin ( θ ) .",
-"objectives": [
-"Define normal and tension forces",
-"Distinguish between real and fictitious forces",
-"Apply Newton’s laws of motion to solve problems involving a variety of forces"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "american-government:m90458:fs-id1172503232242",
+"item_id": "american-government:m90451:fs-id1171470977236",
 "subject": "political science",
+"publisher": "OpenStax",
 "book": "American Government 4e",
-"chapter": "The Presidency",
-"section": "Presidential Governance: Direct Presidential Action",
+"chapter": "Congress",
+"section": "House and Senate Organizations",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "How have the methods presidents use to negotiate with their party and the opposition changed over time?",
+"problem": "Explain how the committees demonstrate a division of labor in Congress based on specialization.",
 "objectives": [
-"Identify the power presidents have to effect change without congressional cooperation",
-"Analyze how different circumstances influence the way presidents use unilateral authority",
-"Explain how presidents persuade others in the political system to support their initiatives",
-"Describe how historians and political scientists evaluate the effectiveness of a presidency"
+"Explain the division of labor in the House and in the Senate",
+"Describe the way congressional committees develop and advance legislation"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "american-government:m90425:fs-id1171474496407",
+"item_id": "american-government:m90479:fs-id1171474142166",
 "subject": "political science",
+"publisher": "OpenStax",
 "book": "American Government 4e",
-"chapter": "Voting and Elections",
-"section": "Elections",
+"chapter": "Domestic Policy",
+"section": "Policy Arenas",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Where and when do Electoral College electors vote?\n\n(a) at their precinct, on Election Day\n(b) at their state capitol, on Election Day\n(c) in their state capitol, in December\n(d) in Washington D.C., in December",
+"problem": "What societal ills are social welfare programs designed to address?",
 "objectives": [
-"Describe the stages in the election process",
-"Compare the primary and caucus systems",
-"Summarize how primary election returns lead to the nomination of the party candidates"
+"Identify the key domestic arenas of public policy",
+"Describe the major social safety net programs",
+"List the key agencies responsible for promoting and regulating U.S. business and industry"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "american-government:m90486:fs-id1172504788205",
+"item_id": "american-government:m90379:fs-id1171474441953",
 "subject": "political science",
+"publisher": "OpenStax",
 "book": "American Government 4e",
-"chapter": "Foreign Policy",
-"section": "Approaches to Foreign Policy",
+"chapter": "American Government and Civic Engagement",
+"section": "Who Governs? Elitism, Pluralism, and Tradeoffs",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "What are the pros and cons of the neoconservative foreign policy approach followed in recent decades?",
+"problem": "Which of the following is a good example of a tradeoff?\n\n(a) The government pleases environmental activists by preserving public lands but also pleases ranchers by allowing them to rent public lands for grazing purposes.\n(b) The government pleases environmental activists by reintroducing wolves to Yellowstone National Park but angers ranchers by placing their cattle in danger.\n(c) The government pleases oil companies by allowing them to drill on lands set aside for conservation but allows environmental activist groups to protest the drilling operations.\n(d) Groups that represent a variety of conflicting interests are all allowed to protest outside Congress and the White House.",
 "objectives": [
-"Explain classic schools of thought on U.S. foreign policy",
-"Describe contemporary schools of thought on U.S. foreign policy",
-"Delineate the U.S. foreign policy approach with Russia and China"
+"Describe the pluralism-elitism debate",
+"Explain the tradeoffs perspective on government"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "psychology:m82208:fs-idm141968384",
+"item_id": "saylor-project-management-from-simple-to-complex-v1.1:s07-03:ch05_s03_s03_n04-q1",
+"subject": "project management",
+"publisher": "Saylor Academy",
+"book": "Project Management from Simple to Complex, v. 1.1",
+"chapter": "Working with People on Projects",
+"section": "Creating a Project Culture",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "The project ________ is developed by communicating what is important, communicating what gives status, and aligning operational and official rules.",
+"objectives": [
+"Describe how project culture is developed and enforced.",
+"Describe how differences in culture between stakeholders can influence the project.",
+"Describe the role of innovation on projects."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-project-management-from-simple-to-complex-v1.1:s14-02:ch12_s02_s03_n04-q3",
+"subject": "project management",
+"publisher": "Saylor Academy",
+"book": "Project Management from Simple to Complex, v. 1.1",
+"chapter": "Project Procurement and Closure",
+"section": "Procurement Plan",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "If a project takes place in a different country, the project team might seek a _________ with a local company to provide local contacts and expertise in local issues.",
+"objectives": [
+"Describe the role of suppliers.",
+"Describe the role of vendors.",
+"Describe the role of partners."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-project-management-from-simple-to-complex-v1.1:s08-02:ch06_s02_s01_s06_n02-q10",
+"subject": "project management",
+"publisher": "Saylor Academy",
+"book": "Project Management from Simple to Complex, v. 1.1",
+"chapter": "Communication Technologies",
+"section": "Selecting Software",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "What are three levels of file access and editing permissions that can be assigned, and what are examples of user groups that would be assigned to each level?",
+"objectives": [
+"Identify the types of software that are appropriate for projects of low complexity.",
+"Identify the types of software that are appropriate for projects of medium complexity.",
+"Identify the types of software that are appropriate for projects of high complexity.",
+"Describe strategies for sharing documents that can be edited by a team."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "psychology:m82206:fs-idm175029136",
 "subject": "psychology",
+"publisher": "OpenStax",
 "book": "Psychology 2e",
 "chapter": "Thinking and Intelligence",
-"section": "What Are Intelligence and Creativity?",
+"section": "Language",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Which theorist put forth the triarchic theory of intelligence?\n\n(a) Goleman\n(b) Gardner\n(c) Sternberg\n(d) Steitz",
+"problem": "________ provides general principles for organizing words into meaningful sentences.\n\n(a) Linguistic determinism\n(b) Lexicon\n(c) Semantics\n(d) Syntax",
 "objectives": [
-"Define intelligence",
-"Explain the triarchic theory of intelligence",
-"Identify the difference between intelligence theories",
-"Explain emotional intelligence",
-"Define creativity"
+"Define language and demonstrate familiarity with the components of language",
+"Understand the development of language",
+"Explain the relationship between language and thinking"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "psychology:m82262:fs-idp1674784",
+"item_id": "saylor-introduction-to-psychology:s10-02:ch06_s02_s03_s02_n05-q1",
 "subject": "psychology",
-"book": "Psychology 2e",
-"chapter": "Stress, Lifestyle, and Health",
-"section": "Regulation of Stress",
+"publisher": "Saylor Academy",
+"book": "Introduction to Psychology, v. 1.0",
+"chapter": "Growing and Developing",
+"section": "Infancy and Childhood: Exploring and Learning",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Try to think of an example in which you coped with a particular stressor by using problem-focused coping. What was the stressor? What did your problem-focused efforts involve? Were they effective?",
+"problem": "Give an example of a situation in which you or someone else might show cognitive assimilation and cognitive accommodation. In what cases do you think each process is most likely to occur?",
 "objectives": [
-"Define coping and differentiate between problem-focused and emotion-focused coping",
-"Describe the importance of perceived control in our reactions to stress",
-"Explain how social support is vital in health and longevity"
+"Describe the abilities that newborn infants possess and how they actively interact with their environments.",
+"List the stages in Piaget’s model of cognitive development and explain the concepts that are mastered in each stage",
+"Critique Piaget’s theory of cognitive development and describe other theories that complement and expand on it.",
+"Summarize the important processes of social development that occur in infancy and childhood."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
 },
 {
-"item_id": "psychology:m82229:fs-idm12711264",
+"item_id": "psychology:m82170:fs-idm49222928",
 "subject": "psychology",
+"publisher": "OpenStax",
 "book": "Psychology 2e",
-"chapter": "Emotion and Motivation",
-"section": "Emotion",
+"chapter": "Psychological Research",
+"section": "Ethics",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "According to the ________ theory of emotion, emotional experiences arise from physiological arousal.\n\n(A) James-Lange\n(B) Cannon-Bard\n(C) Schachter-Singer two-factor\n(D) Darwinian",
+"problem": "Before participating in an experiment, individuals should read and sign the ________ form.\n\n(a) informed consent\n(b) debriefing\n(c) IRB\n(d) ethics",
 "objectives": [
-"Explain the major theories of emotion",
-"Describe the role that limbic structures play in emotional processing",
-"Understand the ubiquitous nature of producing and recognizing emotional expression"
+"Discuss how research involving human subjects is regulated",
+"Summarize the processes of informed consent and debriefing",
+"Explain how research involving animal subjects is regulated"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "introduction-sociology:m90196:fs-id2401704",
+"item_id": "introduction-sociology:m90212:fs-id1798422",
 "subject": "sociology",
+"publisher": "OpenStax",
+"book": "Introduction to Sociology 3e",
+"chapter": "Religion",
+"section": "World Religions",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "A sect:\n\n(a) has generally grown so large that it needs new buildings and multiple leaders\n(b) often believes it must split from the larger group to return to important fundamentals\n(c) is another term for a cult\n(d) All of the above",
+"objectives": [
+"Explain the differences between various types of religious organizations",
+"Classify religion, like animism, polytheism, monotheism, and atheism",
+"Describe several major world religions"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "introduction-sociology:m90224:fs-id2794430",
+"subject": "sociology",
+"publisher": "OpenStax",
+"book": "Introduction to Sociology 3e",
+"chapter": "Work and the Economy",
+"section": "Economic Systems",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Among the reasons socialism never developed into a political movement in the United States was that trade unions _________.\n\n(a) secured workers’ rights\n(b) guaranteed health care\n(c) broke up monopolies\n(d) diversified the workforce",
+"objectives": [
+"Differentiate types of economic systems and their historical development",
+"Describe capitalism and socialism both in theory and in practice",
+"Discuss the ways functionalists, conflict theorists, and symbolic interactionists view the economy and work"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "introduction-sociology:m90192:fs-id2109775",
+"subject": "sociology",
+"publisher": "OpenStax",
 "book": "Introduction to Sociology 3e",
 "chapter": "Race and Ethnicity",
-"section": "Race and Ethnicity in the United States",
+"section": "Racial, Ethnic, and Minority Groups",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Which subordinate group is often referred to as the “model minority?”\n\n(a) African Americans\n(b) Asian Americans\n(c) White ethnic Americans\n(d) Native Americans",
+"problem": "Why do you think the term “minority” has persisted when the word “subordinate” is more descriptive?",
 "objectives": [
-"Compare and contrast the different experiences of various ethnic groups in the United States",
-"Apply theories of intergroup relations, race, and ethnicity to different subordinate groups"
+"Understand the difference between race and ethnicity",
+"Define a majority group (dominant group)",
+"Define a minority group (subordinate group)"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "introduction-sociology:m90158:sh0403_ex02",
-"subject": "sociology",
-"book": "Introduction to Sociology 3e",
-"chapter": "Society and Social Interaction",
-"section": "Social Constructions of Reality",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Think of a self-fulfilling prophecy that you’ve experienced. Based on this experience, do you agree with the Thomas theorem? Use examples from current events to support your answer as well.",
-"objectives": [
-"Interpret the sociological concept of reality as a social construct",
-"Define roles and describe their places in people’s daily interactions",
-"Explain how individuals present themselves and perceive themselves in a social context"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "introduction-sociology:m90199:sq1202_ex2",
-"subject": "sociology",
-"book": "Introduction to Sociology 3e",
-"chapter": "Gender, Sex, and Sexuality",
-"section": "Gender and Gender Inequality",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Which of the following is the best example of the role peers play as an agent of socialization for school-aged children?\n\n(a) Children can act however they wish around their peers because children are unaware of gender roles.\n(b) Peers serve as a support system for children who wish to act outside of their assigned gender roles.\n(c) Peers tend to reinforce gender roles by criticizing and marginalizing those who behave outside of their assigned roles.\n(d) None of the above",
-"objectives": [
-"Explain the influence of socialization on gender roles in the United States",
-"Explain the stratification of gender in major American institutions",
-"Provide examples of gender inequality in the United States",
-"Describe the rise of feminism in the United States",
-"Describe gender from the view of each sociological perspective"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "introductory-statistics-bundle:m46999:exercise3289720",
+"item_id": "statistics:m79625:fs-idp102337072",
 "subject": "statistics",
-"book": "Introductory Statistics 2e",
-"chapter": "Confidence Intervals",
-"section": "A Population Proportion",
-"placement": "end of chapter practice",
-"instruction": "Use the following information to answer the next three exercises: According to a Field Poll, 79% of Georgia adults (actual results are 400 out of 506 surveyed) feel that “education and our schools” is one of the top issues facing the state. We wish to construct a 90% confidence interval for the true proportion of Georgia adults who feel that education and the schools is one of the top issues facing Georgia.",
-"problem": "A point estimate for the true population proportion is:\n\n(a) 0.90\n(b) 1.27\n(c) 0.79\n(d) 400",
-"objectives": [
-"Calculate and interpret confidence intervals for estimating a population mean and a population proportion.",
-"Interpret the Student's t probability distribution as the sample size changes.",
-"Discriminate between problems applying the normal and the Student's t distributions.",
-"Calculate the sample size required to estimate a population mean and a population proportion given a desired confidence level and margin of error."
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "introductory-statistics-bundle:m46961:eip-693",
-"subject": "statistics",
-"book": "Introductory Statistics 2e",
+"publisher": "OpenStax",
+"book": "Statistics",
 "chapter": "Discrete Random Variables",
-"section": "Poisson Distribution",
-"placement": "in text check",
+"section": "Geometric Distribution (Optional)",
+"placement": "end of chapter practice",
 "instruction": "",
-"problem": "Atlanta’s Hartsfield-Jackson International Airport is the busiest airport in the world. On average there are 2,700 arrivals and departures each day.\n\n(a) How many airplanes arrive and depart the airport per hour?\n(b) What is the probability that there are exactly 100 arrivals and departures in one hour?\n(c) What is the probability that there are at most 100 arrivals and departures in one hour?",
+"problem": "Ellen has music practice three days a week. She practices for all of the three days 85 percent of the time, two days 8 percent of the time, one day 4 percent of the time, and no days 3 percent of the time. One week is selected at random. What values does X take on?",
 "objectives": [
 "Recognize and understand discrete probability distribution functions, in general.",
 "Calculate and interpret expected values.",
 "Recognize the binomial probability distribution and apply it appropriately.",
-"Recognize the Poisson probability distribution and apply it appropriately.",
+"Recognize the poisson probability distribution and apply it appropriately.",
 "Recognize the geometric probability distribution and apply it appropriately.",
 "Recognize the hypergeometric probability distribution and apply it appropriately.",
 "Classify discrete word problems by their distributions."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-4.0"
 },
 {
-"item_id": "introductory-statistics-bundle:m46885:exer-00001",
+"item_id": "statistics:m79656:eip-115",
 "subject": "statistics",
-"book": "Introductory Statistics 2e",
-"chapter": "Sampling and Data",
-"section": "Data, Sampling, and Variation in Data and Sampling",
+"publisher": "OpenStax",
+"book": "Statistics",
+"chapter": "Confidence Intervals",
+"section": "A Population Proportion",
+"placement": "end of chapter practice",
+"instruction": "Use the following information to answer the next five exercises: Of 1,050 randomly selected adults, 360 identified themselves as manual laborers, 280 identified themselves as non-manual wage earners, 250 identified themselves as mid-level managers, and 160 identified themselves as executives. In the survey, 82 percent of manual laborers preferred trucks, 62 percent of non-manual wage earners preferred trucks, 54 percent of mid-level managers preferred trucks, and 26 percent of executives preferred trucks.",
+"problem": "We are interested in finding the 95 percent confidence interval for the percentage of executives who prefer trucks. Define random variables X and P′ in words.",
+"objectives": [
+"Calculate and interpret confidence intervals for estimating a population mean and a population proportion",
+"Interpret the Student's t probability distribution as the sample size changes",
+"Discriminate between problems applying the normal and the Student's t-distributions",
+"Calculate the sample size required to estimate a population mean and a population proportion, given a desired confidence level and margin of error"
+],
+"license": "CC-BY-4.0"
+},
+{
+"item_id": "statistics:m79626:element-755",
+"subject": "statistics",
+"publisher": "OpenStax",
+"book": "Statistics",
+"chapter": "Discrete Random Variables",
+"section": "Hypergeometric Distribution (Optional)",
+"placement": "end of chapter practice",
+"instruction": "",
+"problem": "Suppose that nine Massachusetts athletes are scheduled to appear at a charity benefit. The nine are randomly chosen from eight volunteers from the local basketball team and four volunteers from the local football team. We are interested in the number of football players picked.\n\n(a) In words, define the random variable X.\n(b) List the values that X may take on.\n(c) Give the distribution of X. X ~ _____(_____,_____)\n(d) Are you choosing the nine athletes with or without replacement?",
+"objectives": [
+"Recognize and understand discrete probability distribution functions, in general.",
+"Calculate and interpret expected values.",
+"Recognize the binomial probability distribution and apply it appropriately.",
+"Recognize the poisson probability distribution and apply it appropriately.",
+"Recognize the geometric probability distribution and apply it appropriately.",
+"Recognize the hypergeometric probability distribution and apply it appropriately.",
+"Classify discrete word problems by their distributions."
+],
+"license": "CC-BY-4.0"
+},
+{
+"item_id": "saylor-how-to-use-microsoft-excel-v1.0:s07-04:ch03_s04_n01-q1",
+"subject": "workplace software",
+"publisher": "Saylor Academy",
+"book": "How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0",
+"chapter": "Logical and Lookup Functions",
+"section": "Chapter Assignments and Tests",
+"placement": "end of chapter practice",
+"instruction": "Starter File: Chapter 3 Skills Test\nDifficulty: Level 2 Moderate\nAnswer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file before you begin this test.",
+"problem": "Set the Freeze Panes command so that Rows 1 and 2 and Columns A and B are locked in place while scrolling through the Investment Detail worksheet.",
+"objectives": [
+"Learn how to use the Freeze Panes command to lock specific columns and rows in place while scrolling through large worksheets.",
+"Understand the construction and use of formulas, basic statistical functions, and financial functions.",
+"Learn how to construct a logical test to evaluate the contents of a cell location.",
+"Learn how to use the IF function to evaluate the data in a cell location using a logical test.",
+"Learn how to use the OR function within an IF function to evaluate the data in a cell location using multiple logical tests.",
+"Learn how to use the AND function within an IF function to evaluate the data in a cell location using multiple logical tests.",
+"Review the construction of nested IF functions for evaluating data using more than one logical test.",
+"Learn how to set a conditional format rule so formatting commands are automatically applied based on the value in a cell location.",
+"Use the COUNTIF function to count selected nonblank cells in a range based on one criteria argument.",
+"Use the AVERAGEIF function to calculate the average of selected cells in a range based on the values in an alternate range of cells and one criteria argument.",
+"Use the SUMIF function to calculate the sum of selected cells in a range based on the values in an alternate range of cells and one criteria argument.",
+"Use the COUNTIFS function to count selected nonblank cells in a range based on more than one criteria argument that utilizes a logical test.",
+"Use the AVERAGEIFS function to calculate the average of selected cells in a range based on the values in an alternate range of cells using more than one criteria argument that utilizes a logical test.",
+"Use the SUMIFS function to calculate the sum of selected cells in a range based on the values in an alternate range of cells using more than one criteria argument that utilizes a logical test.",
+"Use the VLOOKUP function to search and display the contents of a cell location for data that is organized in columns.",
+"Use the HLOOKUP function to search and display the contents of a cell location for data that is organized in rows.",
+"Create a web query that imports stock price data into a worksheet from a website."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-how-to-use-microsoft-excel-v1.0:s07-02:ch03_s02_s06_n05-q3",
+"subject": "workplace software",
+"publisher": "Saylor Academy",
+"book": "How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0",
+"chapter": "Logical and Lookup Functions",
+"section": "Statistical IF Functions",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "If you wanted to calculate the average of the values contained in the range B5:B20 based on any values in the range E5:E20 with a value greater than 5, which of the following functions would provide an accurate result?\n\n(a) =COUNTIF(B5:B20,>5,E5:E20)\n(b) =AVERAGEIF(B5:B20,>5,E5:E20)\n(c) =AVERAGEIF(E5:E20,>5,B5:B20)\n(d) =AVERAGEIF(E5:E20,”>5”,B5:B20)",
+"objectives": [
+"Use the COUNTIF function to count selected nonblank cells in a range based on one criteria argument.",
+"Use the AVERAGEIF function to calculate the average of selected cells in a range based on the values in an alternate range of cells and one criteria argument.",
+"Use the SUMIF function to calculate the sum of selected cells in a range based on the values in an alternate range of cells and one criteria argument.",
+"Use the COUNTIFS function to count selected nonblank cells in a range based on more than one criteria argument that utilizes a logical test.",
+"Use the AVERAGEIFS function to calculate the average of selected cells in a range based on the values in an alternate range of cells using more than one criteria argument that utilizes a logical test.",
+"Use the SUMIFS function to calculate the sum of selected cells in a range based on the values in an alternate range of cells using more than one criteria argument that utilizes a logical test."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-how-to-use-microsoft-excel-v1.0:s05-05:ch01_s05_n01-q14",
+"subject": "workplace software",
+"publisher": "Saylor Academy",
+"book": "How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0",
+"chapter": "Fundamental Skills",
+"section": "Chapter Assignments and Tests",
+"placement": "end of chapter practice",
+"instruction": "Starter File: Chapter 1 Skills Test\nDifficulty: Level 2\nAnswer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.",
+"problem": "Increase the height of Row 1 so the entire title is visible.",
+"objectives": [
+"Examine the value of using Excel to make decisions.",
+"Learn how to start Excel.",
+"Become familiar with the Excel workbook.",
+"Understand how to navigate worksheets.",
+"Examine the Excel Ribbon.",
+"Become familiar with the Quick Access Toolbar.",
+"Examine the right-click menu options.",
+"Become familiar with the commands in the File tab.",
+"Learn how to save workbooks.",
+"Save workbooks in the Excel 97-2003 file type.",
+"Examine the Status Bar.",
+"Become familiar with the features in the Excel Help window.",
+"Understand how to enter data into a worksheet.",
+"Examine how to edit data in a worksheet.",
+"Examine how Auto Fill is used when entering data.",
+"Understand how to delete data from a worksheet and use the Undo command.",
+"Examine how to adjust column widths and row heights in a worksheet.",
+"Understand how to hide columns and rows in a worksheet.",
+"Examine how to insert columns and rows into a worksheet.",
+"Understand how to delete columns and rows from a worksheet.",
+"Learn how to move data to different locations in a worksheet.",
+"Use formatting techniques to enhance the appearance of a worksheet.",
+"Understand how to align data in cell locations.",
+"Examine how to enter multiple lines of text in a cell location.",
+"Understand how to add borders to a worksheet.",
+"Examine how to use the AutoSum feature to calculate totals.",
+"Understand how to insert a chart into a worksheet.",
+"Use the Cut, Copy, and Paste commands to manipulate the data on a worksheet.",
+"Examine how to use the Sort command to rank data on a worksheet.",
+"Understand how to move, rename, insert, and delete worksheet tabs.",
+"Use the Page Layout tab to prepare a worksheet for printing.",
+"Add headers and footers to a printed worksheet.",
+"Examine how to print worksheets and workbooks."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-handbook-for-writers:s21-02:ch17_s02_s04_n02-q3",
+"subject": "writing",
+"publisher": "Saylor Academy",
+"book": "Handbook for Writers, v. 1.0",
+"chapter": "Word Choice",
+"section": "Using Appropriate Language",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "List five examples of jargon from a field of your choice. Then list two situations in which you could use the jargon and two situations in which you should not use the jargon.",
+"objectives": [
+"Be aware that some words are commonly confused with each other.",
+"Recognize and use appropriate words, taking care to avoid jargon or slang.",
+"Write in a straightforward manner and with the appropriate level of formality."
+],
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-business-english-for-success:s07-04:ch03_s04_s02_n06",
+"subject": "writing",
+"publisher": "Saylor Academy",
+"book": "Business English for Success, v. 1.0",
+"chapter": "Working with Words: Which Word Is Right?",
+"section": "Prefixes and Suffixes",
 "placement": "in text check",
 "instruction": "",
-"problem": "The following list of materials was purchased by a purchase manager in a company:\n\n- Two types of nails (2 kg box nails, 3 kg roofing nails)\n- One type of oil (4 L machine oil)\n- Four types of screws (3 kg wood screws, 5 kg machine screws, 1 kg set screws, 2 kg socket screws)\n\nName data sets that are quantitative discrete, quantitative continuous, and qualitative.",
+"problem": "On your own sheet of paper, write correctly the forms of the words with their suffixes.\n(1) refer + ed\n(2) refer + ence\n(3) mope + ing\n(4) approve + al\n(5) green + ness\n(6) benefit + ed\n(7) resubmit + ing\n(8) use + age\n(9) greedy + ly\n(10) excite + ment",
 "objectives": [
-"Recognize and differentiate between key terms.",
-"Apply various types of sampling methods to data collection.",
-"Create and interpret frequency tables."
+"Identify the meanings of common prefixes.",
+"Become familiar with common suffix rules."
 ],
-"license": "CC-BY-NC-SA-4.0"
+"license": "CC-BY-NC-SA-3.0"
+},
+{
+"item_id": "saylor-writing-for-success:s05-01:ch01_s01_n02",
+"subject": "writing",
+"publisher": "Saylor Academy",
+"book": "Writing for Success, v. 1.0",
+"chapter": "Introduction to Writing",
+"section": "Reading and Writing in College",
+"placement": "in text check",
+"instruction": "",
+"problem": "Review Table 1.1 \"High School versus College Assignments\" and think about how you have found your college experience to be different from high school so far. Respond to the following questions:\n(1) In what ways do you think college will be more rewarding for you as a learner?\n(2) What aspects of college do you expect to find most challenging?\n(3) What changes do you think you might have to make in your life to ensure your success in college?",
+"objectives": [
+"Understand the expectations for reading and writing assignments in college courses.",
+"Understand and apply general strategies to complete college-level reading assignments efficiently and effectively.",
+"Recognize specific types of writing assignments frequently included in college courses.",
+"Understand and apply general strategies for managing college-level writing assignments.",
+"Determine specific reading and writing strategies that work best for you individually."
+],
+"license": "CC-BY-NC-SA-3.0"
 }
 ]

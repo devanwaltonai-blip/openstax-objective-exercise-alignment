@@ -1,5 +1,35 @@
 # Changelog
 
+## Version 0.3 (11 December 2026)
+
+A second publisher. The OpenStax rows are the same as in version 0.2 apart from the new columns.
+
+**New source: Saylor Academy's 2012 textbook archive**
+- 91 public repositories were fetched and read; 82 books are in the data. Nine books state no objectives and print no exercises, and were left out (they are listed in the output of `02b_parse_saylor.py`).
+- Added: 9,654 sections, 18,917 objectives, 52,403 exercises and 28,922 key terms. 32,892 exercises are new unique English exercises with text, which takes the core set from 68,401 to 101,293.
+- The archive holds several editions and recombined volumes of some books (the business-law books above all), so 19,511 of its exercises are copies of another and stay outside the core set, as edition copies already did for OpenStax. 28 of those are the same question as an OpenStax exercise.
+- All 82 books are under CC BY-NC-SA 3.0 and ask not to be attributed to their original creators. Element ids from the source are stored without their book-specific leading token for that reason. See [sources](docs/sources.md).
+- The new books change the balance of the corpus: business went from 3,324 to 12,692 core exercises, social science from 2,864 to 7,020, and mathematics fell from 62% to 51% of the core set.
+
+**New columns**
+- `publisher` on every table.
+- `objective_lead_in`: the sentence a book prints above its list of objectives when it is not the usual stem (3,910 objectives, all Saylor Academy), for example "After reading this chapter, you should understand the following:". The objective text is kept as printed; the lead-in says how to read it.
+- `duplicate_of_objective_id`: an objective with the same wording under the same section title as an earlier one (other editions of a book). 8,268 English objectives are such copies, 497 of them in OpenStax books. The labelling step skips them.
+- `objective_source` has two new values for the Saylor Academy books: `learning_objectives_block` and `topics_block`.
+- `books.csv` records `publisher`; a Saylor Academy book's attribution line follows the wording its licence page asks for.
+
+**Unchanged on purpose**
+- The OpenStax core set, candidate objectives and word-overlap scores are identical to version 0.2. Word weights for the baseline are now computed per publisher so that adding books does not move existing scores. `dup_group_size` grew for 26 OpenStax exercises that a Saylor Academy exercise repeats.
+
+**Validation sample**
+- The 600 exercises and 300 objectives drawn for version 0.2 are kept as they are. A supplementary sample of 240 exercises and 121 objectives from the Saylor Academy books was drawn with the same design (`gold/saylor_*`).
+
+**Labelling plan**
+- Labelling every core exercise with two models would now cost about $574 by estimate, more than the $500 available. The [run book](docs/credit_plan.md) has a plan that fits: every exercise once with the main model, and a second model on a 30,000-exercise sample.
+
+**Name**
+- The corpus is now the *Open Textbook Objective–Exercise Alignment Corpus*.
+
 ## Version 0.2 (11 December 2026)
 
 No new sources. The same 87 books at the same commits, read more completely.

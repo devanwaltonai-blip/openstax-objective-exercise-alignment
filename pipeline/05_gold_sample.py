@@ -11,8 +11,13 @@ Within a stratum, sections are drawn at random and one item is taken per section
 spreads over books and chapters. Each row carries a sampling weight (stratum size / stratum
 sample) for population estimates. Items used to tune the codebook (the pilot) are excluded.
 
+The first sample (600 exercises, 300 objectives) was drawn from the OpenStax books in version 0.2 and is kept as
+it is. Books from a publisher added later get a supplementary sample of their own (--publisher with --prefix), so
+that sheets already handed to coders stay valid.
+
 Examples
   python3 05_gold_sample.py sample --data data/v0.2 --out gold --exclude runs/pilot-insession/requests.jsonl
+  python3 05_gold_sample.py sample --data data/v0.3 --out gold --publisher "Saylor Academy" --prefix saylor_ --n-items 240 --n-objectives 120
   python3 05_gold_sample.py to-jsonl gold/coder_sheet_items_A.csv gold/items_A.jsonl --annotator "coder A"
 """
 import argparse, collections, csv, gzip, json, math, pathlib, random, sys
@@ -48,7 +53,9 @@ def cmd_sample(a):
             exclude.update(json.loads(l).get("item_ids", []))
 
     # ---- items
-    queue = [q for q in read_gz(D / "annotation_queue.jsonl.gz") if q["item_id"] not in exclude]
+    pub = lambda r: (not a.publisher) or r.get("publisher", "OpenStax") == a.publisher
+    X = a.prefix or ""
+    queue = [q for q in read_gz(D / "annotation_queue.jsonl.gz") if q["item_id"] not in exclude and pub(q)]
     strata = collections.defaultdict(lambda: collections.defaultdict(list))   # discipline -> section -> items
     for q in queue:
         strata[disc.get(q["subject"], "other")][q["item_id"].rsplit(":", 1)[0]].append(q)
@@ -72,22 +79,25 @@ def cmd_sample(a):
     def item_row(i, q):
         return [i, q["item_id"], q["book"], q.get("chapter_title") or "", q["section_title"], q["role"],
                 ({"chapter": "(chapter objectives; the section lists none)\n", "chapter_sections": "(objectives of the chapter's sections)\n"}
-                 .get(q.get("candidate_scope"), "") + "\n".join(f"{o['n']}. {o['text']}" for o in q["objectives"])) or "(none listed)",
+                 .get(q.get("candidate_scope"), "") + (f"(introduced with: {q['objectives_lead_in']})\n" if q.get("objectives_lead_in") else "")
+                 + "\n".join(f"{o['n']}. {o['text']}" for o in q["objectives"])) or "(none listed)",
                 q.get("instruction") or "", q["problem"], q.get("solution") or "", "", "", "", "", "", "", ""]
     for coder in "AB":
         rows = [q for _, _, q in picked]; random.Random(f"{a.seed}-{coder}").shuffle(rows)
-        with open(O / f"coder_sheet_items_{coder}.csv", "w", newline="", encoding="utf-8") as f:
+        with open(O / f"{X}coder_sheet_items_{coder}.csv", "w", newline="", encoding="utf-8") as f:
             w = csv.writer(f); w.writerow(item_cols)
             for i, q in enumerate(rows, 1):
                 w.writerow(item_row(i, q))
-    with open(O / "gold_items_key.csv", "w", newline="", encoding="utf-8") as f:
+    with open(O / f"{X}gold_items_key.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["item_id", "stratum_discipline", "stratum_size", "sampling_weight"])
         for k, wt, q in picked:
             w.writerow([q["item_id"], k, sizes[k], round(wt, 3)])
-    (O / "gold_item_ids.txt").write_text("\n".join(q["item_id"] for _, _, q in picked) + "\n")
+    (O / f"{X}gold_item_ids.txt").write_text("\n".join(q["item_id"] for _, _, q in picked) + "\n")
 
     # ---- objectives
-    objs = [o for o in read_gz(D / "objectives.jsonl.gz") if o["language"] == "en"]
+    objs = [o for o in read_gz(D / "objectives.jsonl.gz") if o["language"] == "en" and pub(o)]
+    if a.publisher:   # supplementary samples skip copies of an objective found in other editions of a book
+        objs = [o for o in objs if not o.get("duplicate_of_objective_id")]
     sec_title = {}
     for s in read_gz(D / "sections.jsonl.gz"):
         sec_title.setdefault((s["repo"], s["module_id"]), s["section_title"])
@@ -100,24 +110,24 @@ def cmd_sample(a):
     for k in sorted(ostr):
         for o in rnd.sample(ostr[k], oalloc[k]):
             opicked.append((k, osizes[k] / oalloc[k], o))
-    obj_cols = ["row", "objective_id", "book", "section", "objective", "bloom", "knowledge", "measurable", "compound", "form", "coder_note"]
+    obj_cols = ["row", "objective_id", "book", "section", "introduced_with", "objective", "bloom", "knowledge", "measurable", "compound", "form", "coder_note"]
     for coder in "AB":
         rows = [o for _, _, o in opicked]; random.Random(f"{a.seed}-o{coder}").shuffle(rows)
-        with open(O / f"coder_sheet_objectives_{coder}.csv", "w", newline="", encoding="utf-8") as f:
+        with open(O / f"{X}coder_sheet_objectives_{coder}.csv", "w", newline="", encoding="utf-8") as f:
             w = csv.writer(f); w.writerow(obj_cols)
             for i, o in enumerate(rows, 1):
                 w.writerow([i, o["objective_id"], o["book_slugs"][0], sec_title.get((o["repo"], o["module_id"]), ""),
-                            o["objective_text"], "", "", "", "", "", ""])
-    with open(O / "gold_objectives_key.csv", "w", newline="", encoding="utf-8") as f:
+                            o.get("objective_lead_in") or "", o["objective_text"], "", "", "", "", "", ""])
+    with open(O / f"{X}gold_objectives_key.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["objective_id", "stratum_discipline", "stratum_size", "sampling_weight"])
         for k, wt, o in opicked:
             w.writerow([o["objective_id"], k, osizes[k], round(wt, 3)])
-    (O / "gold_objective_ids.txt").write_text("\n".join(o["objective_id"] for _, _, o in opicked) + "\n")
-    rep = {"seed": a.seed, "items_sampled": len(picked), "items_by_stratum": dict(collections.Counter(k for k, _, _ in picked)),
+    (O / f"{X}gold_objective_ids.txt").write_text("\n".join(o["objective_id"] for _, _, o in opicked) + "\n")
+    rep = {"seed": a.seed, "publisher": a.publisher or "all", "items_sampled": len(picked), "items_by_stratum": dict(collections.Counter(k for k, _, _ in picked)),
            "item_population_by_stratum": sizes, "items_excluded_as_pilot": len(exclude),
            "objectives_sampled": len(opicked), "objectives_by_stratum": dict(collections.Counter(k for k, _, _ in opicked)),
            "objective_population_by_stratum": osizes}
-    (O / "sample_report.json").write_text(json.dumps(rep, indent=1)); print(json.dumps(rep, indent=1))
+    (O / f"{X}sample_report.json").write_text(json.dumps(rep, indent=1)); print(json.dumps(rep, indent=1))
 
 def truthy(v):
     v = v.strip().lower()
@@ -163,6 +173,7 @@ def main():
     p = sub.add_parser("sample"); p.add_argument("--data", required=True); p.add_argument("--out", required=True)
     p.add_argument("--n-items", type=int, default=600); p.add_argument("--n-objectives", type=int, default=300)
     p.add_argument("--exclude", nargs="*", help="requests.jsonl files whose items must not be sampled (pilot runs)")
+    p.add_argument("--publisher", help="sample only this publisher's rows"); p.add_argument("--prefix", help="prefix for the output file names")
     p.add_argument("--seed", type=int, default=20261211); p.set_defaults(f=cmd_sample)
     p = sub.add_parser("to-jsonl"); p.add_argument("sheet"); p.add_argument("out"); p.add_argument("--annotator", required=True)
     p.set_defaults(f=cmd_to_jsonl)
