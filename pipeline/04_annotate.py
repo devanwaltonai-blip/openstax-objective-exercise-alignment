@@ -16,10 +16,10 @@ Credentials are read by the SDK from your own machine: run `ant auth login` once
 ANTHROPIC_API_KEY in your shell. Never put a key in this file or in the data folder.
 
 Examples
-  python3 04_annotate.py prepare --queue data/v0.1/annotation_queue.jsonl.gz --run runs/pilot --sample 400
+  python3 04_annotate.py prepare --queue data/v0.2/annotation_queue.jsonl.gz --run runs/pilot --sample 400
   python3 04_annotate.py submit  --run runs/pilot --max-usd 10
   python3 04_annotate.py collect --run runs/pilot
-  python3 04_annotate.py prepare --task objectives --objectives data/v0.1/objectives.jsonl.gz --run runs/objectives
+  python3 04_annotate.py prepare --task objectives --objectives data/v0.2/objectives.jsonl.gz --run runs/objectives
 """
 import argparse, collections, csv, gzip, json, pathlib, random, sys, time
 
@@ -81,7 +81,9 @@ def render(group):
     g0 = group[0]
     L = [f"Book: {g0['book']}", f"Chapter: {g0.get('chapter_title') or '(none)'}", f"Section: {g0['section_title']}", ""]
     if g0["objectives"]:
-        L.append("Learning objectives of this section:")
+        L.append({"chapter": "Learning objectives of this chapter (the section lists none of its own):",
+                  "chapter_sections": "Learning objectives of the sections of this chapter (this part lists none of its own):",
+                  }.get(g0.get("candidate_scope"), "Learning objectives of this section:"))
         L += [f"{o['n']}. {o['text']}" for o in g0["objectives"]]
     else:
         L.append("Learning objectives of this section: (none listed)")

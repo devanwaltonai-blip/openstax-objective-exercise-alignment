@@ -1,6 +1,6 @@
 # Human validation sample
 
-600 core exercises and 302 English objectives, drawn by `pipeline/05_gold_sample.py` (seed 20261211), stratified by discipline. The 120 exercises used in the pilot are excluded.
+600 core exercises and 300 English objectives, drawn by `pipeline/05_gold_sample.py` (seed 20261211) from version 0.2 of the data, stratified by discipline. The sample was redrawn when version 0.2 replaced version 0.1; no coding had started, so nothing was lost. The 120 exercises used in the pilot are excluded.
 
 ## For coders
 

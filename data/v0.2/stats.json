@@ -1,0 +1,131 @@
+{
+ "books_total": 87,
+ "books_by_language": {
+  "en": 70,
+  "es": 11,
+  "pl": 6
+ },
+ "books_by_license": {
+  "CC-BY-NC-SA-4.0": 72,
+  "CC-BY-4.0": 15
+ },
+ "books_license_sources_disagree": [
+  "introduction-business-2e",
+  "makroekonomia-podstawy",
+  "psychologia"
+ ],
+ "sections_total": 10184,
+ "objectives_total": 19824,
+ "objectives_by_language": {
+  "en": 16183,
+  "es": 2097,
+  "pl": 1544
+ },
+ "objectives_en_by_verb_heuristic": {
+  "remember": 2518,
+  "understand": 7826,
+  "apply": 2712,
+  "analyze": 695,
+  "no_leading_verb": 1902,
+  "create": 251,
+  "evaluate": 279
+ },
+ "items_total": 129600,
+ "items_by_language": {
+  "en": 97512,
+  "es": 25451,
+  "pl": 6637
+ },
+ "items_text_not_in_source": 18518,
+ "items_en_with_text": 78995,
+ "core_items": 68401,
+ "core_items_by_language": {
+  "en": 68401,
+  "es": 23789,
+  "pl": 6630
+ },
+ "core_items_with_candidate_objectives": 67867,
+ "core_by_candidate_scope": {
+  "section": 64442,
+  "chapter": 3204,
+  "chapter_sections": 221,
+  "none": 534
+ },
+ "objectives_by_source": {
+  "section": 8553,
+  "chapter_note": 471,
+  "abstract": 9028,
+  "questions_to_consider": 284,
+  "titled_section": 223,
+  "leading_question": 263,
+  "inline_para": 326,
+  "note": 541,
+  "section_title": 135
+ },
+ "objectives_by_scope": {
+  "section": 18620,
+  "chapter": 1204
+ },
+ "objectives_by_form": {
+  "statement": 18157,
+  "question": 1256,
+  "topic": 411
+ },
+ "objectives_linked_to_english": 2983,
+ "items_linked_to_english": {
+  "es": 19508,
+  "pl": 5924
+ },
+ "items_linked_to_english_with_text": {
+  "es": 19508,
+  "pl": 5924
+ },
+ "english_items_with_a_translation": 21062,
+ "core_with_lexical_best": 64403,
+ "core_with_two_or_more_candidates": 61682,
+ "core_by_instruction_kind": {
+  "none": 40753,
+  "shared_context": 1088,
+  "directive": 26560
+ },
+ "key_terms_total": 32074,
+ "key_terms_by_language": {
+  "en": 26624,
+  "es": 3044,
+  "pl": 2406
+ },
+ "sections_words_total": 26786183,
+ "core_by_discipline": {
+  "social_science": 2864,
+  "life_science": 4410,
+  "physical_science": 12260,
+  "business": 3324,
+  "mathematics": 42523,
+  "humanities": 2888,
+  "health": 5,
+  "computing": 127
+ },
+ "core_by_role": {
+  "end_of_section_practice": 51681,
+  "in_text_check": 8614,
+  "end_of_chapter_practice": 3002,
+  "worked_example": 5075,
+  "chapter_review": 13,
+  "other": 16
+ },
+ "core_by_format_rule": {
+  "multiple_choice": 7484,
+  "open_response": 60244,
+  "true_false": 41,
+  "fill_in_blank": 632
+ },
+ "core_by_license": {
+  "CC-BY-NC-SA-4.0": 63696,
+  "CC-BY-4.0": 4705
+ },
+ "core_with_solution": 37662,
+ "core_with_math": 41569,
+ "core_with_image": 3593,
+ "core_chars_total": 14004992,
+ "queue_chars_total": 75850084
+}

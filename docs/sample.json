@@ -1,131 +1,139 @@
 [
 {
-"item_id": "us-history:m50129:fs-idm11370144",
+"item_id": "us-history:m50047:fs-idm141926624",
 "subject": "US history",
 "book": "U.S. History",
-"chapter": "Leading the Way: The Progressive Movement, 1890-1920",
-"section": "Progressivism in the White House",
+"chapter": "Industrial Transformation in the North, 1800–1850",
+"section": "On the Move: The Transportation Revolution",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "How did the goals and reform agenda of the Progressive Era manifest themselves during the presidential administrations of Roosevelt, Taft, and Wilson?",
+"problem": "Which of the following was not a factor in the transportation revolution?\n\n(A) the steam-powered locomotive\n(B) the canal system\n(C) the combustion engine\n(D) the government-funded road system",
 "objectives": [
-"Explain the key features of Theodore Roosevelt’s “Square Deal”",
-"Explain the key features of William Howard Taft’s Progressive agenda",
-"Identify the main pieces of legislation that Woodrow Wilson’s “New Freedom” agenda comprised"
+"Describe the development of improved methods of nineteenth-century domestic transportation",
+"Identify the ways in which roads, canals, and railroads impacted Americans’ lives in the nineteenth century"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "life-liberty-and-pursuit-happiness:m80594:fs-idm210792400",
+"item_id": "life-liberty-and-pursuit-happiness:m79372:fs-idm380173088",
 "subject": "US history",
 "book": "Life, Liberty, and the Pursuit of Happiness",
-"chapter": "1844–1860",
-"section": "✒️ Art Analysis: Hudson River School Landscape Paintings, 1836–1868",
+"chapter": "1828–1844",
+"section": "✒️ Andrew Jackson, Bank Veto Message, 1832",
 "placement": "in text check",
 "instruction": "",
-"problem": "Write a thesis statement for an essay that analyzes the ways in which these paintings address ideologies relating to the movement of Romanticism.",
+"problem": "Why does Jackson think precedent alone is a dangerous way to settle controversies?",
 "objectives": [
-"Explain how and why a new national culture developed from 1800 to 1848"
+"Explain the causes and effects of continuing policy debates about the role of the federal government from 1800 to 1848"
 ],
 "license": "CC-BY-4.0"
 },
 {
-"item_id": "life-liberty-and-pursuit-happiness:m80581:fs-idm368969584",
+"item_id": "life-liberty-and-pursuit-happiness:m78833:fs-idm266025072",
 "subject": "US history",
 "book": "Life, Liberty, and the Pursuit of Happiness",
-"chapter": "1844–1860",
-"section": "📍 The Oregon Question: 54–40 or Fight?",
-"placement": "end of section practice",
+"chapter": "1789–1800",
+"section": "✒️ Cartoon Analysis: Congressional Pugilists, 1798",
+"placement": "in text check",
 "instruction": "",
-"problem": "Explain why the United States and Great Britain ultimately compromised over the Oregon Country instead of going to war.",
+"problem": "In the summer of 1798, Matthew Lyon published a letter in a Vermont newspaper attacking President Adams. Lyons was the first person to be tried under the Sedition Act, was found guilty, and served four months in jail. Is it appropriate for the government to limit free speech in a time of war? Explain.",
 "objectives": [
-"Explain the causes and effects of westward expansion from 1844 to 1877"
+"Explain how and why political ideas, institutions, and party systems developed and changed in the new republic"
 ],
 "license": "CC-BY-4.0"
 },
 {
-"item_id": "college-algebra-bundle:m49384:fs-id1165137435326",
-"subject": "algebra and precalculus",
-"book": "Precalculus 2e",
-"chapter": "Trigonometric Functions",
-"section": "Right Triangle Trigonometry",
+"item_id": "principles-accounting-bundle:m67886:fs-idm188884864",
+"subject": "accounting",
+"book": "Principles of Accounting, Volume 1: Financial Accounting",
+"chapter": "Accounting for Receivables",
+"section": "Explain How Notes Receivable and Accounts Receivable Differ",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "A radio tower is located 400 feet from a building. From a window in the building, a person determines that the angle of elevation to the top of the tower is 36° , and that the angle of depression to the bottom of the tower is 23° . How tall is the tower?",
+"problem": "Mystic Magic issued a $120,250 note on January 1, 2018 to a customer, Amy Arnold, in exchange for merchandise. Terms of the note are 9-month maturity date on October 1, 2018 at a 9.6% annual interest rate. Amy Arnold does not pay on her account and dishonors the note. On November 10, 2018, Mystic Magic decides to sell the dishonored note to a collection agency for 25% of its value. Record the journal entries for Mystic Magic for the following transactions.\n\n(A) Initial sale on January 1, 2018\n(B) Dishonored note entry on October 1, 2018\n(C) Receivable sale on November 10, 2018",
 "objectives": [
-"Use right triangles to evaluate trigonometric functions.",
-"Find function values for 30° ( π/6 ) , 45° ( π/4 ) , and 60° ( π/3 ) .",
-"Use cofunctions of complementary angles.",
-"Use the deﬁnitions of trigonometric functions of any angle.",
-"Use right triangle trigonometry to solve applied problems."
+"Explain How Notes Receivable and Accounts Receivable Differ"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "college-algebra-bundle:m49384:fs-id1165137665678",
-"subject": "algebra and precalculus",
-"book": "Precalculus 2e",
-"chapter": "Trigonometric Functions",
-"section": "Right Triangle Trigonometry",
+"item_id": "principles-accounting-bundle:m67886:fs-idm212383200",
+"subject": "accounting",
+"book": "Principles of Accounting, Volume 1: Financial Accounting",
+"chapter": "Accounting for Receivables",
+"section": "Explain How Notes Receivable and Accounts Receivable Differ",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "The angle of elevation to the top of a building in Seattle is found to be 2 degrees from the ground at a distance of 2 miles from the base of the building. Using this information, find the height of the building.",
+"problem": "Record journal entries for the following transactions of Wind Solutions.\n\nJan. 1, 2018 | Issued a $2,350,100 note to customer Solar Plex as terms of a merchandise sale. The merchandise’s cost to Wind Solutions is $1,002,650. Note contract terms included a 24-month maturity date, and a 2.1% annual interest rate.\n\nDec. 31, 2018 | Wind Solutions records interest accumulated for 2018.\n\nDec. 31, 2019 | Wind Solutions converts Solar Plex’s dishonored note into account receivable. This includes accumulated interest for the 24-month period.\n\nMar. 8, 2020 | Wind Solutions sells the outstanding debt from Solar Plex to a collection agency at 25% of the accounts receivable value.",
 "objectives": [
-"Use right triangles to evaluate trigonometric functions.",
-"Find function values for 30° ( π/6 ) , 45° ( π/4 ) , and 60° ( π/3 ) .",
-"Use cofunctions of complementary angles.",
-"Use the deﬁnitions of trigonometric functions of any angle.",
-"Use right triangle trigonometry to solve applied problems."
+"Explain How Notes Receivable and Accounts Receivable Differ"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "college-algebra-bundle:m51254:fs-id1517584",
+"item_id": "principles-accounting-bundle:m68109:fs-idm227199056",
+"subject": "accounting",
+"book": "Principles of Accounting, Volume 2: Managerial Accounting",
+"chapter": "Building Blocks of Managerial Accounting",
+"section": "Distinguish between Merchandising, Manufacturing, and Service Organizations",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Which of the following is the primary source of revenue for a service business?\n\n(A) the production of products from raw materials\n(B) the purchase and resale of finished products\n(C) providing intangible goods and services\n(D) the sale of raw materials to manufacturing firms",
+"objectives": [
+"Distinguish between Merchandising, Manufacturing, and Service Organizations"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "college-algebra-bundle:m49411:fs-id1165134205952",
 "subject": "algebra and precalculus",
 "book": "Algebra and Trigonometry 2e",
-"chapter": "Equations and Inequalities",
-"section": "Models and Applications",
+"chapter": "Further Applications of Trigonometry",
+"section": "Parametric Equations: Graphs",
 "placement": "end of section practice",
-"instruction": "For the following exercises, use this scenario: Two different telephone carriers offer the following plans that a person is considering. Company A has a monthly fee of $20 and charges of $.05/min for calls. Company B has a monthly fee of $5 and charges $.10/min for calls.",
-"problem": "If the person makes a monthly average of 200 min of calls, which plan should for the person choose?",
+"instruction": "",
+"problem": "Why are parametric graphs important in understanding projectile motion?",
 "objectives": [
-"Set up a linear equation to solve a real-world application.",
-"Use a formula to solve a real-world application."
+"Graph plane curves described by parametric equations by plotting points.",
+"Graph parametric equations."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "anatomy-physiology:m46553:fs-id2007793",
-"subject": "anatomy and physiology",
-"book": "Anatomy and Physiology 2e",
-"chapter": "Anatomy of the Nervous System",
-"section": "The Peripheral Nervous System",
+"item_id": "college-algebra-bundle:m49450:fs-id1435512",
+"subject": "algebra and precalculus",
+"book": "Algebra and Trigonometry 2e",
+"chapter": "Sequences, Probability, and Counting Theory",
+"section": "Probability",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Which cranial nerve does not control functions in the head and neck?\n\n(a) olfactory\n(b) trochlear\n(c) glossopharyngeal\n(d) vagus",
+"problem": "Use summation notation to write the sum of terms 3 k^2 − 5/6 k from k = − 3 to k = 15.",
 "objectives": [
-"Describe the structures found in the PNS",
-"Distinguish between somatic and autonomic structures, including the special peripheral structures of the enteric nervous system",
-"Name the twelve cranial nerves and explain the functions associated with each",
-"Describe the sensory and motor components of spinal nerves and the plexuses that they pass through"
+"Construct probability models.",
+"Compute probabilities of equally likely outcomes.",
+"Compute probabilities of the union of two events.",
+"Use the complement rule to find probabilities.",
+"Compute probability using counting theory."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "anatomy-physiology:m46560:fs-id1950416",
-"subject": "anatomy and physiology",
-"book": "Anatomy and Physiology 2e",
-"chapter": "The Lymphatic and Immune System",
-"section": "The Adaptive Immune Response: T lymphocytes and Their Functional Types",
-"placement": "end of section practice",
+"item_id": "college-algebra-bundle:m49412:ti_08_08_03",
+"subject": "algebra and precalculus",
+"book": "Algebra and Trigonometry 2e",
+"chapter": "Further Applications of Trigonometry",
+"section": "Vectors",
+"placement": "in text check",
 "instruction": "",
-"problem": "The taking in of antigen and digesting it for later presentation is called ________.\n\n(a) antigen presentation\n(b) antigen processing\n(c) endocytosis\n(d) exocytosis",
+"problem": "A vector travels from the origin to the point ( 3 , 5 ) . Write the vector in terms of magnitude and direction.",
 "objectives": [
-"Explain the advantages of the adaptive immune response over the innate immune response",
-"List the various characteristics of an antigen",
-"Describe the types of T cell antigen receptors",
-"Outline the steps of T cell development",
-"Describe the major T cell types and their functions"
+"View vectors geometrically.",
+"Find magnitude and direction.",
+"Perform vector addition and scalar multiplication.",
+"Find the component form of a vector.",
+"Find the unit vector in the direction of  v .",
+"Perform operations with vectors in terms of  i  and  j .",
+"Find the dot product of two vectors."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
@@ -150,44 +158,76 @@
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "astronomy:m59982:fs-id1163975655088",
+"item_id": "anatomy-physiology:m46398:fs-id1269346",
+"subject": "anatomy and physiology",
+"book": "Anatomy and Physiology 2e",
+"chapter": "Joints",
+"section": "Types of Body Movements",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Supination is the motion that moves the ________.\n\n(a) hand from the palm backward position to the palm forward position\n(b) foot so that the bottom of the foot faces the midline of the body\n(c) hand from the palm forward position to the palm backward position\n(d) scapula in an upward direction",
+"objectives": [
+"Define the different types of body movements",
+"Identify the joints that allow for these motions"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "anatomy-physiology:m46574:fs-id2639955",
+"subject": "anatomy and physiology",
+"book": "Anatomy and Physiology 2e",
+"chapter": "The Somatic Nervous System",
+"section": "Motor Responses",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "If a reflex is a limited circuit within the somatic system, why do physical and neurological exams include them to test the health of an individual?",
+"objectives": [
+"List the components of the basic processing stream for the motor system",
+"Describe the pathway of descending motor commands from the cortex to the skeletal muscles",
+"Compare different descending pathways, both by structure and function",
+"Explain the initiation of movement from the neurological connections",
+"Describe several reflex arcs and their functional roles"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "astronomy:m59914:fs-id1168047722986",
+"subject": "astronomy",
+"book": "Astronomy 2e",
+"chapter": "Between the Stars: Gas and Dust in Space",
+"section": "Interstellar Matter around the Sun",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "A molecular cloud is about 1000 times denser than the average of the interstellar medium. Let’s compare this difference in densities to something more familiar. Air has a density of about 1 kg/m3, so something 1000 times denser than air would have a density of about 1000 kg/m3. How does this compare to the typical density of water? Of granite? (You can find figures for these densities on the internet.) Is the density difference between a molecular cloud and the interstellar medium larger or smaller than the density difference between air and water or granite?",
+"objectives": [
+"Describe how interstellar matter is arranged around our solar system",
+"Explain why scientists think that the Sun is located in a hot bubble"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "astronomy:m59982:fs-id1163975590978",
 "subject": "astronomy",
 "book": "Astronomy 2e",
 "chapter": "The Big Bang",
 "section": "The Anthropic Principle",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Following up on [ref] calculate the energy of a typical photon. Assume for this approximate calculation that each photon has the wavelength calculated in [ref]. The energy of a photon is given by E = (h c)/λ , where h is Planck’s constant and is equal to 6.626 × 10^(- 34) J × s , c is the speed of light in m/s, and λ is the wavelength in m.",
+"problem": "Suppose the universe expands forever. Describe what will become of the radiation from the primeval fireball. What will the future evolution of galaxies be like? Could life as we know it survive forever in such a universe? Why?",
 "objectives": [
 "Name some properties of the universe that, if different, would have precluded the development of humans"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "astronomy:m59930:fs-id1168047456440",
-"subject": "astronomy",
-"book": "Astronomy 2e",
-"chapter": "Stars from Adolescence to Old Age",
-"section": "The Evolution of More Massive Stars",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Stars that have masses approximately 0.8 times the mass of the Sun take about 18 billion years to turn into red giants. How does this compare to the current age of the universe? Would you expect to find a globular cluster with a main-sequence turnoff for stars of 0.8 solar mass or less? Why or why not?",
-"objectives": [
-"Explain how and why massive stars evolve much more rapidly than lower-mass stars like our Sun",
-"Discuss the origin of the elements heavier than carbon within stars",
-"Explain why the chemical composition of globular clusters is different from that of open clusters"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "astronomy:m59823:fs-id1170324941226",
+"item_id": "astronomy:m59823:fs-id1170325033428",
 "subject": "astronomy",
 "book": "Astronomy 2e",
 "chapter": "Other Worlds: An Introduction to the Solar System",
 "section": "Origin of the Solar System",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Describe how we use radioactive elements and their decay products to find the age of a rock sample. Is this necessarily the age of the entire world from which the sample comes? Explain.",
+"problem": "If Earth was to be hit by an extraterrestrial object, where in the solar system could it come from and how would we know its source region?",
 "objectives": [
 "Describe the characteristics of planets that are used to create formation models of the solar system",
 "Describe how the characteristics of extrasolar systems help us to model our own solar system",
@@ -196,51 +236,48 @@
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "biology-bundle:m66477:fs-id1359443",
+"item_id": "biology-bundle:m66497:fs-id889157",
 "subject": "biology",
 "book": "Biology 2e",
-"chapter": "Cell Reproduction",
-"section": "Cell Division",
+"chapter": "Genes and Proteins",
+"section": "The Genetic Code",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "An organism’s traits are determined by the specific combination of inherited _____.\n\n(a) cells.\n(b) genes.\n(c) proteins.\n(d) chromatids.",
+"problem": "Discuss how degeneracy of the genetic code makes cells more robust to mutations.",
 "objectives": [
-"Describe the structure of prokaryotic and eukaryotic genomes",
-"Distinguish between chromosomes, genes, and traits",
-"Describe the mechanisms of chromosome compaction"
+"Explain the “central dogma” of DNA-protein synthesis",
+"Describe the genetic code and how the nucleotide sequence prescribes the amino acid and the protein sequence"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "biology-bundle:m66560:eip-142",
+"item_id": "biology-bundle:m62822:fs-id1167065774648",
 "subject": "biology",
-"book": "Biology 2e",
-"chapter": "Fungi",
-"section": "Ecology of Fungi",
-"placement": "end of section practice",
+"book": "Biology for AP® Courses 2e",
+"chapter": "Modern Understandings of Inheritance",
+"section": "Chromosomal Basis of Inherited Disorders",
+"placement": "in text check",
 "instruction": "",
-"problem": "Ambrosia bark beetles carry Ambrosiella fungal spores to trees, then bore holes and lay their eggs with the fungus. When the new larvae hatch, they eat the fungus that has germinated in the holes. Describe how this relationship can be classified as mutualistic.",
+"problem": "Create a series of representations to show how nondisjunction can result in a trisomic zygote from a cell with 2n = 4.",
 "objectives": [
-"Describe the role of fungi in various ecosystems",
-"Describe mutualistic relationships of fungi with plant roots and photosynthetic organisms",
-"Describe the beneficial relationship between some fungi and insects"
+"What are the genetic consequences that result from nondisjunction and errors in chromosome structure through inversions and translocations?"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "biology-bundle:m66664:fs-idm113318064",
+"item_id": "biology-bundle:m66621:fs-idm74849344",
 "subject": "biology",
 "book": "Biology 2e",
-"chapter": "The Immune System",
-"section": "Adaptive Immune Response",
+"chapter": "The Nervous System",
+"section": "How Neurons Communicate",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Upon reexposure to a pathogen, a memory B cell can differentiate to which cell type?\n\n(a) CTL\n(b) naïve B cell\n(c) memory T cell\n(d) plasma cell",
+"problem": "What is the term for protein channels that connect two neurons at an electrical synapse?\n\n(a) synaptic vesicles\n(b) voltage-gated ion channels\n(c) gap junction protein\n(d) sodium-potassium exchange pumps",
 "objectives": [
-"Explain adaptive immunity",
-"Compare and contrast adaptive and innate immunity",
-"Describe cell-mediated immune response and humoral immune response",
-"Describe immune tolerance"
+"Describe the basis of the resting membrane potential",
+"Explain the stages of an action potential and how action potentials are propagated",
+"Explain the similarities and differences between chemical and electrical synapses",
+"Describe long-term potentiation and long-term depression"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
@@ -260,419 +297,474 @@
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "calculus-bundle:m53852:fs-id1167794099365",
+"item_id": "business-law:m78919:fs-2232531356",
+"subject": "business law",
+"book": "Business Law I Essentials 2e",
+"chapter": "Securities Regulation",
+"section": "Liability Under the Securities Act",
+"placement": "end of chapter practice",
+"instruction": "",
+"problem": "The following are examples of self-regulatory organizations that the SEC oversees:\n\n(a) The New York Stock Exchange.\n(b) The National Association of Securities Dealers.\n(c) The Chicago Board of Options.\n(d) All of the above.",
+"objectives": [
+"Describe the Securities Exchange Act of 1934 and its impact on business."
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "business-law:m78882:fs-2118",
+"subject": "business law",
+"book": "Business Law I Essentials 2e",
+"chapter": "Disputes and Dispute Settlement",
+"section": "Arbitration",
+"placement": "end of chapter practice",
+"instruction": "",
+"problem": "Explain the differences between binding and non-binding arbitration.",
+"objectives": [
+"Explain the theory, practice, and law of disputes and resolution."
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "business-law:m78904:fs-2123253156",
+"subject": "business law",
+"book": "Business Law I Essentials 2e",
+"chapter": "Employment and Labor Law",
+"section": "Labor Law",
+"placement": "end of chapter practice",
+"instruction": "",
+"problem": "What is the function of the National Labor Relations Board?\n\n(a) To monitor the conduct of the unions and employers during union elections.\n(b) To remedy and prevent unfair labor practices by unions or employers.\n(c) To establish rules interpreting the NLRA.\n(d) All of the above.",
+"objectives": [
+"Analyze various laws governing employer/employee relationships."
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "calculus-bundle:m53710:fs-id1170572440081",
 "subject": "calculus",
 "book": "Calculus Volume 2",
-"chapter": "Parametric Equations and Polar Coordinates",
-"section": "Polar Coordinates",
-"placement": "worked example",
-"instruction": "",
-"problem": "Find the symmetry of the rose defined by the equation r = 3 sin ( 2 θ ) and create a graph.",
+"chapter": "Introduction to Differential Equations",
+"section": "The Logistic Equation",
+"placement": "end of section practice",
+"instruction": "P ′ = 0.4 P ( 1 − P/10000 ) − k P .",
+"problem": "[T] Use software or a calculator to draw directional fields for k = 0.6 . What are the equilibria and their stabilities?",
 "objectives": [
-"Locate points in a plane by using polar coordinates.",
-"Convert points between rectangular and polar coordinates.",
-"Sketch polar curves from given equations.",
-"Convert equations between rectangular and polar coordinates.",
-"Identify symmetry in polar curves and equations."
+"Describe the concept of environmental carrying capacity in the logistic model of population growth.",
+"Draw a direction field for a logistic equation and interpret the solution curves.",
+"Solve a logistic equation and interpret the results."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "calculus-bundle:m53634:fs-id1170571030683",
+"item_id": "calculus-bundle:m53612:fs-id1165042595266",
 "subject": "calculus",
 "book": "Calculus Volume 1",
-"chapter": "Integration",
-"section": "Substitution",
+"chapter": "Applications of Derivatives",
+"section": "The Mean Value Theorem",
 "placement": "end of section practice",
-"instruction": "In the following exercises, use a suitable change of variables to determine the indefinite integral.",
-"problem": "∫ ( sin^2 θ − 2 sin θ ) (( sin^3 θ − 3 sin^2 θ ))^3 cos θ d θ",
+"instruction": "For the following exercises, use a calculator to graph the function over the interval [ a , b ] and graph the secant line from a to b . Use the calculator to estimate all values of c as guaranteed by the Mean Value Theorem. Then, find the exact value of c , if possible, or write the final equation and use a calculator to estimate to four digits.",
+"problem": "At 10:17 a.m., you pass a police car at 55 mph that is stopped on the freeway. You pass a second police car at 55 mph at 10:53 a.m., which is located 39 mi from the first police car. If the speed limit is 60 mph, can the police cite you for speeding?",
 "objectives": [
-"Use substitution to evaluate indefinite integrals.",
-"Use substitution to evaluate definite integrals."
+"Explain the meaning of Rolle’s theorem.",
+"Describe the significance of the Mean Value Theorem.",
+"State three important consequences of the Mean Value Theorem."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "calculus-bundle:m53970:fs-id1167793939825",
+"item_id": "calculus-bundle:m53943:fs-id1167794147324",
 "subject": "calculus",
 "book": "Calculus Volume 3",
-"chapter": "Multiple Integration",
-"section": "Change of Variables in Multiple Integrals",
-"placement": "end of section practice",
-"instruction": "In the following exercises, the transformations T : S → R are one-to-one. Find their related inverse transformations T^(−1) : R → S .",
-"problem": "x = e^(2 u + v) , y = e^(u − v) , where S = ℝ^2 and R = { ( x , y ) | x > 0 , y > 0 }",
+"chapter": "Differentiation of Functions of Several Variables",
+"section": "Lagrange Multipliers",
+"placement": "worked example",
+"instruction": "",
+"problem": "Use the method of Lagrange multipliers to find the minimum value of f ( x , y ) = x^2 + 4 y^2 − 2 x + 8 y subject to the constraint x + 2 y = 7 .",
 "objectives": [
-"Determine the image of a region under a given transformation of variables.",
-"Compute the Jacobian of a given transformation.",
-"Evaluate a double integral using a change of variables.",
-"Evaluate a triple integral using a change of variables."
+"Use the method of Lagrange multipliers to solve optimization problems with one constraint.",
+"Use the method of Lagrange multipliers to solve optimization problems with two constraints."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "chemistry-bundle:m68844:fs-idm67958768",
+"item_id": "chemistry-bundle:m68831:fs-idp187127952",
 "subject": "chemistry",
 "book": "Chemistry 2e",
-"chapter": "Transition Metals and Coordination Chemistry",
-"section": "Spectroscopic and Magnetic Properties of Coordination Compounds",
+"chapter": "Representative Metals, Metalloids, and Nonmetals",
+"section": "Structure and General Properties of the Metalloids",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "How many unpaired electrons are present in each of the following?\n\n(a) [CoF6]3− (high spin)\n\n(b) [Mn(CN)6]3− (low spin)\n\n(c) [Mn(CN)6]4− (low spin)\n\n(d) [MnCl6]4− (high spin)\n\n(e) [RhCl6]3− (low spin)",
+"problem": "Write a Lewis structure for each of the following molecules or ions. You may wish to review the chapter on chemical bonding.\n\n(a) H3BPH3\n\n(b) BF_4 ()^(−)\n\n(c) BBr3\n\n(d) B(CH3)3\n\n(e) B(OH)3",
 "objectives": [
-"Outline the basic premise of crystal field theory (CFT)",
-"Identify molecular geometries associated with various d-orbital splitting patterns",
-"Predict electron configurations of split d orbitals for selected transition metal atoms or ions",
-"Explain spectral and magnetic properties in terms of CFT concepts"
+"Describe the general preparation, properties, and uses of the metalloids",
+"Describe the preparation, properties, and compounds of boron and silicon"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "chemistry-bundle:m68752:fs-idp41440272",
-"subject": "chemistry",
-"book": "Chemistry 2e",
-"chapter": "Gases",
-"section": "Stoichiometry of Gaseous Substances, Mixtures, and Reactions",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "What volume of oxygen at 423.0 K and a pressure of 127.4 kPa is produced by the decomposition of 129.7 g of BaO2 to BaO and O2?",
-"objectives": [
-"Use the ideal gas law to compute gas densities and molar masses",
-"Perform stoichiometric calculations involving gaseous substances",
-"State Dalton’s law of partial pressures and use it in calculations involving gaseous mixtures"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "chemistry-bundle:m68847:fs-idm78429600",
+"item_id": "chemistry-bundle:m68849:fs-idp8208496",
 "subject": "chemistry",
 "book": "Chemistry 2e",
 "chapter": "Organic Chemistry",
-"section": "Alcohols and Ethers",
+"section": "Amines and Amides",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Draw the condensed formulas for each of the following compounds:\n\n(a) dipropyl ether\n\n(b) 2,2-dimethyl-3-hexanol\n\n(c) 2-ethoxybutane",
+"problem": "Write two complete, balanced equations for each of the following reactions, one using condensed formulas and one using Lewis structures.\n\nEthylammonium chloride is added to a solution of sodium hydroxide.",
 "objectives": [
-"Describe the structure and properties of alcohols",
-"Describe the structure and properties of ethers",
-"Name and draw structures for alcohols and ethers"
+"Describe the structure and properties of an amine",
+"Describe the structure and properties of an amide"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "contemporary-mathematics:m00133:exer-00005",
+"item_id": "chemistry-bundle:m68700:fs-idp69842848",
+"subject": "chemistry",
+"book": "Chemistry 2e",
+"chapter": "Composition of Substances and Solutions",
+"section": "Formula Mass and the Mole Concept",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Which contains the greatest number of moles of oxygen atoms: 1 mol of ethanol (C2H5OH), 1 mol of formic acid (HCO2H), or 1 mol of water (H2O)? Explain why.",
+"objectives": [
+"Calculate formula masses for covalent and ionic compounds",
+"Define the amount unit mole and the related quantity Avogadro’s number",
+"Explain the relation between mass, moles, and numbers of atoms or molecules, and perform calculations deriving these quantities from one another"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "contemporary-mathematics:m00063:exer-00001",
 "subject": "contemporary mathematics",
 "book": "Contemporary Mathematics",
 "chapter": "Money Management",
-"section": "Income Tax",
+"section": "Investments",
 "placement": "worked example",
 "instruction": "",
-"problem": "Yelizaveta’s AGI is $75,490. However, she gave a $2,000 gift to her mother. What is her taxable income?",
+"problem": "Muriel purchases a $3,000 bond with a maturity of 4 years at a fixed coupon rate of 5.5% paid annually. How much is Muriel paid each year, and how much does she receive on the maturity date?",
 "objectives": [
-"Determine gross, adjusted gross, and taxable income.",
-"Apply exemptions, deductions, and credits to basic income tax calculations.",
-"Compute FICA tax.",
-"Solve tax application problems for working students."
+"Distinguish between basic forms of investments including stocks, bonds, and mutual funds.",
+"Understand what bonds are and how bond investments work.",
+"Understand how stocks are purchased and gain or lose value.",
+"Read and derive information from a stock table.",
+"Define a mutual fund and how to invest.",
+"Compute return on investment for basic forms of investments.",
+"Compute future value of investments.",
+"Compute payment to reach a financial goal.",
+"Identify and distinguish between retirement savings accounts."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "contemporary-mathematics:m00017:exer-00001",
-"subject": "contemporary mathematics",
-"book": "Contemporary Mathematics",
-"chapter": "Logic",
-"section": "Statements and Quantifiers",
-"placement": "worked example",
-"instruction": "",
-"problem": "Determine whether each of the following sentences represents a logical statement. If it is a logical statement, determine whether it is true or false.\n\n(1) Tiger Woods won the Master’s golf championship at least five times.\n(2) Please, sit down over there.\n(3) All cats dislike dogs.",
-"objectives": [
-"Identify logical statements.",
-"Represent statements in symbolic form.",
-"Negate statements in words.",
-"Negate statements symbolically.",
-"Translate negations between words and symbols.",
-"Express statements with quantifiers of all, some, and none.",
-"Negate statements containing quantifiers of all, some, and none."
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "contemporary-mathematics:m00057:exer-00009",
+"item_id": "contemporary-mathematics:m00058:exer-00025",
 "subject": "contemporary mathematics",
 "book": "Contemporary Mathematics",
 "chapter": "Money Management",
-"section": "Understanding Percent",
+"section": "Discounts, Markups, and Sales Tax",
 "placement": "worked example",
 "instruction": "",
-"problem": "(1) What is the total if 35% of the total is 70?\n(2) What is the total if 10% of the total is 4,000?",
+"problem": "The sales tax in Kankakee, Illinois, is 8.25%. Find the sales tax and total price of items based on the purchase price listed.\n\n(1) Purchase price = $428.99\n(2) Purchase price = $34.88",
 "objectives": [
-"Define and calculate percent.",
-"Convert between percent, decimal, and fractional values.",
-"Calculate the total, percent, or part.",
-"Solve application problems involving percents."
+"Calculate discounts.",
+"Solve application problems involving discounts.",
+"Calculate markups.",
+"Solve application problems involving markups.",
+"Compute sales tax.",
+"Solve application problems involving sales tax."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-data-science:m00027:exer-00002",
+"item_id": "contemporary-mathematics:m00069:exer-00011",
+"subject": "contemporary mathematics",
+"book": "Contemporary Mathematics",
+"chapter": "Metric Measurement",
+"section": "The Metric System",
+"placement": "worked example",
+"instruction": "",
+"problem": "Caroline and Aiyana are working on a chemistry experiment together and must perform calculations using measurements taken during the experiment. Due to miscommunication, Caroline took measurements in centigrams and Aiyana used milligrams. Convert Caroline’s measurement of 125 centigrams to milligrams.",
+"objectives": [
+"Identify units of measurement in the metric system and their uses.",
+"Order the six common prefixes of the metric system.",
+"Convert between like unit values."
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "principles-data-science:m00062:exer-00002",
 "subject": "data science",
 "book": "Principles of Data Science",
-"chapter": "Inferential Statistics and Regression Analysis",
-"section": "Statistical Inference and Confidence Intervals",
+"chapter": "Collecting and Preparing Data",
+"section": "Handling Large Datasets",
 "placement": "worked example",
 "instruction": "",
-"problem": "An economist takes random samples of size 50 to estimate the mean salary of chemical engineers. Assume that the population mean salary is $85,000 and the population standard deviation is $9,000. It is unknown if the distribution of salaries follows a normal distribution.\n\nCalculate the mean and standard deviation of the sampling distribution of the sample means and comment on the shape of the distribution for the sample means.",
+"problem": "What is the descending order of storage capacity in [ref], starting from highest to lowest, while maintaining the same cost and the same level of security?",
 "objectives": [
-"Estimate parameters, create confidence intervals, and calculate sample size requirements.",
-"Apply bootstrapping methods for parameter estimation.",
-"Use Python to calculate confidence intervals and conduct hypothesis tests."
+"Recognize the challenges associated with large data, including storage, processing, and analysis limitations.",
+"Implement techniques for efficient storage and retrieval of large datasets, including compression, indexing, and chunking.",
+"Discuss database management systems and cloud computing and their key characteristics with regard to large datasets."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-data-science:m00021:exer-00002",
+"item_id": "principles-data-science:m00025:exer-00001",
 "subject": "data science",
 "book": "Principles of Data Science",
 "chapter": "Descriptive Statistics: Statistical Measurements and Probability Distributions",
-"section": "Measures of Center",
+"section": "Discrete and Continuous Probability Distributions",
 "placement": "worked example",
 "instruction": "",
-"problem": "A college professor records the ages of 25 students in a data science class as shown:\n\nStudent Age | Number of Students\n(Frequency)\n\n19 | 3\n\n20 | 4\n\n21 | 8\n\n22 | 6\n\n23 | 2\n\n27 | 1\n\n31 | 1\n\nTotal | 25\n\nCalculate the mean age for this sample of students.",
+"problem": "A coin is flipped three times. Determine a possible random variable that can be assigned to represent the number of heads observed in this experiment.",
 "objectives": [
-"Define and calculate mean, trimmed mean, median, and mode for a dataset.",
-"Determine the effect of outliers on the mean and the median.",
-"Use Python to calculate measures of center for a dataset."
+"Describe fundamental aspects of probability distributions.",
+"Apply discrete probability distributions including binomial and Poisson distributions.",
+"Apply continuous probability distributions including exponential and normal distributions.",
+"Use Python to apply various probability distributions for probability applications."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-data-science:m00041:exer-00002",
+"item_id": "principles-data-science:m00011:exer-00008",
 "subject": "data science",
 "book": "Principles of Data Science",
-"chapter": "Decision-Making Using Machine Learning Basics",
-"section": "Other Machine Learning Techniques",
+"chapter": "What Are Data and Data Science?",
+"section": "Data and Datasets",
 "placement": "worked example",
 "instruction": "",
-"problem": "A survey of 1,000 news articles was conducted. It is known that 600 were authentic articles and 400 were fake. In the real articles, 432 contained the word today, 87 contained the word disaster, and 303 contained the word police. In the fake articles, 124 contained the word today, 320 contained the word disaster, and 230 contained the word police. Predict whether a new article is real or fake if it (a) contains the word “disaster” or (b) contains the words “today” and “police.”",
+"problem": "The Jeopardy dataset (ch1-jeopardy.json) is formatted in JSON. Download and open it with a code editor (e.g., Notepad, Sublime Text, Xcode, Visual Studio Code).\n\n- How many items are there in the dataset?\n- How many attributes are there in the dataset?\n- What is the third item in the dataset?",
 "objectives": [
-"Discuss the concept of a random forest as a bootstrapping method for decision trees.",
-"Create a random forest model and use it to classify data.",
-"Define conditional probability and explain prior probabilities for training datasets.",
-"Produce a (multinomial) naïve Bayes classifier and use it to classify data.",
-"Discuss the concept of a Gaussian naïve Bayes classifier.",
-"Describe some methods for working with big data efficiently and effectively."
+"Define data and dataset.",
+"Differentiate among the various data types used in data science.",
+"Identify the type of data used in a dataset.",
+"Discuss an item and attribute of a dataset.",
+"Identify the different data formats and structures used in data science."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "prealgebra-bundle:m82485:fs-id1169596636407",
+"item_id": "prealgebra-bundle:m81381:fs-id1167835348571",
 "subject": "developmental mathematics",
-"book": "Elementary Algebra 2e",
-"chapter": "Graphs",
-"section": "Use the Slope-Intercept Form of an Equation of a Line",
-"placement": "in text check",
-"instruction": "",
-"problem": "Use slopes to determine if the lines y = 2 x − 5 and x + 2 y = −6 are perpendicular.",
+"book": "Intermediate Algebra 2e",
+"chapter": "Systems of Linear Equations",
+"section": "Solve Mixture Applications with Systems of Equations",
+"placement": "end of section practice",
+"instruction": "In the following exercises, translate to a system of equations and solve.",
+"problem": "Joy is preparing 15 liters of a 25% saline solution. She only has 40% and 10% solution in her lab. How many liters of the 40% and how many liters of the 10% should she mix to make the 25% solution?",
 "objectives": [
-"Recognize the relation between the graph and the slope–intercept form of an equation of a line",
-"Identify the slope and y-intercept form of an equation of a line",
-"Graph a line using its slope and intercept",
-"Choose the most convenient method to graph a line",
-"Graph and interpret applications of slope–intercept",
-"Use slopes to identify parallel lines",
-"Use slopes to identify perpendicular lines"
+"Solve mixture applications",
+"Solve interest applications",
+"Solve applications of cost and revenue functions"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "prealgebra-bundle:m82551:fs-id1169597759443",
+"item_id": "prealgebra-bundle:m81342:fs-id1527232",
+"subject": "developmental mathematics",
+"book": "Prealgebra 2e",
+"chapter": "Polynomials",
+"section": "Integer Exponents and Scientific Notation",
+"placement": "end of section practice",
+"instruction": "In the following exercises, convert each number to decimal form.",
+"problem": "The width of a proton is 1 × 10^(−5) of the width of an atom.",
+"objectives": [
+"Use the definition of a negative exponent",
+"Simplify expressions with integer exponents",
+"Convert from decimal notation to scientific notation",
+"Convert scientific notation to decimal form",
+"Multiply and divide using scientific notation"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "prealgebra-bundle:m82552:fs-idm198214480",
 "subject": "developmental mathematics",
 "book": "Elementary Algebra 2e",
 "chapter": "Roots and Radicals",
-"section": "Solve Equations with Square Roots",
-"placement": "end of section practice",
-"instruction": "In the following exercises, solve. Round approximations to one decimal place.",
-"problem": "Accident investigation An accident investigator measured the skid marks of one of the vehicles involved in an accident. The length of the skid marks was 117 feet. Use the formula s = sqrt(24 d) to find the speed of the vehicle before the brakes were applied. Round your answer to the nearest tenth.",
+"section": "Higher Roots",
+"placement": "in text check",
+"instruction": "Before you get started, take this readiness quiz.",
+"problem": "Simplify: y^5 y^4 .\n\nIf you missed this problem, review [ref].",
 "objectives": [
-"Solve radical equations",
-"Use square roots in applications"
+"Simplify expressions with higher roots",
+"Use the Product Property to simplify expressions with higher roots",
+"Use the Quotient Property to simplify expressions with higher roots",
+"Add and subtract higher roots"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "prealgebra-bundle:m81291:fs-id2792104",
-"subject": "developmental mathematics",
-"book": "Prealgebra 2e",
-"chapter": "Fractions",
-"section": "Solve Equations with Fractions",
+"item_id": "principles-economics-bundle:m63904:ch14mod04_sques01",
+"subject": "economics",
+"book": "Principles of Economics 3e",
+"chapter": "Poverty and Economic Inequality",
+"section": "Income Inequality: Measurement and Causes",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "A group of 10 people have the following annual incomes: $24,000, $18,000, $50,000, $100,000, $12,000, $36,000, $80,000, $10,000, $24,000, $16,000. Calculate the share of total income that each quintile receives from this income distribution. Do the top and bottom quintiles in this distribution have a greater or larger share of total income than the top and bottom quintiles of the U.S. income distribution?",
+"objectives": [
+"Explain the distribution of income, and analyze the sources of income inequality in a market economy",
+"Measure income distribution in quintiles",
+"Calculate and graph a Lorenz curve",
+"Show income inequality through demand and supply diagrams"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "principles-economics-bundle:m63811:ch24mod06_ctques03",
+"subject": "economics",
+"book": "Principles of Economics 3e",
+"chapter": "The Aggregate Demand/Aggregate Supply Model",
+"section": "Keynes’ Law and Say’s Law in the AD/AS Model",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Why might it be important for policymakers to know which in zone of the SRAS curve the economy is?",
+"objectives": [
+"Identify the neoclassical zone, the intermediate zone, and the Keynesian zone in the aggregate demand/aggregate supply model",
+"Use an aggregate demand/aggregate supply model as a diagnostic test to understand the current state of the economy"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "principles-economics-bundle:m63733:fs-idm40331136",
+"subject": "economics",
+"book": "Principles of Economics 3e",
+"chapter": "The Macroeconomic Perspective",
+"section": "Comparing GDP among Countries",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Ethiopia has a GDP of $8 billion (measured in U.S. dollars) and a population of 55 million. Costa Rica has a GDP of $9 billion (measured in U.S. dollars) and a population of 4 million. Calculate the per capita GDP for each country and identify which one is higher.",
+"objectives": [
+"Explain how we can use GDP to compare the economic welfare of different nations",
+"Calculate the conversion of GDP to a common currency by using exchange rates",
+"Calculate GDP per capita using population data"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "entrepreneurship:m71134:fs-idm403664128",
+"subject": "entrepreneurship",
+"book": "Entrepreneurship",
+"chapter": "Creativity, Innovation, and Invention",
+"section": "Developing Ideas, Innovations, and Inventions",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Why does the section on invention focus so much on building a team? Aren’t most inventors and truly creative people famous for working solo?",
+"objectives": [
+"Describe and apply the five stages of creativity",
+"Discuss innovation as a system for problem solving and much more",
+"Outline the sequence of steps in developing an invention"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "entrepreneurship:m71194:fs-idm208131088",
+"subject": "entrepreneurship",
+"book": "Entrepreneurship",
+"chapter": "Fundamentals of Resource Planning",
+"section": "Managing Resources over the Venture Life Cycle",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Discuss the importance of having personal resources, such as a strong support system, when starting a venture.",
+"objectives": [
+"Explain how resource dependence theory helps a venture grow",
+"Understand typical resource needs through the life cycle",
+"Describe the basic steps in securing human resources",
+"Understand the importance of educational and personal resources to the entrepreneur"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "entrepreneurship:m71192:fs-idm350542928",
+"subject": "entrepreneurship",
+"book": "Entrepreneurship",
+"chapter": "Fundamentals of Resource Planning",
+"section": "Types of Resources",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Which do you think are more difficult to protect: tangible or intangible resources and why?",
+"objectives": [
+"Distinguish between tangible and intangible resources",
+"Determine the venture’s tangible and intangible resource needs and how to attain them",
+"Describe the various funding resources available to entrepreneurs and discuss the pros and cons of each"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "principles-finance:m00034:exer-00001",
+"subject": "finance",
+"book": "Principles of Finance 2e",
+"chapter": "Financial Statements",
+"section": "The Statement of Owner’s Equity",
 "placement": "in text check",
 "instruction": "",
-"problem": "Translate and solve: The sum of five-eighths and x is one-fourth.",
+"problem": "Visit the Apple, Inc. Annual Report for 2020 and locate the company’s balance sheet (it begins on page 33). What types of equity accounts does it report?",
 "objectives": [
-"Determine whether a fraction is a solution of an equation",
-"Solve equations with fractions using the Addition, Subtraction, and Division Properties of Equality",
-"Solve equations using the Multiplication Property of Equality",
-"Translate sentences to equations and solve"
+"Explain the concept of owner’s equity.",
+"Outline the purpose and importance of the statement of owner’s equity.",
+"Identify the structure and key elements of the statement of owner’s equity."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-economics-bundle:m63906:ch08mod02_rques09",
-"subject": "economics",
-"book": "Principles of Economics 3e",
-"chapter": "Perfect Competition",
-"section": "How Perfectly Competitive Firms Make Output Decisions",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "How does the average variable cost curve help a firm know whether it should shut down immediately?",
-"objectives": [
-"Calculate profits by comparing total revenue and total cost",
-"Identify profits and losses with the average cost curve",
-"Explain the shutdown point",
-"Determine the price at which a firm should continue producing in the short run"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "principles-economics-bundle:m63889:fs-idm35141040",
-"subject": "economics",
-"book": "Principles of Economics 3e",
-"chapter": "Monopoly and Antitrust Policy",
-"section": "Regulating Natural Monopolies",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Urban transit systems, especially those with rail systems, typically experience significant economies of scale in operation. Consider the transit system data in [ref]. Note that the quantity is in millions of riders.\n\nDemand: | Quantity | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n\n| Price | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1\n\n| Marginal Revenue | 10 | 8 | 6 | 4 | 2 | 0 | –2 | –4 | –6 | –8\n\nCosts: | Marginal Cost | 9 | 6 | 5 | 3 | 2 | 3 | 4 | 5 | 7 | 10\n\n| Average Cost | 9 | 7.5 | 6.7 | 5.8 | 5 | 4.7 | 4.6 | 4.6 | 4.9 | 5.4\n\nDraw the demand, marginal revenue, marginal cost, and average cost curves. Do they have the normal shapes?",
-"objectives": [
-"Evaluate the appropriate competition policy for a natural monopoly",
-"Interpret a graph of regulatory choices",
-"Contrast cost-plus and price cap regulation"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "principles-economics-bundle:m63942:fs-idm2117296",
-"subject": "economics",
-"book": "Principles of Economics 3e",
-"chapter": "Monopoly",
-"section": "How a Profit-Maximizing Monopoly Chooses Output and Price",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "How is the demand curve perceived by a perfectly competitive firm different from the demand curve perceived by a monopolist?",
-"objectives": [
-"Explain the perceived demand curve for a perfect competitor and a monopoly",
-"Analyze a demand curve for a monopoly and determine the output that maximizes profit and revenue",
-"Calculate marginal revenue and marginal cost",
-"Explain allocative efficiency as it pertains to the efficiency of a monopoly"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "entrepreneurship:m71145:fs-idm328952944",
-"subject": "entrepreneurship",
-"book": "Entrepreneurship",
-"chapter": "Telling Your Entrepreneurial Story and Pitching the Idea",
-"section": "Protecting Your Idea and Polishing the Pitch through Feedback",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Numerical measurements providing data on how people use a product or service results in ________ data.\n\n(A) qualitative\n(B) quantitative\n(C) lean\n(D) build-measure-learn",
-"objectives": [
-"Understand why you need to protect your idea",
-"Describe both legal and unconventional tools to keep your ideas safe",
-"Understand the importance of feedback and how to manage and use it"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "entrepreneurship:m71121:fs-idm400057712",
-"subject": "entrepreneurship",
-"book": "Entrepreneurship",
-"chapter": "The Entrepreneurial Journey and Pathways",
-"section": "Overview of the Entrepreneurial Journey",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Consider the potential questions that you might ask yourself before you launch a venture. Discuss two or three questions that resonate with you and your personal experiences. Why or how do these questions influence you more than others?",
-"objectives": [
-"Explain the entrepreneurial journey to explore and discover entrepreneurship as a career choice",
-"Identify the steps, decisions, and actions involved in the entrepreneurial journey",
-"Recognize the rewards and risks of the steps in the entrepreneurial journey"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "entrepreneurship:m71152:fs-idm219531216",
-"subject": "entrepreneurship",
-"book": "Entrepreneurship",
-"chapter": "Entrepreneurial Marketing and Sales",
-"section": "Entrepreneurial Branding",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "Describe how a brand advocate might help IKEA position itself as a cost-effective and design-oriented furniture store. Now discuss how a brand advocate can help a new product on the market establish a good reputation.",
-"objectives": [
-"Understand the importance of customer-focused branding",
-"Explain the steps in defining and developing a brand",
-"Describe the benefits of brand advocacy"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "principles-finance:m00048:exer-00001",
+"item_id": "principles-finance:m00049:exer-00002",
 "subject": "finance",
 "book": "Principles of Finance 2e",
 "chapter": "Time Value of Money I: Single Payment Value",
-"section": "Time Value of Money (TVM) Basics",
+"section": "Methods for Solving Time Value of Money Problems",
 "placement": "in text check",
 "instruction": "",
-"problem": "Here’s another example of calculating future values in multiple-period scenarios.\n\nOn a recent drive, you spotted your dream home, which is currently listed at $400,000. Unfortunately, you are not in a position to buy it right away and will have to wait at least another six years before you can afford it. If house values are appreciating at an annual rate of inflation of 4%, how much will a similar house cost after six years?",
+"problem": "Here is another example of using a financial calculator to solve a common time value of money problem. You have just won a second-prize lottery jackpot that will pay a single total lump sum of $50,000 five years from now. How much value would this have in today’s dollars, assuming a 5% interest rate?",
 "objectives": [
-"Define future value and provide examples.",
-"Explain how future dollar amounts are calculated using a single-period scenario.",
-"Describe the impact of compounding."
+"Explain how future dollar amounts are calculated.",
+"Explain how present dollar amounts are calculated.",
+"Describe how discount rates are calculated.",
+"Describe how growth rates are calculated.",
+"Illustrate how periods of time for specified growth are calculated.",
+"Use a financial calculator and Excel to solve TVM problems."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-finance:m00120:exer-00003",
+"item_id": "principles-finance:m00079:exer-00001",
 "subject": "finance",
 "book": "Principles of Finance 2e",
-"chapter": "The Importance of Trade Credit and Working Capital in Planning",
-"section": "What Is Working Capital?",
+"chapter": "Statistical Analysis in Finance",
+"section": "Measures of Spread",
 "placement": "in text check",
 "instruction": "",
-"problem": "The cash ratio is even more conservative in that it presents a picture of liquidity by excluding all current assets except cash and marketable securities.\n\nA company’s total current assets are $2,000,000, but only $1,100,000 of the current assets consist of cash and marketable securities. Assuming $1,000,000 of current liabilities, what would be the cash ratio and what does it mean?",
+"problem": "A brokerage firm advertises a new financial analyst position and receives 210 applications. The ages of a sample of 10 applicants for the position are as follows:\n\n40 , 36 , 44 , 51 , 54 , 55 , 39 , 47 , 44 , 50\n\nThe brokerage firm is interested in determining the standard deviation and variance for this sample of 10 ages.",
 "objectives": [
-"Define working capital.",
-"Calculate a firm’s operating cycle and cash cycle.",
-"Compute inventory days, accounts receivable days, and accounts payable days."
+"Define and calculate standard deviation for a data set.",
+"Define and calculate variance for a data set.",
+"Explain the relationship between standard deviation and variance."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-finance:m00130:exer-00001",
-"subject": "finance",
-"book": "Principles of Finance 2e",
-"chapter": "Risk Management and the Financial Manager",
-"section": "Interest Rate Risk",
-"placement": "in text check",
-"instruction": "",
-"problem": "You are considering purchasing a $10,000 face value bond with a 4% coupon rate, paid semiannually, that matures in 20 years. If you require a 5% return to purchase this bond, what is the maximum price you would be willing to pay for the bond? If, instead, you require an 8% return to purchase this bond, what is the maximum price you would be willing to pay for the bond?",
-"objectives": [
-"Describe interest rate risk.",
-"Explain how a change in interest rates changes the value of cash flows.",
-"Describe the use of an interest rate swap."
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "principles-marketing:m00091:exer-00008",
+"item_id": "principles-marketing:m00107:exer-00003",
 "subject": "marketing",
 "book": "Principles of Marketing",
-"chapter": "The Promotion Mix: Advertising and Public Relations",
-"section": "The Use of Metrics to Measure Advertising Campaign Effectiveness",
+"chapter": "Direct, Online, Social Media, and Mobile Marketing",
+"section": "Metrics Used to Evaluate the Success of Online Marketing",
 "placement": "in text check",
 "instruction": "",
-"problem": "Let’s say we decide to reallocate our $1,000 advertising spend on a more targeted campaign. Do you expect that our CPM will increase or decrease?",
+"problem": "Let’s suppose that Najja found our pet store website on a targeted ad, clicked through, and placed a $70 order for bird feeders that had a 10 percent profit margin for our pet store. Was the click-through rate a good investment?",
 "objectives": [
-"List the key performance indicators (KPIs) for measuring the effectiveness of an advertising campaign.",
-"Describe how each KPI is measured."
+"Discuss the role of marketing metrics in digital, online, social media, and mobile marketing.",
+"List and describe the metrics used to evaluate the success of online marketing."
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "principles-marketing:m00107:exer-00002",
+"subject": "marketing",
+"book": "Principles of Marketing",
+"chapter": "Direct, Online, Social Media, and Mobile Marketing",
+"section": "Metrics Used to Evaluate the Success of Online Marketing",
+"placement": "in text check",
+"instruction": "",
+"problem": "What additional information would we need to know to determine whether the cost per click for each product is a good investment?",
+"objectives": [
+"Discuss the role of marketing metrics in digital, online, social media, and mobile marketing.",
+"List and describe the metrics used to evaluate the success of online marketing."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
@@ -692,102 +784,66 @@
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "principles-marketing:m00018:exer-00003",
-"subject": "marketing",
-"book": "Principles of Marketing",
-"chapter": "Strategic Planning in Marketing",
-"section": "Marketing Plan Progress Using Metrics",
-"placement": "in text check",
-"instruction": "The annual profit per customer considers the cost of goods sold and customer acquisition cost.",
-"problem": "Let’s suppose the customer experience team could increase the average number of years that the Gen Z segment retains from two to eight. Which segment would then have the highest CLV?",
-"objectives": [
-"Define marketing metrics.",
-"Explain key performance indicators (KPIs).",
-"Provide examples of business objective KPIs.",
-"Characterize sales/revenue generation KPIs.",
-"Provide examples of market share KPIs.",
-"Classify and discuss customer support KPIs."
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "microbiology:m58940:fs-id1167656878578",
+"item_id": "microbiology:m58836:fs-id1172101621283",
 "subject": "microbiology",
 "book": "Microbiology",
-"chapter": "Nervous System Infections",
-"section": "Anatomy of the Nervous System",
+"chapter": "Biochemistry of the Genome",
+"section": "Structure and Function of DNA",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Chemicals called ________ are stored in neurons and released when the cell is stimulated by a signal.\n\n(a) toxins\n(b) cytokines\n(c) chemokines\n(d) neurotransmitters",
+"problem": "If a DNA strand contains the sequence 5ʹ-ATTCCGGATCGA-3ʹ, which of the following is the sequence of the complementary strand of DNA?\n\n(A) 5ʹ-TAAGGCCTAGCT-3ʹ\n(B) 5ʹ-ATTCCGGATCGA-3ʹ\n(C) 3ʹ-TAACCGGTACGT-5ʹ\n(D) 5ʹ-TCGATCCGGAAT-3ʹ",
 "objectives": [
-"Describe the major anatomical features of the nervous system",
-"Explain why there is no normal microbiota of the nervous system",
-"Explain how microorganisms overcome defenses of the nervous system to cause infection",
-"Identify and describe general symptoms associated with various infections of the nervous system"
+"Describe the biochemical structure of deoxyribonucleotides",
+"Identify the base pairs used in the synthesis of deoxyribonucleotides",
+"Explain why the double helix of DNA is described as antiparallel"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "microbiology:m58887:fs-id1167661419638",
+"item_id": "microbiology:m58844:fs-id1167662907611",
 "subject": "microbiology",
 "book": "Microbiology",
-"chapter": "Adaptive Specific Host Defenses",
-"section": "B Lymphocytes and Humoral Immunity",
+"chapter": "Mechanisms of Microbial Genetics",
+"section": "Mutations",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Which of the following would be a BCR?\n\n(a) CD4\n(b) MHC II\n(c) MHC I\n(d) IgD",
+"problem": "Which of the following is the type of DNA repair in which thymine dimers are directly broken down by the enzyme photolyase?\n\n(A) direct repair\n(B) nucleotide excision repair\n(C) mismatch repair\n(D) proofreading",
 "objectives": [
-"Describe the production and maturation of B cells",
-"Compare the structure of B-cell receptors and T-cell receptors",
-"Compare T-dependent and T-independent activation of B cells",
-"Compare the primary and secondary antibody responses"
+"Compare point mutations and frameshift mutations",
+"Describe the differences between missense, nonsense, and silent mutations",
+"Describe the differences between light and dark repair",
+"Explain how different mutagens act",
+"Explain why the Ames test can be used to detect carcinogens",
+"Analyze sequences of DNA and identify examples of types of mutations"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "microbiology:m58803:fs-id1172102097375",
+"item_id": "microbiology:m58837:fs-id1172100980820",
 "subject": "microbiology",
 "book": "Microbiology",
-"chapter": "The Eukaryotes of Microbiology",
-"section": "Parasitic Helminths",
+"chapter": "Biochemistry of the Genome",
+"section": "Structure and Function of RNA",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "A nonsegmented worm is found during a routine colonoscopy of an individual who reported having abdominal cramps, nausea, and vomiting. This worm is likely which of the following?\n\n(A) nematode\n(B) fluke\n(C) trematode\n(D) annelid",
+"problem": "If an antisense RNA has the sequence 5ʹAUUCGAAUGC3ʹ, what is the sequence of the mRNA to which it will bind? Be sure to label the 5ʹ and 3ʹ ends of the molecule you draw.",
 "objectives": [
-"Explain why we include the study of parasitic worms within the discipline of microbiology",
-"Compare the basic morphology of the major groups of parasitic helminthes",
-"Describe the characteristics of parasitic nematodes, and give an example of infective eggs and infective larvae",
-"Describe the characteristics of parasitic trematodes and cestodes, and give examples of each",
-"Identify examples of the primary causes of infections due to nematodes, trematodes, and cestodes",
-"Classify parasitic worms according to major groups"
+"Describe the biochemical structure of ribonucleotides",
+"Describe the similarities and differences between RNA and DNA",
+"Describe the functions of the three main types of RNA used in protein synthesis",
+"Explain how RNA can serve as hereditary information"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "nursing-external-bundle:m00103:exer-00002",
+"item_id": "nursing-external-bundle:m00103:exer-00004",
 "subject": "nursing",
 "book": "Pharmacology for Nurses",
 "chapter": "Drug Administration",
 "section": "Dosage Calculations",
 "placement": "in text check",
-"instruction": "",
-"problem": "Calculate the missing value. Use the table in Appendix C: Drug Conversion Tables for household equivalents.\n\n(1) 2.2 lb = _____ kg\n(2) 10 ounces = _____ mL\n(3) 3 tsp = _____ mL\n(4) 1/2 cup = _____ mL\n(5) _____ kg = 143 lb\n(6) _____ L = 4000 mL\n(7) 75 mg = _____ g\n(8) _____ mL = 4 Tbsp",
-"objectives": [
-"Explain systems of measurement and conversion factors.",
-"Interpret drug labels.",
-"Correctly calculate drug dosages for administration."
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "nursing-external-bundle:m00103:exer-00003",
-"subject": "nursing",
-"book": "Pharmacology for Nurses",
-"chapter": "Drug Administration",
-"section": "Dosage Calculations",
-"placement": "in text check",
-"instruction": "",
-"problem": "Solve for the dosage (X).\n\n(1) Ordered: Amoxicillin suspension 250 mg orally BID\n\nAvailable: Amoxicillin suspension 125 mg in 5 mL\n\n(250 mg)/(125 mg) × 5 mL = X mL\n(2) Ordered: Potassium chloride orally 40 mEq BID\n\nAvailable: Potassium chloride elixir 20 mEq per 15 mL\n\n(40 mEq)/(20 mEq) × 15 mL = X mL\n(3) Ordered: Furosemide 60 mg IVP (intravenous push) now\n\nAvailable: Furosemide 20 mg in 2 mL\n\n(60 mg)/(20 mg) × 2 mL = X mL",
+"instruction": "Solve for the dosage (X).",
+"problem": "(1) Ordered: Amoxicillin suspension 250 mg orally BID\n\nAvailable: Amoxicillin suspension 125 mg in 5 mL\n\n[125 mg : 5 mL, =, 250 mg : X mL; 125 X, =, 250 × 5; X, =, How many mL?]\n(2) Ordered: Potassium chloride PO 40 mEq BID\n\nAvailable: Potassium chloride elixir 20 mEq per 15 mL\n\n[20 mEq : 15 mL, =, 40 mEq : X mL; 20 X, =, 40 × 15; X, =, How many mL?]\n(3) Ordered: Furosemide 60 mg IVP now\n\nAvailable: Furosemide 20 mg in 2 mL\n\nIf solving by cross multiplying, using K/M = D/X :\n\n[20 mg : 2 mL, =, 60 mg : X mL; 20 X, =, 60 × 2; X, =, How many mL?]",
 "objectives": [
 "Explain systems of measurement and conversion factors.",
 "Interpret drug labels.",
@@ -812,124 +868,143 @@
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "college-physics-bundle:m42446:fs-id1169737818918",
-"subject": "physics",
-"book": "College Physics 2e",
-"chapter": "Electromagnetic Waves",
-"section": "Energy in Electromagnetic Waves",
-"placement": "end of section practice",
+"item_id": "nursing-external-bundle:m00103:exer-00002",
+"subject": "nursing",
+"book": "Pharmacology for Nurses",
+"chapter": "Drug Administration",
+"section": "Dosage Calculations",
+"placement": "in text check",
 "instruction": "",
-"problem": "Assume the mostly infrared radiation from a heat lamp acts like a continuous wave with wavelength 1.50 μ m . (a) If the lamp’s 200-W output is focused on a person’s shoulder, over a circular area 25.0 cm in diameter, what is the intensity in (W/m)^2 ? (b) What is the peak electric field strength? (c) Find the peak magnetic field strength. (d) How long will it take to increase the temperature of the 4.00-kg shoulder by 2.00º C , assuming no other heat transfer and given that its specific heat is 3 . 47 × 10^3 J/kg ⋅ ºC ?",
+"problem": "Calculate the missing value. Use the table in Appendix C: Drug Conversion Tables for household equivalents.\n\n(1) 2.2 lb = _____ kg\n(2) 10 ounces = _____ mL\n(3) 3 tsp = _____ mL\n(4) 1/2 cup = _____ mL\n(5) _____ kg = 143 lb\n(6) _____ L = 4000 mL\n(7) 75 mg = _____ g\n(8) _____ mL = 4 Tbsp",
 "objectives": [
-"Explain how the energy and amplitude of an electromagnetic wave are related.",
-"Given its power output and the heating area, calculate the intensity of a microwave oven’s electromagnetic field, as well as its peak electric and magnetic field strengths"
+"Explain systems of measurement and conversion factors.",
+"Interpret drug labels.",
+"Correctly calculate drug dosages for administration."
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "university-physics-bundle:m58306:fs-id1165035834936",
+"item_id": "university-physics-bundle:m58342:fs-id1163709817998",
 "subject": "physics",
 "book": "University Physics Volume 1",
-"chapter": "Applications of Newton's Laws",
-"section": "Drag Force and Terminal Speed",
+"chapter": "Static Equilibrium and Elasticity",
+"section": "Stress, Strain, and Elastic Modulus",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Calculate the velocity a spherical rain drop would achieve falling from 5.00 km (a) in the absence of air drag (b) with air drag. Take the size across of the drop to be 4 mm, the density to be 1.00 × 10^3 (kg/m)^3 , and the surface area to be π r^2 .",
+"problem": "When water freezes, its volume increases by 9.05%. What force per unit area is water capable of exerting on a container when it freezes?",
 "objectives": [
-"Express the drag force mathematically",
-"Describe applications of the drag force",
-"Define terminal velocity",
-"Determine an object’s terminal velocity given its mass"
+"Explain the concepts of stress and strain in describing elastic deformations of materials",
+"Describe the types of elastic deformation of objects and materials"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "university-physics-bundle:m58298:fs-id1165038385707",
+"item_id": "college-physics-bundle:m42230:fs-id3596067",
+"subject": "physics",
+"book": "College Physics 2e",
+"chapter": "Heat and Heat Transfer Methods",
+"section": "Radiation",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Suppose you walk into a sauna that has an ambient temperature of 50 .0ºC . (a) Calculate the rate of heat transfer to you by radiation given your skin temperature is 37 .0ºC , the emissivity of skin is 0.98, and the surface area of your body is 1 .50 m^2 . (b) If all other forms of heat transfer are balanced (the net heat transfer is zero), at what rate will your body temperature increase if your mass is 75.0 kg?",
+"objectives": [
+"Discuss heat transfer by radiation.",
+"Explain the power of different materials."
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "university-physics-bundle:m58300:fs-id1165038377577",
 "subject": "physics",
 "book": "University Physics Volume 1",
 "chapter": "Newton's Laws of Motion",
-"section": "Mass and Weight",
+"section": "Common Forces",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "A baseball catcher is performing a stunt for a television commercial. He will catch a baseball (mass 145 g) dropped from a height of 60.0 m above his glove. His glove stops the ball in 0.0100 s. What is the force exerted by his glove on the ball?",
+"problem": "Show that, as explained in the text, a force F_(⊥) exerted on a flexible medium at its center and perpendicular to its length (such as on the tightrope wire in [ref]) gives rise to a tension of magnitude T = F_(⊥) / 2 sin ( θ ) .",
 "objectives": [
-"Explain the difference between mass and weight",
-"Explain why objects falling through the air are never truly in free fall",
-"Describe the concept of weightlessness"
+"Define normal and tension forces",
+"Distinguish between real and fictitious forces",
+"Apply Newton’s laws of motion to solve problems involving a variety of forces"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "american-government:m90493:fs-id1163757621730",
+"item_id": "american-government:m90458:fs-id1172503232242",
 "subject": "political science",
 "book": "American Government 4e",
-"chapter": "Civil Liberties",
-"section": "Interpreting the Bill of Rights",
+"chapter": "The Presidency",
+"section": "Presidential Governance: Direct Presidential Action",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "The framers of the Constitution were originally reluctant to include protections of civil liberties and rights in the Constitution. Do you think this would be the case if the Constitution were written today? Why or why not?",
+"problem": "How have the methods presidents use to negotiate with their party and the opposition changed over time?",
 "objectives": [
-"Describe how the Ninth and Tenth Amendments reflect on our other rights",
-"Identify the two senses of the “right to privacy” embodied in the Constitution",
-"Explain the controversy over privacy when applied to abortion and same-sex relationships"
+"Identify the power presidents have to effect change without congressional cooperation",
+"Analyze how different circumstances influence the way presidents use unilateral authority",
+"Explain how presidents persuade others in the political system to support their initiatives",
+"Describe how historians and political scientists evaluate the effectiveness of a presidency"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "american-government:m90442:fs-id1171472197474",
+"item_id": "american-government:m90425:fs-id1171474496407",
 "subject": "political science",
 "book": "American Government 4e",
-"chapter": "Interest Groups and Lobbying",
-"section": "Interest Groups Defined",
+"chapter": "Voting and Elections",
+"section": "Elections",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "What benefits do private and public interests bring to society? What are some disadvantages of private and public interests?",
+"problem": "Where and when do Electoral College electors vote?\n\n(a) at their precinct, on Election Day\n(b) at their state capitol, on Election Day\n(c) in their state capitol, in December\n(d) in Washington D.C., in December",
 "objectives": [
-"Explain how interest groups differ from political parties",
-"Evaluate the different types of interests and what they do",
-"Compare public and private interest groups"
+"Describe the stages in the election process",
+"Compare the primary and caucus systems",
+"Summarize how primary election returns lead to the nomination of the party candidates"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "american-government:m90451:fs-id1171470977236",
+"item_id": "american-government:m90486:fs-id1172504788205",
 "subject": "political science",
 "book": "American Government 4e",
-"chapter": "Congress",
-"section": "House and Senate Organizations",
+"chapter": "Foreign Policy",
+"section": "Approaches to Foreign Policy",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Explain how the committees demonstrate a division of labor in Congress based on specialization.",
+"problem": "What are the pros and cons of the neoconservative foreign policy approach followed in recent decades?",
 "objectives": [
-"Explain the division of labor in the House and in the Senate",
-"Describe the way congressional committees develop and advance legislation"
+"Explain classic schools of thought on U.S. foreign policy",
+"Describe contemporary schools of thought on U.S. foreign policy",
+"Delineate the U.S. foreign policy approach with Russia and China"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "psychology:m82241:fs-idm436576",
+"item_id": "psychology:m82208:fs-idm141968384",
 "subject": "psychology",
 "book": "Psychology 2e",
-"chapter": "Personality",
-"section": "Personality Assessment",
+"chapter": "Thinking and Intelligence",
+"section": "What Are Intelligence and Creativity?",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "A personality assessment in which a person responds to ambiguous stimuli, revealing unconscious feelings, impulses, and desires ________.\n\n(a) self-report inventory\n(b) projective test\n(c) Minnesota Multiphasic Personality Inventory (MMPI)\n(d) Myers-Briggs Type Indicator (MBTI)",
+"problem": "Which theorist put forth the triarchic theory of intelligence?\n\n(a) Goleman\n(b) Gardner\n(c) Sternberg\n(d) Steitz",
 "objectives": [
-"Discuss the Minnesota Multiphasic Personality Inventory",
-"Recognize and describe common projective tests used in personality assessment"
+"Define intelligence",
+"Explain the triarchic theory of intelligence",
+"Identify the difference between intelligence theories",
+"Explain emotional intelligence",
+"Define creativity"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "psychology:m82262:fs-idm78656",
+"item_id": "psychology:m82262:fs-idp1674784",
 "subject": "psychology",
 "book": "Psychology 2e",
 "chapter": "Stress, Lifestyle, and Health",
 "section": "Regulation of Stress",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Although problem-focused coping seems to be a more effective strategy when dealing with stressors, do you think there are any kinds of stressful situations in which emotion-focused coping might be a better strategy?",
+"problem": "Try to think of an example in which you coped with a particular stressor by using problem-focused coping. What was the stressor? What did your problem-focused efforts involve? Were they effective?",
 "objectives": [
 "Define coping and differentiate between problem-focused and emotion-focused coping",
 "Describe the importance of perceived control in our reactions to stress",
@@ -938,65 +1013,120 @@
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "psychology:m82202:fs-idm38860288",
+"item_id": "psychology:m82229:fs-idm12711264",
 "subject": "psychology",
 "book": "Psychology 2e",
-"chapter": "Learning",
-"section": "Observational Learning (Modeling)",
+"chapter": "Emotion and Motivation",
+"section": "Emotion",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Which is the correct order of steps in the modeling process?\n\n(a) attention, retention, reproduction, motivation\n(b) motivation, attention, reproduction, retention\n(c) attention, motivation, retention, reproduction\n(d) motivation, attention, retention, reproduction",
+"problem": "According to the ________ theory of emotion, emotional experiences arise from physiological arousal.\n\n(A) James-Lange\n(B) Cannon-Bard\n(C) Schachter-Singer two-factor\n(D) Darwinian",
 "objectives": [
-"Define observational learning",
-"Discuss the steps in the modeling process",
-"Explain the prosocial and antisocial effects of observational learning"
+"Explain the major theories of emotion",
+"Describe the role that limbic structures play in emotional processing",
+"Understand the ubiquitous nature of producing and recognizing emotional expression"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "introduction-sociology:m90219:fs-id1306686",
+"item_id": "introduction-sociology:m90196:fs-id2401704",
 "subject": "sociology",
 "book": "Introduction to Sociology 3e",
-"chapter": "Government and Politics",
-"section": "Power and Authority",
+"chapter": "Race and Ethnicity",
+"section": "Race and Ethnicity in the United States",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Which statement best expresses why there have been so few charismatic female leaders throughout history?\n\n(a) Women have different leadership styles than men.\n(b) Women are not interested in leading at all.\n(c) Few women have had the opportunity to hold leadership roles over the courseof history.\n(d) Male historians have refused to acknowledge the contributions of female leaders in their records.",
+"problem": "Which subordinate group is often referred to as the “model minority?”\n\n(a) African Americans\n(b) Asian Americans\n(c) White ethnic Americans\n(d) Native Americans",
 "objectives": [
-"Define and differentiate between power and authority",
-"Identify and describe the three types of authority"
+"Compare and contrast the different experiences of various ethnic groups in the United States",
+"Apply theories of intergroup relations, race, and ethnicity to different subordinate groups"
 ],
 "license": "CC-BY-NC-SA-4.0"
 },
 {
-"item_id": "introduction-sociology:m90207:fs-id3633493",
-"subject": "sociology",
-"book": "Introduction to Sociology 3e",
-"chapter": "Relationships, Marriage, and Family",
-"section": "What Is Marriage? What Is a Family?",
-"placement": "end of section practice",
-"instruction": "",
-"problem": "A woman being married to two men would be an example of:\n\n(a) monogamy\n(b) polygyny\n(c) polyandry\n(d) cohabitation",
-"objectives": [
-"Describe society’s current understanding of family",
-"Recognize changes in marriage and family patterns",
-"Differentiate between lines of descent and residence"
-],
-"license": "CC-BY-NC-SA-4.0"
-},
-{
-"item_id": "introduction-sociology:m90156:sq0401_exercise03",
+"item_id": "introduction-sociology:m90158:sh0403_ex02",
 "subject": "sociology",
 "book": "Introduction to Sociology 3e",
 "chapter": "Society and Social Interaction",
-"section": "Types of Societies",
+"section": "Social Constructions of Reality",
 "placement": "end of section practice",
 "instruction": "",
-"problem": "Which of the following societies were the first to have permanent residents?\n\n(a) Industrial\n(b) Hunter-gatherer\n(c) Horticultural\n(d) Feudal",
+"problem": "Think of a self-fulfilling prophecy that you’ve experienced. Based on this experience, do you agree with the Thomas theorem? Use examples from current events to support your answer as well.",
 "objectives": [
-"Describe the difference between preindustrial, industrial, and postindustrial societies",
-"Explain the role of environment on preindustrial societies",
-"Interpret the ways that technology impacts societal development"
+"Interpret the sociological concept of reality as a social construct",
+"Define roles and describe their places in people’s daily interactions",
+"Explain how individuals present themselves and perceive themselves in a social context"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "introduction-sociology:m90199:sq1202_ex2",
+"subject": "sociology",
+"book": "Introduction to Sociology 3e",
+"chapter": "Gender, Sex, and Sexuality",
+"section": "Gender and Gender Inequality",
+"placement": "end of section practice",
+"instruction": "",
+"problem": "Which of the following is the best example of the role peers play as an agent of socialization for school-aged children?\n\n(a) Children can act however they wish around their peers because children are unaware of gender roles.\n(b) Peers serve as a support system for children who wish to act outside of their assigned gender roles.\n(c) Peers tend to reinforce gender roles by criticizing and marginalizing those who behave outside of their assigned roles.\n(d) None of the above",
+"objectives": [
+"Explain the influence of socialization on gender roles in the United States",
+"Explain the stratification of gender in major American institutions",
+"Provide examples of gender inequality in the United States",
+"Describe the rise of feminism in the United States",
+"Describe gender from the view of each sociological perspective"
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "introductory-statistics-bundle:m46999:exercise3289720",
+"subject": "statistics",
+"book": "Introductory Statistics 2e",
+"chapter": "Confidence Intervals",
+"section": "A Population Proportion",
+"placement": "end of chapter practice",
+"instruction": "Use the following information to answer the next three exercises: According to a Field Poll, 79% of Georgia adults (actual results are 400 out of 506 surveyed) feel that “education and our schools” is one of the top issues facing the state. We wish to construct a 90% confidence interval for the true proportion of Georgia adults who feel that education and the schools is one of the top issues facing Georgia.",
+"problem": "A point estimate for the true population proportion is:\n\n(a) 0.90\n(b) 1.27\n(c) 0.79\n(d) 400",
+"objectives": [
+"Calculate and interpret confidence intervals for estimating a population mean and a population proportion.",
+"Interpret the Student's t probability distribution as the sample size changes.",
+"Discriminate between problems applying the normal and the Student's t distributions.",
+"Calculate the sample size required to estimate a population mean and a population proportion given a desired confidence level and margin of error."
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "introductory-statistics-bundle:m46961:eip-693",
+"subject": "statistics",
+"book": "Introductory Statistics 2e",
+"chapter": "Discrete Random Variables",
+"section": "Poisson Distribution",
+"placement": "in text check",
+"instruction": "",
+"problem": "Atlanta’s Hartsfield-Jackson International Airport is the busiest airport in the world. On average there are 2,700 arrivals and departures each day.\n\n(a) How many airplanes arrive and depart the airport per hour?\n(b) What is the probability that there are exactly 100 arrivals and departures in one hour?\n(c) What is the probability that there are at most 100 arrivals and departures in one hour?",
+"objectives": [
+"Recognize and understand discrete probability distribution functions, in general.",
+"Calculate and interpret expected values.",
+"Recognize the binomial probability distribution and apply it appropriately.",
+"Recognize the Poisson probability distribution and apply it appropriately.",
+"Recognize the geometric probability distribution and apply it appropriately.",
+"Recognize the hypergeometric probability distribution and apply it appropriately.",
+"Classify discrete word problems by their distributions."
+],
+"license": "CC-BY-NC-SA-4.0"
+},
+{
+"item_id": "introductory-statistics-bundle:m46885:exer-00001",
+"subject": "statistics",
+"book": "Introductory Statistics 2e",
+"chapter": "Sampling and Data",
+"section": "Data, Sampling, and Variation in Data and Sampling",
+"placement": "in text check",
+"instruction": "",
+"problem": "The following list of materials was purchased by a purchase manager in a company:\n\n- Two types of nails (2 kg box nails, 3 kg roofing nails)\n- One type of oil (4 L machine oil)\n- Four types of screws (3 kg wood screws, 5 kg machine screws, 1 kg set screws, 2 kg socket screws)\n\nName data sets that are quantitative discrete, quantitative continuous, and qualitative.",
+"objectives": [
+"Recognize and differentiate between key terms.",
+"Apply various types of sampling methods to data collection.",
+"Create and interpret frequency tables."
 ],
 "license": "CC-BY-NC-SA-4.0"
 }

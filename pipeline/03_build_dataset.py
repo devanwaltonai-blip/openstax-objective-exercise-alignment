@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Step 3. Build the release tables and the annotation queue from the parsed tables.
 
-Adds: discipline, licence per item, duplicate groups, candidate objectives per item, core-set flag,
-attribution strings. Writes gzip JSON Lines + CSV, a stratified sample for eyeballing, and stats.json.
+Adds: discipline, licence per item, duplicate groups, candidate objectives per item (from the section, or from
+the chapter where the section states none), core-set flags per language, links between translated exercises and
+their English originals, a word-overlap baseline for which objective an exercise matches, and attribution strings.
+Writes gzip JSON Lines + CSV, a stratified sample for eyeballing, and stats.json.
 
-Usage: python3 03_build_dataset.py --parsed data/parsed --out data/v0.1
+Usage: python3 03_build_dataset.py --parsed data/parsed --out data/v0.2
 """
-import re, argparse, collections, csv, gzip, json, pathlib, random
+import re, argparse, collections, csv, gzip, json, math, pathlib, random
 
 DISCIPLINE = {  # repo short name -> (discipline, subject)
     "additive-manufacturing": ("engineering_tech", "additive manufacturing"),
@@ -63,6 +65,40 @@ DISCIPLINE = {  # repo short name -> (discipline, subject)
     "world-history": ("humanities", "world history"),
     "writing-guide": ("humanities", "writing"),
 }
+
+# Translated books keep the exercise ids of the English book they were translated from.
+TRANSLATION_OF = {
+    "calculo-bundle": "calculus-bundle", "fisica-universitaria-bundle": "university-physics-bundle",
+    "fizyka-bundle": "university-physics-bundle", "quimica-bundle": "chemistry-bundle",
+    "precalculo": "college-algebra-bundle", "introduccion-estadistica-bundle": "introductory-statistics-bundle",
+    "psychologia": "psychology", "mikroekonomia": "principles-economics-bundle",
+    "makroekonomia": "principles-economics-bundle",
+}
+MAX_CHAPTER_CANDIDATES = 40  # a chapter with more section objectives than this is not offered as a candidate set
+
+def tokens(text, lang):
+    toks = re.findall(r"[^\W\d_]{2,}", (text or "").lower())
+    if lang == "en":  # crude suffix stripping so that "solving" meets "solve"
+        out = []
+        for t in toks:
+            for suf in ("ing", "ed", "es", "s", "e"):
+                if len(t) > len(suf) + 3 and t.endswith(suf):
+                    t = t[: -len(suf)]
+                    break
+            out.append(t)
+        return out
+    return toks
+
+def tfidf(toks, idf):
+    tf = collections.Counter(toks)
+    v = {t: (1 + math.log(c)) * idf.get(t, 0.0) for t, c in tf.items()}
+    n = math.sqrt(sum(x * x for x in v.values()))
+    return {t: x / n for t, x in v.items()} if n else {}
+
+def cosine(a, b):
+    if len(a) > len(b):
+        a, b = b, a
+    return sum(x * b.get(t, 0.0) for t, x in a.items())
 
 def lic_code(url, file_first_line):
     """Licence per book. Where the collection metadata and the repo LICENSE file disagree, keep the stricter one."""
@@ -143,15 +179,51 @@ def main():
     pos = {}
     for s in sections:
         pos.setdefault((s["repo"], s["module_id"]), s)
-    lo_by_mod = collections.defaultdict(list)
+    def chapter_key(repo, mid):
+        s = pos.get((repo, mid))
+        if not s or s.get("chapter_number") is None:
+            return None
+        return (s["book_slug"], tuple(s.get("unit_titles") or []), s["chapter_number"])
+    # A chapter opener sometimes lists the chapter's section titles where other books list objectives.
+    # Those rows are kept and marked objective_form "topic", and are never offered as candidate objectives.
+    norm = lambda t: re.sub(r"[\W_]+", " ", (t or "").lower()).strip()
+    titles = collections.defaultdict(set)
+    for s in sections:
+        titles[s["repo"]].add(norm(s["section_title"]))
+    by_opener = collections.defaultdict(list)
+    for o in objectives:
+        o["objective_form"] = "question" if o["objective_text"].rstrip().endswith("?") else "statement"
+        if o.get("objective_scope") == "chapter":
+            by_opener[(o["repo"], o["module_id"])].append(o)
+    for (repo, mid), objs in by_opener.items():
+        hits = [norm(o["objective_text"]) in titles[repo] for o in objs]
+        if sum(hits) >= 0.5 * len(objs):
+            for o in objs:
+                o["objective_form"] = "topic"
+    lo_by_mod = collections.defaultdict(list)       # section-scope objectives of a module
+    chap_lo = collections.defaultdict(list)         # objectives stated for the chapter as a whole
+    chap_sec_lo = collections.defaultdict(list)     # all section-scope objectives of a chapter, in book order
     for o in objectives:
         b = bk[o["book_slugs"][0]]
         o["language"] = b["language"]; o["discipline"] = b["discipline"]; o["subject"] = b["subject"]; o["license"] = b["license"]
-        lo_by_mod[(o["repo"], o["module_id"])].append(o["objective_id"])
+        ck = chapter_key(o["repo"], o["module_id"])
+        o["chapter_number"] = ck[2] if ck else None
+        if o["objective_form"] == "topic":
+            pass
+        elif o.get("objective_scope") == "chapter":
+            if ck:
+                chap_lo[ck].append(o["objective_id"])
+        else:
+            lo_by_mod[(o["repo"], o["module_id"])].append(o["objective_id"])
         if o["language"] == "en":
             o["lead_verb"], o["leading_verbs"], o["bloom_verb_heuristic"], o["bloom_verb_heuristic_max"] = verb_heuristic(o["objective_text"])
         else:
             o["lead_verb"], o["leading_verbs"], o["bloom_verb_heuristic"], o["bloom_verb_heuristic_max"] = None, [], None, None
+    for s in sections:  # book order
+        if pos[(s["repo"], s["module_id"])] is s:
+            ck = chapter_key(s["repo"], s["module_id"])
+            if ck:
+                chap_sec_lo[ck] += lo_by_mod.get((s["repo"], s["module_id"]), [])
 
     # duplicate groups (same normalised instruction + problem text, within a language)
     groups = collections.defaultdict(list)
@@ -162,17 +234,100 @@ def main():
         s = pos.get((it["repo"], it["module_id"]), {})
         it["chapter_number"] = s.get("chapter_number"); it["chapter_title"] = s.get("chapter_title")
         it["position_in_chapter"] = s.get("position_in_chapter")
-        it["candidate_objective_ids"] = lo_by_mod.get((it["repo"], it["module_id"]), [])
+        # candidate objectives: the section's own; else the chapter's stated objectives; else, for a module with none
+        # of its own (a chapter review, say), every section objective of its chapter
+        ck = chapter_key(it["repo"], it["module_id"])
+        cands, scope = lo_by_mod.get((it["repo"], it["module_id"]), []), "section"
+        if not cands and ck and chap_lo.get(ck):
+            cands, scope = chap_lo[ck], "chapter"
+        if not cands and ck and 0 < len(chap_sec_lo.get(ck, [])) <= MAX_CHAPTER_CANDIDATES:
+            cands, scope = chap_sec_lo[ck], "chapter_sections"
+        it["candidate_objective_ids"] = list(cands)
+        it["candidate_scope"] = scope if cands else None
         if it["problem_sha1"]:
             groups[(it["language"], it["problem_sha1"])].append(it)
     for (lang, h), g in groups.items():
-        g.sort(key=lambda x: (0 if x["candidate_objective_ids"] else 1, x["item_id"]))
+        g.sort(key=lambda x: ({"section": 0, "chapter": 1, "chapter_sections": 2}.get(x["candidate_scope"], 3), x["item_id"]))
         for i, it in enumerate(g):
             it["dup_group"] = h[:12]; it["dup_group_size"] = len(g); it["is_group_representative"] = (i == 0)
     for it in items:
         if not it["problem_sha1"]:
             it["dup_group"] = None; it["dup_group_size"] = 0; it["is_group_representative"] = False
-        it["in_core"] = bool(it["language"] == "en" and it["text_in_source"] and it["is_group_representative"])
+        it["core_set"] = it["language"] if (it["text_in_source"] and it["is_group_representative"]) else None
+        it["in_core"] = it["core_set"] == "en"
+
+    # links between a translated exercise and its English original (same exercise id, unique on both sides)
+    by_xml = collections.defaultdict(list)
+    for it in items:
+        by_xml[(it["repo"], it["exercise_xml_id"])].append(it)
+    for it in items:
+        it["translation_of_item_id"] = None; it["translations"] = []
+    mod_votes = collections.defaultdict(collections.Counter)
+    for it in items:
+        src = TRANSLATION_OF.get(it["repo"])
+        if not src or len(by_xml[(it["repo"], it["exercise_xml_id"])]) != 1:
+            continue
+        m = by_xml.get((src, it["exercise_xml_id"]), [])
+        if len(m) == 1 and m[0]["text_in_source"] == it["text_in_source"]:
+            it["translation_of_item_id"] = m[0]["item_id"]
+            m[0]["translations"].append({"language": it["language"], "item_id": it["item_id"]})
+            mod_votes[(it["repo"], it["module_id"])][m[0]["module_id"]] += 1
+    # objectives: where a translated section maps to one English section with the same number of objectives
+    obj_by_mod = collections.defaultdict(list)
+    for o in objectives:
+        o["translation_of_objective_id"] = None
+        obj_by_mod[(o["repo"], o["module_id"])].append(o)
+    for (repo, mid), votes in mod_votes.items():
+        (en_mid, n), = votes.most_common(1)
+        if n < 0.8 * sum(votes.values()):
+            continue
+        tr_objs, en_objs = obj_by_mod.get((repo, mid), []), obj_by_mod.get((TRANSLATION_OF[repo], en_mid), [])
+        if tr_objs and len(tr_objs) == len(en_objs):
+            for x, y in zip(tr_objs, en_objs):
+                x["translation_of_objective_id"] = y["objective_id"]
+
+    # word-overlap baseline: TF-IDF cosine between the exercise and each candidate objective, per language
+    obj_text = {o["objective_id"]: o["objective_text"] for o in objectives}
+    obj_lang = {o["objective_id"]: o["language"] for o in objectives}
+    df = collections.defaultdict(collections.Counter); ndocs = collections.Counter()
+    item_toks = {}
+    for it in items:
+        if it["text_in_source"]:
+            t = tokens((it["instruction_text"] or "") + " " + it["problem_text"], it["language"])
+            item_toks[it["item_id"]] = t
+            df[it["language"]].update(set(t)); ndocs[it["language"]] += 1
+    obj_toks = {}
+    for o in objectives:
+        t = tokens(o["objective_text"], o["language"]); obj_toks[o["objective_id"]] = t
+        df[o["language"]].update(set(t)); ndocs[o["language"]] += 1
+    idf = {lang: {t: math.log((1 + ndocs[lang]) / (1 + c)) + 1 for t, c in d.items()} for lang, d in df.items()}
+    obj_vec = {oid: tfidf(t, idf[obj_lang[oid]]) for oid, t in obj_toks.items()}
+    for it in items:
+        it["lexical_scores"] = None; it["lexical_best_objective_id"] = None
+        if it["item_id"] in item_toks and it["candidate_objective_ids"]:
+            v = tfidf(item_toks[it["item_id"]], idf[it["language"]])
+            sc = [round(cosine(v, obj_vec[oid]), 4) for oid in it["candidate_objective_ids"]]
+            it["lexical_scores"] = sc
+            if max(sc) > 0:
+                it["lexical_best_objective_id"] = it["candidate_objective_ids"][sc.index(max(sc))]
+
+    # sections: how many exercises and core exercises each holds
+    n_core = collections.Counter()
+    for it in items:
+        if it["core_set"]:
+            n_core[(it["repo"], it["module_id"])] += 1
+    for s in sections:
+        k = (s["repo"], s["module_id"])
+        s["n_core_items"] = n_core[k]
+        s["n_section_objectives"] = len(lo_by_mod.get(k, []))
+
+    key_terms = read(P / "key_terms.jsonl") if (P / "key_terms.jsonl").exists() else []
+    for t in key_terms:
+        b = bk[t["book_slugs"][0]]
+        t["language"] = b["language"]; t["discipline"] = b["discipline"]; t["subject"] = b["subject"]; t["license"] = b["license"]
+        ck = chapter_key(t["repo"], t["module_id"]); t["chapter_number"] = ck[2] if ck else None
+    if key_terms:
+        wgz(O / "key_terms.jsonl.gz", key_terms)
 
     wgz(O / "items.jsonl.gz", items); wgz(O / "objectives.jsonl.gz", objectives); wgz(O / "sections.jsonl.gz", sections)
     with open(O / "books.csv", "w", newline="", encoding="utf-8") as f:
@@ -181,7 +336,6 @@ def main():
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore"); w.writeheader(); w.writerows(books)
 
     # annotation queue: core items, compact
-    obj_text = {o["objective_id"]: o["objective_text"] for o in objectives}
     queue = []
     for it in items:
         if not it["in_core"]:
@@ -189,6 +343,7 @@ def main():
         queue.append({"item_id": it["item_id"], "book": bk[it["book_slugs"][0]]["title"], "subject": it["subject"],
                       "chapter_title": it["chapter_title"], "section_title": it["section_title"], "role": it["role"],
                       "group_titles": it["group_titles"], "instruction": it["instruction_text"],
+                      "candidate_scope": it["candidate_scope"],
                       "problem": it["problem_text"], "solution": (it["solution_text"] or "")[:1500] or None,
                       "objectives": [{"n": i + 1, "id": oid, "text": obj_text[oid]} for i, oid in enumerate(it["candidate_objective_ids"])]})
     wgz(O / "annotation_queue.jsonl.gz", queue)
@@ -220,7 +375,21 @@ def main():
         "items_text_not_in_source": sum(1 for it in items if not it["text_in_source"]),
         "items_en_with_text": sum(1 for it in items if it["language"] == "en" and it["text_in_source"]),
         "core_items": len(core),
+        "core_items_by_language": C(it["core_set"] for it in items if it["core_set"]),
         "core_items_with_candidate_objectives": sum(1 for it in core if it["candidate_objective_ids"]),
+        "core_by_candidate_scope": C((it["candidate_scope"] or "none") for it in core),
+        "objectives_by_source": C(o["objective_source"] for o in objectives),
+        "objectives_by_scope": C(o.get("objective_scope") for o in objectives),
+        "objectives_by_form": C(o["objective_form"] for o in objectives),
+        "objectives_linked_to_english": sum(1 for o in objectives if o["translation_of_objective_id"]),
+        "items_linked_to_english": C(it["language"] for it in items if it["translation_of_item_id"]),
+        "items_linked_to_english_with_text": C(it["language"] for it in items if it["translation_of_item_id"] and it["text_in_source"]),
+        "english_items_with_a_translation": sum(1 for it in items if it["translations"]),
+        "core_with_lexical_best": sum(1 for it in core if it["lexical_best_objective_id"]),
+        "core_with_two_or_more_candidates": sum(1 for it in core if len(it["candidate_objective_ids"]) >= 2),
+        "core_by_instruction_kind": C((it.get("instruction_kind") or "none") for it in core),
+        "key_terms_total": len(key_terms), "key_terms_by_language": C(t["language"] for t in key_terms),
+        "sections_words_total": sum(s.get("n_words") or 0 for s in sections if pos[(s["repo"], s["module_id"])] is s),
         "core_by_discipline": C(it["discipline"] for it in core), "core_by_role": C(it["role"] for it in core),
         "core_by_format_rule": C(it["format_rule"] for it in core), "core_by_license": C(it["license"] for it in core),
         "core_with_solution": sum(1 for it in core if it["has_solution"]),

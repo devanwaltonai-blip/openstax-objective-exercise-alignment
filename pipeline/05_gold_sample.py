@@ -12,7 +12,7 @@ spreads over books and chapters. Each row carries a sampling weight (stratum siz
 sample) for population estimates. Items used to tune the codebook (the pilot) are excluded.
 
 Examples
-  python3 05_gold_sample.py sample --data data/v0.1 --out gold --exclude runs/pilot-insession/requests.jsonl
+  python3 05_gold_sample.py sample --data data/v0.2 --out gold --exclude runs/pilot-insession/requests.jsonl
   python3 05_gold_sample.py to-jsonl gold/coder_sheet_items_A.csv gold/items_A.jsonl --annotator "coder A"
 """
 import argparse, collections, csv, gzip, json, math, pathlib, random, sys
@@ -71,7 +71,8 @@ def cmd_sample(a):
                  "needs_missing_material", "coder_note"]
     def item_row(i, q):
         return [i, q["item_id"], q["book"], q.get("chapter_title") or "", q["section_title"], q["role"],
-                "\n".join(f"{o['n']}. {o['text']}" for o in q["objectives"]) or "(none listed)",
+                ({"chapter": "(chapter objectives; the section lists none)\n", "chapter_sections": "(objectives of the chapter's sections)\n"}
+                 .get(q.get("candidate_scope"), "") + "\n".join(f"{o['n']}. {o['text']}" for o in q["objectives"])) or "(none listed)",
                 q.get("instruction") or "", q["problem"], q.get("solution") or "", "", "", "", "", "", "", ""]
     for coder in "AB":
         rows = [q for _, _, q in picked]; random.Random(f"{a.seed}-{coder}").shuffle(rows)

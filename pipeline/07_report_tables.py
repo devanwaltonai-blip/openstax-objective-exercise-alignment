@@ -2,7 +2,7 @@
 """Step 7. Write the coverage table (docs/coverage.md) and the small sample the project page shows
 (docs/sample.json) from the release tables.
 
-Usage: python3 07_report_tables.py --data data/v0.1 --docs docs
+Usage: python3 07_report_tables.py --data data/v0.2 --docs docs
 """
 import argparse, collections, csv, gzip, json, pathlib, random
 

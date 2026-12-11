@@ -228,7 +228,7 @@ calculus-bundle:m53686:fs-id1165042468092
 statistics:m79678:eip-316
 college-algebra-bundle:m51242:ti_01_03_05
 college-algebra-bundle:m49442:ti_10_05_02
-introductory-statistics-bundle:m53791:eip-id1167302010399
+introductory-statistics-bundle:m53791:fs-idm25526448
 calculus-bundle:m53640:fs-id1167793293855
 prealgebra-bundle:m81273:fs-id1465043
 prealgebra-bundle:m82495:fs-id1168345688851
@@ -267,7 +267,7 @@ prealgebra-bundle:m81350:fs-id1829587
 prealgebra-bundle:m81295:fs-id2202742
 calculus-bundle:m53762:fs-id1167023911155
 introductory-statistics-bundle:m47060:element-552
-statistics:m79617:element-921
+statistics:m79617:fs-idm22506096
 introductory-statistics-bundle:m54262:fs-idm12290976
 calculus-bundle:m53491:fs-id1170571586250
 prealgebra-bundle:m82537:fs-id1169595184931
@@ -277,7 +277,7 @@ introductory-statistics-bundle:m46973:eip-698
 contemporary-mathematics:m00105:exer-00007
 calculus-bundle:m54044:fs-id1170573327326
 calculus-bundle:m53651:fs-id1167793662431
-prealgebra-bundle:m81450:fs-id1167829788713
+prealgebra-bundle:m81450:fs-id1167836440934
 college-algebra-bundle:m51283:fs-id2203287
 calculus-bundle:m53632:fs-id1170571613749
 statistics:m79601:fs-idp53668112
@@ -303,7 +303,7 @@ prealgebra-bundle:m81390:fs-id1167836407331
 calculus-bundle:m53649:fs-id1167793401463
 introductory-statistics-bundle:m47029:eip-856
 statistics:m79596:fs-idm61332720
-statistics:m79600:fs-idp49136992
+statistics:m79600:fs-idp114173136
 calculus-bundle:m53943:fs-id1167793958649
 prealgebra-bundle:m81326:fs-id1543750
 prealgebra-bundle:m82458:fs-id1170655083931
@@ -336,10 +336,10 @@ calculus-bundle:m53850:fs-id1167794026522
 contemporary-mathematics:m00089:exer-00011
 college-algebra-bundle:m49450:fs-id1451866
 college-algebra-bundle:m50389:fs-id1165137896272
-statistics:m79611:eip-616
-prealgebra-bundle:m82560:fs-id1169597873116
-prealgebra-bundle:m82507:fs-id1169596558171
-college-algebra-bundle:m51253:fs-id1760345
+statistics:m79611:fs-idm9492064
+prealgebra-bundle:m82560:fs-id1169595274369
+prealgebra-bundle:m82507:fs-id1169596373141
+college-algebra-bundle:m51253:fs-id2433146
 calculus-bundle:m53834:fs-id1169293312123
 contemporary-mathematics:m00025:exer-00007
 calculus-bundle:m53919:fs-id1169738216150
@@ -351,7 +351,7 @@ contemporary-mathematics:m00101:exer-00011
 prealgebra-bundle:m81396:fs-id1169147767956
 college-algebra-bundle:m51267:eip-669
 prealgebra-bundle:m00012:exer-00023
-introductory-statistics-bundle:m47125:element-577a
+introductory-statistics-bundle:m47125:element-577
 contemporary-mathematics:m00047:exer-00003
 prealgebra-bundle:m82482:fs-id1169595259182
 introductory-statistics-bundle:m54496:fs-idm143086848
@@ -410,7 +410,7 @@ calculus-bundle:m53656:fs-id1165041918098
 calculus-bundle:m53586:fs-id1169738092313
 calculus-bundle:m53596:fs-id1165043197555
 contemporary-mathematics:m00017:exer-00007
-introductory-statistics-bundle:m54480:fs-idp62078752
+introductory-statistics-bundle:m54480:fs-idp23265056
 prealgebra-bundle:m81423:fs-id1167832053087
 prealgebra-bundle:m81268:fs-id1607499
 contemporary-mathematics:m00090:exer-00001
