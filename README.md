@@ -4,7 +4,7 @@
 
 This dataset pairs the stated learning objectives of open college textbooks with the practice exercises written for the same section. It is built to answer a question instructional designers have mostly studied one course at a time: do the exercises students practise on ask for the thinking the objectives promise?
 
-[Project page](docs/index.html) · [Methods and data dictionary](docs/methods.md) · [Sources and licences](docs/sources.md) · [Coverage by book](docs/coverage.md) · [Limits, ethics and privacy](docs/limits_ethics_privacy.md) · [Labelling budget and run book](docs/credit_plan.md) · [Where to submit](docs/venues.md)
+[Project page](https://devanwaltonai-blip.github.io/openstax-objective-exercise-alignment/) · [Methods and data dictionary](docs/methods.md) · [Sources and licences](docs/sources.md) · [Coverage by book](docs/coverage.md) · [Limits, ethics and privacy](docs/limits_ethics_privacy.md) · [Labelling budget and run book](docs/credit_plan.md) · [Where to submit](docs/venues.md)
 
 ## What is in it
 
