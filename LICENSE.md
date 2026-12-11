@@ -14,6 +14,8 @@ The files under `data/`, `gold/`, `runs/` and `docs/sample.json` contain text ta
 
 Credit OpenStax, name the book, link to its free version, say that changes were made (text was extracted from the book source, flattened to plain text and coded), and keep the same licence for NC-SA material. Commercial use of NC-licensed text needs permission from OpenStax.
 
+OpenStax's help article on AI tools says its books may not be used to train large language models, or be put into large language models or generative AI products, without OpenStax's permission, and asks to be contacted about large-scale use with AI. That condition comes from OpenStax, not from this project, and it travels with the OpenStax rows. See [sources](docs/sources.md).
+
 For three books (`introduction-business-2e`, `makroekonomia-podstawy`, `psychologia`) the repository's licence file and the book's own metadata disagree; the stricter licence (CC BY-NC-SA 4.0) is recorded here.
 
 ### Reusing Saylor Academy rows

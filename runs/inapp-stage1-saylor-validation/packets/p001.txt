@@ -1,0 +1,1396 @@
+PACKET p001.txt: 80 requests, 80 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000000 (1 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Nature and Form of Commercial Paper
+Section: Introduction to Commercial Paper
+
+Learning objectives of this section:
+1. Understand why commercial paper is an important concept in modern finance.
+2. Be familiar with the historical development of commercial paper.
+3. Recognize how commercial paper is viewed in economics and finance.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How could state law—the UCC—be preempted in regard to commercial paper?
+
+=================== REQUEST r000001 (1 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Landlord and Tenant Law
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. The various types of leasehold estates
+2. How leasehold states are created and extended
+3. The rights and duties of landlords
+4. The rights and duties of tenants
+5. The potential tort liability of landlords
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+Does it mean anything at all to say, as the court does, that persons (including landlords) must “exercise reasonable care not to subject others to an unreasonable risk of harm?” Is this a rule that gives very much direction to landlords who may wonder what the limit of their liabilities might be?
+
+=================== REQUEST r000002 (1 exercises) ===================
+Book: Business English for Success, v. 1.0
+Chapter: Punctuation
+Section: Apostrophes
+
+Learning objectives of this section:
+1. Identify the uses of apostrophes.
+2. Correctly use apostrophes in sentences.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 1)
+On your own sheet of paper, correct the following sentences by adding apostrophes. If the sentence is correct as it is, write OK.
+(1) “What a beautiful child! She has her mothers eyes.”
+(2) My brothers wife is one of my best friends.
+(3) I couldnt believe it when I found out that I got the job!
+(4) My supervisors informed me that I wouldnt be able to take the days off.
+(5) Each of the students responses were unique.
+(6) Wont you please join me for dinner tonight?
+
+=================== REQUEST r000003 (1 exercises) ===================
+Book: Business English for Success, v. 1.0
+Chapter: Working with Words: Which Word Is Right?
+Section: Prefixes and Suffixes
+
+Learning objectives of this section:
+1. Identify the meanings of common prefixes.
+2. Become familiar with common suffix rules.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 3)
+On your own sheet of paper, write correctly the forms of the words with their suffixes.
+(1) refer + ed
+(2) refer + ence
+(3) mope + ing
+(4) approve + al
+(5) green + ness
+(6) benefit + ed
+(7) resubmit + ing
+(8) use + age
+(9) greedy + ly
+(10) excite + ment
+
+=================== REQUEST r000004 (1 exercises) ===================
+Book: Business English for Success, v. 1.0
+Chapter: Help for English Language Learners
+Section: Slang and Idioms
+
+Learning objectives of this section:
+1. Recognize slang and idioms.
+2. Learn to avoid using slang and idioms in formal writing.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 1)
+Edit the business e-mail by replacing any slang words and phrases with more formal language.
+Dear Ms. O’Connor:
+
+I am writing to follow up on my interview from last week. First of all, it was awesome to meet you. You are a really cool lady. I believe I would be a pro at all the stuff you mentioned that would be required of me in this job. I am not a workaholic, but I do work hard and “take care of business.” Haha. Please contact me if you have any questions or concerns.
+
+Sincerely,
+
+M. Ernest Anderson
+
+=================== REQUEST r000005 (1 exercises) ===================
+Book: Business English for Success, v. 1.0
+Chapter: Business Writing in Action
+Section: Business Proposal
+
+Learning objectives of this section:
+1. Describe the basic elements of a business proposal.
+2. Discuss the main goals of a business proposal.
+3. Identify effective strategies to use in a business proposal.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Click on this link to see a sample request for proposal from the American Institute of Public Accounts.
+
+http://www.aicpa.org/audcommctr/toolkitsnpo/SampleRFP_for_CPA_Services.htm
+
+=================== REQUEST r000006 (1 exercises) ===================
+Book: Business Information Systems: Design an App for That, v. 1.0
+Chapter: Information Systems in Your Life: Types of Systems and Careers
+Section: Designing Information Systems
+
+Learning objectives of this section:
+1. Compare and contrast usability, graphic design and analytical design.
+2. Outline the steps by which an information system should be designed.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Read and summarize an article on interface design from humanfactors.com.
+
+=================== REQUEST r000007 (1 exercises) ===================
+Book: Business Information Systems: Design an App for That, v. 1.0
+Chapter: Planning Usable Websites: Design a Website to Market the App
+Section: Top Ten Guidelines for Site Usability
+
+Learning objectives of this section:
+1. Compare and contrast a usable website with a non-usable website using Nielsen’s usability principles
+2. Balance usability and graphic design considerations in a site design
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Explain how each of the C.R.A.P. principles relates to the usability of a website.
+
+=================== REQUEST r000008 (1 exercises) ===================
+Book: Business Information Systems: Design an App for That, v. 1.0
+Chapter: Knowledge with Information Systems: Forecast Revenues and Expenses for the App
+Section: Development Options and Costs
+
+Learning objectives of this section:
+1. Diagram the role of a business analyst in the development process
+2. List pros and cons of outsourcing, both onshore and offshore
+3. Estimate expenses for iPhone app development
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Is it better to outsource offshore or onshore? Explain.
+
+=================== REQUEST r000009 (1 exercises) ===================
+Book: Business Information Systems: Design an App for That, v. 1.0
+Chapter: Decision Support: Determine Feasibility of a Business Loan for the App
+Section: Calculate the Terms of a Loan
+
+Learning objectives of this section:
+1. Evaluate the cost of borrowed money
+2. Analyze the profitability of a business enterprise
+3. Explain the benefits of placing multiple graphs on the same page.
+4. Use fixed costs and variable costs in a break even analysis
+5. Engage in “What If” data manipulation scenarios to realize business objectives
+6. Conditionally format data meeting predetermined criteria
+7. Choose and successfully employ Excel techniques to solve a complex task
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Do some research and find the terms of a student loan and a car loan. Which has more favorable terms? Explain.
+
+=================== REQUEST r000010 (1 exercises) ===================
+Book: Business Information Systems: Design an App for That, v. 1.0
+Chapter: Business Intelligence: Analysis of App Sales Data
+Section: Databases
+
+Learning objectives of this section:
+1. Determine which tables and fields in a database are needed to complete a query
+2. Explain how data is captured in our Class App store
+3. Explain how the Class App store data can be used for business intelligence
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Explain why databases beyond one table require relationships among the tables.
+
+=================== REQUEST r000011 (1 exercises) ===================
+Book: Business Information Systems: Design an App for That, v. 1.0
+Chapter: Establishing Credentials: Networking and Placement
+Section: Cover Letters, Resumes, Interviews
+
+Learning objectives of this section:
+1. Manipulate type and alignment to reproduce a cover letter
+2. Use design principles to reproduce a resume
+3. Identify critical elements in cover letters, resumes, and responses to interview questions
+4. Distinguish between traditional and behavioral based interview questions
+5. Following design and content principles, create your own resume, cover letter, and responses to interview questions
+6. Choose and successfully employ MS-Word techniques to solve a complex task
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: L3 Assignment: Resume, Cover Letter, and Interview)
+Customize a cover letter, resume, and answer interview questions to prepare for life outside of college.
+When you’re out looking for a job, you’ll need a resume (maybe several versions) and likely an individual cover letter for each position for which you apply. It is important that you always keep an updated version of your resume, constantly adding to it each time you get a new job, master a new skill, or anything else that could have an impact on your future career. You will also answer sample behavioral based interview questions in this assignment.
+Setup
+Create your resume and cover letter in two separate Word documents.
+Content and Style
+Create a resume and cover letter tailored to your ideal job or internship and answer behavior-based interview questions. You should have your contact information, school details, and work experience on your resume. The other categories that you choose to include are based on your experiences and career goals. You will be graded on both your content and formatting. An additional Word document should be submitted with answers to two behavioral-based questions, which will be graded on your clear and concise use of the PAR method.
+- The most important characteristic of your documents is professionalism. Spelling and grammar must be perfect, so make sure you proofread, and have someone else proofread for you.
+- Make sure to follow the formatting guidelines from the L1 and L2, although your content will obviously vary from the examples.
+- Your resume does not have to be in the same exact layout as the L2, but it should follow all of the guidelines in this chapter.
+- You can add and remove categories as your resume content demands.
+- You must create your own content for the cover letter. DO NOT COPY THE EXAMPLE IN THE L1. Create your own content in both the resume and cover letter.
+- If you only have one address, center align it on the resume
+- The cover letter should be addressed to a person. If you don’t know one, make up a name.
+- Make sure your e-mail address does not become hyperlinked (blue and underlined). If it does become hyperlinked right click on your e-mail address and select Delete Hyperlink.
+- Please answer any two of the following questions in a separate Word document. Follow the PAR method, and be sure to use your own experiences in your answers.
+
+- Tell me about a skill or technique you learned in school and how you have put that to use in real life.
+- How did you make the decision to attend your college or 
+
+=================== REQUEST r000012 (1 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Antitrust Law
+Section: History and Basic Framework of Antitrust Laws in the United States
+
+Learning objectives of this section:
+1. Know the history and basic framework of antitrust laws in the United States.
+2. Understand how US antitrust laws may have international application.
+3. Explain how US antitrust laws are enforced and what kinds of criminal and civil penalties may apply.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Consider whether the US government should break up the biggest US banks. Why or why not? If the United States does so, and other nations have very large government banks, or have very large private banks, can US banks remain competitive?
+
+=================== REQUEST r000013 (1 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Antitrust Law
+Section: Summary and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. The history and basic framework of antitrust laws on horizontal restraints of trade
+2. The distinction between vertical restraints of trade and horizontal restraints of trade
+3. The various exemptions from antitrust law that Congress has created
+4. Why monopolies pose a threat to competitive markets, and what kinds of monopolies are proscribed by the Sherman Act and the Clayton Act
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Self-Test Questions)
+A company with 95 percent of the market for its product is
+
+(a) a monopolist
+(b) monopolizing
+(c) violating Section 2 of the Sherman Act
+(d) violating Section 1 of the Sherman Act
+[Solution given in the book: a]
+
+=================== REQUEST r000014 (1 exercises) ===================
+Book: Business Law and the Legal Environment: MAcc Edition, v. 1.0
+Chapter: Real Assent
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. Contracts require “a meeting of the minds” between competent parties, and if there is no such “meeting,” the agreement is usually voidable.
+2. Parties must enter the contract voluntarily, without duress or undue influence.
+3. Misrepresentation or fraud, when proven, vitiates a contract.
+4. A mistake may make a contract voidable.
+5. Parties to a contract must have capacity—that is, not labor under infancy, intoxication, or insanity.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+What was the defendants’ defense as to why they should not be liable for misrepresentation, and why was that defense not good?
+
+=================== REQUEST r000015 (1 exercises) ===================
+Book: Business Law and the Legal Environment: MAcc Edition, v. 1.0
+Chapter: Consideration
+Section: Summary and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. What “consideration” is in contract law, what it is not, and what purposes it serves
+2. How the sufficiency of consideration is determined
+3. In what common situations an understanding of consideration is important
+4. What promises are enforceable without consideration
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Exercises)
+Harold Pearsall and Joe Alexander were friends for over twenty-five years. About twice a week, they bought what they called a package: a half-pint of vodka, orange juice, two cups, and two lottery tickets. They went to Alexander’s house to watch TV, drink screwdrivers, and scratch the lottery tickets. The two had been sharing tickets and screwdrivers since the Washington, DC, lottery began. On the evening in issue, Pearsall bought the package and asked Alexander, “Are you in on it?” Alexander said yes. Pearsall asked for his half of the purchase price, but Alexander had no money. A few hours later, Alexander, having come by some funds of his own, bought another package. He handed one ticket to Pearsall, and they both scratched the tickets; Alexander’s was a $20,000 winner. When Pearsall asked for his share, Alexander refused to give him anything. Are the necessary elements of offer, acceptance, and consideration present here so as to support Pearsall’s assertion the parties had a contract?
+
+=================== REQUEST r000016 (1 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: You and Your College Experience
+Section: Let’s Talk about Success
+
+Learning objectives of this section:
+1. Understand that success in college means much more in the long term than simply passing or getting good grades.
+2. Describe situations in which grades do matter—and why it’s important to do as well as you can.
+3. Describe why it is so important to be successful in your first year of college.
+4. List steps you can begin taking immediately to ensure your success.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checkpoint Exercises)
+For each of the following statements about success in college, circle T for true or F for false:
+
+T | F | See your academic advisor only when it’s time to register for courses or when the college requires you to.
+
+T | F | The best way to get help with a class is to pick whoever looks like the smartest student in class and offer to pay that person for tutoring.
+
+T | F | A positive attitude about yourself as a college student helps you stay motivated to work on succeeding in your classes.
+
+T | F | Understanding one’s own learning style makes it easier to understand how to apply one’s strengths when studying and to overcome obstacles to learning by adapting in other ways.
+
+T | F | Meeting other students in your classes is important early on because you can skip classes once you arrange to borrow other people’s notes.
+
+T | F | Participating in class is a key to being successful in that class.
+
+=================== REQUEST r000017 (1 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Staying Motivated, Organized, and On Track
+Section: Chapter Activities
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Make short-, mid-, and long-term goals that are realistic and specific and commit to them.
+2. Set priorities for reaching your goals as a basis for time management.
+3. Develop an attitude for success.
+4. Learn to use strategies for staying focused and motivated.
+5. Network with other students to help ensure academic success.
+6. Solve problems and overcome setbacks that threaten your goals.
+7. Recognize the importance of organizing your space to your best advantage for studying.
+8. Avoid distractions in the space where you are studying.
+9. Understand the myth of multitasking and prevent distractions from your personal technology.
+10. Discover your time personality and know where your time goes.
+11. Understand the basic principles of time management and planning.
+12. Learn and practice time management strategies to help ensure your academic success.
+13. Know how to combat procrastination when it threatens to prevent getting your academic work done.
+14. Use a calendar planner and daily to-do list to plan ahead for study tasks and manage your time effectively.
+15. Learn effective time management techniques for students who work, students with family, and student athletes.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Outside the Book)
+Shared instruction: Make seven copies of the “Study Journal” page following. Near the end of the day, every day for the next week, spend a few minutes reviewing your day and writing answers to those questions. At the end of the week, review what you have written and summarize what you observe about your study tendencies by answering these questions:
+Did you usually get as much, more, or less schoolwork done as you had scheduled for the day?
+
+________________________________________
+
+If you got less done, was the problem due to scheduling more time than you actually had, or not making effective use of the scheduled blocks of time?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+=================== REQUEST r000018 (1 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Listening, Taking Notes, and Remembering
+Section: Are You Really Listening?
+
+Learning objectives of this section:
+1. Listen actively in social situations and in class environments.
+2. Apply strategies that make listening more effective.
+3. Ask good questions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Activity: Listening with Your Whole Body)
+Think of a person you consider an excellent listener. Picture that person clearly in your mind. Focus on what she does, not what they she is saying. Describe what actions and postures she uses to show she is listening. Put this list on the left-hand side of the page.
+Think of a person you consider a poor listener. Picture that person clearly in your mind. Focus on what he does, not what he is saying. Describe what actions and postures he uses to show he is not listening. Put this list on the right-hand side of the page.
+Now compare these lists with your own behavior. How many of the body language signals from each side do you think you exhibit? How can you add more of the left column’s attitudes and actions to your own behaviors? How can you control those behaviors you recognize in yourself from the right column?
+
+=================== REQUEST r000019 (1 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Reading to Learn
+Section: Chapter Activities
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Explain how reading in college is different from reading in high school.
+2. Understand the importance of reading for college learning.
+3. Understand the four steps of active learning.
+4. Develop strategies to help you read effectively and quickly.
+5. Recognize strategies for reading special types of material and special situations, such as the following:
+
+- Mathematics texts
+- Science texts
+- Social studies texts
+- Primary sources
+- Foreign language texts
+- Integrating reading with your family life
+- Online reading
+6. Recognize the importance of building your vocabulary.
+7. Master techniques for building your vocabulary.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Chapter Review)
+Can you multitask while doing a reading assignment? Why or why not?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+=================== REQUEST r000020 (1 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Preparing for and Taking Tests
+Section: The Secrets of the Q and A’s
+
+Learning objectives of this section:
+1. Understand the five principal types of questions.
+2. Gain specific strategies for addressing each type of question.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checkpoint Exercise)
+Test your test knowledge.
+Figure 6.6 Crossword
+
+[image]
+Across | Down
+
+2. “Always,” “never,” and “every” are words that usually indicate the answer is ___________. | 1. It helps to group words in matching columns by ___________________ ___ _______________.
+
+3. A way to organize your thoughts for an essay | 4. Clarify, give reasons for something
+
+6. Short answer questions require a __________ answer. | 5. Essay questions often have more than one ________ answer.
+
+8. Describe the meaning of a word | 7. Show similarities and differences
+
+9. Give a brief, precise description of an idea or concept | 12. Most common answer in true and false questions
+
+10. Type of question used to evaluate thinking and reasoning |
+
+11. Since instructors need to read many essays, it is important to write _________. |
+
+=================== REQUEST r000021 (1 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Taking Control of Your Health
+Section: Activity and Exercise
+
+Learning objectives of this section:
+1. List the physical and mental health benefits of regular exercise.
+2. Plan a program of regular exercise that you enjoy and can maintain.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise and Activity Self-Assessment)
+Check the appropriate boxes.
+| Usually | Sometimes | Seldom
+
+1. I enjoy physical activity. | | |
+
+2. Exercise is a regular part of my life. | | |
+
+3. I get my heart rate up for twenty to thirty minutes several times a week. | | |
+
+4. I enjoy exercising or engaging in physical activities or sports with others. | | |
+Write your answers.
+(1) What physical activities do you enjoy?
+
+__________________________________________________________________
+
+__________________________________________________________________
+(2) How often each week do you engage in a physical activity?
+
+__________________________________________________________________
+
+__________________________________________________________________
+(3) If you feel you’re not getting much exercise, what stands in your way?
+
+__________________________________________________________________
+
+__________________________________________________________________
+(4) Overall, do you think you get enough exercise to be healthy?
+
+__________________________________________________________________
+
+__________________________________________________________________
+(5) Do you feel a lot of stress in your life?
+
+__________________________________________________________________
+
+__________________________________________________________________
+(6) Do you frequently have trouble getting to sleep?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+=================== REQUEST r000022 (1 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Taking Control of Your Health
+Section: Substance Use and Abuse
+
+Learning objectives of this section:
+1. Define the terms “substance,” “abuse,” and “addictive.”
+2. Describe physical and mental effects associated with smoking and frequent or heavy drinking.
+3. List the risks of using drugs.
+4. Know how to get help if you have a substance use habit to break.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Substance Use Self-Assessment)
+Shared instruction: Check the appropriate boxes.
+| Daily | Sometimes | Never
+
+1. I smoke cigarettes or use smokeless tobacco. | | |
+
+2. I drink beer or other alcohol. | | |
+
+3. I have missed a class because I was hung over from drinking the night before. | | |
+
+4. I have taken a medication that was not prescribed for me. | | |
+
+5. I have used an illegal drug. | | |
+Write your answers.
+If you drink alcohol (including beer), on how many days in a typical week do you have at least one drink?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+=================== REQUEST r000023 (1 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Introduction to Criminal Law
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define a crime.
+2. Compare criminal law and criminal procedure.
+3. Compare civil and criminal law.
+4. Ascertain the primary differences between civil litigation and a criminal prosecution.
+5. Ascertain the basis for grading.
+6. Compare malum in se and malum prohibitum crimes.
+7. Compare the punishment options for felonies, misdemeanors, felony-misdemeanors, and infractions.
+8. Compare jail and prison.
+9. Ascertain the effects of specific and general deterrence, incapacitation, rehabilitation, retribution, and restitution.
+10. Identify the three sources of law.
+11. Rank the three sources of law, from highest to lowest.
+12. Ascertain the purpose of the US and state constitutions.
+13. Ascertain one purpose of statutory law.
+14. Ascertain the purpose of case law.
+15. Define judicial review.
+16. Diagram and explain the components of a case brief.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: You Be the Lawyer)
+Shared instruction: Read the prompt, review the case, and then decide whether you would accept or reject the case if you were the lawyer. Check your answers using the answer key at the end of the chapter.
+Reread question 3. Change your expertise to constitutional law as it applies to criminal prosecutions. Would you accept or reject the Wilson case?
+
+=================== REQUEST r000024 (1 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Crimes against the Public
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define the criminal act element required for disorderly conduct.
+2. Define the criminal intent element required for disorderly conduct.
+3. Define the attendant circumstance required for disorderly conduct.
+4. Identify potential constitutional challenges to disorderly conduct statutes.
+5. Analyze disorderly conduct grading.
+6. Identify potential constitutional challenges to vagrancy statutes.
+7. Identify potential constitutional challenges to loitering statutes.
+8. Define the elements of loitering, and analyze loitering grading.
+9. Compare sit-lie laws to loitering statutes.
+10. Define the elements of unlawful assembly and failure to disperse.
+11. Identify potential constitutional challenges to unlawful assembly and failure to disperse statutes.
+12. Analyze unlawful assembly and failure to disperse grading.
+13. Define the elements of riot, and analyze riot grading and the potential for constitutional challenges to riot statutes.
+14. Define criminal gang and criminal gang member.
+15. Compare gang participation and gang-enhancement statutes.
+16. Analyze two civil responses to the criminal gang problem.
+17. Identify potential constitutional challenges to gang activity statutes.
+18. Identify the sources of federal and state drug laws.
+19. Describe a drug schedule.
+20. Analyze various drug crimes and their grading.
+21. Identify two modern trends in state drug crimes statutes.
+22. Identify a potential constitutional challenge to a state’s medical marijuana statute.
+23. Analyze prostitution, pimping, and pandering and their grading.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: You Be the Legislator)
+Shared instruction: You are a legislator with a perfect record for voting on statutes that are constitutional. You have been presented with four proposed statutes. Read each one, and then read the case analyzing a replica statute for constitutionality. Decide whether you should vote for or against the proposed statute if you want to keep your perfect record. Check your answers using the answer key at the end of the chapter.
+The proposed statute is Loitering for prostitution and reads as follows: It is unlawful for any person to loiter in or near any public place in a manner and under circumstances manifesting the purpose of inducing, enticing, soliciting for or procuring another to commit an act of prostitution. Among the circumstances that may be considered in determining whether such purpose is manifested are that such person repeatedly beckons to, stops, or attempts to stop or engages persons passing by in conversation, or repeatedly stops or attempts to stop motor vehicle operators by hailing, waving of arms or any other bodily gesture. This statute was analyzed for constitutionality by Silvar v. Dist. Ct., 129 P.3d 682 (2006). The case is available at this link: http://scholar.google.com/scholar_case?case=15323479136078401167&q= Silvar+v.+Dist.+Ct.&hl=en&as_sdt=2,5. Should you vote for or against the statute?
+
+=================== REQUEST r000025 (1 exercises) ===================
+Book: Economics: Theory Through Applications, v. 1.0
+Chapter: Income Taxes
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+(The book introduces them with: "After you have read this section, you should be able to answer the following questions:")
+1. What is the difference between a marginal and an average tax rate?
+2. How does the tax system redistribute income?
+3. What was the state of the economy prior to the Kennedy tax cut of 1964?
+4. What framework did economists at that time use to predict the effects of this tax cut?
+5. What was the response of the economy to this tax cut?
+6. When income taxes are cut, what happens to private savings?
+7. When income taxes are cut, what happens to national savings?
+8. What was the state of the economy at the time of the Reagan tax cut?
+9. What framework was used for analyzing the effects of this tax cut?
+10. What were the effects of the tax cut?
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Exercises > Economics Detective)
+Pick some country other than the United States. Can you find the income tax rates for that country? How do they compare with those in the United States?
+
+=================== REQUEST r000026 (1 exercises) ===================
+Book: eMarketing: The Essential Guide to Online Marketing, v. 1.0
+Chapter: E-mail Marketing
+Section: How It Works
+
+Learning objectives of this section:
+1. Understand the different types of e-mail and how they are used.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Using an advertiser of your choice, write mock copy that may be used in either a promotion e-mail or a newsletter.
+
+=================== REQUEST r000027 (1 exercises) ===================
+Book: eMarketing: The Essential Guide to Online Marketing, v. 1.0
+Chapter: Online Advertising
+Section: Putting It All Together
+
+Learning objectives of this section:
+1. Understand how all the elements of online advertising work together.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Why do you think it is important to define the goal of the campaign first?
+
+=================== REQUEST r000028 (1 exercises) ===================
+Book: eMarketing: The Essential Guide to Online Marketing, v. 1.0
+Chapter: Search Engine Optimization
+Section: Optimizing Content for Key Phrases
+
+Learning objectives of this section:
+1. Understand the importance of optimizing content for key phrases.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Review Web sites of your favorite brands. Can you identify a few examples where content has been optimized, as indicated in this section?
+
+=================== REQUEST r000029 (1 exercises) ===================
+Book: eMarketing: The Essential Guide to Online Marketing, v. 1.0
+Chapter: Pay per Click Advertising
+Section: Pros and Cons
+
+Learning objectives of this section:
+1. Fully understand the benefits of PPC (pay per click) while also understanding the negatives.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Both PPC (pay-per-click) advertising and SEO (search engine optimization) are based on keywords. How can PPC advertising and SEO be used to complement each other?
+
+=================== REQUEST r000030 (1 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Data Models for GIS
+Section: Raster Data Models
+
+Learning objectives of this section:
+1. The objective of this section is to understand how raster data models are implemented in GIS applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+If you were to create a raster data file showing the major land-use types in your county, which encoding method would you use? What method would you use if you were to encode a map of the major waterways in your county? Why?
+
+=================== REQUEST r000031 (1 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Geospatial Analysis I: Vector Operations
+Section: Single Layer Analysis
+
+Learning objectives of this section:
+1. The objective of this section is to become familiar with concepts and terms related to the variety of single overlay analysis techniques available to analyze and manipulate the spatial attributes of a vector feature dataset.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Why might you use the various geoprocessing operations to answer spatial questions related to your particular field of study?
+
+=================== REQUEST r000032 (1 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Geospatial Analysis I: Vector Operations
+Section: Multiple Layer Analysis
+
+Learning objectives of this section:
+1. The objective of this section is to become familiar with concepts and terms related to the implementation of basic multiple layer operations and methodologies used on vector feature datasets.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+From your own field of study, describe three theoretical data layers that could be overlain to create a new, output map that answers a complex spatial question such as, “Where is the best place to put a mall?”
+
+=================== REQUEST r000033 (1 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: GIS Project Management
+Section: Project Management Basics
+
+Learning objectives of this section:
+1. The objective of this section is to achieve a basic understanding of the role of a project manager in the lifecycle of a GIS project.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+As a student, you are constantly tasked with completing assignments for your classes. Think of one of your recent assignments as a project that you, as a project (assignment) manager, completed. Describe how you utilized a sampling of the project management process groups and knowledge areas to complete that assigned task.
+
+=================== REQUEST r000034 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition and You
+Section: The Broad Role of Nutritional Science
+
+Learning objectives of this section:
+1. Provide an example of how the scientific method works to promote health and prevent disease.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starters)
+Do you use technology, appliances, and/or apps that help you to optimize your health?
+
+=================== REQUEST r000035 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Achieving a Healthy Diet
+Section: Understanding Daily Reference Intakes
+
+Learning objectives of this section:
+1. Use the Dietary Reference Intakes to determine daily nutrient recommendations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+Why do you think it is important for the government to set the DRI standards? How will you use this information for your personal dietary choices?
+
+=================== REQUEST r000036 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Carbohydrates
+Section: Digestion and Absorption of Carbohydrates
+
+Learning objectives of this section:
+1. Discuss how carbohydrates are digested and absorbed in the human body.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starters)
+How long a person feels full after eating a carbohydrate-rich meal depends on the type of carbohydrate consumed and what other nutrients are in the meal. Conduct an experiment and determine how long you feel full after eating a candy bar; after eating a slice of whole-grain bread; after eating an apple; and after eating a potato. Compare your results with your classmates and discuss why some of these carbohydrate foods make you feel full longer than others.
+
+=================== REQUEST r000037 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrients Important for Bone Health
+Section: Deficiency, Supplementation, and Choices
+
+Learning objectives of this section:
+1. List the groups most at risk for calcium inadequacy and explain why they are at risk.
+2. Understand the benefits and risks of calcium supplementation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starters)
+Discuss the argument for and against calcium supplementation. Defend your personal view with scientific facts.
+
+=================== REQUEST r000038 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition through the Life Cycle: From Childhood to the Elderly Years
+Section: Old Age and Nutrition
+
+Learning objectives of this section:
+1. Summarize nutritional requirements and dietary recommendations for elderly adults.
+2. Discuss the most important nutrition-related concerns during the senior years.
+3. Discuss the influence of diet on health and wellness in old age.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+Revisit the predictions you made at the beginning of this chapter about how nutrient needs might change as a healthy young adult matures into old age. Which predictions were correct? Which were incorrect? What have you learned?
+
+=================== REQUEST r000039 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition and Society: Food Politics and Perspectives
+Section: Historical Perspectives on Food
+
+Learning objectives of this section:
+1. Contrast ancient perspectives on food and nutrition with more modern explanatory systems.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+Compare and contrast the diet of a civilization from the ancient world or the Medieval Era to the food choices of today. In what ways has our diet changed? In what ways has it remained the same?
+
+=================== REQUEST r000040 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition and Society: Food Politics and Perspectives
+Section: Nutrition and Your Health
+
+Learning objectives of this section:
+1. Relate the research on home-cooked family meals to comprehensive health and wellness, taste, sustainability, and the strengthening of family bonds.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+What would you recommend to help people who are struggling with diabetes? What tips would you provide? What lifestyle changes might help? Use the dietary guidelines at the Mayo Clinic’s website to help provide specific suggestions.
+
+http://www.mayoclinic.com/health/diabetes-diet/DA00027.
+
+=================== REQUEST r000041 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Achieving Optimal Health: Wellness and Nutrition
+Section: Diet Trends and Health
+
+Learning objectives of this section:
+1. Identify and describe the nutritional pros and cons of diets and food trends.
+2. Discuss the role of dietary supplements and the importance of using food as your primary nutritional source.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+Discuss the Mediterranean diet. What foods do you already consume that are recommended by this diet? What changes could you make to follow the diet more closely? How can you modify any concerns so that this diet will work for you?
+
+=================== REQUEST r000042 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Achieving Optimal Health: Wellness and Nutrition
+Section: Careers in Nutrition
+
+Learning objectives of this section:
+1. List some of the jobs available to students who are interested in a career in food and nutrition.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+Compare and contrast nutrition-related careers in the public and private sectors. Discuss which area would most interest you and the reasons why.
+
+=================== REQUEST r000043 (1 exercises) ===================
+Book: Exploring Business, v. 2.0
+Chapter: The Role of Accounting in Business
+Section: The Profession: Ethics and Opportunities
+
+Learning objectives of this section:
+1. Understand why it’s not a good idea to falsify financial statements.
+2. Appreciate the background behind stricter legal and professional standards in U.S. business and accounting practice.
+3. Understand ethics and their importance in the accounting profession.
+4. Identify career opportunities in accounting.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What is accounting and what purpose does it serve? What do accountants do? What career choices do they have? Which career choice seems most interesting to you? Why?
+
+=================== REQUEST r000044 (1 exercises) ===================
+Book: Exploring Business, v. 2.0
+Chapter: Managing Financial Resources
+Section: Careers in Finance
+
+Learning objectives of this section:
+1. Discuss career opportunities in finance.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+When you hear on the news that banks around the world are cutting 330,000 jobs and expect to give pink slips to another eighteen thousand in the next eighteen months, you have to wonder whether it makes sense to major in finance. If you are thinking of majoring in finance, these two articles will cheer you up: “Finance: Post-Crisis, Still a Hot Major” (http://www.businessweek.com/bschools/content/sep2010/bs20100920_625085.htm), and “2011 Finance Employment Outlook” (http://career-advice.monster.com/job-search/company-industry-research/2011-finance-hiring-outlook/article.aspx). Read these articles and answer the following questions:
+(1) If you had your choice, what type of finance position would you want after graduation? Why?
+(2) If you were not able to find a position in your preferred area, what would be your second choice? Why?
+(3) What could you do as a student to differentiate yourself and be more competitive in a tough job market?
+
+=================== REQUEST r000045 (1 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: Why Does a Company Need a Cost Flow Assumption in Reporting Inventory?
+Section: Merging Periodic and Perpetual Inventory Systems with a Cost Flow Assumption
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Merge a cost flow assumption (FIFO, LIFO, and averaging) with a method of monitoring inventory (periodic or perpetual) to arrive at six different systems for determining reported inventory figures.
+2. Understand that a cost flow assumption is only applied in computing the cost of ending inventory units in a periodic system but is used for each reclassification from inventory to cost of goods sold in a perpetual system.
+3. Calculate ending inventory and cost of goods sold under both a periodic and a perpetual FIFO system.
+4. Recognize that periodic and perpetual FIFO systems will arrive at identical account balances.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092904.html
+
+=================== REQUEST r000046 (1 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: In a Set of Financial Statements, What Information Is Conveyed about Noncurrent Liabilities Such as Bonds?
+Section: The Issuance of Notes and Bonds
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Identify the various terms that are found in a note or bond contract such as face value, stated cash interest rate, and any types of security or covenants.
+2. Record notes and bonds issued at face value where periodic interest payments are made on dates other than the year-end.
+3. Explain the handling of notes and bonds that are sold between interest dates and make the journal entries for both the issuance and the first interest payment.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092979.html
+
+=================== REQUEST r000047 (1 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Rhythm: Sound, Symbol, and Time
+Section: Additional Information
+
+Learning objectives of this section:
+1. Slurs, phrase markings and ties.
+2. Dynamics and common articulations.
+3. Artificial division (“tuplets”).
+4. Syncopation
+5. Introduction to Asymmetrical Meter
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Using the Time Signature Table, graph the following asymmetrical meters. List each written time signature in the First Division row, sum to find component Pulses, then provide one level of Subdivision.
+
+(a) 5/16
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+(b) 5/8
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+(c) 7/8
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+(d) 11/8
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+
+=================== REQUEST r000048 (1 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Pitch:Sound, Symbol, and Tone
+Section: Pitch Notation: Nomenclature and Solfége
+
+Learning objectives of this section:
+1. Understanding how pitches may be labeled.
+2. Understanding solfége syllables as pitch labels and aural reference.
+3. Understand scale degree number notation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+As an Aural Skills drill:
+
+(a) Sing the solfége syllables ascending and descending.
+(b) Concentrate upon and sing Mi-Fa and Ti-Do (diatonic half steps).
+(c) Concentrate upon and sing Do-Re, Re-Mi; Sol-La, La-Ti (whole steps).
+
+(Sing in a comfortable register for now. Do not pronounce the “L” when singing Sol).
+
+=================== REQUEST r000049 (1 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Foundations Scale-Steps and Scales
+Section: Solfége Revisited
+
+Learning objectives of this section:
+1. Solfége systems: a comparison.
+2. The audio-acoustic “trigger.”
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Next, sing the same Natural Minor scale, but use Do–based Minor syllables.
+
+=================== REQUEST r000050 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Energy Changes in Chemical Reactions
+Section: Thermochemistry and Nutrition
+
+Learning objectives of this section:
+1. To understand the relationship between thermochemistry and nutrition.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Conceptual Problems)
+Why do some people initially feel cold after eating a meal and then begin to feel warm?
+
+=================== REQUEST r000051 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: The Periodic Table and Periodic Trends
+Section: Trace Elements in Biological Systems
+
+Learning objectives of this section:
+1. To describe some of the roles of trace elements in biological systems.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+There is some evidence that tin is an essential element in mammals. Based solely on what you know about the chemistry of tin and its position in the periodic table, predict a likely biological function for tin.
+[Solution given in the book: Given: element and data in Table 1.6 "Approximate Elemental Composition of a Typical 70 kg Human"
+Asked for: likely biological function
+From the position of tin in the periodic table, its common oxidation states, and the data in Table 1.6 "Approximate Elemental Composition of a Typical 70 kg Human", predict a likely biological function for the element.
+From its position in the lower part of group 14, we know that tin is a metallic element whose most common oxidation states are +4 and +2. Given the low levels of tin in mammals (140 mg/70 kg human), tin is unlikely to function as a macromineral.]
+
+=================== REQUEST r000052 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Liquids
+Section: Changes of State
+
+Learning objectives of this section:
+1. To calculate the energy changes that accompany phase changes.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Conceptual Problems)
+When frost forms on a piece of glass, crystals of ice are deposited from water vapor in the air. How is this process related to sublimation? Describe the energy changes that take place as the water vapor is converted to frost.
+[Solution given in the book: The formation of frost on a surface is an example of deposition, which is the reverse of sublimation. The change in enthalpy for deposition is equal in magnitude, but opposite in sign, to ΔH_sub, which is a positive number: ΔH_sub = ΔH_fus + ΔH_vap.]
+
+=================== REQUEST r000053 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Solids
+Section: The Arrangement of Atoms in Crystalline Solids
+
+Learning objectives of this section:
+1. To recognize the unit cell of a crystalline solid.
+2. To calculate the density of a solid given its unit cell.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Metallic gold has a face-centered cubic unit cell (part (c) in Figure 12.5 "The Three Kinds of Cubic Unit Cell"). How many Au atoms are in each unit cell?
+[Solution given in the book: Given: unit cell
+Asked for: number of atoms per unit cell
+Using Figure 12.5 "The Three Kinds of Cubic Unit Cell", identify the positions of the Au atoms in a face-centered cubic unit cell and then determine how much each Au atom contributes to the unit cell. Add the contributions of all the Au atoms to obtain the total number of Au atoms in a unit cell.
+As shown in Figure 12.5 "The Three Kinds of Cubic Unit Cell", a face-centered cubic unit cell has eight atoms at the corners of the cube and six atoms on the faces. Because atoms on a face are shared by two unit cells, each counts as 1/2 atom p]
+
+=================== REQUEST r000054 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Solids
+Section: Superconductors
+
+Learning objectives of this section:
+1. To become familiar with the properties of superconductors.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Conceptual Problems)
+How does the formation of Cooper pairs lead to superconductivity?
+
+=================== REQUEST r000055 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Solids
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. To know the characteristic properties of crystalline and amorphous solids.
+2. To recognize the unit cell of a crystalline solid.
+3. To calculate the density of a solid given its unit cell.
+4. To use the cation:anion radius ratio to predict the structures of simple binary compounds.
+5. To understand how x-rays are diffracted by crystalline solids.
+6. To understand the origin and nature of defects in crystals.
+7. To understand the correlation between bonding and the properties of solids.
+8. To describe the electrical properties of a solid using band theory.
+9. To become familiar with the properties of superconductors.
+10. To understand the differences between synthetic and biological polymers.
+11. To become familiar with the properties of some contemporary materials.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Application Problems)
+A large fraction of electrical energy is currently lost as heat during transmission due to the electrical resistance of transmission wires. How could superconducting technology improve the transmission of electrical power? What are some potential drawbacks of this technology?
+
+=================== REQUEST r000056 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Solutions
+Section: Colligative Properties of Solutions
+
+Learning objectives of this section:
+1. To describe the relationship between solute concentration and the physical properties of a solution.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Conceptual Problems)
+Why does the vapor pressure of a solvent decrease when adding a nonvolatile solute?
+
+=================== REQUEST r000057 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Solutions
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. To understand how enthalpy and entropy changes affect solution formation.
+2. To understand the relationship between solubility and molecular structure.
+3. To describe the concentration of a solution in the way that is most appropriate for a particular problem or application.
+4. To understand the relationship among temperature, pressure, and solubility.
+5. To describe the relationship between solute concentration and the physical properties of a solution.
+6. To distinguish between true solutions and solutions with aggregate particles.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Application Problems)
+Phenylpropanolamine hydrochloride is a common nasal decongestant. An aqueous solution of phenylpropanolamine hydrochloride that is sold commercially as a children’s decongestant has a concentration of 6.67 × 10^−3 M. If a common dose is 1.0 mL/12 lb of body weight, how many moles of the decongestant should be given to a 26 lb child?
+[Solution given in the book: 1.4 × 10−5 mol]
+
+=================== REQUEST r000058 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Chemical Equilibrium
+Section: The Concept of Chemical Equilibrium
+
+Learning objectives of this section:
+1. To understand what is meant by chemical equilibrium.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Conceptual Problems)
+Is it correct to say that the reaction has “stopped” when it has reached equilibrium? Explain your answer and support it with a specific example.
+
+=================== REQUEST r000059 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Solubility and Complexation Equilibriums
+Section: Solubility and pH
+
+Learning objectives of this section:
+1. To understand why the solubility of many compounds depends on pH.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Conceptual Problems)
+Because water can autoionize, it reacts with oxides either as a base (as OH^−) or as an acid (as H_3O^+). Do you expect oxides of elements in high oxidation states to be more acidic (reacting with OH^−) or more basic (reacting with H_3O^+) than the corresponding oxides in low oxidation states? Why?
+
+=================== REQUEST r000060 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Electrochemistry
+Section: Electrochemical Cells and Thermodynamics
+
+Learning objectives of this section:
+1. To understand the relationship between cell potential and the equilibrium constant.
+2. To use cell potentials to calculate solution concentrations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Numerical Problems)
+The reduction of Mn(VII) to Mn(s) by H_2(g) proceeds in five steps that can be readily followed by changes in the color of the solution. Here is the redox chemistry:
+
+(1) MnO_4^−(aq) + e^− → MnO_4^2−(aq); E° = +0.56 V (purple → dark green)
+(2) MnO_4^2−(aq) + 2e^− + 4H^+(aq) → MnO_2(s); E° = +2.26 V (dark green → dark brown solid)
+(3) MnO_2(s) + e^− + 4H^+(aq) → Mn^3+(aq); E° = +0.95 V (dark brown solid → red-violet)
+(4) Mn^3+(aq) + e^− → Mn^2+(aq); E° = +1.51 V (red-violet → pale pink)
+(5) Mn^2+(aq) + 2e^− → Mn(s); E° = −1.18 V (pale pink → colorless)
+
+(a) Is the reduction of MnO_4^− to Mn^3+(aq) by H_2(g) spontaneous under standard conditions? What is E°_cell?
+(b) Is the reduction of Mn^3+(aq) to Mn(s) by H_2(g) spontaneous under standard conditions? What is E°_cell?
+
+=================== REQUEST r000061 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Nuclear Chemistry
+Section: The Origin of the Elements
+
+Learning objectives of this section:
+1. To understand how nuclear transmutation reactions lead to the formation of the elements in stars and how they can be used to synthesize transuranium elements.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Numerical Problems)
+At the end of a star’s life cycle, it can collapse, resulting in a supernova explosion that leads to the formation of heavy elements by multiple neutron-capture events. Write a balanced nuclear reaction for the formation of each isotope during such an explosion.
+
+(a) ^106Pd from nickel-58
+(b) selenium-79 from iron-56
+
+=================== REQUEST r000062 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: The p-Block Elements
+Section: The Elements of Group 15 (The Pnicogens)
+
+Learning objectives of this section:
+1. To understand the trends in properties and reactivity of the group 14 elements: the pnicogens.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Conceptual Problems)
+Nitrogen is the first diatomic molecule in the second period of elements. Why is N_2 the most stable form of nitrogen? Draw its Lewis electron structure. What hybrid orbitals are used to describe the bonding in this molecule? Is the molecule polar?
+
+=================== REQUEST r000063 (1 exercises) ===================
+Book: Handbook for Writers, v. 1.0
+Chapter: Drafting
+Section: Using a Variety of Sentence Formats
+
+Learning objectives of this section:
+1. Recognize the need for varied sentence formats.
+2. Know how to use variety to start sentences.
+3. Understand how to vary sentences by making changes within the sentences.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Rewrite this sentence so that it begins with an adverb:
+
+My roommate found my cell phone.
+
+=================== REQUEST r000064 (1 exercises) ===================
+Book: Handbook for Writers, v. 1.0
+Chapter: Sentence Building
+Section: Incorporating Core Sentence Components (Avoiding Fragments)
+
+Learning objectives of this section:
+1. Recognize fragments.
+2. Convert fragments to complete sentences.
+3. Write complete sentences.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Decide whether each of the following items is a sentence or a fragment. For each fragment, identify whether the subject or predicate is missing and then rewrite each fragment so that it is a sentence.
+
+(a) Broke his leg when he fell off his bike.
+(b) Which way are you going to go?
+(c) With her long, dark hair; her flowing dress; and her high heels.
+(d) Walked for an hour after the rain started.
+(e) Beth lives east of the high school but north of where I live.
+
+=================== REQUEST r000065 (1 exercises) ===================
+Book: Human Relations, v. 1.0
+Chapter: What Is Human Relations?
+Section: Human Relations: Personality and Attitude Effects
+
+Learning objectives of this section:
+1. Be able to define personality and attitudes.
+2. Explain how your attitude and personality has an effect in the workplace.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Visit http://www.thecolorcode.com. Find the section that allows you to take the personality test for free, take the test, and then review the results. What color are you? How does this impact how you relate to others either at school or at work?
+
+=================== REQUEST r000066 (1 exercises) ===================
+Book: Human Relations, v. 1.0
+Chapter: Handle Conflict and Negotiation
+Section: Ethical and Cross-Cultural Negotiations
+
+Learning objectives of this section:
+1. Consider the role of ethics when negotiating with others.
+2. Consider the role of national culture in your negotiations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Is the goal of negotiation to maximize your economic outcome at all costs? Why or why not? Is it ethical to do so?
+
+=================== REQUEST r000067 (1 exercises) ===================
+Book: Human Resource Management, v. 1.0
+Chapter: Compensation and Benefits
+Section: Goals of a Compensation Plan
+
+Learning objectives of this section:
+1. Be able to explain the goals of a compensation plan.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Visit a website that gives salary information for a variety of jobs, such as http://www.salary.com. Using the search box, type in your ideal job and research salary information. What is the median salary for the job you searched? What is the lowest salary you would be willing to accept for this job? At which point would you be completely satisfied with the pay for this job?
+
+=================== REQUEST r000068 (1 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Google: Search, Online Advertising, and Beyond…
+Section: Customer Profiling and Behavioral Targeting
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Be familiar with various tracking technologies and how they are used for customer profiling and ad targeting.
+2. Understand why customer profiling is both valuable and controversial.
+3. Recognize steps that organizations can take to help ease consumer and governmental concerns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+What is the danger of checking the “remember me” box on a public Web browser?
+
+=================== REQUEST r000069 (1 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Understanding Software: A Primer for Managers
+Section: Operating Systems
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Understand what an operating system is and why computing devices require operating systems.
+2. Appreciate how embedded systems extend Moore’s Law, allowing firms to create “smarter” products and services
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Some ATM machines use Windows. Why would an ATM manufacturer choose to build its systems owing Windows? Why might it want to avoid this? Are there other non-PC devices you’ve encountered that were running some form of Windows?
+
+=================== REQUEST r000070 (1 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Software in Flux: Partly Cloudy and Sometimes Free
+Section: Open Source
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Define open source software and understand how it differs from conventional offerings.
+2. Provide examples of open source software and how firms might leverage this technology.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Who develops it today?
+
+=================== REQUEST r000071 (1 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: The Data Asset: Databases, Business Intelligence, and Competitive Advantage
+Section: Data, Information, and Knowledge
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Understand the difference between data and information.
+2. Know the key terms and technologies associated with data organization and management.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Research to find additional examples of organizations that made bad decisions based on bad data. Report your examples to your class. What was the end result of the examples you’re citing (e.g., loss, damage, or other outcome)? What could managers have done to prevent problems in the cases that you cited? What role did technology play in the examples that you cite? What role did people or procedural issues play?
+
+=================== REQUEST r000072 (1 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: The Data Asset: Databases, Business Intelligence, and Competitive Advantage
+Section: Data Asset in Action: Technology and the Rise of Wal-Mart
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Understand how Wal-Mart has leveraged information technology to become the world’s largest retailer.
+2. Be aware of the challenges that face Wal-Mart in the years ahead.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+What steps has Wal-Mart taken to protect its data from competitors?
+
+=================== REQUEST r000073 (1 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 2.0
+Chapter: The Data Asset: Databases, Business Intelligence, and Competitive Advantage
+Section: Where Does Data Come From?
+
+Learning objectives of this section:
+1. Understand various internal and external sources for enterprise data.
+2. Recognize the function and role of data aggregators, the potential for leveraging third-party data, the strategic implications of relying on externally purchased data, and key issues associated with aggregators and firms that leverage externally sourced data.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Make a list of the kind of data you might give up when using a cash register, a Web site, or a loyalty card, or when calling a firm’s customer support line. How might firms leverage this data to better serve you and improve their performance?
+
+=================== REQUEST r000074 (1 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 2.0
+Chapter: Google in Three Parts: Search, Online Advertising, and Beyond
+Section: Ad Networks—Distribution beyond Search
+
+Learning objectives of this section:
+1. Understand ad networks, and how ads are distributed and served based on Web site content.
+2. Recognize how ad networks provide advertiser reach and support niche content providers.
+3. Be aware of content adjacency problems and their implications.
+4. Know the strategic factors behind ad network appeal and success.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+What is the content adjacency problem? Why does it occur? What classifications of Web sites might be particularly susceptible to the content adjacency problem? What can advertisers do to minimize the likelihood that a content adjacency problem will occur?
+
+=================== REQUEST r000075 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Review of Real Numbers and Absolute Value
+
+Learning objectives of this section:
+1. Review the set of real numbers.
+2. Review the real number line and notation.
+3. Define the geometric and algebraic definition of absolute value.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Topic Exercises > Part B: Number Line and Notation)
+Shared instruction: Fill in the blank with <, =, or >.
+− ( − ( − 2/3 ) ) _____ − ( − 1/2 )
+[Solution given in the book: <]
+
+=================== REQUEST r000076 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Operations with Real Numbers
+
+Learning objectives of this section:
+1. Review the properties of real numbers.
+2. Simplify expressions involving grouping symbols and exponents.
+3. Simplify using the correct order of operations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Working with Real Numbers)
+Shared instruction: Perform the operations. Reduce all fractions to lowest terms.
+− 1 − ( − 1 ) − 1
+
+=================== REQUEST r000077 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Polynomials and Their Operations
+
+Learning objectives of this section:
+1. Identify a polynomial and determine its degree.
+2. Add and subtract polynomials.
+3. Multiply and divide polynomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying Polynomials)
+Shared instruction: Multiply.
+(( x − 3 ))^2
+
+=================== REQUEST r000078 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Solving Linear Inequalities with One Variable
+
+Learning objectives of this section:
+1. Identify linear inequalities and check solutions.
+2. Solve linear inequalities and express the solutions graphically on a number line and in interval notation.
+3. Solve compound linear inequalities and express the solutions graphically on a number line and in interval notation.
+4. Solve applications involving linear inequalities and interpret the results.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Compound Inequalities)
+Shared instruction: Graph all solutions on a number line and provide the corresponding interval notation.
+− 4 ≤ 11 − 5 t < 31
+[Solution given in the book: ( − 4 , 3 ] ;
+
+[image]]
+
+=================== REQUEST r000079 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Graphing the Basic Functions
+
+Learning objectives of this section:
+1. Define and graph seven basic functions.
+2. Define and graph piecewise functions.
+3. Evaluate piecewise defined functions.
+4. Define the greatest integer function.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Piecewise Functions)
+Shared instruction: Graph the piecewise functions.
+f ( x ) = [ [ 0.5 x ] ]
+[Solution given in the book: [image]]

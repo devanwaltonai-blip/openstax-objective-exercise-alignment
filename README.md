@@ -1,10 +1,10 @@
 # Open Textbook Objective–Exercise Alignment Corpus
 
-**Version 0.3 (pre-release, 11 December 2026).** The text and structure are collected and cleaned. The labels described below are designed, piloted and costed, and have not been run yet. What changed since earlier versions is in the [changelog](CHANGELOG.md). Up to version 0.2 this was the *OpenStax Objective–Exercise Alignment Corpus*; version 0.3 adds a second publisher, so the name no longer fits. The repository keeps its first name.
+**Version 0.3 (pre-release, 11 December 2026).** The text and structure are collected and cleaned. The labels described below are designed and piloted. A first stage of labelling is done (240 exercises, in `runs/`); the rest is planned in stages in the [run book](docs/credit_plan.md). What changed since earlier versions is in the [changelog](CHANGELOG.md). Up to version 0.2 this was the *OpenStax Objective–Exercise Alignment Corpus*; version 0.3 adds a second publisher, so the name no longer fits. The repository keeps its first name.
 
 This dataset pairs the stated learning objectives of open college textbooks with the practice exercises written for the same section. It is built to answer a question instructional designers have mostly studied one course at a time: do the exercises students practise on ask for the thinking the objectives promise?
 
-[Project page](https://devanwaltonai-blip.github.io/openstax-objective-exercise-alignment/) · [Methods and data dictionary](docs/methods.md) · [Sources and licences](docs/sources.md) · [Coverage by book](docs/coverage.md) · [Limits, ethics and privacy](docs/limits_ethics_privacy.md) · [Labelling budget and run book](docs/credit_plan.md) · [Where to submit](docs/venues.md)
+[Project page](https://devanwaltonai-blip.github.io/openstax-objective-exercise-alignment/) · [Methods and data dictionary](docs/methods.md) · [Sources and licences](docs/sources.md) · [Coverage by book](docs/coverage.md) · [Limits, ethics and privacy](docs/limits_ethics_privacy.md) · [Labelling plan and run book](docs/credit_plan.md) · [Where to submit](docs/venues.md)
 
 ## What is in it
 
@@ -91,6 +91,8 @@ Each core exercise gets: cognitive level (revised Bloom, six levels), knowledge 
 
 A pilot on 120 exercises from 21 books, coded twice independently with the first version of the instructions, reached Cohen's kappa 0.94 for cognitive level (0.98 quadratic-weighted, every disagreement within one level), 0.97 for knowledge type, 0.98 for format and 0.87 for alignment. Both pilot coders were runs of the same AI model, so this shows the instructions are consistent, not that the labels are valid. The pilot used OpenStax exercises only. Validity rests on the human-coded sample in `gold/`, which is not coded yet.
 
+The labelling itself runs in stages, by AI model sessions inside the Claude Duet app. Stage 1 (11 December 2026) coded the 240 Saylor Academy validation exercises twice with the current instructions: kappa 0.91 for cognitive level, 0.92 for knowledge type, 0.91 for format and 0.76 for alignment, again between two sessions of one model. The labels are in `runs/inapp-stage1-saylor-validation/`. Labelling of OpenStax exercises is on hold while OpenStax's guidance on use with AI tools is settled; see the [run book](docs/credit_plan.md).
+
 ## Rebuild it
 
 ```bash
@@ -105,13 +107,13 @@ python3 pipeline/03_build_dataset.py --parsed /tmp/parsed-openstax /tmp/parsed-s
 python3 pipeline/07_report_tables.py --data data/v0.3 --docs docs
 ```
 
-Steps 1 to 3 need Python 3, git and, for the Saylor Academy pages, the `lxml` package. They cost nothing. Step 4 (`pipeline/04_annotate.py`) is the labelling step that spends API credits; read the [run book](docs/credit_plan.md) first.
+Steps 1 to 3 need Python 3, git and, for the Saylor Academy pages, the `lxml` package. They cost nothing. Step 4 is the labelling: `pipeline/04_annotate.py prepare` builds the requests for free, and `pipeline/04b_inapp_labels.py` packs and checks them for coding in stages; read the [run book](docs/credit_plan.md) first.
 
 ## Licence and attribution
 
 The exercise and objective text is the work of the books' publishers and authors. Each row carries its licence: 72 OpenStax books are under CC BY-NC-SA 4.0 and 15 under CC BY 4.0; all 82 Saylor Academy books are under CC BY-NC-SA 3.0. Because most of the text is share-alike and non-commercial, the dataset as a whole is released under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), which the 3.0 licence allows for adaptations. `books.csv` has a ready attribution line for every book.
 
-- **OpenStax rows:** credit OpenStax, name the book and link to its free version. Commercial use of the NC-licensed text needs OpenStax's permission.
+- **OpenStax rows:** credit OpenStax, name the book and link to its free version. Commercial use of the NC-licensed text needs OpenStax's permission, and OpenStax says its books may not be used to train large language models without its permission.
 - **Saylor Academy rows:** each book's licence page says it "was adapted by Saylor Academy under a Creative Commons Attribution-NonCommercial-ShareAlike 3.0 License without attribution as requested by the work's original creator or licensor", and asks to be cited as "Publisher: Saylor Academy, Year Published: 2012". Credit them that way. This dataset does not name the original publisher or authors of those books, and reuse should not add those names.
 
 See [LICENSE.md](LICENSE.md).

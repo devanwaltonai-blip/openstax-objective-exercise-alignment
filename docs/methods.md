@@ -72,7 +72,7 @@ The OpenStax reader ran over all 53 repositories with no parse errors.
 
 ### Procedure
 
-1. **Model labelling.** `04_annotate.py` sends one section at a time (its objectives, with any lead-in sentence, and up to eight of its exercises) with the codebook as instructions and a fixed output schema. The plan is one model over the whole core set, a second model over a 30,000-exercise sample spread across subjects for an agreement score, and a repeat of a subset with the first model for test-retest stability. Sampled items where the two models differ are re-coded at higher effort and flagged. (Up to version 0.2 the plan had both models label everything; at 101,293 exercises that no longer fits the budget. See the [run book](credit_plan.md).)
+1. **Model labelling.** `04_annotate.py prepare` builds one request per section (its objectives, with any lead-in sentence, and up to eight of its exercises). Since 11 December 2026 the coding is done in stages by assistant sessions inside the Claude Duet app, not through the API: `04b_inapp_labels.py` puts the requests into text packets, each packet goes to a fresh coder session with the codebook, and the same script validates every returned row. One section in ten is coded a second time by a separate session for a consistency figure. Compared with an API batch run, the model's settings are not fixed or visible, each session also runs under the app's own instructions, and only a token total per session is recorded, so exact reproduction is harder; the packets, label files and checker are published for that reason. How much of the corpus gets labelled depends on the author's credit; if it is a part, it will be a documented random sample of whole sections within discipline. OpenStax text is on hold until the publisher's guidance on AI tools is settled. See the [run book](credit_plan.md).
 2. **Human validation.** `05_gold_sample.py` drew 600 core exercises and 300 objectives from the OpenStax books (version 0.2), stratified by discipline with square-root allocation (so mathematics, 62% of that core set, takes 37% of the sample), one exercise per section. For version 0.3 a supplementary sample of 240 exercises and 121 objectives was drawn from the Saylor Academy books with the same design, leaving the first sample untouched. Two people code them independently from the same codebook, disagreements are settled by discussion, and the settled codes are the reference. The 120 pilot exercises are excluded because they shaped the codebook. Sampling weights are in the key files.
 3. **Reporting.** `06_agreement.py` gives raw agreement and Cohen's kappa per field, quadratic-weighted kappa for the ordered Bloom scale, and set overlap for the objective links. The paper should report human–human, model–human and model–model agreement, by discipline and by publisher.
 4. **Structural checks.** Objective numbers returned by a coder must exist in the section; every exercise in a request must come back exactly once; refusals and truncated outputs are logged and re-queued.
@@ -90,6 +90,20 @@ Two independent passes of the same AI model coded 120 exercises from 21 sections
 | Objective links | 0.942 exact match | mean Jaccard 0.95 |
 
 The five Bloom disagreements were remember/understand (3) and understand/apply (2). The coders' notes on unclear cases led to the current codebook: rules for "explain why" questions when the section text is not shown, for classifying a case against a definition, for direct versus partial alignment, for cut-off text and mismatched image descriptions, and for format edge cases. The pilot's version of the codebook is kept beside its results. Same-model agreement overstates reliability; it does not replace the human sample.
+
+### Stage 1 of the in-app labelling (11 December 2026)
+
+Two separate sessions of one model (Claude Opus 5.5, as the sessions reported) each coded the 240 Saylor Academy validation exercises with the current codebook. Files: `runs/inapp-stage1-saylor-validation/`.
+
+| Field | Raw agreement | Cohen's kappa |
+|---|---:|---:|
+| Bloom level | 0.938 | 0.907 (quadratic-weighted 0.930; 96.7% within one level) |
+| Knowledge type | 0.950 | 0.919 |
+| Format | 0.942 | 0.914 |
+| Alignment | 0.875 | 0.760 |
+| Objective links | 0.887 exact match | mean Jaccard 0.929 |
+
+Of the 15 Bloom disagreements, 6 were understand against analyze and 4 understand against apply; 26 of the 30 alignment disagreements were direct against partial. Each coder flagged 39 exercises as depending on material that is not shown. This is test-retest consistency of one model on a second publisher. It says nothing yet about validity, which waits for the human coding of the same 240 exercises.
 
 ### Leading-verb baseline
 
@@ -123,4 +137,4 @@ Baseline: `lexical_scores`, `lexical_best_objective_id`.
 One core exercise per row in the compact form the labelling step reads: `item_id`, `publisher`, `book`, `subject`, `chapter_title`, `section_title`, `role`, `group_titles`, `instruction`, `candidate_scope`, `problem`, `solution` (first 1,500 characters), `objectives` (number, id, text), `objectives_lead_in`. When the candidates are chapter objectives, the request says so and the codebook tells the coder to treat them as the listed objectives.
 
 ### Label files (after the labelling step)
-`runs/<run>/annotations.jsonl`: `item_id`, `unit` (items or objectives), `annotator` (model identifier or coder name), `effort`, `run`, then the fields of the relevant codebook.
+`runs/<run>/annotations.jsonl`: `item_id`, `unit` (items or objectives), `annotator` (model identifier or coder name), `effort` (API runs only), `run`, then the fields of the relevant codebook.

@@ -1,0 +1,1538 @@
+PACKET p002.txt: 80 requests, 80 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000080 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Solving Absolute Value Equations and Inequalities
+
+Learning objectives of this section:
+1. Review the definition of absolute value.
+2. Solve absolute value equations.
+3. Solve absolute value inequalities.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Absolute Value Inequalities)
+Shared instruction: Solve and graph the solution set.
+5 | 4 − 3 x | − 10 ≤ 0
+[Solution given in the book: [ 2/3 , 2 ] ;
+
+[image]]
+
+=================== REQUEST r000081 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+5 | 1/3 x − 1/2 | > 5/6
+[Solution given in the book: ( − ∞ , 1 ) ∪ ( 2 , ∞ ) ;
+
+[image]]
+
+=================== REQUEST r000082 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Matrices and Gaussian Elimination
+
+Learning objectives of this section:
+1. Use back substitution to solve linear systems in upper triangular form.
+2. Convert linear systems to equivalent augmented matrices.
+3. Use matrices and Gaussian elimination to solve linear systems.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Matrices and Gaussian Elimination)
+Shared instruction: Solve using matrices and Gaussian elimination.
+{ [6 x − 8 y, =, 1; − 3 x + 4 y, =, − 1]
+
+=================== REQUEST r000083 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Determinants and Cramer’s Rule
+
+Learning objectives of this section:
+1. Calculate the determinant of a 2×2 matrix.
+2. Use Cramer’s rule to solve systems of linear equations with two variables.
+3. Calculate the determinant of a 3×3 matrix.
+4. Use Cramer’s rule to solve systems of linear equations with three variables.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Linear Systems with Two Variables)
+Shared instruction: Solve using Cramer’s rule.
+{ [2 x + 3 y, =, − 1; 3 x + 4 y, =, − 2]
+
+=================== REQUEST r000084 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Solving Systems of Inequalities with Two Variables
+
+Learning objectives of this section:
+1. Check solutions to systems of inequalities with two variables.
+2. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Solving Systems of Inequalities)
+Shared instruction: Graph the solution set.
+{ [3 x − 2 y > 6; 5 x + 2 y > 8; − 3 x + 4 y ≤ 4]
+[Solution given in the book: [image]]
+
+=================== REQUEST r000085 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 11)
+Factor: 81 x^4 y + 3 x y^4 .
+[Solution given in the book: The terms are not perfect squares or perfect cubes. However, notice that they do have a common factor. First, factor out the GCF, 3 x y .
+81 x^4 y + 3 x y^4 = 3 x y ( 27 x^3 + y^3 )
+The resulting binomial factor is a sum of cubes with a = 3 x and b = y .
+[81 x^4 y + 3 x y^4, =, 3 x y ( 27 x^3 + y^3 ); , =, 3 x y ( 3 x + y ) ( 9 x^2 − 3 x y + y^2 )]
+Answer: 3 x y ( 3 x + y ) ( 9 x^2 − 3 x y + y^2 )]
+
+=================== REQUEST r000086 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solve Polynomial Equations by Factoring
+
+Learning objectives of this section:
+1. Review general strategies for factoring.
+2. Solve polynomial equations by factoring.
+3. Find roots of a polynomial function.
+4. Find polynomial equations given the solutions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Finding Equations with Given Solutions)
+Shared instruction: Find a function with the given roots.
+−5, 0, 2
+
+=================== REQUEST r000087 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Rational Functions: Multiplication and Division
+
+Learning objectives of this section:
+1. Identify restrictions to the domain of a rational function.
+2. Simplify rational functions.
+3. Multiply and divide rational functions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Simplifying Rational Functions)
+Shared instruction: Simplify the given rational expressions. Assume all variable expressions in the denominator are nonzero.
+(x^4 y − x^2 y^3)/(x^3 y + 2 x^2 y^2 + x y^3)
+
+=================== REQUEST r000088 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Rational Functions: Addition and Subtraction
+
+Learning objectives of this section:
+1. Add and subtract rational functions.
+2. Simplify complex rational expressions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Adding and Subtracting Rational Functions)
+Shared instruction: Given f and g , simplify the sum f + g and difference f − g . Also, state the domain using interval notation.
+f ( x ) = (x − 2)/(x + 2) , g ( x ) = (x + 2)/(x − 2)
+[Solution given in the book: ( f + g ) ( x ) = (2 ( x^2 + 4 ))/(( x + 2 ) ( x − 2 )) ; ( f − g ) ( x ) = − (8 x)/(( x + 2 ) ( x − 2 )) ; Domain: ( − ∞ , − 2 ) ∪ ( − 2 , 2 ) ∪ ( 2 , ∞ )]
+
+=================== REQUEST r000089 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Identify and evaluate polynomial functions.
+2. Add and subtract functions.
+3. Multiply and divide functions.
+4. Add functions graphically.
+5. Determine the greatest common factor (GCF) of monomials.
+6. Factor out the GCF of a polynomial.
+7. Factor a four-term polynomial by grouping.
+8. Factor special binomials.
+9. Factor trinomials of the form x^2 + b x + c .
+10. Factor trinomials of higher degree.
+11. Factor trinomials of the form a x^2 + b x + c .
+12. Factor trinomials using the AC method.
+13. Review general strategies for factoring.
+14. Solve polynomial equations by factoring.
+15. Find roots of a polynomial function.
+16. Find polynomial equations given the solutions.
+17. Identify restrictions to the domain of a rational function.
+18. Simplify rational functions.
+19. Multiply and divide rational functions.
+20. Add and subtract rational functions.
+21. Simplify complex rational expressions.
+22. Solve rational equations.
+23. Solve literal equations, or formulas, involving rational expressions.
+24. Solve applications involving the reciprocal of unknowns.
+25. Solve applications involving uniform motion (distance problems).
+26. Solve work-rate applications.
+27. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Applications and Variation)
+Shared instruction: Construct a mathematical model given the following:
+y varies inversely as x, where y = 3 when x = −2.
+
+=================== REQUEST r000090 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Roots and Radicals
+
+Learning objectives of this section:
+1. Identify and evaluate square and cube roots.
+2. Determine the domain of functions involving square and cube roots.
+3. Evaluate nth roots.
+4. Simplify radicals using the product and quotient rules for radicals.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Simplifying Radicals)
+Shared instruction: Rewrite the following as a radical expression with coefficient 1.
+3 root[4](2)
+
+=================== REQUEST r000091 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Adding and Subtracting Radical Expressions
+
+Learning objectives of this section:
+1. Add and subtract like radicals.
+2. Simplify radical expressions involving like radicals.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Radical Expressions)
+Shared instruction: Simplify. (Assume all radicands containing variable expressions are positive.)
+root[3](27 x^4 y) − root[3](8 x y^3) + x root[3](64 x y) − y root[3](x)
+[Solution given in the book: 7 x root[3](x y) − 3 y root[3](x)]
+
+=================== REQUEST r000092 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Multiplying and Dividing Radical Expressions
+
+Learning objectives of this section:
+1. Multiply radical expressions.
+2. Divide radical expressions.
+3. Rationalize the denominator.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 5)
+Multiply: root[3](6 x^2 y) ( root[3](9 x^2 y^2) − 5 ⋅ root[3](4 x y) ) .
+[Solution given in the book: Apply the distributive property, and then simplify the result.
+[root[3](6 x^2 y) ( root[3](9 x^2 y^2) − 5 ⋅ root[3](4 x y) ), =, root[3](6 x^2 y) ⋅ root[3](9 x^2 y^2) − root[3](6 x^2 y) ⋅ 5 root[3](4 x y); , =, root[3](54 x^4 y^3) − 5 root[3](24 x^3 y^2); , =, root[3](27 ⋅ 2 ⋅ x ⋅ x^3 ⋅ y^3) − 5 root[3](8 ⋅ 3 ⋅ x^3 ⋅ y^2); , =, 3 x y root[3](2 x) − 5 ⋅ 2 x root[3](3 y^2); , =, 3 x y root[3](2 x) − 10 x root[3](3 y^2)]
+Answer: 3 x y root[3](2 x) − 10 x root[3](3 y^2)]
+
+=================== REQUEST r000093 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+y = x^2 + 4 x
+
+=================== REQUEST r000094 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Composition and Inverse Functions
+
+Learning objectives of this section:
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Inverse Functions)
+Shared instruction: Find the inverses of the following functions.
+f ( x ) = (( x − 5 ))^2 , x ≥ 5
+[Solution given in the book: f^(− 1) ( x ) = sqrt(x) + 5]
+
+=================== REQUEST r000095 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Exponential Functions and Their Graphs
+
+Learning objectives of this section:
+1. Identify and evaluate exponential functions.
+2. Sketch the graph of exponential functions and determine the domain and range.
+3. Identify and graph the natural exponential function.
+4. Apply the formulas for compound interest.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Exponential Functions)
+Shared instruction: Sketch the function and determine the domain and range. Draw the horizontal asymptote with a dashed line.
+g ( x ) = 2^(− x) − 3
+[Solution given in the book: [image]
+
+Domain: ( − ∞ , ∞ ) ; Range: ( − 3 , ∞ )]
+
+=================== REQUEST r000096 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Properties of the Logarithm
+
+Learning objectives of this section:
+1. Apply the inverse properties of the logarithm.
+2. Expand logarithms using the product, quotient, and power rule for logarithms.
+3. Combine logarithms into a single logarithm with coefficient 1.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Product, Quotient, and Power Properties of Logarithms)
+Shared instruction: Write as a single logarithm with coefficient 1.
+− 2 log_5 x + 3/5 log_5 y
+
+=================== REQUEST r000097 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve:
+2^(3 x − 1) = 16
+
+=================== REQUEST r000098 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Distance, Midpoint, and the Parabola
+
+Learning objectives of this section:
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Distance and Midpoint Formulas)
+Shared instruction: Find a so that the distance d between the points is equal to the given quantity.
+( a , 1 ) and ( 5 , 3 ) ; d = sqrt(13) units
+
+=================== REQUEST r000099 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Circles
+
+Learning objectives of this section:
+1. Graph a circle in standard form.
+2. Determine the equation of a circle given its graph.
+3. Rewrite the equation of a circle in standard form.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 5)
+Determine the center and radius: 4 x^2 + 4 y^2 − 8 x + 12 y − 3 = 0 .
+[Solution given in the book: We can obtain the general form by first dividing both sides by 4.
+[(4 x^2 + 4 y^2 − 8 x + 12 y − 3)/4, =, 0/4; x^2 + y^2 − 2 x + 3 y − 3/4, =, 0]
+Now that we have the general form for a circle, where both terms of degree two have a leading coefficient of 1, we can use the steps for rewriting it in standard form. Begin by adding 3/4 to both sides and group variables that are the same.
+( x^2 − 2 x + ___ ) + ( y^2 + 3 y + ___ ) = 3/4
+Next complete the square for both groupings. Use (( (− 2)/2 ))^2 = (( − 1 ))^2 = 1 for the first grouping and (( 3/2 ))^2 = 9/4 for the second grouping.
+[( x^2 − 2 x]
+
+=================== REQUEST r000100 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Hyperbolas
+
+Learning objectives of this section:
+1. Graph a hyperbola in standard form.
+2. Determine the equation of a hyperbola given its graph.
+3. Rewrite the equation of a hyperbola in standard form.
+4. Identify a conic section given its equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Hyperbola in Standard Form)
+Shared instruction: Given the equation of a hyperbola in standard form, determine its center, which way the graph opens, and the vertices.
+((( x − 6 ))^2)/16 − ((( y + 4 ))^2)/9 = 1
+[Solution given in the book: Center: ( 6 , − 4 ) ; a = 4 ; b = 3 ; opens left and right; vertices: ( 2 , − 4 ) , ( 10 , − 4 )]
+
+=================== REQUEST r000101 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Sequences, Series, and the Binomial Theorem
+Section: Introduction to Sequences and Series
+
+Learning objectives of this section:
+1. Find any element of a sequence given a formula for its general term.
+2. Use sigma notation and expand corresponding series.
+3. Distinguish between a sequence and a series.
+4. Calculate the nth partial sum of sequence.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Series)
+Shared instruction: Evaluate.
+∑[k = 1][5] 3 k
+[Solution given in the book: 45]
+
+=================== REQUEST r000102 (1 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Culture and Business
+Section: Understanding How Culture Impacts Local Business Practices
+
+Learning objectives of this section:
+1. Identify the ways that culture can impact how we do business.
+2. Understand the aspects of business most impacted by culture.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+If you are working for a small or entrepreneurial company, what are some of the challenges you may face when trying to do business in a new country? What are some advantages?
+
+=================== REQUEST r000103 (1 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: World Economies
+Section: Developing World
+
+Learning objectives of this section:
+1. Understand what the developing world is.
+2. Identify the major developing economies and regions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Select one developing country. Utilize a combination of the World Factbook at https://www.cia.gov/library/publications/the-world-factbook/geos/xx.html and the HDI at http://hdr.undp.org/en/statistics/, and formulate an opinion of why you think the country is a developing country. Identify its per capita GDP and HDI ranking to assess its level of development.
+
+=================== REQUEST r000104 (1 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: International Expansion and Global Market Opportunity Assessment
+Section: International Expansion and Global Market Opportunity Assessment
+
+Learning objectives of this chapter (the section lists none of its own):
+1. What are the inputs into global strategic move choices?
+2. What are the components of PESTEL analysis and the factors that favor globalization?
+3. What are the traditional entry modes for international expansion?
+4. How can you use the CAGE model of market assessment?
+5. What is the importance of and inputs into scenario analysis?
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Opening Case Exercises)
+Shared instruction: (AACSB: Ethical Reasoning, Multiculturalism, Reflective Thinking, Analytical Skills)
+After the Otto Group failed in its first effort to enter the US market with Spiegel, why would it try again?
+
+=================== REQUEST r000105 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: The Ricardian Theory of Comparative Advantage
+Section: Definitions: Absolute and Comparative Advantage
+
+Learning objectives of this section:
+1. Learn how to define labor productivity and opportunity cost within the context of the Ricardian model.
+2. Learn to identify and distinguish absolute advantage and comparative advantage.
+3. Learn to identify comparative advantage via two methods: (1) by comparing opportunity costs and (2) by comparing relative productivities.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Consider a Ricardian model with two countries, England and Portugal, producing two goods, wine and corn. Suppose the unit labor requirements in wine production are a_LW^Eng = 1/3 hour per liter and a_LW^Port = 1/2 hour per liter, while the unit labor requirements in corn are a_LC^Eng = 1/4 hour per kilogram and a_LC^Port = 1/2 hour per kilogram.
+
+(a) What is labor productivity in the wine industry in England and in Portugal?
+(b) What is the opportunity cost of corn production in England and in Portugal?
+(c) Which country has the absolute advantage in wine? In corn?
+(d) Which country has the comparative advantage in wine? In corn?
+
+=================== REQUEST r000106 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: The Ricardian Theory of Comparative Advantage
+Section: A Ricardian Numerical Example
+
+Learning objectives of this section:
+1. Using a numerical example similar to one used by David Ricardo, learn how specialization in one’s comparative advantage good can raise world productive efficiency.
+2. Learn how both countries can consume more of both goods after trade.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Consider a Ricardian model with two countries, the United States and the EU, producing two goods, soap bars and toothbrushes. Suppose the productivities are a_LS^US = 2 soap bars per worker, a_LS^E = 4 soap bars per worker, a_LT^US = 8 toothbrushes per worker, and a_LT^E = 4 toothbrushes per worker. Assume the United States has 3,200 workers and the EU has 4,000 workers.
+
+(a) Plot the PPFs for both countries.
+(b) Determine how much each country would produce if it specialized in its comparative advantage good.
+(c) Now choose a plausible autarky production point on each country’s PPF such that the world output of each good is exceeded by the outputs determined in part b.
+(d) Determine a terms of trade between the two countries that will assure that both countries can consume more of both goods after trade.
+
+=================== REQUEST r000107 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: The Ricardian Theory of Comparative Advantage
+Section: The Welfare Effects of Free Trade: Aggregate Effects
+
+Learning objectives of this section:
+1. Learn how national welfare can rise for both countries when moving to free trade in a Ricardian model.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Suppose each country specialized in the wrong good. Depict an equilibrium using the free trade prices in each country to show why national welfare would fall in free trade relative to autarky.
+
+=================== REQUEST r000108 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: Factor Mobility and Income Redistribution
+Section: The Production Possibility Frontier in the Immobile Factor Model
+
+Learning objectives of this section:
+1. Learn how the immobile factor model’s production possibility frontier (PPF) is drawn and how it compares with the Ricardian model’s PPF.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Jeopardy Questions. As in the popular television game show, you are given an answer to a question and you must respond with the question. For example, if the answer is “a tax on imports,” then the correct question is “What is a tariff?”
+
+(a) A description of the production possibility set in the immobile factor model.
+(b) Of true or false, the opportunity cost of cheese production is not defined in the immobile factor model.
+(c) Of true or false, the production point (0, 0) is a part of the production possibility set in the immobile factor model.
+(d) Of true or false, the production point (0, 0) is a part of the production possibility frontier in the immobile factor model.
+
+=================== REQUEST r000109 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: The Heckscher-Ohlin (Factor Proportions) Model
+Section: Dynamic Income Redistribution and Trade
+
+Learning objectives of this section:
+1. Integrate the results of income redistribution from three separate models: the immobile factor model, the specific factor (SF) model, and the Heckscher-Ohlin (H-O) model.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Jeopardy Questions. As in the popular television game show, you are given an answer to a question and you must respond with the question. For example, if the answer is “a tax on imports,” then the correct question is “What is a tariff?”
+
+(a) Of increase, decrease, stay the same, or ambiguous, this is the effect of trade liberalization on the real income of nationally scarce workers in the import-competing industry in the long run in a dynamic model in which both factors are immobile between industries in the short run, capital is immobile in the medium run, and both factors are mobile in the long run.
+(b) Of increase, decrease, stay the same, or ambiguous, this is the effect of trade liberalization on the real income of nationally abundant capital in the import-competing industry in the short run in a dynamic model in which both factors are immobile between industries in the short run, capital is immobile in the medium run, and both factors are mobile in the long run.
+(c) Of increase, decrease, stay the same, or ambiguous, this is the effect of trade liberalization on the real income of nationally abundant capital in the export industry in the medium run in a dynamic model in which both factors are immobile between industries in the short run, capital is immobile in the medium run, and both factors are mobile in the long run.
+(d) Of increase, decrease, stay the same, or ambiguous, this is the effect of trade liberalization on the real income of nationally scarce capital in the export industry in the long run in a dynamic model in which both factors are immobile between industries in the short run, capital is immobile in the medium run, and both factors are mobile in the long run.
+(e) Of increase, decrease, stay the same, or ambiguous, this is the effect of trade liberalization on the real income of nationally scarce capital in the export industry in the short run in a dynamic model in which both factors are immobile between industries in the short run, capital is immobile in the medium run, and both factors are mobile in the long run.
+(f) Of increase, decrease, stay the same, or ambiguous, this is the effect of trade liberalization on the real income of nationally abundant labor in the export industry in the medium run in a dynamic model in which both factors are immobile between industries in the short run, capital is immobile in the medium run, and both factors are mobile in the long run.
+
+=================== REQUEST r000110 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: Trade Policy Effects with Perfectly Competitive Markets
+Section: Import Tariffs: Small Country Welfare Effects
+
+Learning objectives of this section:
+1. Use a partial equilibrium diagram to identify the welfare effects of an import tariff on producer and consumer groups and the government in the importing country.
+2. Calculate the national welfare effects of an import tariff.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Consider the following partial equilibrium diagram depicting the market for radios in Portugal, a small importing country. Suppose P_FT is the free trade price and P_T is the price in Portugal when a tariff is in place. Answer the following questions by referring to the diagram. Assume the letters, A, B, C, D, and E refer to areas on the graph. The letters v, w, x, and y refer to lengths. (Be sure to include the direction of changes by indicating “+” or “−.”)
+
+Figure 7.19 A Small Trading Country
+
+[image]
+
+(a) Where on the graph is the level of imports in free trade?
+(b) Which area or areas represent the level of consumer surplus in free trade?
+(c) Which area or areas represent the level of producer surplus in free trade?
+(d) Where on the graph is the size of the tariff depicted?
+(e) Where on the graph is the level of imports after the tariff depicted?
+(f) Which area or areas represent the tariff revenue collected by the importing government with the tariff in place?
+(g) Which area or areas represent the change (+/−) in consumer surplus when the tariff is applied?
+(h) Which area or areas represent the change (+/−) in producer surplus when the tariff is applied?
+(i) Which area or areas represent the change (+/−) in national welfare when the tariff is applied?
+(j) Which area or areas represent the efficiency losses that arise with the tariff?
+
+=================== REQUEST r000111 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: Trade Policy Effects with Perfectly Competitive Markets
+Section: Export Subsidies: Large Country Welfare Effects
+
+Learning objectives of this section:
+1. Use a partial equilibrium diagram to identify the welfare effects of an export subsidy on producer and consumer groups and the government in the exporting and importing countries.
+2. Calculate the national and world welfare effects of an export subsidy.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+(1) Consider the following trade policy action (applied by the domestic country) listed along the top row of the table below. In the empty boxes, use the following notation to indicate the effect of the policy on the variables listed in the first column:
+
++ the variable increases
+
+− the variable decreases
+
+0 the variable does not change
+
+A the variable change is ambiguous (i.e., it may rise, it may fall)
+
+Use a partial equilibrium model to determine the answers and assume that the shapes of the supply and demand curves are “normal.” Assume that the policy does not begin with, or result in, prohibitive trade policies. Also assume that the policy does not correct for market imperfections or distortions.
+
+For example, an export subsidy applied by a large country will cause an increase in the domestic price of the export good; therefor a + is placed in the first box of the table.
+Table 7.11 Export Subsidy Effects
+
+| Export Subsidy by a Large Country
+
+Domestic Market Price | +
+
+Domestic Industry Employment |
+
+Domestic Consumer Welfare |
+
+Domestic Producer Welfare |
+
+Domestic Government Revenue |
+
+Domestic National Welfare |
+
+Foreign Price |
+
+Foreign Consumer Welfare |
+
+Foreign Producer Welfare |
+
+Foreign National Welfare |
+
+=================== REQUEST r000112 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: National Output Determination
+Section: Effect of an Increase in the U.S. Dollar Value on Real GNP
+
+Learning objectives of this section:
+1. Learn how a change in the U.S. dollar value affects equilibrium GNP.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+In the text, the effect of a change in the currency value is analyzed. Use the G&S model (diagram) to individually assess the effect on equilibrium GNP caused by the following changes. Assume ceteris paribus.
+
+(a) A decrease in the real currency value.
+(b) An increase in the domestic price level.
+(c) An increase in the foreign price level.
+
+=================== REQUEST r000113 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: Policy Effects with Fixed Exchange Rates
+Section: Overview of Policy with Fixed Exchange Rates
+
+Learning objectives of this section:
+1. Preview the comparative statics results from the AA-DD model with fixed exchange rates.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Jeopardy Questions. As in the popular television game show, you are given an answer to a question and you must respond with the question. For example, if the answer is “a tax on imports,” then the correct question is “What is a tariff?”
+
+(a) Of appreciation, depreciation, or no change, the effect of expansionary monetary policy on the domestic currency value under fixed exchange rates in the AA-DD model.
+(b) Of increase, decrease, or no change, the effect of contractionary monetary policy on GNP under fixed exchange rates in the AA-DD model.
+(c) Of increase, decrease, or no change, the effect of expansionary monetary policy on the current account deficit under fixed exchange rates in the AA-DD model.
+(d) Of increase, decrease, or no change, the effect of contractionary monetary policy on the current account surplus under fixed exchange rates in the AA-DD model.
+(e) Of appreciation, depreciation, or no change, the effect of expansionary fiscal policy on the domestic currency value under fixed exchange rates in the AA-DD model.
+(f) Of increase, decrease, or no change, the effect of contractionary fiscal policy on GNP under fixed exchange rates in the AA-DD model.
+(g) Of increase, decrease, or no change, the effect of expansionary fiscal policy on the current account deficit under fixed exchange rates in the AA-DD model.
+(h) Of increase, decrease, or no change, the effect of a devaluation on GNP under fixed exchange rates in the AA-DD model.
+(i) Of increase, decrease, or no change, the effect of a revaluation on the current account deficit under fixed exchange rates in the AA-DD model.
+(j) The term used to describe a rapid purchase of foreign investments often spurred by the expectation of an imminent currency devaluation.
+(k) The term used to describe the situation when a central bank runs persistent balance of payments deficits and is about to run out of foreign exchange reserves.
+
+=================== REQUEST r000114 (1 exercises) ===================
+Book: Introduction to Psychology, v. 1.0
+Chapter: Sensing and Perceiving
+Section: Tasting, Smelling, and Touching
+
+Learning objectives of this section:
+1. Summarize how the senses of taste and olfaction transduce stimuli into perceptions.
+2. Describe the process of transduction in the senses of touch and proprioception.
+3. Outline the gate control theory of pain. Explain why pain matters and how it may be controlled.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Think of the foods that you like to eat the most. Which of the six taste sensations do these foods have, and why do you think that you like these particular flavors?
+
+=================== REQUEST r000115 (1 exercises) ===================
+Book: Introduction to Psychology, v. 1.0
+Chapter: Personality
+Section: Is Personality More Nature or More Nurture? Behavioral and Molecular Genetics
+
+Learning objectives of this section:
+1. Explain how genes transmit personality from one generation to the next.
+2. Outline the methods of behavioral genetics studies and the conclusions that we can draw from them about the determinants of personality.
+3. Explain how molecular genetics research helps us understand the role of genetics in personality.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Think about the twins you know. Do they seem to be very similar to each other, or does it seem that their differences outweigh their similarities?
+
+=================== REQUEST r000116 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Measurements
+Section: Significant Figures
+
+Learning objectives of this section:
+1. Apply the concept of significant figures to limit a measurement to the proper number of digits.
+2. Recognize the number of significant figures in a given quantity.
+3. Limit mathematical results to the proper number of significant figures.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Compute and express each answer with the proper number of significant figures, rounding as necessary.
+
+(a) 56.0 + 3.44 = ?
+(b) 0.00665 + 1.004 = ?
+(c) 45.99 − 32.8 = ?
+(d) 45.99 − 32.8 + 75.02 = ?
+[Solution given in the book: (a) 59.4
+(b) 1.011
+(c) 13.2
+(d) 88.2]
+
+=================== REQUEST r000117 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Measurements
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Learn to express numbers properly.
+2. Learn the units that go with various quantities.
+3. Express units using their abbreviations.
+4. Make new units by combining numerical prefixes with units.
+5. Apply the concept of significant figures to limit a measurement to the proper number of digits.
+6. Recognize the number of significant figures in a given quantity.
+7. Limit mathematical results to the proper number of significant figures.
+8. Convert from one unit to another unit of the same type.
+9. Learn about the various temperature scales that are commonly used in chemistry.
+10. Define density and use it as a conversion factor.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Additional Exercises)
+What is the mass of 0.663 m^3 of air?
+
+=================== REQUEST r000118 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Chemical Reactions and Equations
+Section: Types of Chemical Reactions: Single- and Double-Displacement Reactions
+
+Learning objectives of this section:
+1. Recognize chemical reactions as single-replacement reactions and double-replacement reactions.
+2. Use the periodic table, an activity series, or solubility rules to predict whether single-replacement reactions or double-replacement reactions will occur.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Assuming that each single-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Zn + Fe(NO_3)_2 → ?
+(b) F_2 + FeI_3 → ?
+[Solution given in the book: (a) Zn + Fe(NO_3)_2 → Zn(NO_3)_2 + Fe
+(b) 3F_2 + 2FeI_3 → 3I_2 + 2FeF_3]
+
+=================== REQUEST r000119 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Gases
+Section: Pressure
+
+Learning objectives of this section:
+1. Define pressure.
+2. Learn the units of pressure and how to convert between them.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Example 1 > Test Yourself)
+How many atmospheres are there in 1,022 torr?
+[Solution given in the book: 1.345 atm]
+
+=================== REQUEST r000120 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Gases
+Section: Gas Laws
+
+Learning objectives of this section:
+1. Learn what is meant by the term gas laws.
+2. Learn and apply Boyle’s law.
+3. Learn and apply Charles’s law.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What properties must be held constant when applying Boyle’s law?
+[Solution given in the book: amount of gas and temperature]
+
+=================== REQUEST r000121 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Gases
+Section: Other Gas Laws
+
+Learning objectives of this section:
+1. Review other simple gas laws.
+2. Learn and apply the combined gas law.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Use the combined gas law to complete this table. Assume that the amount remains constant in all cases.
+
+V_1 = | P_1 = | T_1 = | V_2 = | P_2 = | T_2 =
+
+56.7 mL | 1.07 atm | −34°C | | 998 torr | 375 K
+
+3.49 L | 338 torr | 45°C | 1,236 mL | | 392 K
+
+2.09 mL | 776 torr | 45°C | 0.461 mL | 0.668 atm |
+
+=================== REQUEST r000122 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Energy and Chemistry
+Section: Enthalpy and Chemical Reactions
+
+Learning objectives of this section:
+1. Define enthalpy.
+2. Properly express the enthalpy change of chemical reactions.
+3. Explain how enthalpy changes are measured experimentally.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 6)
+Consider this thermochemical equation.
+2CO(g) + O_2(g) → 2CO_2(g) ΔH = −565 kJ
+Is it exothermic or endothermic? How much energy is given off or absorbed?
+[Solution given in the book: By definition, a chemical reaction that has a negative ΔH is exothermic, meaning that this much energy—in this case, 565 kJ—is given off by the reaction.]
+
+=================== REQUEST r000123 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Energy and Chemistry
+Section: Formation Reactions
+
+Learning objectives of this section:
+1. Define a formation reaction and be able to recognize one.
+2. Use enthalpies of formation to determine the enthalpy of reaction.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Which of the following reactions is a formation reaction? If it is not a formation reaction, explain why.
+
+(a) H_2(g) + S(s) → H_2S(g)
+(b) 2HBr(g) + Cl_2(g) → 2HCl(g) + Br_2(ℓ)
+[Solution given in the book: (a) formation reaction
+(b) It is not the formation of a single substance, so it is not a formation reaction.]
+
+=================== REQUEST r000124 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Chemical Bonds
+Section: Molecular Shapes
+
+Learning objectives of this section:
+1. Determine the shape of simple molecules.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Identify the electron group geometry and the molecular geometry of each molecule.
+
+(a) BI_3
+(b) PH_3
+
+=================== REQUEST r000125 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Acids and Bases
+Section: Arrhenius Acids and Bases
+
+Learning objectives of this section:
+1. Identify an Arrhenius acid and an Arrhenius base.
+2. Write the chemical reaction between an Arrhenius acid and an Arrhenius base.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Write the balanced chemical equation for the neutralization reaction between H_2SO_4 and Cr(OH)_3. What is the salt?
+
+=================== REQUEST r000126 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Chemical Equilibrium
+Section: Chemical Equilibrium
+
+Learning objectives of this section:
+1. Define chemical equilibrium.
+2. Recognize chemical equilibrium as a dynamic process.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+At 1,500 K, iodine molecules break apart into iodine atoms. Write the equilibrium equation between these two species in two different ways.
+
+=================== REQUEST r000127 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Chemical Equilibrium
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define chemical equilibrium.
+2. Recognize chemical equilibrium as a dynamic process.
+3. Explain the importance of the equilibrium constant.
+4. Construct an equilibrium constant expression for a chemical reaction.
+5. Define Le Chatelier’s principle.
+6. Predict the direction of shift for an equilibrium under stress.
+7. Calculate equilibrium concentrations from the values of the initial amounts and the K_eq.
+8. Identify several special chemical equilibria and construct their K_a expressions.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Additional Exercises)
+Under what conditions is K_eq = K_P?
+[Solution given in the book: K_eq = K_P when the number of moles of gas on both sides of the reaction is the same.]
+
+=================== REQUEST r000128 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Oxidation and Reduction
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define oxidation and reduction.
+2. Assign oxidation numbers to atoms in simple compounds.
+3. Recognize a reaction as an oxidation-reduction reaction.
+4. Learn to balanced simple redox reactions by inspection.
+5. Learn to balance complex redox reactions by the half reaction method.
+6. Use the solvent, or parts of it, as a reactant or a product in balancing a redox reaction.
+7. Learn the parts of a voltaic cell.
+8. Combine half reactions to determine the voltage of a voltaic cell.
+9. Understand how voltaic cells are used as batteries.
+10. Describe electrolysis from a perspective of redox reactions.
+11. Give examples of electrolysis applications.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Additional Exercises)
+Assign oxidation numbers to the atoms in each substance.
+
+(a) Kr (krypton)
+(b) krypton tetrafluoride (KrF_4)
+(c) dioxygen difluoride (O_2F_2)
+[Solution given in the book: (a) Kr: 0
+(b) Kr: +4; F: −1
+(c) O: +1; F: −1]
+
+=================== REQUEST r000129 (1 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Organic Chemistry
+Section: Other Functional Groups
+
+Learning objectives of this section:
+1. Identify the amine, amide, and thiol functional groups.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Example 12 > Test Yourself)
+Draw the structure of the amide formed by the combination of methylamine and formic acid.
+[Solution given in the book: [image]]
+
+=================== REQUEST r000130 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Introduction
+Section: Basic Definitions and Concepts
+
+Learning objectives of this section:
+1. To learn the basic definitions used in statistics and some of its key concepts.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+A researcher wishes to estimate the average amount spent per person by visitors to a theme park. He takes a random sample of forty visitors and obtains an average of $28 per person.
+
+(a) What is the population of interest?
+(b) What is the parameter of interest?
+(c) Based on this sample, do we know the average amount spent per person by visitors to the park? Explain fully.
+
+=================== REQUEST r000131 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Introduction
+Section: Presentation of Data
+
+Learning objectives of this section:
+1. To learn two ways that data will be presented in the text.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Construct the data frequency table for the following data set.
+
+[22, 25, 22, 27, 24, 23; 26, 24, 22, 24, 26, ]
+[Solution given in the book: [x, 22, 23, 24, 25, 26, 27; f, 3, 1, 3, 1, 2, 1] .]
+
+=================== REQUEST r000132 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Measures of Variability
+
+Learning objectives of this section:
+1. To learn the concept of the variability of a data set.
+2. To learn how to compute three measures of the variability of a data set: the range, the variance, and the standard deviation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Find the range, the variance, and the standard deviation for the following sample.
+
+2 1 2 7
+[Solution given in the book: R = 6, s^2 = 7 . bar(3) , s = 2.7.]
+
+=================== REQUEST r000133 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Relative Position of Data
+
+Learning objectives of this section:
+1. To learn the concept of the relative position of an element of a data set.
+2. To learn the meaning of each of two measures, the percentile rank and the z-score, of the relative position of a measurement and how to compute each one.
+3. To learn the meaning of the three quartiles associated to a data set and how to compute them.
+4. To learn the meaning of the five-number summary of a data set, how to construct the box plot associated to it, and how to interpret the box plot.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Is the 90th percentile of a data set always equal to 90%? Why or why not?
+
+=================== REQUEST r000134 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: The Empirical Rule and Chebyshev’s Theorem
+
+Learning objectives of this section:
+1. To learn what the value of the standard deviation of a data set implies about how the data scatter away from the mean as described by the Empirical Rule and Chebyshev’s Theorem.
+2. To use the Empirical Rule and Chebyshev’s Theorem to draw conclusions about a data set.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+A sample data set with a bell-shaped distribution has mean bar(x) = 2 and standard deviation s = 1.1. Find the approximate proportion of observations in the data set that lie:
+
+(a) below −0.2;
+(b) below 3.1;
+(c) between −1.3 and 0.9.
+
+=================== REQUEST r000135 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Discrete Random Variables
+Section: Random Variables
+
+Learning objectives of this section:
+1. To learn the concept of a random variable.
+2. To learn the distinction between discrete and continuous random variables.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Classify each random variable as either discrete or continuous.
+
+(a) The number of arrivals at an emergency room between midnight and 6:00 a.m.
+(b) The weight of a box of cereal labeled “18 ounces.”
+(c) The duration of the next outgoing telephone call from a business office.
+(d) The number of kernels of popcorn in a 1-pound container.
+(e) The number of applicants for a job.
+[Solution given in the book: (a) discrete
+(b) continuous
+(c) continuous
+(d) discrete
+(e) discrete]
+
+=================== REQUEST r000136 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Discrete Random Variables
+Section: Probability Distributions for Discrete Random Variables
+
+Learning objectives of this section:
+1. To learn the concept of the probability distribution of a discrete random variable.
+2. To learn the concepts of the mean, variance, and standard deviation of a discrete random variable, and how to compute them.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+A discrete random variable X has the following probability distribution:
+
+[x, 77, 78, 79, 80, 81; P ( x ), 0.15, 0.15, 0.20, 0.40, 0.10]
+
+Compute each of the following quantities.
+
+(a) P ( 80 ) .
+(b) P(X > 80).
+(c) P(X ≤ 80).
+(d) The mean μ of X.
+(e) The variance σ^2 of X.
+(f) The standard deviation σ of X.
+[Solution given in the book: (a) 0.4
+(b) 0.1
+(c) 0.9
+(d) 79.15
+(e) σ^2 = 1.5275
+(f) σ = 1.2359]
+
+=================== REQUEST r000137 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Continuous Random Variables
+Section: Continuous Random Variables
+
+Learning objectives of this section:
+1. To learn the concept of the probability distribution of a continuous random variable, and how it is used to compute probabilities.
+2. To learn basic facts about the family of normally distributed random variables.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+Dogberry's alarm clock is battery operated. The battery could fail with equal probability at any time of the day or night. Every day Dogberry sets his alarm for 6:30 a.m. and goes to bed at 10:00 p.m. Find the probability that when the clock battery finally dies, it will do so at the most inconvenient time, between 10:00 p.m. and 6:30 a.m.
+[Solution given in the book: 0.3542]
+
+=================== REQUEST r000138 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Continuous Random Variables
+Section: The Standard Normal Distribution
+
+Learning objectives of this section:
+1. To learn what a standard normal random variable is.
+2. To learn how to use Figure 12.2 "Cumulative Normal Probability" to compute probabilities related to a standard normal random variable.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Use Figure 12.2 "Cumulative Normal Probability" to find the first probability listed. Find the second probability without referring to the table, but using the symmetry of the standard normal density curve instead. Sketch the density curve with relevant regions shaded to illustrate the computation.
+
+(a) P(Z < −2.11), P(Z > 2.11)
+(b) P(Z < −0.88), P(Z > 0.88)
+(c) P(Z < 2.44), P(Z > −2.44)
+(d) P(Z < 3.07), P(Z > −3.07)
+
+=================== REQUEST r000139 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Sampling Distributions
+Section: The Mean and Standard Deviation of the Sample Mean
+
+Learning objectives of this section:
+1. To become familiar with the concept of the probability distribution of the sample mean.
+2. To understand the meaning of the formulas for the mean and standard deviation of the sample mean.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Random samples of size 64 are drawn from a population with mean 32 and standard deviation 5. Find the mean and standard deviation of the sample mean.
+
+=================== REQUEST r000140 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Sampling Distributions
+Section: The Sample Proportion
+
+Learning objectives of this section:
+1. To recognize that the sample proportion hat(P) is a random variable.
+2. To understand the meaning of the formulas for the mean and standard deviation of the sample proportion.
+3. To learn what the sampling distribution of hat(P) is when the sample size is large.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+A random sample of size 1,100 is taken from a population in which the proportion with the characteristic of interest is p = 0.28. Find the indicated probabilities.
+
+(a) P ( 0.27 ≤ hat(P) ≤ 0.29 )
+(b) P ( 0.23 ≤ hat(P) ≤ 0.33 )
+
+=================== REQUEST r000141 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Small Sample Estimation of a Population Mean
+
+Learning objectives of this section:
+1. To become familiar with Student’s t-distribution.
+2. To understand how to apply additional formulas for a confidence interval for a population mean.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+In a study of dummy foal syndrome, the average time between birth and onset of noticeable symptoms in a sample of six foals was 18.6 hours, with standard deviation 1.7 hours. Assuming that the time to onset of symptoms in all foals is normally distributed, construct a 90% confidence interval for the mean time between birth and onset of noticeable symptoms.
+[Solution given in the book: 18.6 ± 1.4]
+
+=================== REQUEST r000142 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Sample Size Considerations
+
+Learning objectives of this section:
+1. To learn how to apply formulas for estimating the size sample that will be needed in order to construct a confidence interval for a population mean or proportion that meets given criteria.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Estimate the minimum sample size needed to form a confidence interval for the proportion of a population that has a particular characteristic, meeting the criteria given.
+
+(a) p ≈ 0.37, 80% confidence, E = 0.05
+(b) p ≈ 0.37, 90% confidence, E = 0.05
+(c) p ≈ 0.37, 80% confidence, E = 0.01
+[Solution given in the book: (a) 154
+(b) 253
+(c) 3832]
+
+=================== REQUEST r000143 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: The Elements of Hypothesis Testing
+
+Learning objectives of this section:
+1. To understand the logical framework of tests of hypotheses.
+2. To learn basic terminology connected with hypothesis testing.
+3. To learn fundamental facts about hypothesis testing.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Describe the two types of errors that can be made in a test of hypotheses.
+[Solution given in the book: A Type I error is made when a true H_0 is rejected. A Type II error is made when a false H_0 is not rejected.]
+
+=================== REQUEST r000144 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Two-Sample Problems
+Section: Sample Size Considerations
+
+Learning objectives of this section:
+1. To learn how to apply formulas for estimating the size samples that will be needed in order to construct a confidence interval for the difference in two population means or proportions that meets given criteria.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+To assess to the relative happiness of men and women in their marriages, a marriage counselor plans to administer a test measuring happiness in marriage to n randomly selected married couples, record the their test scores, find the differences, and then draw inferences on the possible difference. Let μ_1 and μ_2 be the true average levels of happiness in marriage for men and women respectively as measured by this test. Suppose it is desired to find a 90% confidence interval for estimating μ_d = μ_1 − μ_2 to within two test points. Suppose further that, from prior studies, it is known that the standard deviation of the differences in test scores is σ_d ≈ 10 . What is the minimum number of married couples that must be included in this study?
+
+=================== REQUEST r000145 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: The Linear Correlation Coefficient
+
+Learning objectives of this section:
+1. To learn what the linear correlation coefficient is, how to compute it, and what it tells us about the relationship between two variables x and y.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+Power-generating facilities used forecasts of temperature to forecast energy demand. The average temperature x (degrees Fahrenheit) and the day’s energy demand y (million watt-hours) were recorded on 40 randomly selected winter days in the region served by a power company. The sample data are summarized by the following information.
+
+[n = 40, Σ^(​) x = 2000, Σ^(​) y = 2969; , Σ^(​) x y = 143,042, Σ^(​) x^2 = 101,340; , Σ^(​) y^2 = 243,027, 40 ≤ x ≤ 60]
+
+Compute the linear correlation coefficient for these sample data and interpret its meaning in the context of the problem.
+
+=================== REQUEST r000146 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: Statistical Inferences About β1
+
+Learning objectives of this section:
+1. To learn how to construct a confidence interval for β_1 , the slope of the population regression line.
+2. To learn how to test hypotheses regarding β_1 .
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+A car salesman claims that automobiles between two and six years old of the make and model discussed in Note 10.19 "Example 3" in Section 10.4 "The Least Squares Regression Line" lose more than $1,100 in value each year. Test this claim at the 5% level of significance.
+[Solution given in the book: We will perform the test using the critical value approach.
+- Step 1. In terms of the variables x and y, the salesman’s claim is that if x is increased by 1 unit (one additional year in age), then y decreases by more than 1.1 units (more than $1,100). Thus his assertion is that the slope of the population regression line is negative, and that it is more negative than −1.1. In symbols, β_1 < − 1.1 . Since it contains an inequality, this has to be the alternative hypotheses. The null hypothesis has to be an equality and have the same number on the right hand side, so the relevant test is
+
+[H_0 :]
+
+=================== REQUEST r000147 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: The Coefficient of Determination
+
+Learning objectives of this section:
+1. To learn what the coefficient of determination is, how to compute it, and what it tells us about the relationship between two variables x and y.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient", Section 10.4 "The Least Squares Regression Line", and Section 10.5 "Statistical Inferences About ".
+For the sample data set of Exercise 3 of Section 10.2 "The Linear Correlation Coefficient" find the coefficient of determination using the formula r^2 = (hat(β))_1 S S_(x y) ∕ S S_(y y) . Confirm your answer by squaring r as computed in that exercise.
+[Solution given in the book: 0.631]
+
+=================== REQUEST r000148 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: Estimation and Prediction
+
+Learning objectives of this section:
+1. To learn the distinction between estimation and prediction.
+2. To learn the distinction between a confidence interval and a prediction interval.
+3. To learn how to implement formulas for computing confidence intervals and prediction intervals.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 20 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) You measure the girth of a free-standing oak tree five feet off the ground and obtain the value 127 inches. How old do you estimate the tree to be?
+(b) Construct a 90% prediction interval for the age of this tree.
+
+=================== REQUEST r000149 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Chi-Square Tests and F-Tests
+Section: Chi-Square Tests for Independence
+
+Learning objectives of this section:
+1. To understand what chi-square distributions are.
+2. To understand how to use a chi-square test to judge whether two factors are independent.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+A researcher wishes to investigate whether students’ scores on a college entrance examination (CEE) have any indicative power for future college performance as measured by GPA. In other words, he wishes to investigate whether the factors CEE and GPA are independent or not. He randomly selects n = 100 students in a college and notes each student’s score on the entrance examination and his grade point average at the end of the sophomore year. He divides entrance exam scores into two levels and grade point averages into three levels. Sorting the data according to these divisions, he forms the contingency table shown as Table 11.6 "CEE versus GPA Contingency Table", in which the row and column totals have already been computed.
+Table 11.6 CEE versus GPA Contingency Table
+
+| GPA |
+
+<2.7 | 2.7 to 3.2 | >3.2 | Row Total |
+
+CEE | < 1800 | 35 | 12 | 5 | 52
+
+≥ 1800 | 6 | 24 | 18 | 48
+
+Column Total | 41 | 36 | 23 | Total = 100
+Test, at the 1% level of significance, whether these data provide sufficient evidence to conclude that CEE scores indicate future performance levels of incoming college freshmen as measured by GPA.
+[Solution given in the book: We perform the test using the critical value approach, following the usual five-step method outlined at the end of Section 8.1 "The Elements of Hypothesis Testing" in Chapter 8 "Testing Hypotheses".
+- Step 1. The hypotheses are
+
+[H_0, :, CEE and GPA are independent factors; vs . H_a, :, CEE and GPA are not independent factors]
+- Step 2. The distribution is chi-square.
+- Step 3. To compute the value of the test statistic we must first computed the expected number for each of the six core cells (the ones whose entries are boldface):
+
+- 1st row and 1st column: E = ( R × C ) ∕ n = 41 × 52 ∕ 100 = ]
+
+=================== REQUEST r000150 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Chi-Square Tests and F-Tests
+Section: Chi-Square One-Sample Goodness-of-Fit Tests
+
+Learning objectives of this section:
+1. To understand how to use a chi-square test to judge whether a sample fits a particular population well.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+The litter size of Bengal tigers is typically two or three cubs, but it can vary between one and four. Based on long-term observations, the litter size of Bengal tigers in the wild has the distribution given in the table provided. A zoologist believes that Bengal tigers in captivity tend to have different (possibly smaller) litter sizes from those in the wild. To verify this belief, the zoologist searched all data sources and found 316 litter size records of Bengal tigers in captivity. The results are given in the table provided. Test, at the 5% level of significance, whether there is sufficient evidence in the data to conclude that the distribution of litter sizes in captivity differs from that in the wild.
+
+Litter Size | Wild Litter Distribution | Observed Frequency
+
+1 | 0.11 | 41
+
+2 | 0.69 | 243
+
+3 | 0.18 | 27
+
+4 | 0.02 | 5
+
+=================== REQUEST r000151 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Chi-Square Tests and F-Tests
+Section: F-Tests in One-Way ANOVA
+
+Learning objectives of this section:
+1. To understand how to use an F-test to judge whether several population means are all equal.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+A leading pharmaceutical company in the disposable contact lenses market has always taken for granted that the sales of certain peripheral products such as contact lens solutions would automatically go with the established brands. The long-standing culture in the company has been that lens solutions would not make a significant difference in user experience. Recent market research surveys, however, suggest otherwise. To gain a better understanding of the effects of contact lens solutions on user experience, the company conducted a comparative study in which 63 contact lens users were randomly divided into three groups, each of which received one of three top selling lens solutions on the market, including one of the company’s own. After using the assigned solution for two weeks, each participant was asked to rate the solution on the scale of 1 to 5 for satisfaction, with 5 being the highest level of satisfaction. The results of the study are summarized below:
+
+Statistics | Sol. 1 | Sol. 2 | Sol. 3
+
+Sample Mean | (bar(x))_1 = 3.28 | (bar(x))_2 = 3.96 | (bar(x))_3 = 4.10
+
+Sample Variance | s_1^2 = 0.15 | s_2^2 = 0.32 | s_3^2 = 0.36
+
+Sample Size | n_1 = 18 | n_2 = 23 | n_3 = 22
+
+The mean satisfaction level of the combined sample of all 63 participants was bar(x) = 3.81 . Test, using the ANOVA F-test at the 5% level of significance, whether the data provide sufficient evidence to conclude that not all three average satisfaction levels are the same.
+
+=================== REQUEST r000152 (1 exercises) ===================
+Book: Launch! Advertising and Promotion in Real Time, v. 1.0
+Chapter: Decide What You Can Afford to Say: msnbc.com Sets the Budget
+Section: Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Recognize the two primary top-down budgeting methods.
+2. Identify the pros and cons of the top-down budgeting methods.
+3. Recognize the two primary bottom-up budgeting methods.
+4. Discuss budget allocation and the importance of timing in budgeting.
+5. Describe share of voice (SOV) and its role in creating budget objectives.
+6. Define and evaluate return on investment (ROI).
+7. Explain why return on investment (ROI) can make advertising accountable.
+8. List and discuss the keys to using return on investment (ROI) successfully in the pursuit of profit and channel effectiveness.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Ad-Vice)
+After reviewing chapter materials in Figure 7.4 "Budget Snapshot of the Elements and Timing for the msnbc.com Campaign" evaluate the budget health of the msnbc.com campaign. What information did you consider? What comparisons did you make? Explain your thought process and how you made your evaluation. Comment on information that you would like to have to make a better evaluation.
+
+=================== REQUEST r000153 (1 exercises) ===================
+Book: Macroeconomics: Theory Through Applications, v. 1.0
+Chapter: Inflations Big and Small
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. What is the quantity theory of money?
+2. What is the classical dichotomy?
+3. According to the quantity theory, what determines the inflation rate in the long run?
+4. What does it mean to say that “inflation is always and everywhere a monetary phenomenon”?
+5. What do we know about inflation and money growth in the United States?
+6. What happened during past and recent hyperinflations?
+7. What is the inflation tax?
+8. How is inflation caused by the central bank’s commitment problem?
+9. What happens if there are multiple regions (states or countries) independently choosing how much money to print?
+10. What are the costs of an excessive inflation tax?
+11. When does inflation cause a redistribution?
+12. What actions can governments take to prevent excessive inflation?
+13. How can hyperinflations be ended?
+14. How do governments overcome the commitment problem?
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Exercises)
+Looking at Figure 11.10 "The Price Level in Argentina", you might be fooled into thinking that the inflation between 2002 and 2003 was almost as bad as that between 1990 and 1991. Why would this reasoning be a mistake?
+
+=================== REQUEST r000154 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Is Capital Budgeting Used to Make Decisions?
+Section: The Payback Method
+
+Learning objectives of this section:
+1. Evaluate investments using the payback method.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 8.5)
+This review problem is a continuation of Note 8.22 "Review Problem 8.3" and Note 8.26 "Review Problem 8.4" and uses the same information. The management of Chip Manufacturing, Inc., would like to purchase a specialized production machine for $700,000. The machine is expected to have a life of 4 years and a salvage value of $100,000. Annual maintenance costs will total $30,000. Annual labor and material savings are predicted to be $250,000.
+(1) Use the format in Table 8.1 "Calculating the Payback Period for Jackson’s Quality Copies" to calculate the payback period. Clearly state your conclusion.
+(2) Describe the two major weaknesses of the payback method.
+[Solution given in the book: (1) The payback period is slightly more than three years since only $40,000 is left to be recovered after three years, as shown in the following table.
+
+| Investment (Cash Outflow) | Cash Inflow | Unrecovered Investment Balance
+
+Year 0 | $(700,000) | - | $(700,000)
+
+Year 1 | - | $220,000^a | (480,000)
+
+Year 2 | - | 220,000^a | (260,000)
+
+Year 3 | - | 220,000^a | (40,000)
+
+Year 4 | - | 320,000^b | 0
+
+^a $220,000 = $250,000 annual savings – $30,000 annual costs.
+
+^b $320,000 = $250,000 annual savings – $30,000 annual costs + $100,000 salvage value.
+
+A more precise calculation can be performed as]
+
+=================== REQUEST r000155 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Are Operating Budgets Created?
+Section: Ethical Issues in Creating Operating Budgets
+
+Learning objectives of this section:
+1. Understand ethical issues associated with budgeting.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set A)
+Manufacturing Overhead Budget. Templeton Corporation produces windows used in residential construction. The company expects to produce 44,550 units in the first quarter, 55,110 units in the second quarter, 56,980 units in the third quarter, and 52,460 units in the fourth quarter. (This information is the same as in the previous exercise for Templeton Corporation.) The following information relates to the manufacturing overhead budget.
+
+Variable Overhead Costs
+
+Indirect materials | $2.50 per unit
+
+Indirect labor | $3.20 per unit
+
+Other | $1.70 per unit
+
+Fixed Overhead Costs per Quarter
+
+Salaries | $50,000
+
+Rent | $60,000
+
+Depreciation | $36,370
+
+Required:
+
+Prepare a manufacturing overhead budget for Templeton Corporation using a format similar to Figure 9.7 "Manufacturing Overhead Budget for Jerry’s Ice Cream".
+
+=================== REQUEST r000156 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Do Managers Evaluate Performance Using Cost Variance Analysis?
+Section: Fixed Manufacturing Overhead Variance Analysis
+
+Learning objectives of this section:
+1. Calculate and analyze fixed manufacturing overhead variances.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 10.8)
+This review problem is based on the budget information presented in Chapter 9 "How Are Operating Budgets Created?" review problems and variance analysis information presented in Chapter 10 "How Do Managers Evaluate Performance Using Cost Variance Analysis?" review problems. The following information is for Carol’s Cookies:
+[image]
+Calculate the fixed overhead spending and production volume variances using the format shown in Figure 10.13 "Fixed Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream".
+[Solution given in the book: [image]
+
+*Standard hours of 78,000 = 390,000 actual units produced and sold x standard of 0.20 hours per unit.
+
+**$5,340 unfavorable fixed overhead spending variance = $270,000 – $264,660. Variance is unfavorable because the actual fixed overhead costs are higher than the budgeted costs.
+
+^† $7,260 unfavorable fixed overhead volume variance = $264,660 – $257,400. Variance is unfavorable because the volume of goods produced and sold was lower than expected.]
+
+=================== REQUEST r000157 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Do Managers Evaluate Performance in Decentralized Organizations?
+Section: Maintaining Control over Decentralized Organizations
+
+Learning objectives of this section:
+1. Define three types of responsibility centers.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 11.2)
+For each of the organizational segments listed, determine whether it is a cost center, profit center, or investment center. Explain your answer.
+(a) Individual retail store at Home Depot
+(b) Accounting department at Ford Motor Company
+(c) Saturn division of General Motors
+(d) Human resources department at IBM
+(e) Production department at Sony
+(f) Jet engine division of General Electric
+(g) Computer support department at Nike
+[Solution given in the book: (a) Profit center. The manager is responsible for costs and revenues, but not investments in assets. (A case might be made that if the manager has control over significant purchases of assets for the store, this would be an investment center.)
+(b) Cost center. The manager is responsible for costs only, not revenues or investments in assets.
+(c) Investment center. The manager is responsible for costs, revenues, and investment decisions.
+(d) Cost center. The manager is responsible for costs only, not revenues or investments in assets.
+(e) Cost center. The manager is responsible for costs only, n]
+
+=================== REQUEST r000158 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Is the Statement of Cash Flows Prepared and Used?
+Section: Four Key Steps to Preparing the Statement of Cash Flows
+
+Learning objectives of this section:
+1. Describe the four steps used to prepare the statement of cash flows.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 12.3)
+Describe the four steps necessary to prepare the statement of cash flows.
+[Solution given in the book: The four steps required to prepare the statement of cash flows are as follows:
+Step 1. Prepare the operating activities section by converting net income from an accrual basis to a cash basis.
+This step starts with net income on an accrual basis (from the income statement) and makes adjustments related to changes in current assets, current liabilities, and other items to find net income on a cash basis. The resulting cash basis net income is called cash provided by operating activities.
+Step 2. Prepare the investing activities section by presenting cash activity for noncurrent assets.
+This step]
+
+=================== REQUEST r000159 (1 exercises) ===================
+Book: Mastering Strategic Management, v. 1.0
+Chapter: Evaluating the External Environment
+Section: The Relationship between an Organization and Its Environment
+
+Learning objectives of this section:
+1. Define the environment in the context of business.
+2. Understand how an organization and its environment affect each other.
+3. Learn the difference between the general environment and the industry.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Can you identify an environmental trend that no organizations can influence?

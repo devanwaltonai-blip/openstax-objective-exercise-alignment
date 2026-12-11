@@ -52,7 +52,7 @@
     <a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/blob/main/docs/limits_ethics_privacy.md">Limits and ethics</a>
   </nav>
 
-  <div class="status"><strong>Version 0.3, pre-release (11 December 2026).</strong> The text and structure are collected and cleaned. The cognitive-level and alignment labels are designed and piloted, and are not in this version yet. Up to version 0.2 this was the OpenStax Objective–Exercise Alignment Corpus; it now holds a second publisher.</div>
+  <div class="status"><strong>Version 0.3, pre-release (11 December 2026).</strong> The text and structure are collected and cleaned. The cognitive-level and alignment labels are designed and piloted. A first stage of 240 labelled exercises is in the repository; the rest is being labelled in stages. Up to version 0.2 this was the OpenStax Objective–Exercise Alignment Corpus; it now holds a second publisher.</div>
 
   <div class="tiles">
     <div class="tile"><b>101,293</b><span>unique English exercises with text (the core set)</span></div>
@@ -108,8 +108,8 @@
     <tr><td>Objectives assessed</td><td>which of the section's objectives the exercise gives evidence for</td></tr>
     <tr><td>Alignment</td><td>direct, partial, none</td></tr>
   </table>
-  <p>Objectives get their own cognitive level and a flag for whether they name an observable behaviour. Labels will come from language models working from a published codebook: one model over every exercise and a second over a large sample, checked against 840 exercises and 421 objectives coded independently by two people.</p>
-  <p>In a pilot, two independent runs of one AI model coded 120 OpenStax exercises with the first codebook and agreed on cognitive level with Cohen's kappa 0.94. That shows the instructions are consistent. It does not yet show the labels are right; the human-coded sample will.</p>
+  <p>Objectives get their own cognitive level and a flag for whether they name an observable behaviour. Labels come from a language model working from a published codebook, in stages, with one section in ten coded twice, and will be checked against 840 exercises and 421 objectives coded independently by two people.</p>
+  <p>In a pilot, two independent runs of one AI model coded 120 OpenStax exercises with the first codebook and agreed on cognitive level with Cohen's kappa 0.94. That shows the instructions are consistent. It does not yet show the labels are right; the human-coded sample will. In the first stage of labelling, two sessions of one model coded 240 Saylor Academy exercises and agreed on cognitive level with kappa 0.91. Labelling of OpenStax exercises is on hold while OpenStax's guidance on AI tools is settled.</p>
 
   <h2>Get the data</h2>
   <table>
@@ -123,7 +123,7 @@
 
   <h2>Licence and credit</h2>
   <p>The text is the work of the books' publishers and authors, taken from public source files at fixed commits. Each row carries its licence: 72 OpenStax books are under CC BY-NC-SA 4.0 and 15 under CC BY 4.0, and all 82 Saylor Academy books are under CC BY-NC-SA 3.0. The dataset as a whole is shared under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p>
-  <p>If you reuse OpenStax rows, credit OpenStax, name the book and link to its free version. If you reuse Saylor Academy rows, credit the book by its title, Saylor Academy and 2012, and do not add the names of its original publisher or authors, who asked not to be named. <code>books.csv</code> has an attribution line for each book, and the <a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/blob/main/LICENSE.md">licence file</a> has the details.</p>
+  <p>If you reuse OpenStax rows, credit OpenStax, name the book and link to its free version; OpenStax says its books may not be used to train large language models without its permission. If you reuse Saylor Academy rows, credit the book by its title, Saylor Academy and 2012, and do not add the names of its original publisher or authors, who asked not to be named. <code>books.csv</code> has an attribution line for each book, and the <a href="https://github.com/devanwaltonai-blip/openstax-objective-exercise-alignment/blob/main/LICENSE.md">licence file</a> has the details.</p>
   <p>The dataset holds published textbook content only. It has no student data and no personal data.</p>
 
   <footer>This project is not affiliated with or endorsed by OpenStax, Rice University or Saylor Academy.</footer>

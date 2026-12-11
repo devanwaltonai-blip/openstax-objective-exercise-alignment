@@ -1,0 +1,15 @@
+{
+ "task": "items",
+ "stage": 1,
+ "date": "2026-12-11",
+ "ids": "gold/saylor_gold_item_ids.txt",
+ "units": 240,
+ "packets": 3,
+ "per_packet": 80,
+ "coders": ["in-app coder A", "in-app coder B"],
+ "annotator_model_as_reported_by_coder_sessions": "claude-opus-5-5",
+ "route": "assistant sessions inside the Claude Duet app, one session per packet per coder; not the Messages or Batches API",
+ "sampling_settings": "not set and not visible from inside the app",
+ "codebook": "codebook_used.md (copy of pipeline/codebook_prompt.md at commit de4280f)",
+ "tokens_reported_by_the_app_for_the_six_coder_sessions": {"coderA": [192725, 195530, 192202], "coderB": [191076, 195015, 190189], "total": 1156737}
+}

@@ -1,0 +1,1334 @@
+PACKET p003.txt: 80 requests, 80 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000160 (1 exercises) ===================
+Book: Mastering Strategic Management, v. 1.0
+Chapter: Executing Strategy through Organizational Design
+Section: Creating an Organizational Structure
+
+Learning objectives of this section:
+1. Know and be able to differentiate among the four types of organizational structure.
+2. Understand why a change in structure may be needed.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What type of structure best describes the organization of your college or university? What led you to reach your conclusion?
+
+=================== REQUEST r000161 (1 exercises) ===================
+Book: Microeconomics: Theory Through Applications, v. 1.0
+Chapter: Where Do Prices Come From?
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. What is the goal of a firm?
+2. What is the demand curve faced by a firm?
+3. What is the elasticity of demand? How is it calculated?
+4. What is marginal revenue?
+5. What is marginal cost?
+6. What costs matter for a firm’s pricing decision?
+7. What is the optimal price for a firm?
+8. What is markup?
+9. What is the relationship between the elasticity of demand and markup?
+10. What is a perfectly competitive market?
+11. In a perfectly competitive market, what does the demand curve faced by a firm look like?
+12. What happens to the pricing decision of a firm in a perfectly competitive market?
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Exercises)
+Extend Table 6.5 "Costs of Production: Increasing Marginal Cost" for output levels 6–10. What does Table 6.5 "Costs of Production: Increasing Marginal Cost" look like if the fixed cost is $100?
+
+=================== REQUEST r000162 (1 exercises) ===================
+Book: Microeconomics: Theory Through Applications, v. 1.0
+Chapter: Making and Losing Money on Wall Street
+Section: The Value of an Asset
+
+Learning objectives of this section:
+1. What factors determine the value of an asset?
+2. How do you use discounted present value to calculate the value of an asset?
+3. How is risk taken into account when valuing an asset?
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checking Your Understanding)
+In Section 9.2.4 "The Value of a House", we talked about houses. Can you think of other assets that could be valued using a similar formula?
+
+=================== REQUEST r000163 (1 exercises) ===================
+Book: Microeconomics: Theory Through Applications, v. 1.0
+Chapter: Barriers to Trade and the Underground Economy
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. What tools does the government use to control market transactions?
+2. Why might the government restrict trades?
+3. What are the effects of these restrictions on market outcomes and welfare?
+4. What is the source of gains to trade across two countries?
+5. Why do governments put restrictions on trade across borders?
+6. How do governments restrict international trade?
+7. What are the forms of government restrictions in labor markets?
+8. What are the effects of government restrictions on migration?
+9. Who bears the burden of a tax on labor income?
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Exercises)
+The sharing of the burden of a tax also depends on the elasticity of supply. Draw diagrams like Figure 11.7 "The Deadweight Loss from a Tax" looking at the case of elastic and inelastic supply—that is, draw two diagrams with identical demand curves but different supply curves. How does the elasticity of supply affect the changes in the buyer surplus and the seller surplus? Can you explain why?
+
+=================== REQUEST r000164 (1 exercises) ===================
+Book: Organizational Behavior, v. 1.1
+Chapter: Understanding People at Work: Individual Differences and Perception
+Section: Using Science to Match Candidates to Jobs: The Case of Kronos
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should be able to do the following:")
+1. Define personality and describe how it affects work behaviors.
+2. Understand the role of values in determining work behaviors.
+3. Explain the process of perception and how it affects work behaviors.
+4. Understand how individual differences affect ethics.
+5. Understand cross-cultural influences on individual differences and perception.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Discussion Questions)
+Do you feel that hard work and dedication could overcome a person-job mismatch?
+
+=================== REQUEST r000165 (1 exercises) ===================
+Book: Organizational Behavior, v. 1.1
+Chapter: Theories of Motivation
+Section: Motivation in Action: The Case of Trader Joe’s
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should be able to do the following:")
+1. Understand the role of motivation in determining employee performance.
+2. Classify the basic needs of employees.
+3. Describe how fairness perceptions are determined and consequences of these perceptions.
+4. Understand the importance of rewards and punishments.
+5. Apply motivation theories to analyze performance problems.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Discussion Questions)
+Trader Joe’s promotes entirely from within the organization. This means that if you are a good, dedicated worker, you can rise up within the company. Do you feel employees would be as dedicated to the company if this were not the case? Would high pay be enough to keep employees? What if the company only promoted from within but pay were not as good?
+
+=================== REQUEST r000166 (1 exercises) ===================
+Book: Organizational Behavior, v. 1.1
+Chapter: Leading People Within Organizations
+Section: What Do Leaders Do? Behavioral Approaches to Leadership
+
+Learning objectives of this section:
+1. Explain the behaviors that are associated with leadership.
+2. Identify the three alternative decision-making styles leaders use and the conditions under which they are more effective.
+3. Discuss the limitations of behavioral approaches to leadership.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Give an example of a leader you admire whose behavior is primarily task oriented, and one whose behavior is primarily people oriented.
+
+=================== REQUEST r000167 (1 exercises) ===================
+Book: Organizational Behavior, v. 1.1
+Chapter: Organizational Structure and Change
+Section: Organizational Change
+
+Learning objectives of this section:
+1. Identify the external forces creating change on the part of organizations.
+2. Understand how organizations respond to changes in the external environment.
+3. Understand why people resist change.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Can you think of an organizational or personal change that you had to go through? Have you encountered any resistance to this change? What were the reasons?
+
+=================== REQUEST r000168 (1 exercises) ===================
+Book: Personal Finance, v. 1.0
+Chapter: Evaluating Choices: Time, Risk, and Value
+Section: Evaluating Risk
+
+Learning objectives of this section:
+1. Explain the basic dynamics of probabilities.
+2. Discuss how probabilities can be used to measure expected value.
+3. Describe how probabilities can be used in financial projections.
+4. Analyze expected outcomes of financial choices.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Read the explanation of expected value and its application to poker playing at CardsChat: The Worldwide Poker Community (http://www.cardschat.com/poker-odds-expected-value.php). Alice might have used similar information to calculate her chances of winning at Vegas.
+
+=================== REQUEST r000169 (1 exercises) ===================
+Book: Personal Finance, v. 1.0
+Chapter: Investing
+Section: Diversification: Return with Less Risk
+
+Learning objectives of this section:
+1. Explain the use of diversification in portfolio strategy.
+2. List the steps in creating a portfolio strategy, explaining the importance of each step.
+3. Compare and contrast active and passive portfolio strategies.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Do you favor an active or a passive investment management strategy? Why? Identify all the pros and cons of these investment strategies and debate them with classmates. What factors favor an active approach? What factors favor a passive approach? Which strategy might prove more beneficial for first-time investors?
+
+=================== REQUEST r000170 (1 exercises) ===================
+Book: Principles of Economics, v. 2.0
+Chapter: The Nature and Creation of Money
+Section: Review and Practice
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define money and discuss its three basic functions.
+2. Distinguish between commodity money and fiat money, giving examples of each.
+3. Define what is meant by the money supply and tell what is included in the Federal Reserve System’s two definitions of it (M1 and M2).
+4. Explain what banks are, what their balance sheets look like, and what is meant by a fractional reserve banking system.
+5. Describe the process of money creation (destruction), using the concept of the deposit multiplier.
+6. Describe how and why banks are regulated and insured.
+7. Explain the primary functions of central banks.
+8. Describe how the Federal Reserve System is structured and governed.
+9. Identify and explain the tools of monetary policy.
+10. Describe how the Fed creates and destroys money when it buys and sells federal government bonds.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Numerical Problems)
+Suppose a bank with a 25% reserve requirement has $50 million in reserves and $200 million in checkable deposits, and one of the bank’s depositors, a major corporation, writes a check to another corporation for $5 million. The check is deposited in another bank.
+
+(a) Explain how the withdrawal affects the bank’s reserves and checkable deposits.
+(b) By how much will the bank have to reduce its lending?
+
+=================== REQUEST r000171 (1 exercises) ===================
+Book: Principles of Economics, v. 2.0
+Chapter: Net Exports and International Finance
+Section: The International Sector: An Introduction
+
+Learning objectives of this section:
+1. Discuss the main arguments economists make in support of free trade.
+2. Explain the determinants of net exports and tell how each affects aggregate demand.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Try It!)
+Draw graphs showing the aggregate demand and short-run aggregate supply curves in each of four countries: Mexico, Japan, Germany, and the United States. Assume that each country is initially in equilibrium with a real GDP of Y_1 and a price level of P_1. Now show how each of the following four events would affect aggregate demand, the price level, and real GDP in the country indicated.
+(1) The United States is the largest foreign purchaser of goods and services from Mexico. How does an expansion in the United States affect real GDP and the price level in Mexico?
+(2) Japan’s exchange rate falls sharply. How does this affect the price level and real GDP in Japan?
+(3) A wave of pro-German sentiment sweeps France, and the French sharply increase their purchases of German goods and services. How does this affect real GDP and the price level in Germany?
+(4) Canada, the largest importer of U.S. goods and services, slips into a recession. How does this affect the price level and real GDP in the United States?
+
+=================== REQUEST r000172 (1 exercises) ===================
+Book: Principles of Macroeconomics, v. 1.0
+Chapter: Consumption and the Aggregate Expenditures Model
+Section: Review and Practice
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Explain and graph the consumption function and the saving function, explain what the slopes of these curves represent, and explain how the two are related to each other.
+2. Compare the current income hypothesis with the permanent income hypothesis, and use each to predict the effect that temporary versus permanent changes in income will have on consumption.
+3. Discuss two factors that can cause the consumption function to shift upward or downward.
+4. Explain and illustrate the aggregate expenditures model and the concept of equilibrium real GDP.
+5. Distinguish between autonomous and induced aggregate expenditures and explain why a change in autonomous expenditures leads to a multiplied change in equilibrium real GDP.
+6. Discuss how adding taxes, government purchases, and net exports to a simplified aggregate expenditures model affects the multiplier and hence the impact on real GDP that arises from an initial change in autonomous expenditures.
+7. Explain and illustrate how a change in the price level affects the aggregate expenditures curve.
+8. Explain and illustrate how to derive an aggregate demand curve from the aggregate expenditures curve for different price levels.
+9. Explain and illustrate how an increase or decrease in autonomous aggregate expenditures affects the aggregate demand curve.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Numerical Problems)
+The graph below characterizes a simple economy with only two components of aggregate expenditures, consumption and investment.
+
+Figure 13.21
+
+[image]
+
+(a) How much is planned investment? How do you know?
+(b) Is planned investment autonomous or induced? How do you know?
+(c) How much is autonomous aggregate expenditures?
+(d) What is the value of equilibrium real GDP?
+(e) If real GDP were $2,000 billion, how much would unplanned investment be? How would you expect firms to respond?
+(f) If real GDP were $4,000 billion, how much would unplanned investment be? How would you expect firms to respond?
+(g) Write an equation for aggregate expenditures based on the graph above.
+(h) What is the value of the multiplier in this example?
+
+=================== REQUEST r000173 (1 exercises) ===================
+Book: Principles of Macroeconomics, v. 2.0
+Chapter: Inflation and Unemployment
+Section: Review and Practice
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Draw a short-run Phillips curve and describe the relationship between inflation and unemployment that it expresses.
+2. Describe the other relationships or phases that have been observed between inflation and unemployment.
+3. Use the model of aggregate demand and aggregate supply to explain a Phillips phase, a stagflation phase, and a recovery phase.
+4. Use the equation of exchange to explain what determines the inflation rate in the long run.
+5. Explain why in the long run the Phillips curve is vertical.
+6. Describe frictional and structural unemployment and the factors that may affect these two types of unemployment.
+7. Describe efficiency wage theory and its predictions concerning cyclical unemployment.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Numerical Problems)
+Here are annual data for the inflation and unemployment rates for the United States for the 1948–1961 period.
+
+Year | Unemployment Rate (%) | Inflation Rate (%)
+
+1948 | 3.8 | 3.0
+
+1949 | 5.9 | −2.1
+
+1950 | 5.3 | 5.9
+
+1951 | 3.3 | 6.0
+
+1952 | 3.0 | 0.8
+
+1953 | 2.9 | 0.7
+
+1954 | 5.5 | −0.7
+
+1955 | 4.4 | 0.4
+
+1956 | 4.1 | 3.0
+
+1957 | 4.3 | 2.9
+
+1958 | 6.8 | 1.8
+
+1959 | 5.5 | 1.7
+
+1960 | 5.5 | 1.4
+
+1961 | 6.7 | 0.7
+
+(a) Plot these observations and connect the points as in Figure 16.5 "Inflation—Unemployment Phases".
+(b) How does this period compare to the decades that followed?
+(c) What do you think accounts for the difference?
+
+=================== REQUEST r000174 (1 exercises) ===================
+Book: Principles of Management, v. 1.1
+Chapter: History, Globalization, and Values-Based Leadership
+Section: Case in Point: Hanna Andersson Corporation Changes for Good
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "Reading this chapter will help you do the following:")
+1. Learn about the history of principles of management.
+2. Know the context for contemporary principles of management.
+3. Understand key global trends.
+4. See how globalization is affecting management principles and practices.
+5. Appreciate the importance of value-based leadership (ethics) in management.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Discussion Questions)
+How did the mission of Hanna Andersson evolve over time?
+
+=================== REQUEST r000175 (1 exercises) ===================
+Book: Principles of Management, v. 1.1
+Chapter: Developing Mission, Vision, and Values
+Section: Stakeholders
+
+Learning objectives of this section:
+1. Learn about stakeholders and their importance.
+2. Understand stakeholder analysis.
+3. Be able to map stakeholders and their level of participation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What are the risks of not conducting stakeholder analysis as an input to the formulation of your mission and vision?
+
+=================== REQUEST r000176 (1 exercises) ===================
+Book: Principles of Management, v. 1.1
+Chapter: Communication in Organizations
+Section: Different Types of Communication
+
+Learning objectives of this section:
+1. Understand the features and advantages of verbal communication.
+2. Understand the features and advantages of written communication.
+3. Understand the features of nonverbal communication and how it interacts with verbal and written communications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How aware of your own body language are you? Has your body language ever gotten you into trouble when you were communicating with someone?
+
+=================== REQUEST r000177 (1 exercises) ===================
+Book: Principles of Marketing, v. 2.0
+Chapter: Consumer Behavior: How People Make Buying Decisions
+Section: Low-Involvement Versus High-Involvement Buying Decisions and the Consumer’s Decision-Making Process
+
+Learning objectives of this section:
+1. Distinguish between low-involvement and high-involvement buying decisions.
+2. Understand what the stages of the buying process are and what happens in each stage.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+What stages do people go through in the buying process for high-involvement decisions? How do the stages vary for low-involvement decisions?
+
+=================== REQUEST r000178 (1 exercises) ===================
+Book: Principles of Social Psychology, v. 1.0
+Chapter: Aggression
+Section: The Biological and Emotional Causes of Aggression
+
+Learning objectives of this section:
+1. Explain how aggression might be evolutionarily adaptive.
+2. Describe how different parts of the brain influence aggression.
+3. Summarize the effects of testosterone and serotonin on aggression.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Consider a time when you or someone you know engaged in an aggressive act with the goal of reducing further aggression (catharsis). Was the attempt successful?
+
+=================== REQUEST r000179 (1 exercises) ===================
+Book: Principles of Sociological Inquiry: Qualitative and Quantitative Methods, v. 1.0
+Chapter: Linking Methods With Theory
+Section: Revisiting an Earlier Question
+
+Learning objectives of this section:
+1. Understand how theories and paradigms are relevant to sociological inquiry.
+2. Understand how different levels of analysis and different approaches such as inductive and deductive can shape the way that a topic is investigated.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Still not convinced about the value of theory? Perhaps “The Three Minute Sociologist” will change your mind:
+
+(click to see video)
+
+What does this video suggest about the value of theory?
+
+=================== REQUEST r000180 (1 exercises) ===================
+Book: Principles of Sociological Inquiry: Qualitative and Quantitative Methods, v. 1.0
+Chapter: Research Methods in the Real World
+Section: Revisiting an Earlier Question: Why Should We Care?
+
+Learning objectives of this section:
+1. Define transferable skills.
+2. Identify several of the transferable skills you’ve gained from your understanding of sociological research methods.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Review Table 15.1 "Transferable Skills Featured in This Text". Are there transferable skills listed there that you’re not yet convinced you’ve attained? If so, take another look at the cited chapter(s). Are there transferable skills you feel you’ve gained that are not listed in the table? If so, what are they and in which chapter(s) are they featured?
+
+=================== REQUEST r000181 (1 exercises) ===================
+Book: Research Methods in Psychology, v. 1.0
+Chapter: The Science of Psychology
+Section: Science and Common Sense
+
+Learning objectives of this section:
+1. Explain the limitations of common sense when it comes to achieving a detailed and accurate understanding of human behavior.
+2. Give several examples of common sense or folk psychology that are incorrect.
+3. Define skepticism and its role in scientific psychology.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Practice: For each of the following intuitive beliefs about human behavior, list three reasons that it might be true and three reasons that it might not be true:
+
+(a) You cannot truly love another person unless you love yourself.
+(b) People who receive “crisis counseling” immediately after experiencing a traumatic event are better able to cope with that trauma in the long term.
+(c) Studying is most effective when it is always done in the same location.
+
+=================== REQUEST r000182 (1 exercises) ===================
+Book: Research Methods in Psychology, v. 1.0
+Chapter: Survey Research
+Section: Overview of Survey Research
+
+Learning objectives of this section:
+1. Define what survey research is, including its two important characteristics.
+2. Describe several different ways that survey research can be used and give some examples.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Discussion: Think of a question that each of the following professionals might try to answer using survey research.
+
+(a) a social psychologist
+(b) an educational researcher
+(c) a market researcher who works for a supermarket chain
+(d) the mayor of a large city
+(e) the head of a university police force
+
+=================== REQUEST r000183 (1 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: Risk Attitudes: Expected Utility Theory and Demand for Hedging
+Section: Information Asymmetry Problem in Economics
+
+Learning objectives of this section:
+1. Students learn the critical role that information plays in markets. In particular, we discuss two major information economics problems: moral hazard and adverse selection. Students will understand how these two problems affect insurance availability and affordability (prices).
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+What can be done to mitigate the effect of moral hazard and adverse selection in markets/insurance markets?
+
+=================== REQUEST r000184 (1 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: The Evolution of Risk Management: Enterprise Risk Management
+Section: Enterprise Risk Management within Firm Goals
+
+Learning objectives of this section:
+1. In this section you will learn how the ERM function integrates well into the firm’s main theoretical and actual goal: to maximize value. We show a hypothetical example of ERM adding value to a firm.
+2. We also discuss the ambiguities regarding the firm goals.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+How might firm stakeholders’ goals conflict? How might such conflicting goals affect value maximization objectives?
+
+=================== REQUEST r000185 (1 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: Multirisk Management Contracts: Auto
+Section: The Fault System and Financial Responsibility Laws
+
+Learning objectives of this section:
+(The book introduces them with: "In this section we elaborate on the following:")
+1. The functioning of no-fault compensation systems for automobile accidents
+2. Forms of no-fault systems
+3. Arguments in favor of and against no-fault laws
+4. The purpose of financial responsibility laws
+5. How financial responsibility laws are satisfied
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+Automobile financial responsibility laws require you to have some minimum amount of auto liability insurance. If the purpose of liability insurance is to protect you from loss caused by your negligence, why should the law force you to buy it? Do you think this is a decision for you to make? Explain.
+
+=================== REQUEST r000186 (1 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: Multirisk Management Contracts: Business
+Section: Other Property Coverages
+
+Learning objectives of this section:
+(The book introduces them with: "In this section we elaborate on the different types of optional property coverage available in the CPP offering insurance on property otherwise excluded or to meet the special needs of businesses:")
+1. The Crime and Fidelity insurance program
+2. Inland marine (IM) insurance
+3. Boiler and machinery (B&M) insurance
+4. The Capital Assets Program
+5. The business owners policy (BOP)
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+What is inland marine insurance?
+
+=================== REQUEST r000187 (1 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: Multirisk Management Contracts: Business
+Section: Other Liability Risks
+
+Learning objectives of this section:
+(The book introduces them with: "In this section we elaborate on additional liability risks and insurance solutions:")
+1. Auto liability
+2. Professional liability
+3. Employment practices liability
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+How does malpractice differ from errors and omissions?
+
+=================== REQUEST r000188 (1 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Overview of the Six-Step Job Search Process
+Section: Prerequisite 4: Resources
+
+Learning objectives of this section:
+1. Understand what things you need and can put in place now to support your job search.
+2. Identify support systems for your job search.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What specific next steps will you take to line up your resources prior to your job search? Schedule a specific date and time for the conversation with family. Schedule a specific date and time to visit office supply stores. Pick activities to drop and make arrangements to delegate these or get out of any commitments.
+
+=================== REQUEST r000189 (1 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 2: Create a Compelling Marketing Campaign, Part I: Résumé
+Section: Other Résumé Formats, Including Functional Résumés
+
+Learning objectives of this section:
+1. A chronological résumé has the most-expected résumé format, and while it’s good to give a résumé reader what they expect, it’s also helpful to know about other types of résumé formats.
+2. A functional résumé highlights skills versus specific work experiences.
+3. A functional résumé can be used when you think employment gaps or the lack of employment can hurt your candidacy.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Think about how you would construct your résumé in a functional format versus a chronological format.
+
+=================== REQUEST r000190 (1 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 3: Conduct In-Depth Research
+Section: Informational Interviews
+
+Learning objectives of this section:
+1. Learn the purpose, structure, and protocols of informational interviews.
+2. Understand how to use informational interviews to move your job search forward.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Do you have some ideas for people you can interview now? Try to practice with family and friends before your first informational interview.
+
+=================== REQUEST r000191 (1 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 4: Network Effectively
+Section: Networking Case Studies
+
+Learning objectives of this section:
+1. Practice networking case studies to better understand how to build a sustainable network.
+2. Appreciate the nuances that are involved when you build relationships during your career search.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Pair up with a team of five classmates to create your own networking etiquette case studies, preferably using something that truly happened. Share your case studies in class to continue the learning.
+
+=================== REQUEST r000192 (1 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 6: Negotiate and Close Your Offer
+Section: Items Open to Negotiation: Cash and Noncash Components
+
+Learning objectives of this section:
+1. Understand that there are many cash and noncash components, besides financial compensation, that can be negotiated when offers are presented.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Select the two or three most important items from the preceding noncash list. Decide how you would negotiate for more in these areas.
+
+=================== REQUEST r000193 (1 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 6: Negotiate and Close Your Offer
+Section: How to Negotiate without Alienating Your Prospective Employer
+
+Learning objectives of this section:
+1. Learn the strategies that work well with recruiters and hiring managers when you do want to negotiate.
+2. Conduct research, so you can back up any request and thus minimize conflict of any kind.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Role-play to negotiate for $5,000 more in base salary and a performance bonus. When role-playing the hiring manager, be especially tough in your negotiation stance.
+
+=================== REQUEST r000194 (1 exercises) ===================
+Book: Small Business Management in the 21st Century, v. 1.0
+Chapter: Marketing Basics
+Section: What Marketing Is All About
+
+Learning objectives of this section:
+1. Define marketing.
+2. Explain why marketing is so important to small business.
+3. Explain the marketing concept, the societal marketing concept, and the holistic marketing concept.
+4. Define customer value and discuss the role of marketing and delivering it.
+5. Explain market segmentation, target market, marketing mix, differentiation, positioning, marketing environment, marketing management, and marketing strategy.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Select two different kinds of local small businesses. Ask the owners how they segment the market, who they target, and how they define their marketing mix. Compare the answers that you get. Do you notice any similarities?
+
+=================== REQUEST r000195 (1 exercises) ===================
+Book: Social Problems: Continuity and Change, v. 1.0
+Chapter: Understanding Social Problems
+Section: What Is a Social Problem?
+
+Learning objectives of this section:
+1. Define “social problem.”
+2. Explain the objective and subjective components of the definition of a social problem.
+3. Understand the social constructionist view of social problems.
+4. List the stages of the natural history of social problems.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+What do you think is the most important social problem facing our nation right now? Explain your answer.
+
+=================== REQUEST r000196 (1 exercises) ===================
+Book: Social Problems: Continuity and Change, v. 1.0
+Chapter: Understanding Social Problems
+Section: Sociological Perspectives on Social Problems
+
+Learning objectives of this section:
+1. Define the sociological imagination.
+2. Explain what is meant by the blaming-the-victim belief.
+3. Summarize the most important beliefs and assumptions of functionalism and conflict theory.
+4. Summarize the most important beliefs and assumptions of symbolic interactionism and exchange theory.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Select an example of a “private trouble” and explain how and why it may reflect a structural problem in society.
+
+=================== REQUEST r000197 (1 exercises) ===================
+Book: Social Problems: Continuity and Change, v. 1.0
+Chapter: Understanding Social Problems
+Section: Continuity and Change in Social Problems
+
+Learning objectives of this section:
+1. Explain what is meant by this book’s subtitle, “Continuity and Change.”
+2. List the three sources of changes to social problems.
+3. Describe how the United States compares to other democracies regarding the seriousness of social problems.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Have you participated in any volunteer or other activity involving a social problem? If so, why did you do so? If not, why have you not participated in such an effort?
+
+=================== REQUEST r000198 (1 exercises) ===================
+Book: Social Problems: Continuity and Change, v. 1.0
+Chapter: Poverty
+Section: Who the Poor Are: Social Patterns of Poverty
+
+Learning objectives of this section:
+1. Describe racial/ethnic differences in the poverty rate.
+2. Discuss how family structure is related to the poverty rate.
+3. Explain what poverty and labor force participation data imply about the belief that many poor people lack the motivation to work.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Why do you think the majority of Americans assume poor people lack the motivation to work?
+
+=================== REQUEST r000199 (1 exercises) ===================
+Book: Social Problems: Continuity and Change, v. 1.0
+Chapter: Schools and Education
+Section: An Overview of Education in the United States
+
+Learning objectives of this section:
+1. Explain why compulsory education arose during the nineteenth century.
+2. Summarize social class, gender, and racial and ethnic differences in educational attainment.
+3. Describe the impact that education has on income.
+4. Explain how the US education system ranks internationally.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Should the government require that children receive a formal education, as it now does, or should it be up to parents to decide whether their children should receive a formal education? Explain your answer.
+
+=================== REQUEST r000200 (1 exercises) ===================
+Book: Sociology: Understanding and Changing the Social World, Comprehensive Edition, v. 1.0
+Chapter: Race and Ethnicity
+Section: Racial and Ethnic Relations: An American Dilemma
+
+Learning objectives of this section:
+1. Describe the targets of 19th-century mob violence in U.S. cities.
+2. Discuss why the familiar saying “The more things change, the more they stay the same” applies to the history of race and ethnicity in the United States.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Describe why Myrdal said U.S. race relations were an “American dilemma.”
+
+=================== REQUEST r000201 (1 exercises) ===================
+Book: Sociology: Understanding and Changing the Social World, Comprehensive Edition, v. 1.0
+Chapter: Social Change and the Environment
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Understand the changes that accompany modernization.
+2. Discuss the functionalist and conflict perspectives on social change.
+3. Describe the major sources of social change.
+4. Explain cultural lag and provide an example.
+5. List two reasons that make the environment an appropriate topic for sociologists to study.
+6. Describe two of the environmental problems facing the world today.
+7. Describe what is meant by the assertion that environmental problems are human problems.
+8. Explain the concepts of environmental inequality and environmental racism.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Using Sociology)
+You are in your second year in the public relations department of a medium-sized company that owns and operates three factories along the Mississippi River. Each of the factories is discharging toxic chemicals into the river in violation of federal safety standards, and each of the factories is located near a small town populated mostly by low-income residents. The percentage of African Americans in the three towns ranges from 33% to 55%. Having had an environmental sociology course in college, you are very concerned about the factories’ pollution, but you also do not want to lose your job. Do you take any action to try to address this form of pollution, or do you remain silent? Explain your answer.
+
+=================== REQUEST r000202 (1 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: Delivering the Speech
+Section: Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Differentiate among the four methods of speech delivery.
+2. Understand when to use each of the four methods of speech delivery.
+3. Understand how the physical setting of a speech is an element that calls for preparation.
+4. Examine some tips and strategies for common speaking situations.
+5. Know how to use notecards to free you from your manuscript.
+6. Know how to use notecards to stay organized while you make audience contact.
+7. Understand how to develop effective notecards for a speech.
+8. Explain why having a strong conversational quality is important for effective public speaking.
+9. Explain the importance of eye contact in public speaking.
+10. Define vocalics and differentiate among the different factors of vocalics.
+11. Explain effective physical manipulation during a speech.
+12. Understand how to practice effectively for good speech delivery.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: End-of-Chapter Assessment)
+In his speech on landscape architecture, Jimmy uses the word “yaad” instead of the word “yard.” What type of articulation problem does Jimmy exhibit?
+
+(a) substitution
+(b) omission
+(c) distortion
+(d) addition
+(e) surrogate
+[Solution given in the book: a]
+
+=================== REQUEST r000203 (1 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: Presentation Aids: Design and Usage
+Section: Types of Presentation Aids
+
+Learning objectives of this section:
+1. Understand how charts can be used to present information.
+2. Explain the importance of using graphs while speaking.
+3. Describe four common types of representations.
+4. Differentiate between objects and models.
+5. Identify why speakers may use people as presentation aids.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Create a chart representing the speech creation process. Try using either a sequence-of-steps chart or a decision tree.
+
+=================== REQUEST r000204 (1 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: Speaking to Entertain
+Section: Special-Occasion Speeches
+
+Learning objectives of this section:
+1. Identify the different types of ceremonial speaking.
+2. Describe the different types of inspirational speaking.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Imagine you’ve been asked to speak before a local civic organization such as the Kiwanis or Rotary Club. Develop a sample speech of introduction that you would like someone to give to introduce you.
+
+=================== REQUEST r000205 (1 exercises) ===================
+Book: Sustainability, Innovation, and Entrepreneurship, v. 1.0
+Chapter: Energy and Climate
+Section: Climate Change
+
+Learning objectives of this section:
+1. Understand the basic causes and effects of climate change.
+2. Know the regulatory frameworks governments have used to address climate change.
+3. Identify business responses and opportunities related to climate change.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What are the implications of climate change, and of regulation of GHG emissions, for companies?
+
+=================== REQUEST r000206 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Chemistry, Matter, and Measurement
+Section: Measurements
+
+Learning objectives of this section:
+1. Express quantities properly, using a number and a unit.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Skill-Building Exercise)
+Shared instruction: Identify the number and the unit in each quantity.
+60 miles per hour
+
+=================== REQUEST r000207 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Ionic Bonding and Simple Ionic Compounds
+Section: Formula Mass
+
+Learning objectives of this section:
+1. Determine the formula mass of an ionic compound.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What is the formula mass for the ionic compound formed by each pair of ions?
+
+(a) Li^+ and N^3−
+(b) Mg^2+ and P^3−
+(c) Li^+ and P^3−
+
+=================== REQUEST r000208 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Covalent Bonding and Simple Molecular Compounds
+Section: Characteristics of Molecules
+
+Learning objectives of this section:
+1. Determine the molecular mass of a molecule.
+2. Predict the general shape of a simple covalent molecule.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 8)
+Describe the shape of each molecule.
+(1) PCl_3
+(2) CO_2
+[Solution given in the book: (1) The Lewis diagram for PCl_3 is as follows:
+
+[image]
+
+The four electron pairs arrange themselves tetrahedrally, but the lone electron pair is not considered in describing the molecular shape. Like NH_3, this molecule is pyramidal.
+(2) The Lewis diagram for CO_2 is as follows:
+
+[image]
+
+The multiple bonds are treated as one group. Thus, CO_2 has only two groups of electrons that repel each other. They will direct themselves 180° apart from each other, so CO_2 molecules are linear.]
+
+=================== REQUEST r000209 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Introduction to Chemical Reactions
+Section: The Law of Conservation of Matter
+
+Learning objectives of this section:
+1. Correctly define a law as it pertains to science.
+2. State the law of conservation of matter.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Concept Review Exercises)
+What is the law of conservation of matter?
+[Solution given in the book: The law of conservation of matter states that in any given system that is closed to the transfer of matter, the amount of matter in the system stays constant]
+
+=================== REQUEST r000210 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Energy and Chemical Processes
+Section: Bond Energies and Chemical Reactions
+
+Learning objectives of this section:
+1. Define bond energy.
+2. Determine if a chemical process is exothermic or endothermic.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Is a bond-making process exothermic or endothermic?
+
+=================== REQUEST r000211 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Solutions
+Section: Solutions
+
+Learning objectives of this section:
+1. Understand what causes solutions to form.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Water is considered a polar solvent. Which substances should dissolve in water?
+(1) methanol (CH_3OH)
+(2) sodium sulfate (Na_2SO_4)
+(3) octane (C_8H_18)
+[Solution given in the book: Because water is polar, substances that are polar or ionic will dissolve in it.
+(1) Because of the OH group in methanol, we expect its molecules to be polar. Thus, we expect it to be soluble in water. As both water and methanol are liquids, the word miscible can be used in place of soluble.
+(2) Sodium sulfate is an ionic compound, so we expect it to be soluble in water.
+(3) Like other hydrocarbons, octane is nonpolar, so we expect that it would not be soluble in water.]
+
+=================== REQUEST r000212 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Solutions
+Section: Concentration
+
+Learning objectives of this section:
+1. Express the amount of solute in a solution in various concentration units.
+2. Use molarity to determine quantities in chemical reactions.
+3. Determine the resulting concentration of a diluted solution.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 6)
+What is the molarity of an aqueous solution of 25.0 g of NaOH in 750 mL?
+[Solution given in the book: Before we substitute these quantities into the definition of molarity, we must convert them to the proper units. The mass of NaOH must be converted to moles of NaOH. The molar mass of NaOH is 40.00 g/mol:
+25.0 g NaOH × (1 mol NaOH)/(40 .00 g NaOH) = 0.625 mol NaOH
+Next, we convert the volume units from milliliters to liters:
+750 mL × (1 L)/(1,000 mL) = 0.750 L
+Now that the quantities are expressed in the proper units, we can substitute them into the definition of molarity:
+M = (0 .625 mol NaOH)/(0 .750 L) = 0.833 M NaOH]
+
+=================== REQUEST r000213 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Solutions
+Section: The Dissolution Process
+
+Learning objectives of this section:
+1. Describe the dissolution process at the molecular level.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Skill-Building Exercise)
+Shared instruction: The following substances all dissolve to some extent in water. Classify each as an electrolyte or a nonelectrolyte.
+acetone (CH_3COCH_3)
+
+=================== REQUEST r000214 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
+Section: IUPAC Nomenclature
+
+Learning objectives of this section:
+1. Name alkanes by the IUPAC system and write formulas for alkanes given IUPAC names.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Draw the structure for each compound.
+
+(a) 2-methylpentane
+(b) 4-ethyl-2-methylhexane
+(c) 2,2,3,3-tetramethylbutane
+[Solution given in the book: (a) [image]
+(b) [image]
+(c) [image]]
+
+=================== REQUEST r000215 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
+Section: Halogenated Hydrocarbons
+
+Learning objectives of this section:
+1. Name halogenated hydrocarbons given formulas and write formulas for these compounds given names.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Write the condensed structural formulas for the four isomers that have the molecular formula C_4H_9Br. Give the IUPAC name of each.
+
+=================== REQUEST r000216 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Unsaturated and Aromatic Hydrocarbons
+Section: Alkynes
+
+Learning objectives of this section:
+1. Describe the general physical and chemical properties of alkynes.
+2. Name alkynes given formulas and write formulas for alkynes given names.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Concept Review Exercises)
+Briefly identify the important differences between an alkene and an alkyne. How are they similar?
+[Solution given in the book: Alkenes have double bonds; alkynes have triple bonds. Both undergo addition reactions.]
+
+=================== REQUEST r000217 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Organic Compounds of Oxygen
+Section: Organic Compounds with Functional Groups
+
+Learning objectives of this section:
+1. Describe functional groups and explain why they are useful in the study of organic chemistry.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Concept Review Exercises)
+Does CH_3CH_2CH_2CH_2CH_2CH_2CH_2CH_2CH_2CH_2CH_3 have a functional group? Explain.
+[Solution given in the book: No; it has nothing but carbon and hydrogen atoms and all single bonds.]
+
+=================== REQUEST r000218 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Lipids
+Section: Steroids
+
+Learning objectives of this section:
+1. Identify the functions of steroids produced in mammals.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Draw the basic steroid skeleton and label each ring with the appropriate letter designation.
+[Solution given in the book: [image]]
+
+=================== REQUEST r000219 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Amino Acids, Proteins, and Enzymes
+Section: Proteins
+
+Learning objectives of this section:
+1. Describe the four levels of protein structure.
+2. Identify the types of attractive interactions that hold proteins in their most stable three-dimensional structure.
+3. Explain what happens when proteins are denatured.
+4. Identify how a protein can be denatured.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Concept Review Exercises)
+What is the predominant attractive force that stabilizes the formation of secondary structure in proteins?
+[Solution given in the book: hydrogen bonding]
+
+=================== REQUEST r000220 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Nucleic Acids
+Section: Viruses
+
+Learning objectives of this section:
+1. Explain how viruses reproduce in cells.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Concept Review Exercises)
+Describe the general structure of a virus.
+[Solution given in the book: A virus consists of a central core of nucleic acid enclosed in a protective shell of proteins. There may be lipid or carbohydrate molecules on the surface.]
+
+=================== REQUEST r000221 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Nucleic Acids
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Identify the different molecules that combine to form nucleotides.
+2. Identify the two types of nucleic acids and the function of each type.
+3. Describe how nucleotides are linked together to form nucleic acids.
+4. Describe the secondary structure of DNA and the importance of complementary base pairing.
+5. Describe how a new copy of DNA is synthesized.
+6. Describe how RNA is synthesized from DNA.
+7. Identify the different types of RNA and the function of each type of RNA.
+8. Describe the characteristics of the genetic code.
+9. Describe how a protein is synthesized from mRNA.
+10. Describe the causes of genetic mutations and how they lead to genetic diseases.
+11. Explain how viruses reproduce in cells.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Additional Exercises)
+Two possible point mutations are the substitution of valine for leucine or the substitution of glutamic acid for histidine. Which is likely to be more serious and why?
+
+=================== REQUEST r000222 (1 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Energy Metabolism
+Section: Stage III of Catabolism
+
+Learning objectives of this section:
+1. Describe the reactions of the citric acid cycle.
+2. Describe the function of the citric acid cycle and identify the products produced.
+3. Describe the role of the electron transport chain in energy metabolism.
+4. Describe the role of oxidative phosphorylation in energy metabolism.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Concept Review Exercises)
+What is the main function of the citric acid cycle?
+[Solution given in the book: the complete oxidation of carbon atoms to carbon dioxide and the formation of a high-energy phosphate compound, energy rich reduced coenzymes (NADH and FADH_2), and metabolic intermediates for the synthesis of other compounds]
+
+=================== REQUEST r000223 (1 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Employee’s Ethics: What’s the Right Job for Me?
+Section: Working for Ethically Complicated Organizations
+
+Learning objectives of this section:
+1. Define reasons why an organization’s work may be viewed as unethical.
+2. Consider how working for ethically troubling organizations can be managed.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Explain why working for almost any organization may be ethically troubling.
+
+=================== REQUEST r000224 (1 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Employee’s Ethics: Getting a Job, Getting a Promotion, Leaving
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define ways job seekers may misrepresent themselves on a résumé.
+2. Construct an ethical framework for managing the dilemmas of crafting a résumé.
+3. Distinguish the free market from other methods for determining a just salary.
+4. Consider the justification of wage demands.
+5. Distinguish two job promotion tracks.
+6. Define ethical responsibilities of those seeking a job promotion.
+7. Consider ethical dilemmas confronting employees as they move from one organization to a competitor.
+8. Define and consider ethical issues surrounding the decision to quit.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+You have a friend you like and respect. You’ve spent a lot of time with him over the years in school and you know he’s very responsible, a hard worker, and smart. He’d be good at almost any entry-level type job; you’re sure of it. He comes to you and asks you to fake having been his boss for a pizza delivery business. “I just want,” he says, “someone out there who I can count on to say I’m the good, responsible type. You know, someone who’s always on time for work, that kind of thing.” Would you do it? Justify your answer.
+
+=================== REQUEST r000225 (1 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Employee’s Ethics: Making the Best of the Job You Have as You Get from 9 to 5
+Section: Taking Advantage of the Advantages: Gifts, Bribes, and Kickbacks
+
+Learning objectives of this section:
+1. Define a conflict of interest.
+2. Show how gifts in the business world may create conflicts of interest.
+3. Delineate standard practices for dealing with gifts.
+4. Consider how receiving gifts connected with work may be managed ethically.
+5. Define bribes and kickbacks in relation to gifts.
+6. Show how the ethics of bribes and kickbacks can be managed inside the ethics of gifts.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+What’s the difference between a conflict of interest and the appearance of a conflict?
+
+=================== REQUEST r000226 (1 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: The Green Office: Economics and the Environment
+Section: The Environment
+
+Learning objectives of this section:
+1. Consider damage done to the environment in a business context.
+2. Delineate major legal responses to concerns about the environment.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Explain one way that an ecosystem can resemble an economic system.
+
+=================== REQUEST r000227 (1 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: The Green Office: Economics and the Environment
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Consider damage done to the environment in a business context.
+2. Delineate major legal responses to concerns about the environment.
+3. Outline five attitudes toward environmental protection.
+4. Consider who should pay for environmental protection and cleanup.
+5. Outline three business responses to environmental responsibility.
+6. Elaborate arguments in favor of and against the proposition that animals have ethical rights.
+7. Distinguish questions about animal rights from ones about animal suffering.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+From the description provided of the PETA home page, how could it be described as inviting anthropomorphism?
+
+=================== REQUEST r000228 (1 exercises) ===================
+Book: The Power of Selling, v. 1.0
+Chapter: Why and How People Buy: The Power of Understanding the Customer
+Section: Review and Practice
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Describe the different types of customers and why this information is important in determining customers’ needs.
+2. Discuss the implications of Maslow’s hierarchy of needs for selling.
+3. Learn the types of buyers and buying situations in the business-to-business (B2B) environment.
+4. List the steps in the buying process and describe how and why the process is evolving.
+5. Understand the role of emotions in the buying decision.
+6. Learn how to use FAB for effective selling.
+7. Understand how to develop your personal FAB message.
+8. Learn how to make your FAB message memorable in an interview.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Test Your Power Knowledge (answers are below))
+True or false: The initiator in a B2B buying situation is also the decision maker.
+
+=================== REQUEST r000229 (1 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: Magazines
+Section: Major Publications in the Magazine Industry
+
+Learning objectives of this section:
+1. List the top three highest circulation journals.
+2. Discuss the controversial transformation of Cosmopolitan magazine.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Study the top-10 highest circulating magazines, which were outlined in this section: http://www.magazine.org/CONSUMER_MARKETING/CIRC_TRENDS/ABC2009TOTALrank.aspx. Then, answer the following writing prompts.
+Why might these magazines rank higher in circulation than others? What themes, audiences, and differences set these apart?
+
+=================== REQUEST r000230 (1 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: Electronic Games and Entertainment
+Section: Influential Contemporary Games
+
+Learning objectives of this section:
+1. Identify the effect electronic games have on culture.
+2. Select the most influential and important games released to the general public within the last few years.
+3. Describe ways new games have changed the video game as a form of media.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Think about the ways in which the games from Section 10.2 "Influential Contemporary Games" were innovative and groundbreaking. Consider the following questions:
+Pick one of these areas—social, technological, or cultural—and write down ways in which video games could have a future influence in this area.
+
+=================== REQUEST r000231 (1 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: Electronic Games and Entertainment
+Section: Blurring the Boundaries Between Video Games, Information, Entertainment, and Communication
+
+Learning objectives of this section:
+1. Identify how video games allow previously marginalized groups to enjoy new social experiences.
+2. Explain how virtual worlds can be used to facilitate learning.
+3. Describe the different ways video games have been used to communicate messages.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: End-of-Chapter Assessments > Review Questions)
+Questions for Section 10.2 "Influential Contemporary Games"
+
+(a) Name three of the games listed in this section and explain how they were innovative.
+(b) Explain how World of Warcraft expanded the video game as a form of media.
+(c) How are the latest trends in video games expanding the video game?
+(d) Compare music releases on Guitar Hero or Rock Band with traditional music releases such as MP3s or physical albums. What are the advantages and disadvantages of these forms?
+
+=================== REQUEST r000232 (1 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: The Internet and Social Media
+Section: The Evolution of the Internet
+
+Learning objectives of this section:
+1. Define protocol and decentralization as they relate to the early Internet.
+2. Identify technologies that made the Internet accessible.
+3. Explain the causes and effects of the dot-com boom and crash.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Websites have many different ways of paying for themselves, and this can say a lot about both the site and its audience. The business models of today’s websites may also directly reflect the lessons learned during the early days of the Internet. Start this exercise by reviewing a list of common ways that websites pay for themselves, how they arrived at these methods, and what it might say about them:
+- Advertising: The site probably has many casual viewers and may not necessarily be well established. If there are targeted ads (such as ads directed toward stay-at-home parents with children), then it is possible the site is successful with a small audience.
+- Subscription option: The site may be a news site that prides itself on accuracy of information or lack of bias, whose regular readers are willing to pay a premium for the guarantee of quality material. Alternately, the site may cater to a small demographic of Internet users by providing them with exclusive, subscription-only content.
+- Selling services: Online services, such as file hosting, or offline services and products are probably the clearest way to determine a site’s revenue stream. However, these commercial sites often are not prized for their unbiased information, and their bias can greatly affect the content on the site.
+Choose a website that you visit often, and list which of these revenue streams the site might have. How might this affect the content on the site? Is there a visible effect, or does the site try to hide it? Consider how events during the early history of the Internet may have affected the way the site operates now. Write down a revenue stream that the site does not currently have and how the site designers might implement such a revenue stream.
+
+=================== REQUEST r000233 (1 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Character and Motivation: Psychoanalytic Literary Criticism
+Section: Student Writers at Work: Jenn Nemec’s Jungian Psychoanalytic Reading of “The Birthmark,” Susan Moore’s Freudian Reading of “The Birthmark,” and Sarah David’s Lacanian Reading of “The Birthmark”
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the varieties of psychoanalytic literary theories.
+2. Apply a psychoanalytic theory to a literary work.
+3. Engage in the writing process of a peer writer, including peer review.
+4. Review and evaluate a variety of model papers by peer writers.
+5. Draft and revise a psychoanalytic paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Jenn’s Process)
+Exploratory Journal Entry
+Aylmer, the central character in Nathaniel Hawthorne’s “The Birthmark,” attempts to attain what Carl Jung calls syzygy, or wholeness of personality. To achieve syzygy, one must integrate the four parts of the individual self termed shadow, anima, animus, and spirit, respectively. Despite his efforts, the gifted Aylmer fails to achieve this quaternion, for not only does he err in identifying his shadow, but he lacks the necessary wisdom of the spirit.
+Aylmer misjudges his shadow, or the moral problem challenging his whole ego-personality. Although it is Aminadab, Aylmer’s faithful servant, who represents all the aspects of Aylmer’s personality which he would like to reject, Aylmer identifies Georgiana’s birthmark as the source of the evil he wants to deny and devotes all of his efforts to its elimination. Aylmer projects all his negative feelings upon his wife and recognizes her birthmark as the origin of imperfection rather than himself. The existence of the birthmark possesses Aylmer, who in turn becomes obsessed with it and its disposal.
+The manifestations of both Georgiana’s animus and Aylmer’s anima are factors which contribute to the unattainability of syzygy. Georgiana’s dependence upon Aylmer as her source of logos allows her husband to administer whatever treatment he deems necessary to rid the couple’s life of the wretched birthmark. Additionally, Georgiana’s quest for logos draws her to the book in which Aylmer has documented all of his failed experiments. Through Georgiana’s discovery of Aylmer’s scientific blunders, readers learn that the removal of Georgiana’s birthmark is Aylmer’s ultimate opportunity to “touch reality, to embrace the earth and fructify the field of the world” (Jung 671), thereby satisfying his anima’s desire to possess the chaste White Lady side of Georgiana. Unfortunately, the encounter between Georgiana’s animus and Aylmer’s anima proves fatal—the woman’s reliance upon her husband’s ill-reasoning as he pursues his desire demonstrates that “when animus and anima meet, the animus [Aylmer] draws his sword of power and the anima [Georgiana] ejects her poison of illusion and seduction [the birthmark as blemish]” (Jung 673).
+Even if the ambitious Aylmer had successfully perceived Aminadab to be his shadow rather than Georgiana’s birthmark, the scientist still would have faltered in his steps toward achieving syzygy, for he lacked the necessary component of spirit, or what Jung called the Wise Old Man or
+
+=================== REQUEST r000234 (1 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Readers: Applying Reader-Response Theory
+Section: Focus on Reader-Response Strategies
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the theory of reader response, which focuses on the reader’s reading experience.
+2. Apply the reader-response methodology to works of literature.
+3. Engage in the writing process of a peer writer, including peer review.
+4. Review and evaluate a variety of reader-response papers by peer writers.
+5. Draft and revise a reader-response paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+Read the Sonnet 127 from Shakespeare. As you read, jot down what is going on in your mind. Do you try to make sense of the poem while reading? Do you become frustrated while reading? Do certain words evoke feelings?
+
+=================== REQUEST r000235 (1 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about History and Culture from a New Historical Perspective
+Section: Finding Historical Evidence: Melville’s “Benito Cereno”
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine methods that scholars use to write about literature as a historical text.
+2. Apply New Historical theory to works of literature.
+3. Research and synthesize primary and secondary sources for a historical research paper.
+4. Review and evaluate the research and writing process of a peer writer.
+5. Draft and revise a historical critique of a literary work.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Paige’s Process)
+Shared instruction: Revised Working Thesis
+An examination of the American attitude of Manifest Destiny during the 1850s and the factual event that Melville based his story after allows for an understanding of “Benito Cereno” as a political commentary on the effects of America’s perceptions of itself on its relationship with other nations.
+Working Outline
+Introduction with Thesis
+
+=================== REQUEST r000236 (1 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about the Natural World
+Section: End-of-Chapter Assessment
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the concerns of scholars working to understand literary representations of the natural world.
+2. Apply ecocriticism to works of literature.
+3. Review works of poetry and fiction that explore the relationships between human beings and animals, plants, natural features, and natural phenomena.
+4. Learn how to revise an academic argument for clarity, persuasiveness, and stylistic grace.
+5. Draft and revise a critique of a work of literature based on environmental concerns.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Instructor Supplement: Class Peer Review)
+Plan to have your students conduct peer review on the drafts of their papers that they are writing in your class. Use the peer-review guide from Chapter 10 "Appendix A: Peer Review Sheets", Section 10.7 "Chapter 8: Ecocritical" and have them work in groups of three and do the following:
+
+(a) Bring two hard copies of their paper so that each member can read the paper, OR work in a computer lab where students can share their papers on line. You may want to use the educational software that your campus supports—for example, Blackboard or Moodle—or you can have students use Google Drive to set up their peer-review groups.
+(b) Have two students focus on the first paper in the group. While these students are reading, have the other student read the other two student papers.
+(c) The two students should quickly fill out the peer-review sheet and then have a brief conversation about the strengths of the paper and ways the paper could be improved.
+(d) Move to the next student and follow the same process. Depending on the length of your class, you may have to reduce the peer-review groups to two students.
+(e) If time permits, ask the students to provide general comments—or ask questions—about the specific papers or the assignment overall.
+(f) You may want to use peer review for each paper in your class.
+
+=================== REQUEST r000237 (1 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Reading and Writing in the Digital Age
+Section: Digital Literary Studies: An Overview
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the ways literary scholars are using new technologies to investigate literary works.
+2. Contrast the conventions of writing for the web with the conventions of typical research-paper writing.
+3. Review the process of creating a thematic research collection.
+4. Explore the uses of geospatial technology in understanding literary works.
+5. Develop a plan for a digital research project focusing on a specific literary work.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+Have you used digital resources when doing research for a literary paper? Have you ever written about a particular technology? Jot down two or three examples from previous classes.
+
+=================== REQUEST r000238 (1 exercises) ===================
+Book: Writing for Success, v. 1.0
+Chapter: Writing from Research: What Will I Learn?
+Section: The Purpose of Research Writing
+
+Learning objectives of this section:
+1. Identify reasons to research writing projects.
+2. Outline the steps of the research writing process.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 3)
+Review the steps of the research writing process. Then answer the questions on your own sheet of paper.
+(1) In which steps of the research writing process are you allowed to change your thesis?
+(2) In step 2, which types of information should you include in your project schedule?
+(3) What might happen if you eliminated step 4 from the research writing process?
+
+=================== REQUEST r000239 (1 exercises) ===================
+Book: Writing for Success, v. 1.0
+Chapter: Writing from Research: What Will I Learn?
+Section: Steps in Developing a Research Proposal
+
+Learning objectives of this section:
+1. Identify the steps in developing a research proposal.
+2. Choose a topic and formulate a research question and working thesis.
+3. Develop a research proposal.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 3)
+Using the topic you selected in Note 11.24 "Exercise 2", write your main research question and at least four to five subquestions. Check that your main research question is appropriately complex for your assignment.

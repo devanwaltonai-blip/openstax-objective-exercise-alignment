@@ -5,6 +5,8 @@ Two samples, drawn by `pipeline/05_gold_sample.py` (seed 20261211), each stratif
 - **OpenStax:** 600 core exercises and 300 English objectives, drawn from version 0.2 of the data. The files have no prefix. They were left untouched when version 0.3 added a second publisher; every id is still in the data. 17 of the 300 objectives are now marked as copies of an objective in another edition, which does not affect coding. The 120 exercises used in the pilot are excluded.
 - **Saylor Academy:** 240 core exercises and 121 objectives, drawn from version 0.3 with the same design. The files are prefixed `saylor_`. The objectives sheet has an extra column, `introduced_with`, for the sentence the book prints above the objective.
 
+Model labels for the 240 Saylor Academy exercises already exist in `runs/inapp-stage1-saylor-validation/`. Do not open them before both coders have finished.
+
 Code both. Agreement should be reported for each publisher and for the two together, using the sampling weights in the key files.
 
 ## For coders

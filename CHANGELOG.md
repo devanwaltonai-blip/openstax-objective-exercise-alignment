@@ -1,5 +1,11 @@
 # Changelog
 
+## After version 0.3 (11 December 2026): first labels, no change to the data
+
+- **Labelling moved into the Claude Duet app.** It runs in stages by assistant sessions instead of through the API. `pipeline/04b_inapp_labels.py` packs requests for coder sessions and validates what they return. The [run book](docs/credit_plan.md) is rewritten as a staged plan and says what this route makes harder to reproduce.
+- **Stage 1 labels:** the 240 Saylor Academy validation exercises, coded twice by separate sessions of one model, in `runs/inapp-stage1-saylor-validation/`. Cohen's kappa between the two: 0.91 cognitive level, 0.92 knowledge type, 0.91 format, 0.76 alignment.
+- **OpenStax and AI tools.** OpenStax's help article on AI tools was read in full. Its condition on training language models is now in the licence file and in [sources](docs/sources.md), and labelling of OpenStax exercises is on hold.
+
 ## Version 0.3 (11 December 2026)
 
 A second publisher. The OpenStax rows are the same as in version 0.2 apart from the new columns.
