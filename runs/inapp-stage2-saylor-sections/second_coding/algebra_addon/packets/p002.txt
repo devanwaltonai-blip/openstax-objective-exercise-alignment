@@ -1,0 +1,629 @@
+PACKET p002.txt: 14 requests, 112 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000420 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(5 + 10 i)/(3 + 4 i)
+[Solution given in the book: 11/5 − 2/5 i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(2 − 4 i)/(5 + 3 i)
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(26 + 13 i)/(2 − 3 i)
+[Solution given in the book: 1 + 8 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(4 + 2 i)/(1 + i)
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(3 − i)/(2 i)
+[Solution given in the book: − 1/2 − 3/2 i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(− 5 + 2 i)/(4 i)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+1/(a − b i)
+[Solution given in the book: a/(a^2 + b^2) + b/(a^2 + b^2) i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+i/(a + b i)
+
+=================== REQUEST r000437 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+y^2 − 4 y + 9 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+t^2 + 10 t − 75 = 0
+[Solution given in the book: −15, 5]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+t^2 + 12 t − 108 = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+u^2 − 2/3 u − 1/3 = 0
+[Solution given in the book: − 1/3 , 1]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+u^2 − 4/5 u − 1/5 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + x − 1 = 0
+[Solution given in the book: (− 1 ± sqrt(5))/2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + x − 3 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+y^2 + 3 y − 2 = 0
+[Solution given in the book: (− 3 ± sqrt(17))/2]
+
+=================== REQUEST r000439 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+3 x^2 + 6 x + 1 = 0
+[Solution given in the book: (− 3 ± sqrt(6))/3]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+5 x^2 + 10 x + 2 = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+3 x^2 + 2 x − 3 = 0
+[Solution given in the book: (− 1 ± sqrt(10))/3]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+5 x^2 + 2 x − 5 = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+4 x^2 − 12 x − 15 = 0
+[Solution given in the book: (3 ± 2 sqrt(6))/2]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+2 x^2 + 4 x − 43 = 0
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+2 x^2 − 4 x + 10 = 0
+[Solution given in the book: 1 ± 2 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+6 x^2 − 24 x + 42 = 0
+
+=================== REQUEST r000453 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Assume p and q are nonzero integers and use the quadratic formula to solve for x.
+p^2 x^2 + 2 p x + 1 = 0
+[Solution given in the book: x = − 1/p]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Assume p and q are nonzero integers and use the quadratic formula to solve for x.
+x^2 − 2 q x + q^2 = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+The height in feet reached by a baseball tossed upward at a speed of 48 feet per second from the ground is given by h ( t ) = − 16 t^2 + 48 t , where t represents time in seconds after the ball is tossed. At what time does the baseball reach 24 feet? (Round to the nearest tenth of a second.)
+[Solution given in the book: 0.6 seconds and 2.4 seconds]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+The height in feet of a projectile launched upward at a speed of 32 feet per second from a height of 64 feet is given by h ( t ) = − 16 t^2 + 32 t + 64 . At what time after launch does the projectile hit the ground? (Round to the nearest tenth of a second.)
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+The profit in dollars of running an assembly line that produces custom uniforms each day is given by P ( t ) = − 40 t^2 + 960 t − 4,000 where t represents the number of hours the line is in operation. Determine the number of hours the assembly line should run in order to make a profit of $1,760 per day.
+[Solution given in the book: 12 hours]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+A manufacturing company has determined that the daily revenue R in thousands of dollars is given by R ( n ) = 12 n − 0.6 n^2 where n represents the number of pallets of product sold. Determine the number of pallets that must be sold in order to maintain revenues at 60 thousand dollars per day.
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+The area of a rectangle is 10 square inches. If the length is 3 inches more than twice the width, then find the dimensions of the rectangle. (Round to the nearest hundredth of an inch.)
+[Solution given in the book: Length: 6.22 inches; width: 1.61 inches]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+The area of a triangle is 2 square meters. If the base is 2 meters less than the height, then find the base and the height. (Round to the nearest hundredth of a meter.)
+
+=================== REQUEST r000455 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+x^2 − 5 x − 5 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+3 x^2 − 1 x − 2 = 0
+[Solution given in the book: 25; two rational solutions]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+9 y^2 + 2 = 0
+[Solution given in the book: −72; two complex solutions]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+2 x^2 + 3 x = 0
+[Solution given in the book: 9; two rational solutions]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+4 x^2 − 5 x = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+1/2 x^2 − 2 x + 5/2 = 0
+[Solution given in the book: −1; two complex solutions]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+1/2 x^2 − x − 1/2 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+− x^2 − 3 x + 4 = 0
+[Solution given in the book: 25; two rational solutions]
+
+=================== REQUEST r000459 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+9 (( x − 3 ))^2 + 4 = 0
+[Solution given in the book: 3 ± 2/3 i]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+5 (( 2 x + 1 ))^2 + 1 = 0
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+2 x^2 + 10 = 0
+[Solution given in the book: ± i sqrt(5)]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+x^2 + 64 = 0
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+The height in feet of an object dropped from a 20-foot stepladder is given by h ( t ) = − 16 t^2 + 20 where t represents the time in seconds after the object has been dropped. How long does it take the object to hit the ground after it has been dropped? Round to the nearest tenth of a second.
+[Solution given in the book: 1.1 seconds]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+A 20-foot ladder, leaning against a building, reaches a height of 19 feet. How far is the base of the ladder from the wall? Round to the nearest tenth of a foot.
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + 4 x − 5 = 0
+[Solution given in the book: −5,1]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + 2 x − 17 = 0
+
+=================== REQUEST r000462 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+25 x^2 − 10 x − 1 = 0
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− x^2 + 8 x − 2 = 0
+[Solution given in the book: 4 ± sqrt(14)]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− x^2 − x + 1 = 0
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+5 − 2 x − x^2 = 0
+[Solution given in the book: − 1 ± sqrt(6)]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+2 + 4 x − 3 x^2 = 0
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+3 x^2 − 2 x + 4 = 0
+[Solution given in the book: 1/3 ± (sqrt(11))/3 i]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+7 x^2 − x + 1 = 0
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− x^2 + 2 x − 6 = 0
+[Solution given in the book: 1 ± i sqrt(5)]
+
+=================== REQUEST r000472 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+f ( x ) = (( x + 10 ))^2 − 20
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+f ( x ) = 2 (( x − 1 ))^2 − 3
+[Solution given in the book: [image]]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+f ( x ) = − 3 (( x + 1 ))^2 − 2
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+The value in dollars of a new car is modeled by V ( t ) = 125 t^2 − 3,000 t + 22,000 where t represents the number of years since it was purchased. Determine the age of the car when its value is at a minimum.
+[Solution given in the book: The car will have minimum value 12 years after it is purchased.]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+The height in feet of a baseball tossed upward at a speed of 48 feet per second from the ground is given by the function, h ( t ) = − 16 t^2 + 32 t , where t represents the time in seconds after it is tossed. What is the maximum height of the baseball?
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+The rectangular area in square feet that can be enclosed with 200 feet of fencing is given by A ( w ) = w ( 100 − w ) where w represents the width of the rectangular area in feet. What dimensions will maximize the area that can be enclosed?
+[Solution given in the book: Length: 50 feet; width: 50 feet]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+A manufacturing company has found that production costs in thousands of dollars are modeled by C ( x ) = 0.4 x^2 − 72 x + 8,050 where x represents the number of employees. Determine the number of employees that will minimize production costs.
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+− 2 ( x − 1 ) ( x + 3 ) < 0
+[Solution given in the book: ( − ∞ , − 3 ) ∪ ( 1 , ∞ )]
+
+=================== REQUEST r000474 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^2 − 28 ≥ 0
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+9 x^2 − 30 x + 25 ≤ 0
+[Solution given in the book: 5/3]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^2 − 8 x + 18 > 0
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^2 − 2 x − 4 < 0
+[Solution given in the book: ( 1 − sqrt(5) , 1 + sqrt(5) )]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+− x^2 + 3 x + 18 > 0
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Find the domain of the function.
+f ( x ) = sqrt(x^2 − 100)
+[Solution given in the book: ( − ∞ , − 10 ] ∪ [ 10 , ∞ )]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Find the domain of the function.
+f ( x ) = sqrt(3 x − 6 x^2)
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Find the domain of the function.
+g ( x ) = sqrt(3 x^2 + 9)
+[Solution given in the book: ( − ∞ , ∞ )]
+
+=================== REQUEST r000485 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Solving Exponential and Logarithmic Equations
+
+Learning objectives of this section:
+1. Solve exponential equations.
+2. Use the change of base formula to approximate logarithms.
+3. Solve logarithmic equations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+3^(x + 5) = 17
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+7^(2 x + 5) = 2
+[Solution given in the book: (log 2 − 5 log 7)/(2 log 7) ≈ − 2.322]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+3^(5 x − 9) = 11
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+5^(4 x + 3) + 6 = 4
+[Solution given in the book: Ø]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+10^(7 x − 1) − 2 = 1
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+e^(2 x − 3) − 5 = 0
+[Solution given in the book: (3 + ln 5)/2 ≈ 2.305]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+e^(5 x + 1) − 10 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+6^(3 x + 1) − 3 = 7
+[Solution given in the book: (1 − log 6)/(3 log 6) ≈ 0.095]
+
+=================== REQUEST r000490 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Solving Exponential and Logarithmic Equations
+
+Learning objectives of this section:
+1. Solve exponential equations.
+2. Use the change of base formula to approximate logarithms.
+3. Solve logarithmic equations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Use the change of base formula to approximate the following to the nearest hundredth.
+The population of a certain small town is growing according to the function P ( t ) = 12,500 (( 1.02 ))^t , where t represents time in years since the last census. Use the function to determine number of years it will take the population to grow to 25,000 people.
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve using the one-to-one property of logarithms.
+log_5 ( 2 x + 4 ) = log_5 ( 3 x − 6 )
+[Solution given in the book: 10]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve using the one-to-one property of logarithms.
+log_4 ( 7 x ) = log_4 ( 5 x + 14 )
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve using the one-to-one property of logarithms.
+log_2 ( x − 2 ) − log_2 ( 6 x − 5 ) = 0
+[Solution given in the book: 3/5]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve using the one-to-one property of logarithms.
+ln ( 2 x − 1 ) = ln ( 3 x )
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve using the one-to-one property of logarithms.
+log ( x + 5 ) − log ( 2 x + 7 ) = 0
+[Solution given in the book: −2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve using the one-to-one property of logarithms.
+ln ( x^2 + 4 x ) = 2 ln ( x + 1 )
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve using the one-to-one property of logarithms.
+log_3 2 + 2 log_3 x = log_3 ( 7 x − 3 )
+[Solution given in the book: 1/2 , 3]
+
+=================== REQUEST r000491 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Solving Exponential and Logarithmic Equations
+
+Learning objectives of this section:
+1. Solve exponential equations.
+2. Use the change of base formula to approximate logarithms.
+3. Solve logarithmic equations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve using the one-to-one property of logarithms.
+2 log x − log 36 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve using the one-to-one property of logarithms.
+ln ( x + 3 ) + ln ( x + 1 ) = ln 8
+[Solution given in the book: 1]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve using the one-to-one property of logarithms.
+log_5 ( x − 2 ) + log_5 ( x − 5 ) = log_5 10
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve.
+log_2 ( 3 x − 7 ) = 5
+[Solution given in the book: 13]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve.
+log_3 ( 2 x + 1 ) = 2
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve.
+log ( 2 x + 20 ) = 1
+[Solution given in the book: −5]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve.
+log_4 ( 3 x + 5 ) = 1/2
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Solving Logarithmic Equations)
+Shared instruction: Solve.
+log_3 x^2 = 2
+[Solution given in the book: ±3]
+
+=================== REQUEST r000530 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Ellipses
+
+Learning objectives of this section:
+1. Graph an ellipse in standard form.
+2. Determine the equation of an ellipse given its graph.
+3. Rewrite the equation of an ellipse in standard form.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Graph: ((( x + 3 ))^2)/4 + ((( y − 2 ))^2)/25 = 1 .
+[Solution given in the book: Written in this form we can see that the center of the ellipse is ( − 3 , 2 ) , a = sqrt(4) = 2 , and b = sqrt(25) = 5 . From the center mark points 2 units to the left and right and 5 units up and down.
+[image]
+Then draw an ellipse through these four points.
+[image]]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Find the intercepts: ((( x + 3 ))^2)/4 + ((( y − 2 ))^2)/25 = 1 .
+[Solution given in the book: To find the x-intercepts set y = 0 :
+[((( x + 3 ))^2)/4 + ((( 0 − 2 ))^2)/25, =, 1; ((( x + 3 ))^2)/4 + 4/25, =, 1; ((( x + 3 ))^2)/4, =, 1 − 4/25; ((( x + 3 ))^2)/4, =, 21/25]
+At this point we extract the root by applying the square root property.
+[(x + 3)/2, =, ± sqrt(21/25); x + 3, =, ± (2 sqrt(21))/5; x, =, − 3 ± (2 sqrt(21))/5 = (− 15 ± 2 sqrt(21))/5]
+Setting x = 0 and solving for y leads to complex solutions, therefore, there are no y-intercepts. This is left as an exercise.
+Answer: x-intercepts: ( (− 15 ± 2 sqrt(21))/5 , 0 ) ; y-intercepts: none.]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Graph and label the intercepts: (( x − 2 ))^2 + 9 (( y − 1 ))^2 = 9 .
+[Solution given in the book: To obtain standard form, with 1 on the right side, divide both sides by 9.
+[((( x − 2 ))^2 + 9 (( y − 1 ))^2)/9, =, 9/9; ((( x − 2 ))^2)/9 + (9 (( y − 1 ))^2)/9, =, 9/9; ((( x − 2 ))^2)/9 + ((( y − 1 ))^2)/1, =, 1]
+Therefore, the center of the ellipse is ( 2 , 1 ) , a = sqrt(9) = 3 , and b = sqrt(1) = 1 . The graph follows:
+[image]
+To find the intercepts we can use the standard form ((( x − 2 ))^2)/9 + (( y − 1 ))^2 = 1 :
+
+x-intercepts set y = 0 | y-intercepts set x = 0
+
+[((( x − 2 ))^2)/9 + (( 0 − 1 ))^2, =, 1; ((( x − 2 ))^2)/9 + 1, =, 1; (( x − 2 ))^2, =, 0; x − 2, =, 0; x, =, 2] | [((( 0 −]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Graph: 2 x^2 + 9 y^2 + 16 x − 90 y + 239 = 0 .
+[Solution given in the book: Begin by rewriting the equation in standard form.
+- Step 1: Group the terms with the same variables and move the constant to the right side. Factor so that the leading coefficient of each grouping is 1.
+
+[2 x^2 + 9 y^2 + 16 x − 90 y + 239, =, 0; ( 2 x^2 + 16 x + ___ ) + ( 9 y^2 − 90 y + ___ ), =, − 239; 2 ( x^2 + 8 x + ___ ) + 9 ( y^2 − 10 y + ___ ), =, − 239]
+- Step 2: Complete the square for each grouping. In this case, for the terms involving x use (( 8/2 ))^2 = 4^2 = 16 and for the terms involving y use (( (− 10)/2 ))^2 = (( − 5 ))^2 = 25 . The factor in front of the grouping affects the v]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Determine the center of the ellipse as well as the lengths of the major and minor axes: 5 x^2 + y^2 − 3 x + 40 = 0 .
+[Solution given in the book: In this example, we only need to complete the square for the terms involving x.
+[5 x^2 + y^2 − 30 x + 40, =, 0; ( 5 x^2 − 30 x + ___ ) + y^2, =, − 40; 5 ( x^2 − 6 x + ___ ) + y^2, =, − 40]
+Use (( (− 6)/2 ))^2 = (( − 3 ))^2 = 9 for the first grouping to be balanced by 5 ⋅ 9 = 45 on the right side.
+[5 ( x^2 − 6 x + 9 ) + y^2, =, − 40 + 45; 5 (( x − 3 ))^2 + y^2, =, 5; (5 (( x − 3 ))^2 + y^2)/5, =, 5/5; ((( x − 3 ))^2)/1 + (y^2)/5, =, 1]
+Here, the center is ( 3 , 0 ) , a = sqrt(1) = 1 , and b = sqrt(5) . Because b is larger than a, the length of the major axis is 2b and the length of the minor ax]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Given the equation of an ellipse in standard form, determine its center, orientation, major radius, and minor radius.
+((( x − 1 ))^2)/4 + ((( y + 2 ))^2)/49 = 1
+[Solution given in the book: Center: ( 1 , − 2 ) ; orientation: vertical; major radius: 7 units; minor radius: 2 units; a = 2 ; b = 7]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Given the equation of an ellipse in standard form, determine its center, orientation, major radius, and minor radius.
+((( x + 3 ))^2)/64 + ((( y − 2 ))^2)/9 = 1
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Given the equation of an ellipse in standard form, determine its center, orientation, major radius, and minor radius.
+(x^2)/3 + (( y + 9 ))^2 = 1
+[Solution given in the book: Center: ( 0 , − 9 ) ; orientation: horizontal; major radius: sqrt(3) units; minor radius: 1 unit; a = sqrt(3) ; b = 1]
+
+=================== REQUEST r000534 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Ellipses
+
+Learning objectives of this section:
+1. Graph an ellipse in standard form.
+2. Determine the equation of an ellipse given its graph.
+3. Rewrite the equation of an ellipse in standard form.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Graph.
+5 (( x + 1 ))^2 + 3 y^2 = 15
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Graph.
+4 x^2 + 6 y^2 = 24
+[Solution given in the book: [image]]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Graph.
+5 x^2 + 10 y^2 = 50
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+((( x − 3 ))^2)/4 + ((( y − 2 ))^2)/9 = 1
+[Solution given in the book: x-intercepts: ( (9 ± 2 sqrt(5))/3 , 0 ) ; y-intercepts: none]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+((( x + 3 ))^2)/16 + ((( y − 7 ))^2)/9 = 1
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+((( x − 2 ))^2)/4 + ((( y + 6 ))^2)/36 = 1
+[Solution given in the book: x-intercepts: ( 2 , 0 ) ; y-intercepts: ( 0 , − 6 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+((( x + 1 ))^2)/25 + ((( y − 1 ))^2)/9 = 1
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+5 x^2 + 2 (( y − 4 ))^2 = 20
+[Solution given in the book: x-intercepts: none; y-intercepts: ( 0 , 4 ± sqrt(10) )]

@@ -1,0 +1,1121 @@
+PACKET p004.txt: 43 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000092 (4 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: The Social World of College
+Section: Campus Groups
+
+Learning objectives of this section:
+1. Describe several benefits of participating in campus life by joining organized groups and participating in campus activities.
+2. Identify how participation in organized activities can promote multiculturalism and a better understanding of diversity.
+3. List several ways you can learn about groups and activities on your own campus.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise: Explore Your Interests for College Clubs and Organizations)
+Write things you may be interested in doing with others in each of these categories.
+Clubs Related to Hobbies and Personal Interests | Sports, Exercise, Physical Fitness | Interests Related to Your Major Area of Study | Purely for Fun
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+
+| | |
+--- Exercise 2 (placement: in text check; group: Checkpoint Exercises)
+List two specific skills (technical, intellectual, or social) that you personally may gain or improve by participating in a campus club or organization.
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 3 (placement: in text check; group: Checkpoint Exercises)
+What events or campus groups have you noticed on a campus bulletin board or poster recently that caught your eye?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 4 (placement: in text check; group: Checkpoint Exercises)
+What academic subject might you major in? Imagine yourself joining a club formed by students in that major. What kinds of things might you do or talk about in such a club? (Use your imagination as you consider how you can have fun with others in such a club.)
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+=================== REQUEST r000093 (7 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Taking Control of Your Health
+Section: Sleep
+
+Learning objectives of this section:
+1. Explain why students need adequate sleep to succeed in college.
+2. Determine how much sleep you need.
+3. Change your habits and routines in ways to ensure you get the sleep you need.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Sleep Self-Assessment)
+Shared instruction: Check the appropriate boxes.
+| Usually | Sometimes | Seldom
+
+1. I usually get enough sleep. | | |
+
+2. I feel drowsy or unfocused during the day. | | |
+
+3. I take a nap when I need more sleep. | | |
+
+4. I have fallen asleep in class or had trouble staying awake. | | |
+
+5. I have fallen asleep while studying. | | |
+
+6. I have pulled an “all-nighter” when studying for a test or writing a class paper. | | |
+Write your answers.
+How many hours of sleep do you usually get on weeknights?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 2 (placement: end of section practice; group: Sleep Self-Assessment)
+Shared instruction: Check the appropriate boxes.
+| Usually | Sometimes | Seldom
+
+1. I usually get enough sleep. | | |
+
+2. I feel drowsy or unfocused during the day. | | |
+
+3. I take a nap when I need more sleep. | | |
+
+4. I have fallen asleep in class or had trouble staying awake. | | |
+
+5. I have fallen asleep while studying. | | |
+
+6. I have pulled an “all-nighter” when studying for a test or writing a class paper. | | |
+Write your answers.
+How many hours of sleep do you usually get on weekends?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 3 (placement: end of section practice; group: Sleep Self-Assessment)
+Shared instruction: Check the appropriate boxes.
+| Usually | Sometimes | Seldom
+
+1. I usually get enough sleep. | | |
+
+2. I feel drowsy or unfocused during the day. | | |
+
+3. I take a nap when I need more sleep. | | |
+
+4. I have fallen asleep in class or had trouble staying awake. | | |
+
+5. I have fallen asleep while studying. | | |
+
+6. I have pulled an “all-nighter” when studying for a test or writing a class paper. | | |
+Write your answers.
+How would you rank the importance of sleep in relation to studying, working, spending time with friends, and other activities?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 4 (placement: end of section practice; group: Sleep Self-Assessment)
+Shared instruction: Check the appropriate boxes.
+| Usually | Sometimes | Seldom
+
+1. I usually get enough sleep. | | |
+
+2. I feel drowsy or unfocused during the day. | | |
+
+3. I take a nap when I need more sleep. | | |
+
+4. I have fallen asleep in class or had trouble staying awake. | | |
+
+5. I have fallen asleep while studying. | | |
+
+6. I have pulled an “all-nighter” when studying for a test or writing a class paper. | | |
+Write your answers.
+How many hours of sleep do you think you ideally need?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 5 (placement: end of section practice; group: Sleep Self-Assessment)
+Shared instruction: Check the appropriate boxes.
+| Usually | Sometimes | Seldom
+
+1. I usually get enough sleep. | | |
+
+2. I feel drowsy or unfocused during the day. | | |
+
+3. I take a nap when I need more sleep. | | |
+
+4. I have fallen asleep in class or had trouble staying awake. | | |
+
+5. I have fallen asleep while studying. | | |
+
+6. I have pulled an “all-nighter” when studying for a test or writing a class paper. | | |
+Write your answers.
+Generally, do you believe you are getting as much sleep as you think you need?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 6 (placement: in text check; group: Checkpoint Exercises)
+List at least three things you should not do before going to bed in order to get a good night’s sleep.
+
+__________________________________________________________________
+--- Exercise 7 (placement: in text check; group: Checkpoint Exercises)
+Identify one or two things you can do as a regular presleep routine to help you relax and wind down.
+
+__________________________________________________________________
+
+=================== REQUEST r000094 (7 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Taking Control of Your Finances
+Section: Credit Cards
+
+Learning objectives of this section:
+1. Identify the benefits of having a credit card and choosing one wisely.
+2. Set personal limits for your credit card use to minimize your debt.
+3. Describe steps to take to avoid overusing a credit card.
+4. Understand the importance of a good credit history and how to obtain and review your credit report.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Case Study)
+Shared instruction: Maria’s Financial Dilemma
+When Maria decided to attend a community college after working full time a few years, she was confident she could afford it. She had saved enough money to pay tuition for two years, and she cut back to part-time work that paid enough, she calculated, to live on. With great enthusiasm she registered for the fall term.
+Her money problems began in November when her car broke down on the way to her job. The mechanic said her transmission had to be rebuilt and her car also really needed new rear shocks The bill was well over a thousand dollars. She paid with her Visa card.
+What is the first step Maria should take to start sorting out her financial situation and learn about her options?
+
+__________________________________________________________________
+--- Exercise 2 (placement: end of section practice; group: Case Study)
+Shared instruction: Maria’s Financial Dilemma
+When Maria decided to attend a community college after working full time a few years, she was confident she could afford it. She had saved enough money to pay tuition for two years, and she cut back to part-time work that paid enough, she calculated, to live on. With great enthusiasm she registered for the fall term.
+Her money problems began in November when her car broke down on the way to her job. The mechanic said her transmission had to be rebuilt and her car also really needed new rear shocks The bill was well over a thousand dollars. She paid with her Visa card.
+Maria’s financial planning was based on making enough to cover what she spends and using her savings for tuition. If she were to make a monthly budget and analyze every expenditure, might she be able to cut back and save more for unexpected expenses that come up? List areas in which she would likely be able to spend less if she used a budget.
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 3 (placement: end of section practice; group: Case Study)
+Shared instruction: Maria’s Financial Dilemma
+When Maria decided to attend a community college after working full time a few years, she was confident she could afford it. She had saved enough money to pay tuition for two years, and she cut back to part-time work that paid enough, she calculated, to live on. With great enthusiasm she registered for the fall term.
+Her money problems began in November when her car broke down on the way to her job. The mechanic said her transmission had to be rebuilt and her car also really needed new rear shocks The bill was well over a thousand dollars. She paid with her Visa card.
+Maria’s attitude toward her credit card is a healthy indicator that she wants to avoid debt. If this proved to be the only solution, however, should she consider a student loan to cover the tuition for her second year? Why or why not?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 4 (placement: end of section practice; group: Case Study)
+Shared instruction: Maria’s Financial Dilemma
+When Maria decided to attend a community college after working full time a few years, she was confident she could afford it. She had saved enough money to pay tuition for two years, and she cut back to part-time work that paid enough, she calculated, to live on. With great enthusiasm she registered for the fall term.
+Her money problems began in November when her car broke down on the way to her job. The mechanic said her transmission had to be rebuilt and her car also really needed new rear shocks The bill was well over a thousand dollars. She paid with her Visa card.
+If Maria was considering not attending college the second year but instead looking for a new full-time job that would allow her to save up tuition money again, what advice might you give her?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 5 (placement: in text check; group: Checkpoint Exercises)
+What is the best number of credit cards to have and carry with you?
+
+___________________________________________________
+--- Exercise 6 (placement: in text check; group: Checkpoint Exercises)
+For each of the following statements, circle T for true or F for false:
+
+T | F | The more credit cards you have, and the larger the balances you keep, the better is your credit rating as long as you make the minimum payments every month on time.
+
+T | F | Most credit cards charge the same interest rate.
+
+T | F | An overdraft on an ATM cash advance won’t cost you anything as long as you pay it off at the end of the month.
+
+T | F | Your credit history begins only after graduation from college, so it doesn’t matter much how you manage money while still in school.
+
+T | F | Identity theft happens only to senior citizens.
+--- Exercise 7 (placement: in text check; group: Checkpoint Exercises)
+How often can one obtain a free credit report?
+
+___________________________________________________
+
+=================== REQUEST r000095 (1 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Taking Control of Your Future
+Section: The Dream of a Lifetime
+
+Learning objectives of this section:
+1. Use your life mission to inform career decisions.
+2. Understand how you are already on your way to fulfilling your dream.
+3. Work with changing life objectives and goals.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 1: My Dream Machine)
+In the table that follows, list the four or five most important dreams you have for your future. Include your personal, professional, and economic goals. Now take some time to think about why these dreams are important to you. Revisit your answers frequently over the next week or two and fine-tune them. What do they tell you about what is important to you? How are they linked to each other?
+My dreams for the future | Why they are important to me
+
+|
+
+|
+
+|
+
+|
+
+=================== REQUEST r000096 (4 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Taking Control of Your Future
+Section: Career Exploration
+
+Learning objectives of this section:
+1. Define the difference between a job and a career.
+2. Identify the primary types of work and which you are best suited for.
+3. Learn how to explore work options.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 2: What’s My Type?)
+Using the descriptions above, choose the three types that most closely describe you and list them in order in the following table. Most people are combinations of two or sometimes three types. Then list the specific words or attributes that made you think you fit in that type description.
+| Occupational type | Words and attributes that closely describe me
+
+Primary type (the one I identify with most closely) | |
+
+Secondary type | |
+
+Tertiary type | |
+Note: Your Holland occupational code is made up of the initials of the three personality types you selected, in order.
+--- Exercise 2 (placement: in text check; group: Checkpoint Exercises)
+Using your occupational type, identify a career opportunity you might be suited for that you have not yet considered. Now write a paragraph on what life might be like if you were to pursue that career.
+--- Exercise 3 (placement: in text check; group: Checkpoint Exercises)
+Name the six Holland occupational types, and then circle what each type likes to work with:
+
+1. | data | ideas | people | process | tools
+
+2. | data | ideas | people | process | tools
+
+3. | data | ideas | people | process | tools
+
+4. | data | ideas | people | process | tools
+
+5. | data | ideas | people | process | tools
+
+6. | data | ideas | people | process | tools
+--- Exercise 4 (placement: in text check; group: Checkpoint Exercises)
+Visit O*Net (http://online.onetcenter.org/find) and look up one of the careers you may be considering. What kinds of things does O*Net tell you about a career? ________________________________________________________________
+
+=================== REQUEST r000097 (2 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Taking Control of Your Future
+Section: Choosing Your Major
+
+Learning objectives of this section:
+1. Understand how your major is important to your career.
+2. Understand why majors are not important to a career.
+3. Practice skills for selecting a good major.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checkpoint Exercises)
+How is your choice of major important? Why do you want to be sure you do a good job selecting one?
+
+__________________________________________________________________
+--- Exercise 2 (placement: in text check; group: Checkpoint Exercises)
+What are some of the reasons you should not panic over the choice of major?
+
+__________________________________________________________________
+
+=================== REQUEST r000098 (3 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Taking Control of Your Future
+Section: Getting the Right Stuff
+
+Learning objectives of this section:
+1. Explore the benefits of a four-year college education.
+2. Understand the difference between work-based skills and transferable skills.
+3. Learn how to use jobs, internships, and volunteering.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 3: Transferable Skills Inventory)
+In the list of forty transferable skills that follows, underline five skills you believe you have mastered and then describe specific ways in which you have used each skill successfully. Then circle five skills you think are important to your career that you have not mastered yet. Describe specific steps you plan to take to master those skills.
+Active listening | Decision making | Negotiating | Researching
+
+Active learning | Editing | Observing | Selling
+
+Analyzing | Evaluating | Organizing | Speaking a second language
+
+Budgeting | Forecasting | Perceiving Feelings | Supervising
+
+Coaching | Goal setting | Persuading | Teaching
+
+Communicating | Handling a crisis | Planning | Teamwork
+
+Consulting | Handling details | Problem solving | Time management
+
+Creative thinking | Manipulating numbers | Public speaking | Training
+
+Critical thinking | Mentoring | Reading | Visualizing
+
+Customer service | Motivating | Reporting | Writing
+Skills I have mastered | Examples of how I used them
+
+|
+
+|
+
+|
+
+|
+
+|
+Skills I still need to master | How I will master them
+
+|
+
+|
+
+|
+
+|
+
+|
+--- Exercise 2 (placement: in text check; group: Checkpoint Exercises)
+Read the famous “fence whitewashing” story in Mark Twain’s The Adventures of Tom Sawyer (http://www.inspirational-short-stories.com/tom-sawyer-fence.html). What transferable skills does Tom demonstrate? What work-related skills does he demonstrate?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 3 (placement: in text check; group: Checkpoint Exercises)
+Why is having a written internship agreement important?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+=================== REQUEST r000099 (4 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Introduction to Criminal Law
+Section: The Difference between Civil and Criminal Law
+
+Learning objectives of this section:
+1. Compare civil and criminal law.
+2. Ascertain the primary differences between civil litigation and a criminal prosecution.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Law and Ethics: The O. J. Simpson Case)
+Shared instruction: Two Different Trials—Two Different Results
+O. J. Simpson was prosecuted criminally and sued civilly for the murder and wrongful death of victims Ron Goldman and his ex-wife, Nicole Brown Simpson. In the criminal prosecution, which came first, the US Constitution provided O. J. Simpson with the right to a fair trial (due process) and the right to remain silent (privilege against self-incrimination). Thus the burden of proof was beyond a reasonable doubt, and O. J. Simpson did not have to testify. O. J. Simpson was acquitted, or found not guilty, in the criminal trial.
+In the subsequent civil la
+Do you think it is ethical to give criminal defendants more legal protection than civil defendants? Why or why not?
+--- Exercise 2 (placement: end of section practice; group: Law and Ethics: The O. J. Simpson Case)
+Shared instruction: Two Different Trials—Two Different Results
+O. J. Simpson was prosecuted criminally and sued civilly for the murder and wrongful death of victims Ron Goldman and his ex-wife, Nicole Brown Simpson. In the criminal prosecution, which came first, the US Constitution provided O. J. Simpson with the right to a fair trial (due process) and the right to remain silent (privilege against self-incrimination). Thus the burden of proof was beyond a reasonable doubt, and O. J. Simpson did not have to testify. O. J. Simpson was acquitted, or found not guilty, in the criminal trial.
+In the subsequent civil la
+Why do you think the criminal trial of O. J. Simpson took place before the civil trial? Check your answers to both questions using the answer key at the end of the chapter.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Jerry, a law enforcement officer, pulls Juanita over for speeding. When Jerry begins writing Juanita’s traffic ticket, she starts to berate him and accuse him of racial profiling. Jerry surreptitiously reaches into his pocket and activates a tape recorder. Juanita later calls the highway patrol where Jerry works and files a false complaint against Jerry. Jerry sues Juanita for $500 in small claims court for filing the false report. He uses the tape recording as evidence. Is this a civil litigation matter or a criminal prosecution?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Johnson v. Pearce, 148 N.C.App. 199 (2001). In this case, the plaintiff sued the defendant for criminal conversation. Is this a civil litigation matter or a criminal prosecution? The case is available at this link: http://scholar.google.com/scholar_case?case=10159013992593966605&q= Johnson+v.+Pearce&hl=en&as_sdt=2,5.
+
+=================== REQUEST r000100 (2 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Introduction to Criminal Law
+Section: Classification of Crimes
+
+Learning objectives of this section:
+1. Ascertain the basis for grading.
+2. Compare malum in se and malum prohibitum crimes.
+3. Compare the punishment options for felonies, misdemeanors, felony-misdemeanors, and infractions.
+4. Compare jail and prison.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Harrison kills Calista and is prosecuted and sentenced to one year in jail. Did Harrison commit a felony or a misdemeanor?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read State v. Gillison, 766 N.W. 2d 649 (2009). In Gillison, why did the Iowa Court of Appeals rule that the defendant’s prior convictions were felony convictions? What impact did this ruling have on the defendant’s sentence? The case is available at this link: http://scholar.google.com/scholar_case?case=8913791129507413362&q= State+v.+Gillison&hl=en&as_sdt=2,5&as_vis=1.
+
+=================== REQUEST r000101 (2 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Introduction to Criminal Law
+Section: The Purposes of Punishment
+
+Learning objectives of this section:
+1. Ascertain the effects of specific and general deterrence, incapacitation, rehabilitation, retribution, and restitution.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+What is one difference between criminal victims’ restitution and civil damages?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Campbell v. State, 5 S.W.3d 693 (1999). Why did the defendant in this case claim that the restitution award was too high? Did the Texas Court of Criminal Appeals agree with the defendant’s claim? The case is available at this link: http://scholar.google.com/scholar_case?case=11316909200521760089&hl=en&as_sdt=2&as_vis=1&oi=scholarr.
+
+=================== REQUEST r000102 (3 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: The Legal System in the United States
+Section: The Branches of Government
+
+Learning objectives of this section:
+1. Identify the three branches of government.
+2. Ascertain the head of the federal and state legislative branches of government.
+3. Compare the Senate and the House of Representatives.
+4. Ascertain the head of the federal and state executive branches of government.
+5. Ascertain the head of the federal and state judicial branches of government.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+A mayor enacts a policy that prohibits police officers in his city from enforcing a state law prohibiting the possession and use of marijuana. The mayor’s policy specifically states that within the city limits, marijuana is legal to possess and use. Which constitutional principle is the mayor violating? Which branch of government should check and balance the mayor’s behavior in this matter?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952). In Youngstown, President Truman seized control of steel mills to avert a strike, using his authority as commander in chief of the armed forces. President Truman wanted to ensure steel production during the Korean War. Did the US Supreme Court uphold President Truman’s action? Why or why not? The case is available at this link: http://supreme.justia.com/us/343/579/.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Hamdi v. Rumsfeld, 542 U.S. 507 (2004). In Hamdi, the US Supreme Court reviewed the US Court of Appeals for the Fourth Circuit’s decision prohibiting the release of a US citizen who was held as an enemy combatant in Virginia during the Afghanistan War. The citizen’s detention was based on a federal statute that deprived him of the opportunity to consult with an attorney or have a trial. Did the US Supreme Court defer to the federal statute? Why or why not? The case is available at this link: http://scholar.google.com/scholar_case?case=6173897153146757813&hl=en&as_sdt=2&as_vis=1&oi=scholarr.
+
+=================== REQUEST r000103 (4 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Constitutional Protections
+Section: The Due Process and Equal Protection Clauses
+
+Learning objectives of this section:
+1. Define the Bill of Rights.
+2. Define the principle of selective incorporation.
+3. Distinguish between substantive and procedural due process.
+4. Compare void for vagueness and overbreadth.
+5. Ascertain the purpose of the equal protection clause as it applies to criminal laws.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+A local ordinance makes it a misdemeanor to dress in “gang attire.” Is this ordinance constitutional? Why or why not?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Smith v. Goguen, 415 U.S. 566 (1974). Why did the US Supreme Court strike down the Massachusetts flag misuse statute? The case is available at this link: http://scholar.google.com/scholar_case?case=14723025391522670978&hl=en&as_sdt=2&as_vis=1&oi=scholarr.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Grayned v. City of Rockford, 408 U.S. 104 (1972). In Grayned, the US Supreme Court analyzed an ordinance prohibiting individuals from willfully making a noise or disturbance on grounds adjacent to a school building that disturbs the peace or good order of the school session. Did the Court hold that this ordinance was constitutional? Why or why not? The case is available at this link: http://supreme.justia.com/us/408/104/case.html.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Justice Sandra Day O’Connor’s concurring opinion in Lawrence v. Texas, 539 U.S. 558 (2003). Why did Justice O’Conner feel that Texas’s sodomy law was unconstitutional? The case is available at this link: http://www.law.cornell.edu/supct/html/02-102.ZC.html.
+
+=================== REQUEST r000104 (3 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Constitutional Protections
+Section: The Right to Bear Arms
+
+Learning objectives of this section:
+1. Ascertain the constitutional parameters of an individual’s right to possess a handgun under the Second Amendment.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+A state court order forbids the defendant from possessing a handgun while on probation. This makes it impossible for the defendant to resume his career as a police officer. How will this court order be analyzed under recent US Supreme Court precedent interpreting the Second Amendment?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Lewis v. U.S., 445 U.S. 55 (1980). In Lewis, the defendant, a felon, was convicted under a federal statute for possession of a firearm by a convicted felon. The defendant claimed that this was unconstitutional because he was not represented by counsel during his trial on the original felony. The defendant never sought a pardon or reversal of his conviction for the original felony on appeal. Did the US Supreme Court uphold the defendant’s conviction for possession of a firearm by a convicted felon? The case is available at this link: http://scholar.google.com/scholar_case?case=1988023855177829800&hl=en&as_sdt=2&as_vis=1&oi=scholarr.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read U.S. v. Lopez, 514 U.S. 549 (1995). In Lopez, the US Supreme Court held that a federal statute prohibiting firearms near schools was unconstitutional because it regulated conduct that had no effect on interstate commerce and thus exceeded Congress’s authority under the commerce clause. If a state enacts a similar statute, would this be constitutional under the Second Amendment? The case is available at this link: http://scholar.google.com/scholar_case?case=18310045251039502778&hl=en&as_sdt=2&as_vis=1&oi=scholarr.
+
+=================== REQUEST r000105 (5 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: The Elements of a Crime
+Section: Criminal Intent
+
+Learning objectives of this section:
+1. Describe one important function of criminal intent.
+2. List the three common-law criminal intents, ranking them in order of culpability.
+3. Compare specific and general intent.
+4. Describe an inference that makes it easier for the prosecution to prove a general intent crime.
+5. Differentiate between motive and criminal intent.
+6. List and define the Model Penal Code mental states, ranking them in order of culpability.
+7. Identify an exception to the requirement that every crime contain a criminal intent element.
+8. Explain how transferred intent promotes justice.
+9. Describe the circumstances that give rise to vicarious criminal liability.
+10. Define concurrence of criminal act and intent.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+As Jordan is driving to school, she takes her eyes off the road for a moment and rummages through her purse for her phone. This causes her to run a stop sign. Jordan is thereafter pulled over by law enforcement and issued a traffic ticket. What is Jordan’s criminal intent in this case? Is Jordan criminally responsible for running the stop sign? Why or why not?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Morissette v. U.S., 342 U.S. 246 (1952). In Morissette, the defendant was convicted of unlawful conversion of federal property for gathering and selling spent bomb casings dropped during US Air Force practice maneuvers. The statute required “knowing” conversion of the property, and the defendant claimed he believed the property was abandoned. Did the US Supreme Court uphold the defendant’s conviction? Why or why not? The case is available at this link: http://scholar.google.com/scholar_case?case=787130527265701764&hl=en&as_sdt=2&as_vis=1&oi=scholarr.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read State v. Crosby, 154 P.3d 97 (2007). In Crosby, the defendant was convicted of manslaughter of a dependent person by neglect. The defendant’s mother died of “sepsis” and was brought to the hospital covered with feces and bedsores. The defendant was her mother’s caregiver. The jury was instructed that the defendant possessed the mental state of “recklessness” under the statute if she disregarded a substantial risk of harm or circumstances. The jury asked the judge if “circumstances” included the bedsores or just death. He responded that the risk could be more than just death and left it up to the jury to decide. Did the Supreme Court of Oregon uphold the defendant’s conviction? Why or why not? The case is available at this link: http://scholar.google.com/scholar_case?case=10006178173306648171&q= State+v.+Crosby+S53295&hl=en&as_sdt=2,5.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read State v. Horner, 126 Ohio St. 3d 466 (2010). In Horner, the defendant pleaded no contest to aggravated robbery. The defendant’s pre-plea indictment did not contain a mens rea element for aggravated robbery, just the mens rea for theft. The defendant moved to dismiss the no contest plea, based on the fact that the indictment was defective for lacking the mens rea element. Did the Ohio Supreme Court find the indictment defective? Why or why not? The case is available at this link: http://www.supremecourt.ohio.gov/rod/docs/pdf/0/2010/2010-ohio-3830.pdf.
+--- Exercise 5 (placement: end of section practice; group: Law and Ethics: Dean v. U.S.)
+Shared instruction: Ten Years Imprisonment for an Accident?
+“Accidents happen. Sometimes they happen to individuals committing crimes with loaded guns.” Read Dean v. U.S., 129 S. Ct. 1849 (2009)), which is available at this link: http://scholar.google.com/scholar_case?case=10945987555184039397&q= Dean+v.+U.S.&hl=en&as_sdt=2,5.
+In Dean, the defendant was sentenced to ten years imprisonment under a federal sentencing enhancement for an accidental discharge of his firearm during a bank robbery. The prosecution presented evidence at trial indicating that the defendant went into the bank wearing a mask and carrying a 
+Do you think it is ethical to sentence Dean to ten years’ imprisonment for his accidental conduct in this case? Why or why not?
+
+=================== REQUEST r000106 (3 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Criminal Defenses, Part 1
+Section: Criminal Defenses
+
+Learning objectives of this section:
+1. Distinguish between a denial or failure of proof defense and an affirmative defense.
+2. Distinguish between imperfect and perfect defenses.
+3. Distinguish between factual and legal defenses.
+4. Give examples of factual and legal defenses.
+5. Distinguish between defenses based on justification and excuse.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Carol is on trial for battery, a general intent crime. Carol puts on a defense that proves her conduct was accidental, not intentional. Is this an affirmative defense? Why or why not?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read State v. Burkhart, 565 S.E.2d 298 (2002). In Burkhart, the defendant was convicted of three counts of murder. The defendant claimed he acted in self-defense. The jury instruction given during the defendant’s trial stated that the prosecution had the burden of disproving self-defense. However, the instruction did not state that the prosecution’s burden of disproving self-defense was beyond a reasonable doubt. Did the Supreme Court of South Carolina uphold the defendant’s conviction for the murders? The case is available at this link: http://scholar.google.com/scholar_case?case=1066148868024499763&hl=en&as_sdt=2&as_vis=1&oi=scholarr.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Hoagland v. State, 240 P.3d 1043 (2010). In Hoagland, the defendant wanted to assert a necessity defense to the crime of driving while under the influence. The Nevada Legislature had never addressed or mentioned a necessity defense. Did the Supreme Court of Nevada allow the defendant to present the necessity defense? The case is available at this link: http://scholar.google.com/scholar_case?case=8002120339805439441&q= Hoagland+v.+State&hl=en&as_sdt=2,5&as_ylo=2009.
+
+=================== REQUEST r000107 (3 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Criminal Defenses, Part 1
+Section: Other Use-of-Force Defenses
+
+Learning objectives of this section:
+1. Ascertain the elements required for the defense of others.
+2. Define real and personal property.
+3. Explain the appropriate circumstances and degree of force a defendant can use when defending property.
+4. Ascertain the elements required for the defense of ejection of trespasser.
+5. Distinguish defense of property from defense of habitation.
+6. Ascertain the three elements required for the use of deadly force in defense of habitation under modern castle laws.
+7. Identify three common features of modern castle laws.
+8. Ascertain the constitutional parameters of the use of force by law enforcement to arrest or apprehend criminal suspects.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Melanie watches as Betty verbally abuses Colleen. Betty is a known bully who verbally abused Melanie in the past. Betty calls Colleen an expletive and gives her a firm shove. Melanie walks up behind Betty, removes a knife from her pocket, and plunges the knife into Betty’s back. Betty suffers internal injuries and later dies. Can Melanie use defense of others as a defense to criminal homicide? Why or why not?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Commonwealth v. Alexander, 531 S.E.2d 567 (2000). In Alexander, the defendant was convicted of brandishing a weapon when he pointed an unloaded rifle at an individual who was repossessing his vehicle in an aggressive and belligerent manner. Did the Supreme Court of Virginia uphold the defendant’s conviction? The case is available at this link: http://caselaw.findlaw.com/va-supreme-court/1454888.html.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Dutton v. Hayes-Pupko, No. 03-06-00438 (2008). In Dutton, a law enforcement officer asked the victim for her name and date of birth after she allegedly sprayed her neighbors with a hose. The victim refused to respond, and the law enforcement officer handcuffed her and forced her into his vehicle, injuring her wrist. The victim sued for use of excessive force in arrest. Did the Texas Court of Appeals hold that the victim had the right to sue the officer for use of excessive force in arrest? The case is available at this link: http://scholar.google.com/scholar_case?case=17543977294597089197&q= Dutton+v.+Hayes-Pupko&hl=en&as_sdt=2,5&as_vis=1.
+
+=================== REQUEST r000108 (3 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Criminal Defenses, Part 2
+Section: Infancy, Intoxication, Ignorance, and Mistake
+
+Learning objectives of this section:
+1. Define the infancy defense.
+2. Distinguish a juvenile court adjudication from a criminal prosecution.
+3. Ascertain four criteria that could support a juvenile court waiver of jurisdiction.
+4. Identify a situation where voluntary intoxication may provide a defense.
+5. Define involuntary intoxication.
+6. Compare the defenses of voluntary and involuntary intoxication.
+7. Identify a situation where mistake of law may provide a defense.
+8. Identify a situation where mistake of law is not a valid defense.
+9. Identify a situation where mistake of fact may provide a defense.
+10. Identify a situation where mistake of fact is not a valid defense.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Burt, a sixteen-year-old, consumes alcohol for the first time at a party. Unaware of alcohol’s effect, Burt drinks too much, attempts to walk home, and is cited for being drunk in public. In Burt’s state, the juvenile court has concurrent jurisdiction over minors ages seventeen and under, with a waiver to adult court available at the judge’s discretion. Burt has not broken any laws before. Is it likely that the judge will waive juvenile court jurisdiction in this case and allow the adult criminal prosecution of Burt? Why or why not?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read People v. Register, 60 N.Y.2d 270 (1983). In Register, the defendant shot and killed an individual in a bar after drinking heavily for many hours. The defendant thereafter sought a jury instruction on the intoxication defense to a charge of depraved mind murder. The trial court refused, and the defendant was convicted. Did the Court of Appeals of the State of New York uphold the conviction? The case is available at this link: http://scholar.google.com/scholar_case?case=9019321014077082981&hl=en&as_sdt=2&as_vis=1&oi=.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Garnett v. State, 632 A.2d 797 (1993). In Garnett, the defendant, an intellectually disabled twenty-year-old, had sexual intercourse with a thirteen-year-old girl whom he believed to be sixteen, and was prosecuted for statutory rape. Did the Court of Appeals of Maryland reverse the trial court and allow the defendant to assert mistake of fact (the victim’s age) as a defense? Why or why not? The case is available at this link: http://scholar.google.com/scholar_case?case=9331824442522694687&hl=en&as_sdt=2&as_vis=1&oi=scholarr.
+
+=================== REQUEST r000109 (4 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Parties to Crime
+Section: Vicarious Liability
+
+Learning objectives of this section:
+1. Distinguish between accomplice liability and vicarious liability.
+2. Distinguish between corporate criminal vicarious liability and individual criminal vicarious liability.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Brad, the president and CEO of ABC Corporation, recklessly hits and kills a pedestrian as he is driving home from work. Could ABC Corporation be held vicariously liable for criminal homicide? Why or why not?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read People v. Premier House, Inc., 662 N.Y.S 2d 1006 (1997). In Premier House, the defendant, a housing cooperative that was incorporated, and members of the housing cooperative board of directors were ordered to stand trial for violating a New York law requiring that window guards be installed on apartment buildings. A child died after falling out of one of the windows. The members of the board of directors appealed on the basis that their positions were merely honorary, and they had no personal involvement in the crime. Did the Criminal Court of the City of New York uphold the order as to the members of the board of directors? Why or why not? The case is available at this link: http://scholar.google.com/scholar_case?case=6854365622778516089&hl=en&as_sdt=2&as_vis=1&oi=scholarr.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Connecticut General Statute § 53a-8(b), which criminalizes the sale or provision of a firearm to another for the purpose of committing a crime. The statute is available at this link: http://law.justia.com/connecticut/codes/2005/title53a/sec53a-8.html. Does this statute create accomplice liability or vicarious liability? Read the Connecticut Criminal Jury Instruction 3.1-4 for an explanation of the statute. The jury instruction is available at this link: http://www.jud.ct.gov/ji/criminal/part3/3.1-4.htm.
+--- Exercise 4 (placement: end of section practice; group: Law and Ethics: Life Care Centers of America, Inc.)
+Shared instruction: Is a Corporation Criminally Accountable When Its Employees Are Not?
+Read Commonwealth v. Life Care Centers of America, Inc., 456 Mass. 826 (2010). The case is available at this link: http://scholar.google.com/scholar_case?case=12168070317136071651&hl=en&as_sdt=2&as_vis=1&oi=scholarr. In Life Care Centers, a resident of the Life Care Center nursing home died in 2004 from injuries sustained when she fell down the front stairs while attempting to leave the facility in her wheelchair. The resident could try to leave the facility because she was not wearing a prescribed security bracelet that both 
+Do you think it is ethical to allow a corporation to escape criminal responsibility for reckless involuntary manslaughter and criminal neglect when several employees’ negligent conduct caused the death, rather than one employee’s reckless conduct? Why or why not?
+
+=================== REQUEST r000110 (2 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Criminal Homicide
+Section: Homicide
+
+Learning objectives of this section:
+1. Define homicide.
+2. Recognize that all homicides are not criminal.
+3. Identify the corpus delicti components in a criminal homicide.
+4. Compare the definition of fetus in criminal homicide and feticide statutes.
+5. Compare common-law feticide and suicide with modern views.
+6. Ascertain whether it is constitutional to criminalize assisted suicide.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+What is the fundamental difference between homicide and suicide?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Washington v. Glucksberg, 521 U.S. 702 (1997). Which part of the Constitution did the US Supreme Court analyze when it held that it is constitutional to criminalize assisted suicide? The case is available at this link: http://scholar.google.com/scholar_case?case=17920279791882194984&q= Washington+v.+Glucksberg&hl=en&as_sdt=2,5.
+
+=================== REQUEST r000111 (4 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Criminal Homicide
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define homicide.
+2. Recognize that all homicides are not criminal.
+3. Identify the corpus delicti components in a criminal homicide.
+4. Compare the definition of fetus in criminal homicide and feticide statutes.
+5. Compare common-law feticide and suicide with modern views.
+6. Ascertain whether it is constitutional to criminalize assisted suicide.
+7. Define the criminal act element required for murder.
+8. Explain why criminal intent is an important element of murder.
+9. Identify, describe, and compare the three types of malice aforethought and the three Model Penal Code murder mental states.
+10. Explain the deadly weapon doctrine.
+11. Define death.
+12. Give examples of justifiable and excusable homicides.
+13. Ascertain which type of criminal homicide the defendant commits when deliberately and inadvertently transmitting AIDS.
+14. Ascertain the three types of murder that are typically first degree.
+15. Define premeditated murder.
+16. Explain the significance of the criminal act element of murder in premeditated murder.
+17. Define murder by a specified means.
+18. Give examples of specified means for first-degree murder.
+19. Analyze first-degree murder grading.
+20. Ascertain the circumstances that merit capital punishment.
+21. Define the criminal intent element required for felony murder.
+22. Compare the criminal intent element of felony murder to implied malice, knowingly, or recklessly under circumstances manifesting extreme indifference to human life.
+23. Explain the rule of co-felon liability for felony murder.
+24. Explain an exception to the rule of co-felon liability for felony murder.
+25. Analyze criminal responsibility for felony murder when someone other than a co-felon kills the victim.
+26. Analyze criminal responsibility for felony murder when someone other than a co-felon kills a co-felon.
+27. Describe concurrence of the felony and the homicide for felony murder.
+28. Analyze felony murder grading and ascertain the felonies that typically classify felony murder as first degree.
+29. Compare statutory definitions of second-degree murder.
+30. Ascertain two types of murder that are typically second degree.
+31. Analyze second-degree murder grading.
+32. Compare murder and manslaughter.
+33. Define voluntary manslaughter.
+34. Ascertain the basis of an adequate provocation.
+35. Explain the concurrence of a voluntary manslaughter killing and the heat of passion.
+36. Compare voluntary and involuntary manslaughter.
+37. Describe the three types of involuntary manslaughter.
+38. Analyze manslaughter grading.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: You Be the Judge)
+Shared instruction: Read the prompt and then decide whether you would affirm or reverse the lower court. Review the case and see how the judges or justices actually ruled. Check your answers using the answer key at the end of the chapter.
+The defendant shot and killed his ex-girlfriend, who was pregnant. The defendant did not know she was pregnant, nor was it obvious from her appearance. The lower court reversed a jury verdict of second-degree murder of the fetus, and the prosecution appealed. Would you affirm or reverse? People v. Taylor, 86 P.3d 881 (2004). The case is available at this link: http://caselaw.lp.findlaw.com/data2/californiastatecases/s112443.pdf.
+--- Exercise 2 (placement: end of chapter practice; group: You Be the Judge)
+Shared instruction: Read the prompt and then decide whether you would affirm or reverse the lower court. Review the case and see how the judges or justices actually ruled. Check your answers using the answer key at the end of the chapter.
+The defendant held his wife and two small children hostage at gunpoint in a train compartment for three days. The wife died of a bullet wound and one of the children died of dehydration. The defendant was convicted of first-degree murder for the child’s death, based on the specified means of “starvation.” The defendant appealed because there was no evidence of specific intent to kill the child. Would you affirm or reverse? State v. Evangelista, 353 S.E.2d 375 (1987). The case is available at this link: http://scholar.google.com/scholar_case?case=587685537389879135&hl=en&as_sdt=2&as_vis=1&oi=scholarr.
+--- Exercise 3 (placement: end of chapter practice; group: You Be the Judge)
+Shared instruction: Read the prompt and then decide whether you would affirm or reverse the lower court. Review the case and see how the judges or justices actually ruled. Check your answers using the answer key at the end of the chapter.
+The defendant was charged with felony murder for the death of his girlfriend’s mother. The underlying felony was cruelty to an elderly person. The defendant and his girlfriend had removed the victim from an assisted living facility so that they could control her Social Security checks. Thereafter, they neglected to care for her and she died from this neglect. The defendant claimed that he had no duty of care for his girlfriend’s mother. The lower court denied his motion for a new trial. Would you affirm or reverse? Wood v. State, 620 S.E.2d 348 (2005). The case is available at this link: http://www.lexisone.com/lx1/caselaw/freecaselaw?action=OCLGetCaseDetail&format=FULL&sourceID=bdjgjj&searchTerm= eIgi.YXca.aadj.ecDa&searchFlag=y&l1loc=FCLOW.
+--- Exercise 4 (placement: end of chapter practice; group: You Be the Judge)
+Shared instruction: Read the prompt and then decide whether you would affirm or reverse the lower court. Review the case and see how the judges or justices actually ruled. Check your answers using the answer key at the end of the chapter.
+The defendant held the victim, his ex-wife, hostage in her home with a gun. When an oil truck pulled into her driveway, she smirked at the defendant because she knew the confrontation was over. The defendant shot and killed her and claimed that the smirk was adequate provocation. The court held that the defendant was not entitled to a jury instruction on voluntary manslaughter. Would you affirm or reverse? State v. Warmke, 879 A.2d 30 (2005). The case is available at this link: http://scholar.google.com/scholar_case?case=7047276887490940793&q=State+v.+Warmke,+879+A.2d+30+%282005%29.&hl =en&as_sdt=2,6&as_vis=1.
+
+=================== REQUEST r000112 (3 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Sex Offenses and Crimes Involving Force, Fear, and Physical Restraint
+Section: Assault and Battery
+
+Learning objectives of this section:
+1. Define the criminal act element required for battery.
+2. Define the criminal intent element required for battery.
+3. Define the attendant circumstance element required for battery.
+4. Define the harm element required for battery.
+5. Analyze battery grading.
+6. Distinguish between attempted battery and threatened battery assault.
+7. Define the elements of attempted battery assault.
+8. Define the elements of threatened battery assault.
+9. Analyze assault grading.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Bob and Rick get into an argument after drinking a few beers. Bob swings at Rick with his fist, but Rick ducks and Bob does not hit Rick. Bob swings again with the other hand, and this time he manages to punch Rick in the stomach. Identify the crimes committed in this situation. If Bob only swings once and misses, which crime(s) have been committed?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read State v. Higgs, 601 N.W.2d 653 (1999). What criminal act did the defendant commit that resulted in a conviction for battery? Did the Court of Appeals of Wisconsin uphold the defendant’s conviction? Why or why not? The case is available at this link: http://scholar.google.com/scholar_case?case=10727852975973050662&q= State+v.+Higgs+601+N.W.2d+653&hl=en&as_sdt=2,5.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Commonwealth v. Henson, 259 N.E.2d 769 (1970). In Henson, the defendant fired blanks at a police officer and was convicted of assault with a deadly weapon. The defendant appealed, claiming that he had no present ability to shoot the police officer because the gun was not loaded with bullets. Did the Supreme Judicial Court of Massachusetts uphold the defendant’s conviction? The case is available at this link: http://scholar.google.com/scholar_case?case=11962310018051202223&hl=en&as_sdt=2002&as_vis=1.
+
+=================== REQUEST r000113 (3 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Sex Offenses and Crimes Involving Force, Fear, and Physical Restraint
+Section: Domestic Violence and Stalking
+
+Learning objectives of this section:
+1. Identify the individuals covered by domestic violence statutes.
+2. Identify some of the special features of domestic violence statutes.
+3. Define the criminal act element required for stalking.
+4. Define the criminal intent element required for stalking, and compare various statutory approaches to stalking criminal intent.
+5. Define the harm element required for stalking, and compare various statutory approaches to ascertaining harm.
+6. Analyze stalking grading.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Chris punches and slaps Rhianna, his roommate and girlfriend. Could this be considered domestic violence?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read State v. Holbach, 2009 ND 37 (2009). In Holbach, the defendant appealed a conviction for stalking based on his constitutionally protected right to travel around town and do errands. The defendant was on probation for stalking the victim and subject to conditions of probation, including a stay-away order. However, the victim claimed that she saw the defendant following her around town on many occasions. Did the Supreme Court of North Dakota uphold the defendant’s stalking conviction? Why or why not? The case is available at this link: http://scholar.google.com/scholar_case?case=14788412528928431856&q= stalking&hl=en&as_sdt=2,5&as_ylo=2009.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Burke v. State, 676 S.E.2d 766 (2009). Why did the Court of Appeals of Georgia reverse the defendant’s conviction for aggravated stalking in this case? The case is available at this link: http://scholar.google.com/scholar_case?case=14247986447862424093&q= stalking&hl=en&as_sdt=2,5&as_ylo=2009.
+
+=================== REQUEST r000114 (3 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Crimes against the Public
+Section: Crimes Targeting Group Conduct
+
+Learning objectives of this section:
+1. Define the elements of unlawful assembly and failure to disperse.
+2. Identify potential constitutional challenges to unlawful assembly and failure to disperse statutes.
+3. Analyze unlawful assembly and failure to disperse grading.
+4. Define the elements of riot, and analyze riot grading and the potential for constitutional challenges to riot statutes.
+5. Define criminal gang and criminal gang member.
+6. Compare gang participation and gang-enhancement statutes.
+7. Analyze two civil responses to the criminal gang problem.
+8. Identify potential constitutional challenges to gang activity statutes.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+A law enforcement officer arrests a group of individuals for standing outside a Jewish temple with signs that indicate a disbelief in the holocaust. The officer tells the individuals that he is arresting them for unlawful assembly. What are some potential constitutional problems with this arrest?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Ortiz v. NYS Parole in Bronx, 586 F.3d 149 (2009). In Ortiz, the defendant was found guilty of several counts of riot under New York’s first-degree riot statute for conduct that occurred after he left the scene of the riot. Did the US Court of Appeals for the Second Circuit uphold the defendant’s conviction? Why or why not? The case is available at this link: http://scholar.google.com/scholar_case?case=2710893752280724993&q= %22riot+statute%22&hl=en&as_sdt=2,5&as_ylo=2002.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read People v. Englebrecht, 88 Cal. App. 4th 1236 (2001). Did the California Court of Appeal hold that the defendant, an alleged gang member, had the right to a jury trial on the issue of his gang membership for the purpose of a civil gang injunction? The case is available at this link: http://scholar.google.com/scholar_case?case=449430704300565285&q= unconstitutional+%22civil+gang+injunction%22&hl=en&as_sdt=2,5&as_ylo=1997.
+
+=================== REQUEST r000115 (4 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Crimes against the Government
+Section: Perjury, Bribery, and Obstruction of Justice
+
+Learning objectives of this section:
+1. Define the elements of perjury.
+2. Identify the issues commonly encountered in a perjury prosecution.
+3. Identify a potential defense to perjury.
+4. Define perjury by inconsistent statements and subornation of perjury.
+5. Analyze perjury and subornation of perjury grading.
+6. Define the elements of bribery, identify the primary difficulty in a prosecution for this offense, and analyze bribery grading.
+7. Define the elements of various forms of obstruction of justice, and analyze obstruction of justice grading.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Susannah, a Hollywood movie star, is a witness in a civil personal injury case. Susannah saw a car accident and is subpoenaed to testify that the defendant was at fault. After the court commissioner administers an oath to tell the truth, Susannah takes the witness stand. She knows the case will generate significant publicity, so Susannah shaves ten years off of her age when asked routine background questions by the prosecutor. If Susannah is thereafter caught in this lie and prosecuted for perjury, what will be the primary issue in her perjury prosecution? How will this issue be resolved?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read State v. Carr, 172 Conn. 458 (1977). In this case, the defendant was convicted of bribery when he paid an undercover detective to refrain from investigating narcotics crimes in the area. The defendant appealed, claiming the jury should have been instructed on the lesser included offense of offering gifts to state police officers. Did the Supreme Court of Connecticut uphold the defendant’s bribery conviction? Why or why not? The case is available at this link: http://scholar.google.com/scholar_case?case=14705028387089517508&q= %22State+v.+Carr%22&hl=en&as_sdt=2,5.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read People v. Silverberg, 771 N.Y.S. 2d 274 (2003). In this case, the defendant was convicted of witness tampering for a single telephone call he made to an attorney that implied he would send letters to a grievance committee if the attorney did not drop charges against him. Did the Supreme Court of New York uphold the defendant’s conviction? Why or why not? The case is available at this link: http://scholar.google.com/scholar_case?case=3089258849772766127&q= %22witness+tampering%22&hl=en&as_sdt=4,33&as_ylo=2003.
+--- Exercise 4 (placement: end of section practice; group: Law and Ethics)
+Shared instruction: Should Former President Clinton Have Been Criminally Prosecuted for Perjury and Obstruction of Justice?
+On May 6, 1994, Paula Jones filed a civil lawsuit for sexual harassment against then-president Bill Clinton. The US Supreme Court ruled that the president was not immune to this lawsuit, allowing it to continue. An investigation pursuant to the Jones lawsuit revealed that the president was currently having an affair with a White House intern, Monica Lewinsky. During a Jones lawsuit deposition, the president stated under oath that he did not have sexual relations with Ms. Lewinsky pursuant to
+Is it ethical to allow the president to avoid a criminal prosecution for perjury and obstruction of justice while he is in office? Why or why not?
+
+=================== REQUEST r000116 (1 exercises) ===================
+Book: eMarketing: The Essential Guide to Online Marketing, v. 1.0
+Chapter: Pay per Click Advertising
+Section: Online Comparison Engines
+
+Learning objectives of this section:
+1. Learn how online comparison engines work.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Using some of the free keyword tools listed above, develop a sample list of keywords for a client of your choice.
+
+=================== REQUEST r000117 (3 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Introduction
+Section: Spatial Thinking
+
+Learning objectives of this section:
+1. The objective of this section is to illustrate how we think geographically every day with mental maps and to highlight the importance of asking geographic questions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Draw a map of where you live. Discuss the similarities, differences, styles, and techniques on your map and compare them with two others. What are the commonalities between the maps? What are the differences? What accounts for such similarities and differences?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Draw a map of the world and compare it to a world map in an atlas. What similarities and differences are there? What explains the discrepancies between your map and the atlas?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Provide two questions concerned with geographic location, distribution, association, interaction, and change about global warming, urbanization, biodiversity, economic development, and war.
+
+=================== REQUEST r000118 (4 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Introduction
+Section: Geographic Concepts
+
+Learning objectives of this section:
+1. The objective of this section is to introduce and explain how the key concepts of location, direction, distance, space, and navigation are relevant to geography and geographic information systems (GISs).
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Find your hometown in the GNIS and see what other features share this name. Explore the toponymy of your hometown online.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How are GPSs and related navigation technology influencing how we learn about our local environments?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Does navigation technology improve or impede our sense of direction and learning about where we live?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Compare and contrast the driving directions between two locations provided by two different online mapping services (e.g., Google Maps vs. Yahoo! Maps). Is there a discrepancy? If so, what explanations can you think of for this difference? Is this the best way to travel between these locations?
+
+=================== REQUEST r000119 (2 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Introduction
+Section: Geographic Information Systems for Today and Beyond
+
+Learning objectives of this section:
+1. The objective of this section is to define and describe how a geographic information system (GIS) is applied, its development, and its future.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Explore the web for mapping mashups that match your personal interests. How can they be improved?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Create your own mapping mashup with a free online mapping service.
+
+=================== REQUEST r000120 (2 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Map Anatomy
+Section: Maps and Map Types
+
+Learning objectives of this section:
+1. The objective of this section is to define what a map is and to describe reference, thematic, and dynamic maps.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Go to the website of the USGS, read about the history and use of USGS maps, and download the topographic map that corresponds to your place of residence.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What features make a map “dynamic” or “interactive”? Are dynamic maps more informative than static maps? Why or why not?
+
+=================== REQUEST r000121 (2 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Map Anatomy
+Section: Map Abstraction
+
+Learning objectives of this section:
+1. The objective of this section is to highlight the decision-making process behind maps and to underscore the need to be explicit and consistent when mapping and using geographic information systems (GISs).
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Examine an online map of where you live. Which forms of map generalization were used to create the map? Which three elements of generalization would you change? Which three elements are the most effective?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+If you were to start a GIS project on deforestation, what terms would need to be explicitly defined, and how would you define them?
+
+=================== REQUEST r000122 (2 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Data, Information, and Where to Find Them
+Section: Data about Data
+
+Learning objectives of this section:
+1. The objective of this section is to highlight the difference between primary and secondary data sources and to understand the importance of metadata and data standards.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What are the costs and benefits of using primary data instead of secondary data?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Refer to the Federal Geographic Data Committee website (http://www.fgdc.gov) and describe in detail what information should be included in a metadata file. Why are metadata and standards important?
+
+=================== REQUEST r000123 (2 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Data Models for GIS
+Section: Raster Data Models
+
+Learning objectives of this section:
+1. The objective of this section is to understand how raster data models are implemented in GIS applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Examine a digital photo you have taken recently. Can you estimate its spatial resolution?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+If you were to create a raster data file showing the major land-use types in your county, which encoding method would you use? What method would you use if you were to encode a map of the major waterways in your county? Why?
+
+=================== REQUEST r000124 (1 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Data Models for GIS
+Section: Satellite Imagery and Aerial Photography
+
+Learning objectives of this section:
+1. The objective of this section is to understand how satellite imagery and aerial photography are implemented in GIS applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Go to the EarthExplorer website (http://edcsns17.cr.usgs.gov/EarthExplorer) and download two satellite images of the area in which you reside. What are the different spatial, spectral, temporal, and radiometric resolutions for these two images? Do these satellites provide active or passive imagery (or both)? Are they geostationary or sun-synchronous?
+
+=================== REQUEST r000125 (1 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Geospatial Data Management
+Section: Geospatial Database Management
+
+Learning objectives of this section:
+1. The objective of this section is to understand the basic properties of a relational database management system.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+(1) Identify the three violations of normal forms in the following table.
+Instructor | Class | Class Number | Enrollment
+
+Lennon | Advanced Calculus | 10073 | 34
+
+McCartney | Introductory Physical Education | 10045 | 23
+
+Harrison | Auto Repair and Feminism | 10045 | 54
+
+Starr, Best | Quantum Physics | 10023 | 39
+
+=================== REQUEST r000126 (2 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Geospatial Data Management
+Section: File Formats
+
+Learning objectives of this section:
+1. The objective of this section is to overview a sample of the most common types of vector, raster, and hybrid file formats.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+If you were a city planner tasked with creating a GIS database for mapping features throughout the city, would you prefer using a DLG or a DRG? What are the advantages and disadvantages of using either of these formats?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Search the web and create a list of URLs that contain working files for each of the raster and vector formats discussed in this section.
+
+=================== REQUEST r000127 (3 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Data Characteristics and Visualization
+Section: Searches and Queries
+
+Learning objectives of this section:
+1. The objective of this section is to outline the basics of the SQL language and to understand the various query techniques available in a GIS.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Using Figure 6.1 "Histogram Showing the Frequency Distribution of Exam Scores", develop the SQL statement that results in the output of all the street names of people living in Los Angeles, sorted by street number.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+When querying by geography, what is the difference between a source layer and a target layer?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What is the difference between the CONTAIN, COMPLETELY CONTAIN, and ARE CONTAINED BY queries?
+
+=================== REQUEST r000128 (2 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Geospatial Analysis I: Vector Operations
+Section: Single Layer Analysis
+
+Learning objectives of this section:
+1. The objective of this section is to become familiar with concepts and terms related to the variety of single overlay analysis techniques available to analyze and manipulate the spatial attributes of a vector feature dataset.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+List and describe the various buffering options available in a GIS.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Why might you use the various geoprocessing operations to answer spatial questions related to your particular field of study?
+
+=================== REQUEST r000129 (2 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Geospatial Analysis I: Vector Operations
+Section: Multiple Layer Analysis
+
+Learning objectives of this section:
+1. The objective of this section is to become familiar with concepts and terms related to the implementation of basic multiple layer operations and methodologies used on vector feature datasets.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+From your own field of study, describe three theoretical data layers that could be overlain to create a new, output map that answers a complex spatial question such as, “Where is the best place to put a mall?”
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Go online and find the vector datasets related to the question you just proposed.
+
+=================== REQUEST r000130 (2 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Geospatial Analysis II: Raster Data
+Section: Surface Analysis: Spatial Interpolation
+
+Learning objectives of this section:
+1. The objective of this section is to become familiar with concepts and terms related to GIS surfaces, how to create them, and how they are used to answer specific spatial questions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Give an example of five phenomena in the real world that exhibit positive spatial autocorrelation.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Give an example of five phenomena in the real world that exhibit negative spatial autocorrelation.
+
+=================== REQUEST r000131 (2 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Geospatial Analysis II: Raster Data
+Section: Surface Analysis: Terrain Mapping
+
+Learning objectives of this section:
+1. The objective of this section is to learn to apply basic raster surface analyses to terrain mapping applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How are slope and aspect maps utilized in the creation of a hillshade map?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+If you were going to build a new home, how might you use a viewshed map to assist your effort?
+
+=================== REQUEST r000132 (1 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: GIS Project Management
+Section: Project Management Basics
+
+Learning objectives of this section:
+1. The objective of this section is to achieve a basic understanding of the role of a project manager in the lifecycle of a GIS project.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+As a student, you are constantly tasked with completing assignments for your classes. Think of one of your recent assignments as a project that you, as a project (assignment) manager, completed. Describe how you utilized a sampling of the project management process groups and knowledge areas to complete that assigned task.
+
+=================== REQUEST r000133 (1 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: GIS Project Management
+Section: GIS Project Management Tools and Techniques
+
+Learning objectives of this section:
+1. The objective of this section is to review a sampling of the common tools and techniques available to complete GIS project management tasks.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Consider the following GIS project: You are contacted by the City of Miami to determine the effect of inundation due to sea-level rise on municipal properties over the next hundred years. Assuming that the sea level will rise one meter during that time span, describe in detail the process you would take to respond to this inquiry. Assuming you have two months to complete this task, develop a timeline that shows the steps you would take to respond to the city’s request. In your discussion, include information pertaining to the data layers (both raster and vector), data sources, and data attributes needed to address the problem. Outline some of the geoprocessing steps that would be required to convert your baseline GIS data into project-specific layers that would address this particular problem. Upon completion of the geospatial analysis, how might you employ cartographic principals to most effectively present the data to city officials? Talk about potential problems that may arise during the analysis and discuss how you might go about addressing these issues.
+
+=================== REQUEST r000134 (2 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition and You
+Section: Defining Nutrition, Health, and Disease
+
+Learning objectives of this section:
+1. Explain the terms nutrition, health, health promotion, and disease prevention.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starters)
+How might the way we nourish our bodies affect planetary health?
+--- Exercise 2 (placement: end of section practice; group: Discussion Starters)
+Debate your classmates: Should the federal government be concerned with what Americans eat?

@@ -1,0 +1,940 @@
+PACKET p032.txt: 17 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000629 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Discrete Random Variables
+Section: The Binomial Distribution
+
+Learning objectives of this section:
+1. To learn the concept of a binomial random variable.
+2. To learn how to recognize a random variable as being a binomial random variable.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+X is a binomial random variable with parameters n = 5, p = 0.5. Use the tables in Chapter 12 "Appendix" to compute the probability indicated.
+
+(a) P(X ≤ 3)
+(b) P(X ≥ 3)
+(c) P ( 3 )
+(d) P ( 0 )
+(e) P ( 5 )
+[Solution given in the book: (a) 0.8125
+(b) 0.5000
+(c) 0.3125
+(d) 0.0313
+(e) 0.0312]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+X is a binomial random variable with parameters n = 5, p = 0 . bar(3) . Use the table in Chapter 12 "Appendix" to compute the probability indicated.
+
+(a) P(X ≤ 2)
+(b) P(X ≥ 2)
+(c) P ( 2 )
+(d) P ( 0 )
+(e) P ( 5 )
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+X is a binomial random variable with the parameters shown. Use the tables in Chapter 12 "Appendix" to compute the probability indicated.
+
+(a) n = 10, p = 0.25, P(X ≤ 6)
+(b) n = 10, p = 0.75, P(X ≤ 6)
+(c) n = 15, p = 0.75, P(X ≤ 6)
+(d) n = 15, p = 0.75, P ( 12 )
+(e) n = 15, p = 0 . bar(6) , P ( 10 ≤ X ≤ 12 )
+[Solution given in the book: (a) 0.9965
+(b) 0.2241
+(c) 0.0042
+(d) 0.2252
+(e) 0.5390]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+X is a binomial random variable with the parameters shown. Use the tables in Chapter 12 "Appendix" to compute the probability indicated.
+
+(a) n = 5, p = 0.05, P(X ≤ 1)
+(b) n = 5, p = 0.5, P(X ≤ 1)
+(c) n = 10, p = 0.75, P(X ≤ 5)
+(d) n = 10, p = 0.75, P ( 12 )
+(e) n = 10, p = 0 . bar(6) , P ( 5 ≤ X ≤ 8 )
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+X is a binomial random variable with the parameters shown. Use the special formulas to compute its mean μ and standard deviation σ.
+
+(a) n = 8, p = 0.43
+(b) n = 47, p = 0.82
+(c) n = 1200, p = 0.44
+(d) n = 2100, p = 0.62
+[Solution given in the book: (a) μ = 3.44, σ = 1.4003
+(b) μ = 38.54, σ = 2.6339
+(c) μ = 528, σ = 17.1953
+(d) μ = 1302, σ = 22.2432]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+X is a binomial random variable with the parameters shown. Use the special formulas to compute its mean μ and standard deviation σ.
+
+(a) n = 14, p = 0.55
+(b) n = 83, p = 0.05
+(c) n = 957, p = 0.35
+(d) n = 1750, p = 0.79
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+X is a binomial random variable with the parameters shown. Compute its mean μ and standard deviation σ in two ways, first using the tables in Chapter 12 "Appendix" in conjunction with the general formulas μ = Σ x P ( x ) and σ = sqrt([ Σ x^2 P ( x ) ] − μ^2) , then using the special formulas μ = n p and σ = sqrt(n p q) .
+
+(a) n = 5, p = 0 . bar(3)
+(b) n = 10, p = 0.75
+[Solution given in the book: (a) μ = 1.6667, σ = 1.0541
+(b) μ = 7.5, σ = 1.3693]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+X is a binomial random variable with the parameters shown. Compute its mean μ and standard deviation σ in two ways, first using the tables in Chapter 12 "Appendix" in conjunction with the general formulas μ = Σ x P ( x ) and σ = sqrt([ Σ x^2 P ( x ) ] − μ^2) , then using the special formulas μ = n p and σ = sqrt(n p q) .
+
+(a) n = 10, p = 0.25
+(b) n = 15, p = 0.1
+
+=================== REQUEST r000630 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Discrete Random Variables
+Section: The Binomial Distribution
+
+Learning objectives of this section:
+1. To learn the concept of a binomial random variable.
+2. To learn how to recognize a random variable as being a binomial random variable.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+X is a binomial random variable with parameters n = 10 and p = 1 ∕ 3 . Use the cumulative probability distribution for X that is given in Chapter 12 "Appendix" to construct the probability distribution of X.
+[Solution given in the book: [x, 0, 1, 2, 3; P ( x ), 0.0173, 0.0867, 0.1951, 0.2602]
+[x, 4, 5, 6, 7; P ( x ), 0.2276, 0.1365, 0.0569, 0.0163]
+[x, 8, 9, 10, ; P ( x ), 0.0030, 0.0004, 0.0000, ]]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+X is a binomial random variable with parameters n = 15 and p = 1 ∕ 2 . Use the cumulative probability distribution for X that is given in Chapter 12 "Appendix" to construct the probability distribution of X.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+In a certain board game a player's turn begins with three rolls of a pair of dice. If the player rolls doubles all three times there is a penalty. The probability of rolling doubles in a single roll of a pair of fair dice is 1/6. Find the probability of rolling doubles all three times.
+[Solution given in the book: 0.0046]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+A coin is bent so that the probability that it lands heads up is 2/3. The coin is tossed ten times.
+
+(a) Find the probability that it lands heads up at most five times.
+(b) Find the probability that it lands heads up more times than it lands tails up.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+An English-speaking tourist visits a country in which 30% of the population speaks English. He needs to ask someone directions.
+
+(a) Find the probability that the first person he encounters will be able to speak English.
+(b) The tourist sees four local people standing at a bus stop. Find the probability that at least one of them will be able to speak English.
+[Solution given in the book: (a) 0.3
+(b) 0.7599]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+The probability that an egg in a retail package is cracked or broken is 0.025.
+
+(a) Find the probability that a carton of one dozen eggs contains no eggs that are either cracked or broken.
+(b) Find the probability that a carton
+of one dozen eggs has (i) at least one that is either cracked or broken; (ii) at least
+two that are cracked or broken.
+(c) Find the average number of cracked or broken eggs in one dozen cartons.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+An appliance store sells 20 refrigerators each week. Ten percent of all purchasers of a refrigerator buy an extended warranty. Let X denote the number of the next 20 purchasers who do so.
+
+(a) Verify that X satisfies the conditions for a binomial random variable, and find n and p.
+(b) Find the probability that X is zero.
+(c) Find the probability that X is two, three, or four.
+(d) Find the probability that X is at least five.
+[Solution given in the book: (a) n = 20, p = 0.1
+(b) 0.1216
+(c) 0.5651
+(d) 0.0432]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+Adverse growing conditions have caused 5% of grapefruit grown in a certain region to be of inferior quality. Grapefruit are sold by the dozen.
+
+(a) Find the average number of inferior quality grapefruit per box of a dozen.
+(b) A box that contains two or more grapefruit of inferior quality will cause a strong adverse customer reaction. Find the probability that a box of one dozen grapefruit will contain two or more grapefruit of inferior quality.
+
+=================== REQUEST r000631 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Discrete Random Variables
+Section: The Binomial Distribution
+
+Learning objectives of this section:
+1. To learn the concept of a binomial random variable.
+2. To learn how to recognize a random variable as being a binomial random variable.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+The probability that a 7-ounce skein of a discount worsted weight knitting yarn contains a knot is 0.25. Goneril buys ten skeins to crochet an afghan.
+
+(a) Find the probability that (i) none of
+the ten skeins will contain a knot; (ii) at most one will.
+(b) Find the expected number of skeins that contain knots.
+(c) Find the most likely number of skeins that contain knots.
+[Solution given in the book: (a) 0.0563 and 0.2440
+(b) 2.5
+(c) 2]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+One-third of all patients who undergo a non-invasive but unpleasant medical test require a sedative. A laboratory performs 20 such tests daily. Let X denote the number of patients on any given day who require a sedative.
+
+(a) Verify that X satisfies the conditions for a binomial random variable, and find n and p.
+(b) Find the probability that on any given day between five and nine patients will require a sedative (include five and nine).
+(c) Find the average number of patients each day who require a sedative.
+(d) Using the cumulative probability distribution for X in Chapter 12 "Appendix", find the minimum number x_min of doses of the sedative that should be on hand at the start of the day so that there is a 99% chance that the laboratory will not run out.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+About 2% of alumni give money upon receiving a solicitation from the college or university from which they graduated. Find the average number monetary gifts a college can expect from every 2,000 solicitations it sends.
+[Solution given in the book: 40]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+Of all college students who are eligible to give blood, about 18% do so on a regular basis. Each month a local blood bank sends an appeal to give blood to 250 randomly selected students. Find the average number of appeals in such mailings that are made to students who already give blood.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+About 12% of all individuals write with their left hands. A class of 130 students meets in a classroom with 130 individual desks, exactly 14 of which are constructed for people who write with their left hands. Find the probability that exactly 14 of the students enrolled in the class write with their left hands.
+[Solution given in the book: 0.1019]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+A travelling salesman makes a sale on 65% of his calls on regular customers. He makes four sales calls each day.
+
+(a) Construct the probability distribution of X, the number of sales made each day.
+(b) Find the probability that, on a randomly selected day, the salesman will make a sale.
+(c) Assuming that the salesman makes 20 sales calls per week, find the mean and standard deviation of the number of sales made per week.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+A corporation has advertised heavily to try to insure that over half the adult population recognizes the brand name of its products. In a random sample of 20 adults, 14 recognized its brand name. What is the probability that 14 or more people in such a sample would recognize its brand name if the actual proportion p of all adults who recognize the brand name were only 0.50?
+[Solution given in the book: 0.0577]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Additional Exercises)
+When dropped on a hard surface a thumbtack lands with its sharp point touching the surface with probability 2/3; it lands with its sharp point directed up into the air with probability 1/3. The tack is dropped and its landing position observed 15 times.
+
+(a) Find the probability that it lands with its point in the air at least 7 times.
+(b) If the experiment of dropping the tack 15 times is done repeatedly, what is the average number of times it lands with its point in the air?
+
+=================== REQUEST r000632 (4 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Discrete Random Variables
+Section: The Binomial Distribution
+
+Learning objectives of this section:
+1. To learn the concept of a binomial random variable.
+2. To learn how to recognize a random variable as being a binomial random variable.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Additional Exercises)
+A professional proofreader has a 98% chance of detecting an error in a piece of written work (other than misspellings, double words, and similar errors that are machine detected). A work contains four errors.
+
+(a) Find the probability that the proofreader will miss at least one of them.
+(b) Show that two such proofreaders working independently have a 99.96% chance of detecting an error in a piece of written work.
+(c) Find the probability that two such proofreaders working independently will miss at least one error in a work that contains four errors.
+[Solution given in the book: (a) 0.0776
+(b) 0.9996
+(c) 0.0016]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Additional Exercises)
+A multiple choice exam has 20 questions; there are four choices for each question.
+
+(a) A student guesses the answer to every question. Find the chance that he guesses correctly between four and seven times.
+(b) Find the minimum score the instructor can set so that the probability that a student will pass just by guessing is 20% or less.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Additional Exercises)
+In spite of the requirement that all dogs boarded in a kennel be inoculated, the chance that a healthy dog boarded in a clean, well-ventilated kennel will develop kennel cough from a carrier is 0.008.
+
+(a) If a carrier (not known to be such, of course) is boarded with three other dogs, what is the probability that at least one of the three healthy dogs will develop kennel cough?
+(b) If a carrier is boarded with four other dogs, what is the probability that at least one of the four healthy dogs will develop kennel cough?
+(c) The pattern evident from parts (a) and (b) is that if K + 1 dogs are boarded together, one a carrier and K healthy dogs, then the probability that at least one of the healthy dogs will develop kennel cough is P ( X ≥ 1 ) = 1 − (( 0.992 ))^K , where X is the binomial random variable that counts the number of healthy dogs that develop the condition. Experiment with different values of K in this formula to find the maximum number K + 1 of dogs that a kennel owner can board together so that if one of the dogs has the condition, the chance that another dog will be infected is less than 0.05.
+[Solution given in the book: (a) 0.0238
+(b) 0.0316
+(c) 6]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Additional Exercises)
+Investigators need to determine which of 600 adults have a medical condition that affects 2% of the adult population. A blood sample is taken from each of the individuals.
+
+(a) Show that the expected number of diseased individuals in the group of 600 is 12 individuals.
+(b) Instead of testing all 600 blood samples to find the expected 12 diseased individuals, investigators group the samples into 60 groups of 10 each, mix a little of the blood from each of the 10 samples in each group, and test each of the 60 mixtures. Show that the probability that any such mixture will contain the blood of at least one diseased person, hence test positive, is about 0.18.
+(c) Based on the result in (b), show that the expected number of mixtures that test positive is about 11. (Supposing that indeed 11 of the 60 mixtures test positive, then we know that none of the 490 persons whose blood was in the remaining 49 samples that tested negative has the disease. We have eliminated 490 persons from our search while performing only 60 tests.)
+
+=================== REQUEST r000633 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Small Sample Estimation of a Population Mean
+
+Learning objectives of this section:
+1. To become familiar with Student’s t-distribution.
+2. To understand how to apply additional formulas for a confidence interval for a population mean.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 5)
+A sample of size 15 drawn from a normally distributed population has sample mean 35 and sample standard deviation 14. Construct a 95% confidence interval for the population mean, and interpret its meaning.
+[Solution given in the book: Since the population is normally distributed, the sample is small, and the population standard deviation is unknown, the formula that applies is
+bar(x) ± t_(α ∕ 2) (s/(sqrt(n)))
+Confidence level 95% means that α = 1 − 0.95 = 0.05 so α ∕ 2 = 0.025 . Since the sample size is n = 15, there are n − 1 = 14 degrees of freedom. By Figure 12.3 "Critical Values of " t_0.025 = 2.145 . Thus
+bar(x) ± t_(α ∕ 2) (s/(sqrt(n))) = 35 ± 2.145 (14/(sqrt(15))) = 35 ± 7.8
+One may be 95% confident that the true value of μ is contained in the interval ( 35 − 7 . 8,35 + 7.8 ) = ( 27 . 2,42 . 8 ) .]
+--- Exercise 2 (placement: worked example; group: Example 6)
+A random sample of 12 students from a large university yields mean GPA 2.71 with sample standard deviation 0.51. Construct a 90% confidence interval for the mean GPA of all students at the university. Assume that the numerical population of GPAs from which the sample is taken has a normal distribution.
+[Solution given in the book: Since the population is normally distributed, the sample is small, and the population standard deviation is unknown, the formula that applies is
+bar(x) ± t_(α ∕ 2) (s/(sqrt(n)))
+Confidence level 90% means that α = 1 − 0.90 = 0.10 so α ∕ 2 = 0.05 . Since the sample size is n = 12, there are n − 1 = 11 degrees of freedom. By Figure 12.3 "Critical Values of " t_0.05 = 1.796 . Thus
+bar(x) ± t_(α ∕ 2) (s/(sqrt(n))) = 2.71 ± 1.796 (0.51/(sqrt(12))) = 2.71 ± 0.26
+One may be 90% confident that the true average GPA of all students at the university is contained in the interval ( 2.71 − 0 . 26,2 . 71 + ]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+A random sample is drawn from a normally distributed population of known standard deviation 5. Construct a 99.8% confidence interval for the population mean based on the information given (not all of the information given need be used).
+
+(a) n = 16, bar(x) = 98 , s = 5.6
+(b) n = 9, bar(x) = 98 , s = 5.6
+[Solution given in the book: (a) 98 ± 3.9
+(b) 98 ± 5.2]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+A random sample is drawn from a normally distributed population of known standard deviation 10.7. Construct a 95% confidence interval for the population mean based on the information given (not all of the information given need be used).
+
+(a) n = 25, bar(x) = 103.3 , s = 11.0
+(b) n = 4, bar(x) = 103.3 , s = 11.0
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+A random sample is drawn from a normally distributed population of unknown standard deviation. Construct a 99% confidence interval for the population mean based on the information given.
+
+(a) n = 18, bar(x) = 386 , s = 24
+(b) n = 7, bar(x) = 386 , s = 24
+[Solution given in the book: (a) 386 ± 16.4
+(b) 386 ± 33.6]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+A random sample is drawn from a normally distributed population of unknown standard deviation. Construct a 98% confidence interval for the population mean based on the information given.
+
+(a) n = 8, bar(x) = 58.3 , s = 4.1
+(b) n = 27, bar(x) = 58.3 , s = 4.1
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+A random sample of size 14 is drawn from a normal population. The summary statistics are bar(x) = 933 and s = 18.
+
+(a) Construct an 80% confidence interval for the population mean μ.
+(b) Construct a 90% confidence interval for the population mean μ.
+(c) Comment on why one interval is longer than the other.
+[Solution given in the book: (a) 933 ± 6.5
+(b) 933 ± 8.5
+(c) Asking for greater confidence requires a longer interval.]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+A random sample of size 28 is drawn from a normal population. The summary statistics are bar(x) = 68.6 and s = 1.28.
+
+(a) Construct a 95% confidence interval for the population mean μ.
+(b) Construct a 99.5% confidence interval for the population mean μ.
+(c) Comment on why one interval is longer than the other.
+
+=================== REQUEST r000634 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Small Sample Estimation of a Population Mean
+
+Learning objectives of this section:
+1. To become familiar with Student’s t-distribution.
+2. To understand how to apply additional formulas for a confidence interval for a population mean.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+City planners wish to estimate the mean lifetime of the most commonly planted trees in urban settings. A sample of 16 recently felled trees yielded mean age 32.7 years with standard deviation 3.1 years. Assuming the lifetimes of all such trees are normally distributed, construct a 99.8% confidence interval for the mean lifetime of all such trees.
+[Solution given in the book: 32.7 ± 2.9]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+To estimate the number of calories in a cup of diced chicken breast meat, the number of calories in a sample of four separate cups of meat is measured. The sample mean is 211.8 calories with sample standard deviation 0.9 calorie. Assuming the caloric content of all such chicken meat is normally distributed, construct a 95% confidence interval for the mean number of calories in one cup of meat.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+A college athletic program wishes to estimate the average increase in the total weight an athlete can lift in three different lifts after following a particular training program for six weeks. Twenty-five randomly selected athletes when placed on the program exhibited a mean gain of 47.3 lb with standard deviation 6.4 lb. Construct a 90% confidence interval for the mean increase in lifting capacity all athletes would experience if placed on the training program. Assume increases among all athletes are normally distributed.
+[Solution given in the book: 47.3 ± 2.19]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+To test a new tread design with respect to stopping distance, a tire manufacturer manufactures a set of prototype tires and measures the stopping distance from 70 mph on a standard test car. A sample of 25 stopping distances yielded a sample mean 173 feet with sample standard deviation 8 feet. Construct a 98% confidence interval for the mean stopping distance for these tires. Assume a normal distribution of stopping distances.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+A manufacturer of chokes for shotguns tests a choke by shooting 15 patterns at targets 40 yards away with a specified load of shot. The mean number of shot in a 30-inch circle is 53.5 with standard deviation 1.6. Construct an 80% confidence interval for the mean number of shot in a 30-inch circle at 40 yards for this choke with the specified load. Assume a normal distribution of the number of shot in a 30-inch circle at 40 yards for this choke.
+[Solution given in the book: 53.5 ± 0.56]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+In order to estimate the speaking vocabulary of three-year-old children in a particular socioeconomic class, a sociologist studies the speech of four children. The mean and standard deviation of the sample are bar(x) = 1120 and s = 215 words. Assuming that speaking vocabularies are normally distributed, construct an 80% confidence interval for the mean speaking vocabulary of all three-year-old children in this socioeconomic group.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+A thread manufacturer tests a sample of eight lengths of a certain type of thread made of blended materials and obtains a mean tensile strength of 8.2 lb with standard deviation 0.06 lb. Assuming tensile strengths are normally distributed, construct a 90% confidence interval for the mean tensile strength of this thread.
+[Solution given in the book: 8.2 ± 0.04]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+An airline wishes to estimate the weight of the paint on a fully painted aircraft of the type it flies. In a sample of four repaintings the average weight of the paint applied was 239 pounds, with sample standard deviation 8 pounds. Assuming that weights of paint on aircraft are normally distributed, construct a 99.8% confidence interval for the mean weight of paint on all such aircraft.
+
+=================== REQUEST r000635 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Small Sample Estimation of a Population Mean
+
+Learning objectives of this section:
+1. To become familiar with Student’s t-distribution.
+2. To understand how to apply additional formulas for a confidence interval for a population mean.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+In a study of dummy foal syndrome, the average time between birth and onset of noticeable symptoms in a sample of six foals was 18.6 hours, with standard deviation 1.7 hours. Assuming that the time to onset of symptoms in all foals is normally distributed, construct a 90% confidence interval for the mean time between birth and onset of noticeable symptoms.
+[Solution given in the book: 18.6 ± 1.4]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+A sample of 26 women’s size 6 dresses had mean waist measurement 25.25 inches with sample standard deviation 0.375 inch. Construct a 95% confidence interval for the mean waist measurement of all size 6 women’s dresses. Assume waist measurements are normally distributed.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Additional Exercises)
+Botanists studying attrition among saplings in new growth areas of forests diligently counted stems in six plots in five-year-old new growth areas, obtaining the following counts of stems per acre:
+
+[9,432, 11,026, 10,539; 8,773, 9,868, 10,247]
+
+Construct an 80% confidence interval for the mean number of stems per acre in all five-year-old new growth areas of forests. Assume that the number of stems per acre is normally distributed.
+[Solution given in the book: 9981 ± 486]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Additional Exercises)
+Nutritionists are investigating the efficacy of a diet plan designed to increase the caloric intake of elderly people. The increase in daily caloric intake in 12 individuals who are put on the plan is (a minus sign signifies that calories consumed went down):
+
+[121, 284, − 94, 295, 183, 312; 188, − 102, 259, 226, 152, 167]
+
+Construct a 99.8% confidence interval for the mean increase in caloric intake for all people who are put on this diet. Assume that population of differences in intake is normally distributed.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Additional Exercises)
+A machine for making precision cuts in dimension lumber produces studs with lengths that vary with standard deviation 0.003 inch. Five trial cuts are made to check the machine’s calibration. The mean length of the studs produced is 104.998 inches with sample standard deviation 0.004 inch. Construct a 99.5% confidence interval for the mean lengths of all studs cut by this machine. Assume lengths are normally distributed. Hint: Not all the numbers given in the problem are used.
+[Solution given in the book: 104.998 ± 0.004]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Additional Exercises)
+The variation in time for a baked good to go through a conveyor oven at a large scale bakery has standard deviation 0.017 minute at every time setting. To check the bake time of the oven periodically four batches of goods are carefully timed. The recent check gave a mean of 27.2 minutes with sample standard deviation 0.012 minute. Construct a 99.8% confidence interval for the mean bake time of all batches baked in this oven. Assume bake times are normally distributed. Hint: Not all the numbers given in the problem are used.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Additional Exercises)
+Wildlife researchers tranquilized and weighed three adult male polar bears. The data (in pounds) are: 926, 742, 1,109. Assume the weights of all bears are normally distributed.
+
+(a) Construct an 80% confidence interval for the mean weight of all adult male polar bears using these data.
+(b) Convert the three weights in pounds to weights in kilograms using the conversion 1 lb = 0.453 kg (so the first datum changes to ( 926 ) ( 0.453 ) = 419 ). Use the converted data to construct an 80% confidence interval for the mean weight of all adult male polar bears expressed in kilograms.
+(c) Convert your answer in part (a) into kilograms directly and compare it to your answer in (b). This illustrates that if you construct a confidence interval in one system of units you can convert it directly into another system of units without having to convert all the data to the new units.
+[Solution given in the book: (a) 926 ± 200
+(b) 419 ± 90
+(c) 419 ± 91]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Additional Exercises)
+Wildlife researchers trapped and measured six adult male collared lemmings. The data (in millimeters) are: 104, 99, 112, 115, 96, 109. Assume the lengths of all lemmings are normally distributed.
+
+(a) Construct a 90% confidence interval for the mean length of all adult male collared lemmings using these data.
+(b) Convert the six lengths in millimeters to lengths in inches using the conversion 1 mm = 0.039 in (so the first datum changes to (104)(0.039) = 4.06). Use the converted data to construct a 90% confidence interval for the mean length of all adult male collared lemmings expressed in inches.
+(c) Convert your answer in part (a) into inches directly and compare it to your answer in (b). This illustrates that if you construct a confidence interval in one system of units you can convert it directly into another system of units without having to convert all the data to the new units.
+
+=================== REQUEST r000636 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Large Sample Estimation of a Population Proportion
+
+Learning objectives of this section:
+1. To understand how to apply the formula for a confidence interval for a population proportion.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 7)
+To estimate the proportion of students at a large college who are female, a random sample of 120 students is selected. There are 69 female students in the sample. Construct a 90% confidence interval for the proportion of all students at the college who are female.
+[Solution given in the book: The proportion of students in the sample who are female is hat(p) = 69 ∕ 120 = 0.575 .
+Confidence level 90% means that α = 1 − 0.90 = 0.10 so α ∕ 2 = 0.05 . From the last line of Figure 12.3 "Critical Values of " we obtain z_0.05 = 1.645 .
+Thus
+hat(p) ± z_(α ∕ 2) sqrt((hat(p) ( 1 − hat(p) ))/n) = 0.575 ± 1.645 sqrt((( 0.575 ) ( 0.425 ))/120) = 0.575 ± 0.074
+One may be 90% confident that the true proportion of all students at the college who are female is contained in the interval ( 0.575 − 0 . 074,0 . 575 + 0.074 ) = ( 0 . 501,0 . 649 ) .]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+Information about a random sample is given. Verify that the sample is large enough to use it to construct a confidence interval for the population proportion. Then construct a 90% confidence interval for the population proportion.
+
+(a) n = 25, hat(p) = 0.7
+(b) n = 50, hat(p) = 0.7
+[Solution given in the book: (a) (0.5492, 0.8508)
+(b) (0.5934, 0.8066)]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+Information about a random sample is given. Verify that the sample is large enough to use it to construct a confidence interval for the population proportion. Then construct a 95% confidence interval for the population proportion.
+
+(a) n = 2500, hat(p) = 0.22
+(b) n = 1200, hat(p) = 0.22
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+Information about a random sample is given. Verify that the sample is large enough to use it to construct a confidence interval for the population proportion. Then construct a 98% confidence interval for the population proportion.
+
+(a) n = 80, hat(p) = 0.4
+(b) n = 325, hat(p) = 0.4
+[Solution given in the book: (a) (0.2726, 0.5274)
+(b) (0.3368, 0.4632)]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Information about a random sample is given. Verify that the sample is large enough to use it to construct a confidence interval for the population proportion. Then construct a 99.5% confidence interval for the population proportion.
+
+(a) n = 200, hat(p) = 0.85
+(b) n = 75, hat(p) = 0.85
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+In a random sample of size 1,100, 338 have the characteristic of interest.
+
+(a) Compute the sample proportion hat(p) with the characteristic of interest.
+(b) Verify that the sample is large enough to use it to construct a confidence interval for the population proportion.
+(c) Construct an 80% confidence interval for the population proportion p.
+(d) Construct a 90% confidence interval for the population proportion p.
+(e) Comment on why one interval is longer than the other.
+[Solution given in the book: (a) 0.3073
+(b) hat(p) ± 3 sqrt((hat(p) hat(q))/n) = 0.31 ± 0.04
+
+and
+
+[ 0 . 27,0 . 35 ] ⊂ [ 0,1 ]
+(c) (0.2895, 0.3251)
+(d) (0.2844, 0.3302)
+(e) Asking for greater confidence requires a longer interval.]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+In a random sample of size 2,400, 420 have the characteristic of interest.
+
+(a) Compute the sample proportion hat(p) with the characteristic of interest.
+(b) Verify that the sample is large enough to use it to construct a confidence interval for the population proportion.
+(c) Construct a 90% confidence interval for the population proportion p.
+(d) Construct a 99% confidence interval for the population proportion p.
+(e) Comment on why one interval is longer than the other.
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+A security feature on some web pages is graphic representations of words that are readable by human beings but not machines. When a certain design format was tested on 450 subjects, by having them attempt to read ten disguised words, 448 subjects could read all the words.
+
+(a) Give a point estimate of the proportion p of all people who could read words disguised in this way.
+(b) Show that the sample is not sufficiently large to construct a confidence interval for the proportion of all people who could read words disguised in this way.
+[Solution given in the book: (a) 0.9956
+(b) (0.9862, 1.005)]
+
+=================== REQUEST r000637 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Large Sample Estimation of a Population Proportion
+
+Learning objectives of this section:
+1. To understand how to apply the formula for a confidence interval for a population proportion.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+In a random sample of 900 adults, 42 defined themselves as vegetarians.
+
+(a) Give a point estimate of the proportion of all adults who would define themselves as vegetarians.
+(b) Verify that the sample is sufficiently large to use it to construct a confidence interval for that proportion.
+(c) Construct an 80% confidence interval for the proportion of all adults who would define themselves as vegetarians.
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+In a random sample of 250 employed people, 61 said that they bring work home with them at least occasionally.
+
+(a) Give a point estimate of the proportion of all employed people who bring work home with them at least occasionally.
+(b) Construct a 99% confidence interval for that proportion.
+[Solution given in the book: (a) 0.244
+(b) (0.1740, 0.3140)]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+In a random sample of 1,250 household moves, 822 were moves to a location within the same county as the original residence.
+
+(a) Give a point estimate of the proportion of all household moves that are to a location within the same county as the original residence.
+(b) Construct a 98% confidence interval for that proportion.
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+In a random sample of 12,447 hip replacement or revision surgery procedures nationwide, 162 patients developed a surgical site infection.
+
+(a) Give a point estimate of the proportion of all patients undergoing a hip surgery procedure who develop a surgical site infection.
+(b) Verify that the sample is sufficiently large to use it to construct a confidence interval for that proportion.
+(c) Construct a 95% confidence interval for the proportion of all patients undergoing a hip surgery procedure who develop a surgical site infection.
+[Solution given in the book: (a) 0.013
+(b) (0.01, 0.016)
+(c) (0.011, 0.015)]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+In a certain region prepackaged products labeled 500 g must contain on average at least 500 grams of the product, and at least 90% of all packages must weigh at least 490 grams. In a random sample of 300 packages, 288 weighed at least 490 grams.
+
+(a) Give a point estimate of the proportion of all packages that weigh at least 490 grams.
+(b) Verify that the sample is sufficiently large to use it to construct a confidence interval for that proportion.
+(c) Construct a 99.8% confidence interval for the proportion of all packages that weigh at least 490 grams.
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+A survey of 50 randomly selected adults in a small town asked them if their opinion on a proposed “no cruising” restriction late at night. Responses were coded 1 for in favor, 0 for indifferent, and 2 for opposed, with the results shown in the table.
+
+[1, 0, 2, 0, 1, 0, 0, 1, 1, 2; 0, 2, 0, 0, 0, 1, 0, 2, 0, 0; 0, 2, 1, 2, 0, 0, 0, 2, 0, 1; 0, 2, 0, 2, 0, 1, 0, 0, 2, 0; 1, 0, 0, 1, 2, 0, 0, 2, 1, 2]
+
+(a) Give a point estimate of the proportion of all adults in the community who are indifferent concerning the proposed restriction.
+(b) Assuming that the sample is sufficiently large, construct a 90% confidence interval for the proportion of all adults in the community who are indifferent concerning the proposed restriction.
+[Solution given in the book: (a) 0.52
+(b) (0.4038, 0.6362)]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+To try to understand the reason for returned goods, the manager of a store examines the records on 40 products that were returned in the last year. Reasons were coded by 1 for “defective,” 2 for “unsatisfactory,” and 0 for all other reasons, with the results shown in the table.
+
+[0, 2, 0, 0, 0, 0, 0, 2, 0, 0; 0, 0, 0, 0, 0, 0, 0, 0, 0, 2; 0, 0, 2, 0, 0, 0, 0, 2, 0, 0; 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+
+(a) Give a point estimate of the proportion of all returns that are because of something wrong with the product, that is, either defective or performed unsatisfactorily.
+(b) Assuming that the sample is sufficiently large, construct an 80% confidence interval for the proportion of all returns that are because of something wrong with the product.
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+In order to estimate the proportion of entering students who graduate within six years, the administration at a state university examined the records of 600 randomly selected students who entered the university six years ago, and found that 312 had graduated.
+
+(a) Give a point estimate of the six-year graduation rate, the proportion of entering students who graduate within six years.
+(b) Assuming that the sample is sufficiently large, construct a 98% confidence interval for the six-year graduation rate.
+[Solution given in the book: (a) 0.52
+(b) (0.4726, 0.5674)]
+
+=================== REQUEST r000638 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Large Sample Estimation of a Population Proportion
+
+Learning objectives of this section:
+1. To understand how to apply the formula for a confidence interval for a population proportion.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+In a random sample of 2,300 mortgages taken out in a certain region last year, 187 were adjustable-rate mortgages.
+
+(a) Give a point estimate of the proportion of all mortgages taken out in this region last year that were adjustable-rate mortgages.
+(b) Assuming that the sample is sufficiently large, construct a 99.9% confidence interval for the proportion of all mortgages taken out in this region last year that were adjustable-rate mortgages.
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+In a research study in cattle breeding, 159 of 273 cows in several herds that were in estrus were detected by means of an intensive once a day, one-hour observation of the herds in early morning.
+
+(a) Give a point estimate of the proportion of all cattle in estrus who are detected by this method.
+(b) Assuming that the sample is sufficiently large, construct a 90% confidence interval for the proportion of all cattle in estrus who are detected by this method.
+[Solution given in the book: (a) 0.5824
+(b) (0.5333, 0.6315)]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+A survey of 21,250 households concerning telephone service gave the results shown in the table.
+
+| Landline | No Landline
+
+Cell phone | 12,474 | 5,844
+
+No cell phone | 2,529 | 403
+
+(a) Give a point estimate for the proportion of all households in which there is a cell phone but no landline.
+(b) Assuming the sample is sufficiently large, construct a 99.9% confidence interval for the proportion of all households in which there is a cell phone but no landline.
+(c) Give a point estimate for the proportion of all households in which there is no telephone service of either kind.
+(d) Assuming the sample is sufficiently large, construct a 99.9% confidence interval for the proportion of all all households in which there is no telephone service of either kind.
+--- Exercise 4 (placement: end of section practice; group: Exercises > Additional Exercises)
+In a random sample of 900 adults, 42 defined themselves as vegetarians. Of these 42, 29 were women.
+
+(a) Give a point estimate of the proportion of all self-described vegetarians who are women.
+(b) Verify that the sample is sufficiently large to use it to construct a confidence interval for that proportion.
+(c) Construct a 90% confidence interval for the proportion of all all self-described vegetarians who are women.
+[Solution given in the book: (a) 0.69
+(b) hat(p) ± 3 sqrt((hat(p) hat(q))/n) = 0.69 ± 0.21
+
+and
+
+[ 0 . 48,0 . 90 ] ⊂ [ 0,1 ]
+(c) 0.69 ± 0.12]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Additional Exercises)
+A random sample of 185 college soccer players who had suffered injuries that resulted in loss of playing time was made with the results shown in the table. Injuries are classified according to severity of the injury and the condition under which it was sustained.
+
+| Minor | Moderate | Serious
+
+Practice | 48 | 20 | 6
+
+Game | 62 | 32 | 17
+
+(a) Give a point estimate for the proportion p of all injuries to college soccer players that are sustained in practice.
+(b) Construct a 95% confidence interval for the proportion p of all injuries to college soccer players that are sustained in practice.
+(c) Give a point estimate for the proportion p of all injuries to college soccer players that are either moderate or serious.
+(d) Construct a 95% confidence interval for the proportion p of all injuries to college soccer players that are either moderate or serious.
+--- Exercise 6 (placement: end of section practice; group: Exercises > Additional Exercises)
+The body mass index (BMI) was measured in 1,200 randomly selected adults, with the results shown in the table.
+
+| BMI
+
+Under 18.5 | 18.5–25 | Over 25
+
+Men | 36 | 165 | 315
+
+Women | 75 | 274 | 335
+
+(a) Give a point estimate for the proportion of all men whose BMI is over 25.
+(b) Assuming the sample is sufficiently large, construct a 99% confidence interval for the proportion of all men whose BMI is over 25.
+(c) Give a point estimate for the proportion of all adults, regardless of gender, whose BMI is over 25.
+(d) Assuming the sample is sufficiently large, construct a 99% confidence interval for the proportion of all adults, regardless of gender, whose BMI is over 25.
+[Solution given in the book: (a) 0.6105
+(b) (0.5552, 0.6658)
+(c) 0.5583
+(d) (0.5214, 0.5952)]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Additional Exercises)
+Confidence intervals constructed using the formula in this section often do not do as well as expected unless n is quite large, especially when the true population proportion is close to either 0 or 1. In such cases a better result is obtained by adding two successes and two failures to the actual data and then computing the confidence interval. This is the same as using the formula
+
+[p[~] ± z_(α ∕ 2) sqrt((p[~] ( 1 − p[~] ))/(n[~])); where; p[~] = (x + 2)/(n + 4) and n[~] = n + 4]
+
+Suppose that in a random sample of 600 households, 12 had no telephone service of any kind. Use the adjusted confidence interval procedure just described to form a 99.9% confidence interval for the proportion of all households that have no telephone service of any kind.
+--- Exercise 8 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Sets 4 and 4A list the results of 500 tosses of a die. Let p denote the proportion of all tosses of this die that would result in a four. Use the sample data to construct a 90% confidence interval for p.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data4.xls
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data4A.xls
+[Solution given in the book: ( 0 . 1368,0 . 1912 )]
+
+=================== REQUEST r000639 (3 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Large Sample Estimation of a Population Proportion
+
+Learning objectives of this section:
+1. To understand how to apply the formula for a confidence interval for a population proportion.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 6 records results of a random survey of 200 voters in each of two regions, in which they were asked to express whether they prefer Candidate A for a U.S. Senate seat or prefer some other candidate. Use the full data set (400 observations) to construct a 98% confidence interval for the proportion p of all voters who prefer Candidate A.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data6.xls
+--- Exercise 2 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Lines 2 through 536 in Large Data Set 11 is a sample of 535 real estate sales in a certain region in 2008. Those that were foreclosure sales are identified with a 1 in the second column.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data11.xls
+
+(a) Use these data to construct a point estimate hat(p) of the proportion p of all real estate sales in this region in 2008 that were foreclosure sales.
+(b) Use these data to construct a 90% confidence for p.
+[Solution given in the book: (a) hat(p) = 0.2280
+(b) ( 0 . 1982,0 . 2579 )]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Lines 537 through 1106 in Large Data Set 11 is a sample of 570 real estate sales in a certain region in 2010. Those that were foreclosure sales are identified with a 1 in the second column.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data11.xls
+
+(a) Use these data to construct a point estimate hat(p) of the proportion p of all real estate sales in this region in 2010 that were foreclosure sales.
+(b) Use these data to construct a 90% confidence for p.
+
+=================== REQUEST r000640 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Sample Size Considerations
+
+Learning objectives of this section:
+1. To learn how to apply formulas for estimating the size sample that will be needed in order to construct a confidence interval for a population mean or proportion that meets given criteria.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 8)
+Find the minimum sample size necessary to construct a 99% confidence interval for μ with a margin of error E = 0.2. Assume that the population standard deviation is σ = 1.3.
+[Solution given in the book: Confidence level 99% means that α = 1 − 0.99 = 0.01 so α ∕ 2 = 0.005 . From the last line of Figure 12.3 "Critical Values of " we obtain z_0.005 = 2.576 . Thus
+n = ((( z_(α ∕ 2) ))^2 σ^2)/(E^2) = ((( 2.576 ))^2 (( 1.3 ))^2)/((( 0.2 ))^2) = 280.361536
+which we round up to 281, since it is impossible to take a fractional observation.]
+--- Exercise 2 (placement: worked example; group: Example 9)
+An economist wishes to estimate, with a 95% confidence interval, the yearly income of welders with at least five years experience to within $1,000. He estimates that the range of incomes is no more than $24,000, so using the Empirical Rule he estimates the population standard deviation to be about one-sixth as much, or about $4,000. Find the estimated minimum sample size required.
+[Solution given in the book: Confidence level 95% means that α = 1 − 0.95 = 0.05 so α ∕ 2 = 0.025 . From the last line of Figure 12.3 "Critical Values of " we obtain z_0.025 = 1.960 .
+To say that the estimate is to be “to within $1,000” means that E = 1000. Thus
+n = ((( z_(α ∕ 2) ))^2 σ^2)/(E^2) = ((( 1.960 ))^2 (( 4000 ))^2)/((( 1000 ))^2) = 61.4656
+which we round up to 62.]
+--- Exercise 3 (placement: worked example; group: Example 10)
+Find the necessary minimum sample size to construct a 98% confidence interval for p with a margin of error E = 0.05,
+(a) assuming that no prior knowledge about p is available; and
+(b) assuming that prior studies suggest that p is about 0.1.
+[Solution given in the book: Confidence level 98% means that α = 1 − 0.98 = 0.02 so α ∕ 2 = 0.01 . From the last line of Figure 12.3 "Critical Values of " we obtain z_0.01 = 2.326 .
+(a) Since there is no prior knowledge of p we make the most conservative estimate that hat(p) = 0.5 . Then
+
+n = ((( z_(α ∕ 2) ))^2 hat(p) ( 1 − hat(p) ))/(E^2) = ((( 2.326 ))^2 ( 0.5 ) ( 1 − 0.5 ))/(0.0 5^2) = 541.0276
+
+which we round up to 542.
+(b) Since p ≈ 0.1 we estimate hat(p) by 0.1, and obtain
+
+n = ((( z_(α ∕ 2) ))^2 hat(p) ( 1 − hat(p) ))/(E^2) = ((( 2.326 ))^2 ( 0.1 ) ( 1 − 0.1 ))/(0.0 5^2) = 194.769936
+
+which we round up to 195.]
+--- Exercise 4 (placement: worked example; group: Example 11)
+A dermatologist wishes to estimate the proportion of young adults who apply sunscreen regularly before going out in the sun in the summer. Find the minimum sample size required to estimate the proportion to within three percentage points, at 90% confidence.
+[Solution given in the book: Confidence level 90% means that α = 1 − 0.90 = 0.10 so α ∕ 2 = 0.05 . From the last line of Figure 12.3 "Critical Values of " we obtain z_0.05 = 1.645 .
+Since there is no prior knowledge of p we make the most conservative estimate that hat(p) = 0.5 . To estimate “to within three percentage points” means that E = 0.03. Then
+n = ((( z_(α ∕ 2) ))^2 hat(p) ( 1 − hat(p) ))/(E^2) = ((( 1.645 ))^2 ( 0.5 ) ( 1 − 0.5 ))/(0.0 3^2) = 751.6736111
+which we round up to 752.]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Estimate the minimum sample size needed to form a confidence interval for the mean of a population having the standard deviation shown, meeting the criteria given.
+
+(a) σ = 30, 95% confidence, E = 10
+(b) σ = 30, 99% confidence, E = 10
+(c) σ = 30, 95% confidence, E = 5
+[Solution given in the book: (a) 35
+(b) 60
+(c) 139]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Estimate the minimum sample size needed to form a confidence interval for the mean of a population having the standard deviation shown, meeting the criteria given.
+
+(a) σ = 4, 95% confidence, E = 1
+(b) σ = 4, 99% confidence, E = 1
+(c) σ = 4, 95% confidence, E = 0.5
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+Estimate the minimum sample size needed to form a confidence interval for the proportion of a population that has a particular characteristic, meeting the criteria given.
+
+(a) p ≈ 0.37, 80% confidence, E = 0.05
+(b) p ≈ 0.37, 90% confidence, E = 0.05
+(c) p ≈ 0.37, 80% confidence, E = 0.01
+[Solution given in the book: (a) 154
+(b) 253
+(c) 3832]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+Estimate the minimum sample size needed to form a confidence interval for the proportion of a population that has a particular characteristic, meeting the criteria given.
+
+(a) p ≈ 0.81, 95% confidence, E = 0.02
+(b) p ≈ 0.81, 99% confidence, E = 0.02
+(c) p ≈ 0.81, 95% confidence, E = 0.01
+
+=================== REQUEST r000641 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Sample Size Considerations
+
+Learning objectives of this section:
+1. To learn how to apply formulas for estimating the size sample that will be needed in order to construct a confidence interval for a population mean or proportion that meets given criteria.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Estimate the minimum sample size needed to form a confidence interval for the proportion of a population that has a particular characteristic, meeting the criteria given.
+
+(a) 80% confidence, E = 0.05
+(b) 90% confidence, E = 0.05
+(c) 80% confidence, E = 0.01
+[Solution given in the book: (a) 165
+(b) 271
+(c) 4109]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+Estimate the minimum sample size needed to form a confidence interval for the proportion of a population that has a particular characteristic, meeting the criteria given.
+
+(a) 95% confidence, E = 0.02
+(b) 99% confidence, E = 0.02
+(c) 95% confidence, E = 0.01
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+A software engineer wishes to estimate, to within 5 seconds, the mean time that a new application takes to start up, with 95% confidence. Estimate the minimum size sample required if the standard deviation of start up times for similar software is 12 seconds.
+[Solution given in the book: 23]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+A real estate agent wishes to estimate, to within $2.50, the mean retail cost per square foot of newly built homes, with 80% confidence. He estimates the standard deviation of such costs at $5.00. Estimate the minimum size sample required.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+An economist wishes to estimate, to within 2 minutes, the mean time that employed persons spend commuting each day, with 95% confidence. On the assumption that the standard deviation of commuting times is 8 minutes, estimate the minimum size sample required.
+[Solution given in the book: 62]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+A motor club wishes to estimate, to within 1 cent, the mean price of 1 gallon of regular gasoline in a certain region, with 98% confidence. Historically the variability of prices is measured by σ = $ 0.03 . Estimate the minimum size sample required.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+A bank wishes to estimate, to within $25, the mean average monthly balance in its checking accounts, with 99.8% confidence. Assuming σ = $ 250 , estimate the minimum size sample required.
+[Solution given in the book: 955]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+A retailer wishes to estimate, to within 15 seconds, the mean duration of telephone orders taken at its call center, with 99.5% confidence. In the past the standard deviation of call length has been about 1.25 minutes. Estimate the minimum size sample required. (Be careful to express all the information in the same units.)
+
+=================== REQUEST r000642 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Sample Size Considerations
+
+Learning objectives of this section:
+1. To learn how to apply formulas for estimating the size sample that will be needed in order to construct a confidence interval for a population mean or proportion that meets given criteria.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+The administration at a college wishes to estimate, to within two percentage points, the proportion of all its entering freshmen who graduate within four years, with 90% confidence. Estimate the minimum size sample required.
+[Solution given in the book: 1692]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+A chain of automotive repair stores wishes to estimate, to within five percentage points, the proportion of all passenger vehicles in operation that are at least five years old, with 98% confidence. Estimate the minimum size sample required.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+An internet service provider wishes to estimate, to within one percentage point, the current proportion of all email that is spam, with 99.9% confidence. Last year the proportion that was spam was 71%. Estimate the minimum size sample required.
+[Solution given in the book: 22,301]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+An agronomist wishes to estimate, to within one percentage point, the proportion of a new variety of seed that will germinate when planted, with 95% confidence. A typical germination rate is 97%. Estimate the minimum size sample required.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+A charitable organization wishes to estimate, to within half a percentage point, the proportion of all telephone solicitations to its donors that result in a gift, with 90% confidence. Estimate the minimum sample size required, using the information that in the past the response rate has been about 30%.
+[Solution given in the book: 22,731]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+A government agency wishes to estimate the proportion of drivers aged 16–24 who have been involved in a traffic accident in the last year. It wishes to make the estimate to within one percentage point and at 90% confidence. Find the minimum sample size required, using the information that several years ago the proportion was 0.12.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Additional Exercises)
+An economist wishes to estimate, to within six months, the mean time between sales of existing homes, with 95% confidence. Estimate the minimum size sample required. In his experience virtually all houses are re-sold within 40 months, so using the Empirical Rule he will estimate σ by one-sixth the range, or 40 ∕ 6 = 6.7 .
+[Solution given in the book: 5]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Additional Exercises)
+A wildlife manager wishes to estimate the mean length of fish in a large lake, to within one inch, with 80% confidence. Estimate the minimum size sample required. In his experience virtually no fish caught in the lake is over 23 inches long, so using the Empirical Rule he will estimate σ by one-sixth the range, or 23 ∕ 6 = 3.8 .
+
+=================== REQUEST r000643 (2 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Estimation
+Section: Sample Size Considerations
+
+Learning objectives of this section:
+1. To learn how to apply formulas for estimating the size sample that will be needed in order to construct a confidence interval for a population mean or proportion that meets given criteria.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Additional Exercises)
+You wish to estimate the current mean birth weight of all newborns in a certain region, to within 1 ounce (1/16 pound) and with 95% confidence. A sample will cost $400 plus $1.50 for every newborn weighed. You believe the standard deviations of weight to be no more than 1.25 pounds. You have $2,500 to spend on the study.
+
+(a) Can you afford the sample required?
+(b) If not, what are your options?
+[Solution given in the book: (a) no
+(b) decrease the confidence level]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Additional Exercises)
+You wish to estimate a population proportion to within three percentage points, at 95% confidence. A sample will cost $500 plus 50 cents for every sample element measured. You have $1,000 to spend on the study.
+
+(a) Can you afford the sample required?
+(b) If not, what are your options?
+
+=================== REQUEST r000644 (7 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: The Elements of Hypothesis Testing
+
+Learning objectives of this section:
+1. To understand the logical framework of tests of hypotheses.
+2. To learn basic terminology connected with hypothesis testing.
+3. To learn fundamental facts about hypothesis testing.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+A publisher of college textbooks claims that the average price of all hardbound college textbooks is $127.50. A student group believes that the actual mean is higher and wishes to test their belief. State the relevant null and alternative hypotheses.
+[Solution given in the book: The default option is to accept the publisher’s claim unless there is compelling evidence to the contrary. Thus the null hypothesis is H_0 : μ = 127.50 . Since the student group thinks that the average textbook price is greater than the publisher’s figure, the alternative hypothesis in this situation is H_a : μ > 127.50 .]
+--- Exercise 2 (placement: worked example; group: Example 2)
+The recipe for a bakery item is designed to result in a product that contains 8 grams of fat per serving. The quality control department samples the product periodically to insure that the production process is working as designed. State the relevant null and alternative hypotheses.
+[Solution given in the book: The default option is to assume that the product contains the amount of fat it was formulated to contain unless there is compelling evidence to the contrary. Thus the null hypothesis is H_0 : μ = 8.0 . Since to contain either more fat than desired or to contain less fat than desired are both an indication of a faulty production process, the alternative hypothesis in this situation is that the mean is different from 8.0, so H_a : μ ≠ 8.0 .]
+--- Exercise 3 (placement: worked example; group: Example 3)
+In the context of Note 8.9 "Example 2", suppose that it is known that the population is normally distributed with standard deviation σ = 0.15 gram, and suppose that the test of hypotheses H_0 : μ = 8.0 versus H_a : μ ≠ 8.0 will be performed with a sample of size 5. Construct the rejection region for the test for the choice α = 0.10 . Explain the decision procedure and interpret it.
+[Solution given in the book: If H_0 is true then the sample mean bar(X) is normally distributed with mean and standard deviation
+μ_(bar(X)) = μ = 8.0 , σ_(bar(X)) = σ ∕ sqrt(n) = 0.15/(sqrt(5)) = 0.067
+Since H_a contains the ≠ symbol the rejection region will be in two pieces, each one corresponding to a tail of area α ∕ 2 = 0.10 ∕ 2 = 0.05 . From Figure 12.3 "Critical Values of ", z_0.05 = 1.645 , so C and C′ are 1.645 standard deviations of bar(X) to the right and left of its mean 8.0:
+C = 8.0 − (1.645)(0.067) = 7.89   and  C′ = 8.0 + (1.645)(0.067) = 8.11
+The result is shown in Figure 8.3 "Rejection Region for the Choi]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+State the null and alternative hypotheses for each of the following situations. (That is, identify the correct number μ_0 and write H_0 : μ = μ_0 and the appropriate analogous expression for H_a.)
+
+(a) The average July temperature in a region historically has been 74.5°F. Perhaps it is higher now.
+(b) The average weight of a female airline passenger with luggage was 145 pounds ten years ago. The FAA believes it to be higher now.
+(c) The average stipend for doctoral students in a particular discipline at a state university is $14,756. The department chairman believes that the national average is higher.
+(d) The average room rate in hotels in a certain region is $82.53. A travel agent believes that the average in a particular resort area is different.
+(e) The average farm size in a predominately rural state was 69.4 acres. The secretary of agriculture of that state asserts that it is less today.
+[Solution given in the book: (a) H_0 : μ = 74.5 vs. H_a : μ > 74.5
+(b) H_0 : μ = 145 vs. H_a : μ > 145
+(c) H_0 : μ = 14756 vs. H_a : μ > 14756
+(d) H_0 : μ = 82.53 vs. H_a : μ ≠ 82.53
+(e) H_0 : μ = 69.4 vs. H_a : μ < 69.4]
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+State the null and alternative hypotheses for each of the following situations. (That is, identify the correct number μ_0 and write H_0 : μ = μ_0 and the appropriate analogous expression for H_a.)
+
+(a) The average time workers spent commuting to work in Verona five years ago was 38.2 minutes. The Verona Chamber of Commerce asserts that the average is less now.
+(b) The mean salary for all men in a certain profession is $58,291. A special interest group thinks that the mean salary for women in the same profession is different.
+(c) The accepted figure for the caffeine content of an 8-ounce cup of coffee is 133 mg. A dietitian believes that the average for coffee served in a local restaurants is higher.
+(d) The average yield per acre for all types of corn in a recent year was 161.9 bushels. An economist believes that the average yield per acre is different this year.
+(e) An industry association asserts that the average age of all self-described fly fishermen is 42.8 years. A sociologist suspects that it is higher.
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Describe the two types of errors that can be made in a test of hypotheses.
+[Solution given in the book: A Type I error is made when a true H_0 is rejected. A Type II error is made when a false H_0 is not rejected.]
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Under what circumstance is a test of hypotheses certain to yield a correct decision?
+
+=================== REQUEST r000645 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: Large Sample Tests for a Population Mean
+
+Learning objectives of this section:
+1. To learn how to apply the five-step test procedure for a test of hypotheses concerning a population mean when the sample size is large.
+2. To learn how to interpret the result of a test of hypotheses in the context of the original narrated situation.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 4)
+It is hoped that a newly developed pain reliever will more quickly produce perceptible reduction in pain to patients after minor surgeries than a standard pain reliever. The standard pain reliever is known to bring relief in an average of 3.5 minutes with standard deviation 2.1 minutes. To test whether the new pain reliever works more quickly than the standard one, 50 patients with minor surgeries were given the new pain reliever and their times to relief were recorded. The experiment yielded sample mean bar(x) = 3.1 minutes and sample standard deviation s = 1.5 minutes. Is there sufficient evidence in the sample to indicate, at the 5% level of significance, that the newly developed pain reliever does deliver perceptible relief more quickly?
+[Solution given in the book: We perform the test of hypotheses using the five-step procedure given at the end of Section 8.1 "The Elements of Hypothesis Testing".
+- Step 1. The natural assumption is that the new drug is no better than the old one, but must be proved to be better. Thus if μ denotes the average time until all patients who are given the new drug experience pain relief, the hypothesis test is
+
+[H_0 : μ, =, 3.5; vs. H_a : μ, <, 3.5, @ α = 0.05]
+- Step 2. The sample is large, but the population standard deviation is unknown (the 2.1 minutes pertains to the old drug, not the new one). Thus the test statistic is
+]
+--- Exercise 2 (placement: worked example; group: Example 5)
+A cosmetics company fills its best-selling 8-ounce jars of facial cream by an automatic dispensing machine. The machine is set to dispense a mean of 8.1 ounces per jar. Uncontrollable factors in the process can shift the mean away from 8.1 and cause either underfill or overfill, both of which are undesirable. In such a case the dispensing machine is stopped and recalibrated. Regardless of the mean amount dispensed, the standard deviation of the amount dispensed always has value 0.22 ounce. A quality control engineer routinely selects 30 jars from the assembly line to check the amounts filled. On one occasion, the sample mean is bar(x) = 8.2 ounces and the sample standard deviation is s = 0.25 ounce. Determine if there is sufficient evidence in the sample to indicate, at the 1% level of significance, that the machine should be recalibrated.
+[Solution given in the book: - Step 1. The natural assumption is that the machine is working properly. Thus if μ denotes the mean amount of facial cream being dispensed, the hypothesis test is
+
+[H_0 : μ, =, 8.1; vs. H_a : μ, ≠, 8.1, @ α = 0.01]
+- Step 2. The sample is large and the population standard deviation is known. Thus the test statistic is
+
+Z = (bar(x) − μ_0)/(σ ∕ sqrt(n))
+
+and has the standard normal distribution.
+- Step 3. Inserting the data into the formula for the test statistic gives
+
+Z = (bar(x) − μ_0)/(σ ∕ sqrt(n)) = (8.2 − 8.1)/(0.22 ∕ sqrt(30)) = 2.490
+- Step 4. Since the symbol in H_a is “≠” this is a tw]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+Find the rejection region (for the standardized test statistic) for each hypothesis test.
+
+(a) H_0 : μ = 27 vs. H_a : μ < 27 @ α = 0.05 .
+(b) H_0 : μ = 52 vs. H_a : μ ≠ 52 @ α = 0.05 .
+(c) H_0 : μ = − 105 vs. H_a : μ > − 105 @ α = 0.10 .
+(d) H_0 : μ = 78.8 vs. H_a : μ ≠ 78.8 @ α = 0.10 .
+[Solution given in the book: (a) Z ≤ − 1.645
+(b) Z ≤ − 1.96 or Z ≥ 1.96
+(c) Z ≥ 1.28
+(d) Z ≤ − 1.645 or Z ≥ 1.645]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+Find the rejection region (for the standardized test statistic) for each hypothesis test.
+
+(a) H_0 : μ = 17 vs. H_a : μ < 17 @ α = 0.01 .
+(b) H_0 : μ = 880 vs. H_a : μ ≠ 880 @ α = 0.01 .
+(c) H_0 : μ = − 12 vs. H_a : μ > − 12 @ α = 0.05 .
+(d) H_0 : μ = 21.1 vs. H_a : μ ≠ 21.1 @ α = 0.05 .
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Find the rejection region (for the standardized test statistic) for each hypothesis test. Identify the test as left-tailed, right-tailed, or two-tailed.
+
+(a) H_0 : μ = 141 vs. H_a : μ < 141 @ α = 0.20 .
+(b) H_0 : μ = − 54 vs. H_a : μ < − 54 @ α = 0.05 .
+(c) H_0 : μ = 98.6 vs. H_a : μ ≠ 98.6 @ α = 0.05 .
+(d) H_0 : μ = 3.8 vs. H_a : μ > 3.8 @ α = 0.001 .
+[Solution given in the book: (a) Z ≤ − 0.84
+(b) Z ≤ − 1.645
+(c) Z ≤ − 1.96 or Z ≥ 1.96
+(d) Z ≥ 3.1]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Find the rejection region (for the standardized test statistic) for each hypothesis test. Identify the test as left-tailed, right-tailed, or two-tailed.
+
+(a) H_0 : μ = − 62 vs. H_a : μ ≠ − 62 @ α = 0.005 .
+(b) H_0 : μ = 73 vs. H_a : μ > 73 @ α = 0.001 .
+(c) H_0 : μ = 1124 vs. H_a : μ < 1124 @ α = 0.001 .
+(d) H_0 : μ = 0.12 vs. H_a : μ ≠ 0.12 @ α = 0.001 .
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+Compute the value of the test statistic for the indicated test, based on the information given.
+
+(a) Testing H_0 : μ = 72.2 vs. H_a : μ > 72.2 , σ unknown, n = 55, bar(x) = 75.1 , s = 9.25
+(b) Testing H_0 : μ = 58 vs. H_a : μ > 58 , σ = 1.22, n = 40, bar(x) = 58.5 , s = 1.29
+(c) Testing H_0 : μ = − 19.5 vs. H_a : μ < − 19.5 , σ unknown, n = 30, bar(x) = − 23.2 , s = 9.55
+(d) Testing H_0 : μ = 805 vs. H_a : μ ≠ 805 , σ = 37.5, n = 75, bar(x) = 818 , s = 36.2
+[Solution given in the book: (a) Z = 2.235
+(b) Z = 2.592
+(c) Z = − 2.122
+(d) Z = 3.002]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+Compute the value of the test statistic for the indicated test, based on the information given.
+
+(a) Testing H_0 : μ = 342 vs. H_a : μ < 342 , σ = 11.2, n = 40, bar(x) = 339 , s = 10.3
+(b) Testing H_0 : μ = 105 vs. H_a : μ > 105 , σ = 5.3, n = 80, bar(x) = 107 , s = 5.1
+(c) Testing H_0 : μ = − 13.5 vs. H_a : μ ≠ − 13.5 , σ unknown, n = 32, bar(x) = − 13.8 , s = 1.5
+(d) Testing H_0 : μ = 28 vs. H_a : μ ≠ 28 , σ unknown, n = 68, bar(x) = 27.8 , s = 1.3

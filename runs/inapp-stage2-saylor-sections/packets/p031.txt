@@ -1,0 +1,1098 @@
+PACKET p031.txt: 15 requests, 118 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000614 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Measures of Central Location
+
+Learning objectives of this section:
+1. To learn the concept of the “center” of a data set.
+2. To learn the meaning of each of three measures of the center of a data set—the mean, the median, and the mode—and how to compute each one.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+Compute the sample mode for the data of Note 2.13 "Example 4".
+[Solution given in the book: The two most frequently observed values in the data set are 1 and 2. Therefore mode is a set of two values: {1,2}.]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+For the sample data set {1,2,6} find
+
+(a) Σ x
+(b) Σ x^2
+(c) Σ ( x − 3 )
+(d) Σ (( x − 3 ))^2
+[Solution given in the book: (a) 9.
+(b) 41.
+(c) 0.
+(d) 14.]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+For the sample data set { − 1,0,1,4 } find
+
+(a) Σ x
+(b) Σ x^2
+(c) Σ ( x − 1 )
+(d) Σ (( x − 1 ))^2
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+Find the mean, the median, and the mode for the sample
+
+1 2 3 4
+[Solution given in the book: bar(x) = 2.5 , x[~] = 2.5 , mode = { 1,2,3,4 } .]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Find the mean, the median, and the mode for the sample
+
+3 3 4 4
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Find the mean, the median, and the mode for the sample
+
+2 1 2 7
+[Solution given in the book: bar(x) = 3 , x[~] = 2 , mode = 2 .]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+Find the mean, the median, and the mode for the sample
+
+− 1 0 1 4 1 1
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+Find the mean, the median, and the mode for the sample data represented by the table
+
+[x, 1, 2, 7; f, 1, 2, 1]
+[Solution given in the book: bar(x) = 3 , x[~] = 2 , mode = 2 .]
+
+=================== REQUEST r000615 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Measures of Central Location
+
+Learning objectives of this section:
+1. To learn the concept of the “center” of a data set.
+2. To learn the meaning of each of three measures of the center of a data set—the mean, the median, and the mode—and how to compute each one.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Find the mean, the median, and the mode for the sample data represented by the table
+
+[x, − 1, 0, 1, 4; f, 1, 1, 3, 1]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+Create a sample data set of size n = 3 for which the mean bar(x) is greater than the median x[~] .
+[Solution given in the book: {0,0,3}.]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+Create a sample data set of size n = 3 for which the mean bar(x) is less than the median x[~] .
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+Create a sample data set of size n = 4 for which the mean bar(x) , the median x[~] , and the mode are all identical.
+[Solution given in the book: {0,1,1,2}.]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Create a data set of size n = 4 for which the median x[~] and the mode are identical but the mean bar(x) is different.
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+Find the mean and the median for the LDL cholesterol level in a sample of ten heart patients.
+
+[132, 162, 133, 145, 148; 139, 147, 160, 150, 153]
+[Solution given in the book: bar(x) = 146.9 , x[~] = 147.5]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+Find the mean and the median, for the LDL cholesterol level in a sample of ten heart patients on a special diet.
+
+[127, 152, 138, 110, 152; 113, 131, 148, 135, 158]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+Find the mean, the median, and the mode for the number of vehicles owned in a survey of 52 households.
+
+[x, 0, 1, 2, 3, 4, 5, 6, 7; f, 2, 12, 15, 11, 6, 3, 1, 2]
+[Solution given in the book: bar(x) = 2.6 , x[~] = 2 , mode = 2]
+
+=================== REQUEST r000616 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Measures of Central Location
+
+Learning objectives of this section:
+1. To learn the concept of the “center” of a data set.
+2. To learn the meaning of each of three measures of the center of a data set—the mean, the median, and the mode—and how to compute each one.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+The number of passengers in each of 120 randomly observed vehicles during morning rush hour was recorded, with the following results.
+
+[x, 1, 2, 3, 4, 5; f, 84, 29, 3, 3, 1]
+
+Find the mean, the median, and the mode of this data set.
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+Twenty-five 1-lb boxes of 16d nails were randomly selected and the number of nails in each box was counted, with the following results.
+
+[x, 47, 48, 49, 50, 51; f, 1, 3, 18, 2, 1]
+
+Find the mean, the median, and the mode of this data set.
+[Solution given in the book: bar(x) = 48.96 , x[~] = 49 , mode = 49]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Additional Exercises)
+Five laboratory mice with thymus leukemia are observed for a predetermined period of 500 days. After 500 days, four mice have died but the fifth one survives. The recorded survival times for the five mice are
+
+493 421 222 378 50 0*
+
+where 500* indicates that the fifth mouse survived for at least 500 days but the survival time (i.e., the exact value of the observation) is unknown.
+
+(a) Can you find the sample mean for the data set? If so, find it. If not, why not?
+(b) Can you find the sample median for the data set? If so, find it. If not, why not?
+--- Exercise 4 (placement: end of section practice; group: Exercises > Additional Exercises)
+Five laboratory mice with thymus leukemia are observed for a predetermined period of 500 days. After 450 days, three mice have died, and one of the remaining mice is sacrificed for analysis. By the end of the observational period, the last remaining mouse still survives. The recorded survival times for the five mice are
+
+222 421 378 45 0* 50 0*
+
+where * indicates that the mouse survived for at least the given number of days but the exact value of the observation is unknown.
+
+(a) Can you find the sample mean for the data set? If so, find it. If not, explain why not.
+(b) Can you find the sample median for the data set? If so, find it. If not, explain why not.
+[Solution given in the book: (a) No, the survival times of the fourth and fifth mice are unknown.
+(b) Yes, x[~] = 421 .]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Additional Exercises)
+A player keeps track of all the rolls of a pair of dice when playing a board game and obtains the following data.
+
+[x, 2, 3, 4, 5, 6, 7; f, 10, 29, 40, 56, 68, 77]
+[x, 8, 9, 10, 11, 12; f, 67, 55, 39, 28, 11]
+
+Find the mean, the median, and the mode.
+--- Exercise 6 (placement: end of section practice; group: Exercises > Additional Exercises)
+Cordelia records her daily commute time to work each day, to the nearest minute, for two months, and obtains the following data.
+
+[x, 26, 27, 28, 29, 30, 31, 32; f, 3, 4, 16, 12, 6, 2, 1]
+
+(a) Based on the frequencies, do you expect the mean and the median to be about the same or markedly different, and why?
+(b) Compute the mean, the median, and the mode.
+[Solution given in the book: bar(x) = 28.55 , x[~] = 28 , mode = 28]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Additional Exercises)
+An ordered stem and leaf diagram gives the scores of 71 students on an exam.
+
+[10, 0, 0, , , , , , , , , , , , , , , , ; 9, 1, 1, 1, 1, 2, 3, , , , , , , , , , , , ; 8, 0, 1, 1, 2, 2, 3, 4, 5, 7, 8, 8, 9, , , , , , ; 7, 0, 0, 0, 1, 1, 2, 4, 4, 5, 6, 6, 6, 7, 7, 7, 8, 8, 9; 6, 0, 1, 2, 2, 2, 3, 4, 4, 5, 7, 7, 7, 7, 8, 8, , , ; 5, 0, 2, 3, 3, 4, 4, 6, 7, 7, 8, 9, , , , , , , ; 4, 2, 5, 6, 8, 8, , , , , , , , , , , , , , ; 3, 9, 9, , , , , , , , , , , , , , , , , ]
+
+(a) Based on the shape of the display, do you expect the mean and the median to be about the same or markedly different, and why?
+(b) Compute the mean, the median, and the mode.
+--- Exercise 8 (placement: end of section practice; group: Exercises > Additional Exercises)
+A man tosses a coin repeatedly until it lands heads and records the number of tosses required. (For example, if it lands heads on the first toss he records a 1; if it lands tails on the first two tosses and heads on the third he records a 3.) The data are shown.
+
+[x, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10; f, 384, 208, 98, 56, 28, 12, 8, 2, 3, 1]
+
+(a) Find the mean of the data.
+(b) Find the median of the data.
+[Solution given in the book: bar(x) = 2.05 , x[~] = 2 , mode = 1]
+
+=================== REQUEST r000617 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Measures of Central Location
+
+Learning objectives of this section:
+1. To learn the concept of the “center” of a data set.
+2. To learn the meaning of each of three measures of the center of a data set—the mean, the median, and the mode—and how to compute each one.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Additional Exercises)
+(a) Construct a data set consisting of ten numbers, all but one of which is above average, where the average is the mean.
+(b) Is it possible to construct a data set as in part (a) when the average is the median? Explain.
+--- Exercise 2 (placement: end of section practice; group: Exercises > Additional Exercises)
+Show that no matter what kind of average is used (mean, median, or mode) it is impossible for all members of a data set to be above average.
+[Solution given in the book: Mean: n x_min ≤ Σ x so dividing by n yields x_min ≤ bar(x) , so the minimum value is not above average. Median: the middle measurement, or average of the two middle measurements, x[~] , is at least as large as x_min , so the minimum value is not above average. Mode: the mode is one of the measurements, and is not greater than itself.]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Additional Exercises)
+(a) Twenty sacks of grain weigh a total of 1,003 lb. What is the mean weight per sack?
+(b) Can the median weight per sack be calculated based on the information given? If not, construct two data sets with the same total but different medians.
+--- Exercise 4 (placement: end of section practice; group: Exercises > Additional Exercises)
+Begin with the following set of data, call it Data Set I.
+
+5 − 2 6 14 − 3 0 1 4 3 2 5
+
+(a) Compute the mean, median, and mode.
+(b) Form a new data set, Data Set II, by adding 3 to each number in Data Set I. Calculate the mean, median, and mode of Data Set II.
+(c) Form a new data set, Data Set III, by subtracting 6 from each number in Data Set I. Calculate the mean, median, and mode of Data Set III.
+(d) Comparing the answers to parts (a), (b), and (c), can you guess the pattern? State the general principle that you expect to be true.
+[Solution given in the book: (a) bar(x) = 3 . bar(18) , x[~] = 3 , mode = 5 .
+(b) bar(x) = 6 . bar(18) , x[~] = 6 , mode = 8 .
+(c) bar(x) = − 2 . bar(81) , x[~] = − 3 , mode = − 1 .
+(d) If a number is added to every measurement in a data set, then the mean, median, and mode all change by that number.]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Shared instruction: Note: All of the data sets associated with these questions are missing, but the questions themselves are included here for reference.
+Large Data Set 1 lists the SAT scores and GPAs of 1,000 students.
+
+(a) Compute the mean and median of the 1,000 SAT scores.
+(b) Compute the mean and median of the 1,000 GPAs.
+--- Exercise 6 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Shared instruction: Note: All of the data sets associated with these questions are missing, but the questions themselves are included here for reference.
+Large Data Set 1 lists the SAT scores of 1,000 students.
+
+(a) Regard the data as arising from a census of all students at a high school, in which the SAT score of every student was measured. Compute the population mean μ.
+(b) Regard the first 25 observations as a random sample drawn from this population. Compute the sample mean bar(x) and compare it to μ.
+(c) Regard the next 25 observations as a random sample drawn from this population. Compute the sample mean bar(x) and compare it to μ.
+[Solution given in the book: (a) μ = 1528.74
+(b) bar(x) = 1502.8
+(c) bar(x) = 1535.2]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Shared instruction: Note: All of the data sets associated with these questions are missing, but the questions themselves are included here for reference.
+Large Data Set 1 lists the GPAs of 1,000 students.
+
+(a) Regard the data as arising from a census of all freshman at a small college at the end of their first academic year of college study, in which the GPA of every such person was measured. Compute the population mean μ.
+(b) Regard the first 25 observations as a random sample drawn from this population. Compute the sample mean bar(x) and compare it to μ.
+(c) Regard the next 25 observations as a random sample drawn from this population. Compute the sample mean bar(x) and compare it to μ.
+--- Exercise 8 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Shared instruction: Note: All of the data sets associated with these questions are missing, but the questions themselves are included here for reference.
+Large Data Sets 7, 7A, and 7B list the survival times in days of 140 laboratory mice with thymic leukemia from onset to death.
+
+(a) Compute the mean and median survival time for all mice, without regard to gender.
+(b) Compute the mean and median survival time for the 65 male mice (separately recorded in Large Data Set 7A).
+(c) Compute the mean and median survival time for the 75 female mice (separately recorded in Large Data Set 7B).
+[Solution given in the book: (a) bar(x) = 553.4286 and x[~] = 552.5
+(b) bar(x) = 665.9692 and x[~] = 667
+(c) bar(x) = 455.8933 and x[~] = 448]
+
+=================== REQUEST r000618 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Relative Position of Data
+
+Learning objectives of this section:
+1. To learn the concept of the relative position of an element of a data set.
+2. To learn the meaning of each of two measures, the percentile rank and the z-score, of the relative position of a measurement and how to compute each one.
+3. To learn the meaning of the three quartiles associated to a data set and how to compute them.
+4. To learn the meaning of the five-number summary of a data set, how to construct the box plot associated to it, and how to interpret the box plot.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 13)
+What percentile is the value 1.39 in the data set of ten GPAs considered in Note 2.12 "Example 3" in Section 2.2 "Measures of Central Location"? What percentile is the value 3.33?
+[Solution given in the book: The data written in increasing order are
+[1.39, 1.76, 1.90, 2.12, 2.53, 2.71, 3.00, 3.33, 3.71, 4.00]
+The only data value that is less than or equal to 1.39 is 1.39 itself. Since 1 is 1∕10 = .10 or 10% of 10, the value 1.39 is the 10th percentile. Eight data values are less than or equal to 3.33. Since 8 is 8∕10 = .80 or 80% of 10, the value 3.33 is the 80th percentile.]
+--- Exercise 2 (placement: worked example; group: Example 14)
+Find the quartiles of the data set of GPAs of Note 2.12 "Example 3" in Section 2.2 "Measures of Central Location".
+[Solution given in the book: As in the previous example we first list the data in numerical order:
+[1.39, 1.76, 1.90, 2.12, 2.53, 2.71, 3.00, 3.33, 3.71, 4.00]
+This data set has n = 10 observations. Since 10 is an even number, the median is the mean of the two middle observations: x[~] = ( 2.53 + 2.71 ) ∕ 2 = 2.62 . Thus the second quartile is Q_2 = 2.62 . The lower and upper subsets are
+[Lower: L, = { 1 . 39,1 . 76,1 . 90,2 . 12,2 . 53 }, , ; Upper: U, = { 2 . 71,3 . 00,3 . 33,3 . 71,4 . 00 }, , ]
+Each has an odd number of elements, so the median of each is its middle observation. Thus the first quartile is Q_1 = 1.90 , ]
+--- Exercise 3 (placement: worked example; group: Example 15)
+Adjoin the observation 3.88 to the data set of the previous example and find the quartiles of the new set of data.
+[Solution given in the book: As in the previous example we first list the data in numerical order:
+[1.39, 1.76, 1.90, 2.12, 2.53, 2.71, 3.00, 3.33, 3.71, 3.88, 4.00]
+This data set has 11 observations. The second quartile is its median, the middle value 2.71. Thus Q_2 = 2.71 . The lower and upper subsets are now
+[Lower: L, = { 1 . 39,1 . 76,1 . 90,2 . 12,2 . 53 }, , ; Upper: U, = { 3 . 00,3 . 33,3 . 71,3 . 88,4 . 00 }, , ]
+The lower set L has median the middle value 1.90, so Q_1 = 1.90 . The upper set has median the middle value 3.71, so Q_3 = 3.71 .]
+--- Exercise 4 (placement: worked example; group: Example 16)
+Construct a box plot and find the IQR for the data in Note 2.44 "Example 14".
+[Solution given in the book: From our work in Note 2.44 "Example 14" we know that the five-number summary is
+x_min = 1.39 Q_1 = 1.90 Q_2 = 2.62 Q_3 = 3.33 x_max = 4.00
+The box plot is
+[image]
+The interquartile range is IQR = 3.33 − 1.90 = 1.43 .]
+--- Exercise 5 (placement: worked example; group: Example 17)
+Find the z-scores for all ten observations in the GPA sample data in Note 2.12 "Example 3" in Section 2.2 "Measures of Central Location".
+[1.90, 3.00, 2.53, 3.71, 2.12, 1.76, 2.71, 1.39, 4.00, 3.33]
+[Solution given in the book: For these data bar(x) = 2.645 and s = 0.8674. The first observation x = 1.9 in the data set has z-score
+z = (x − bar(x))/s = (1.9 − 2.645)/0.8674 = − 0.8589
+which means that x = 1.90 is 0.8589 standard deviations below the sample mean. The second observation x = 3.00 has z-score
+z = (x − bar(x))/s = (3.00 − 2.645)/0.8674 = 0.4093
+which means that x = 3.00 is 0.4093 standard deviations above the sample mean. Repeating the process for the remaining observations gives the full set of z-scores
+− 0.86 0.41 − 0.13 1.23 − 0.61 − 1.02 0.07 − 1.45 1.56 0.79]
+--- Exercise 6 (placement: worked example; group: Example 18)
+Suppose the mean and standard deviation of the GPAs of all currently registered students at a college are μ = 2.70 and σ = 0.50. The z-scores of the GPAs of two students, Antonio and Beatrice, are z = − 0.62 and z = 1.28, respectively. What are their GPAs?
+[Solution given in the book: Using the second formula right after the definition of z-scores we compute the GPAs as
+[Antonio: x = μ + z σ = 2.70 + ( − 0.62 ) ( 0.50 ) = 2.39, , ; Beatrice: x = μ + z σ = 2.70 + ( 1.28 ) ( 0.50 ) = 3.34, , ]]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+Consider the data set
+
+[69, 92, 68, 77, 80; 93, 75, 76, 82, 100; 70, 85, 88, 85, 96; 53, 70, 70, 82, 85]
+
+(a) Find the percentile rank of 82.
+(b) Find the percentile rank of 68.
+[Solution given in the book: (a) 60.
+(b) 10.]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+Consider the data set
+
+[8.5, 8.2, 7.0, 7.0, 4.9; 9.6, 8.5, 8.8, 8.5, 8.7; 6.5, 8.2, 7.6, 1.5, 9.3; 8.0, 7.7, 2.9, 9.2, 6.9]
+
+(a) Find the percentile rank of 6.5.
+(b) Find the percentile rank of 7.7.
+
+=================== REQUEST r000619 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Relative Position of Data
+
+Learning objectives of this section:
+1. To learn the concept of the relative position of an element of a data set.
+2. To learn the meaning of each of two measures, the percentile rank and the z-score, of the relative position of a measurement and how to compute each one.
+3. To learn the meaning of the three quartiles associated to a data set and how to compute them.
+4. To learn the meaning of the five-number summary of a data set, how to construct the box plot associated to it, and how to interpret the box plot.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Consider the data set represented by the ordered stem and leaf diagram
+
+[10, 0, 0, , , , , , , , , , , , , , , , ; 9, 1, 1, 1, 1, 2, 3, , , , , , , , , , , , ; 8, 0, 1, 1, 2, 2, 3, 4, 5, 7, 8, 8, 9, , , , , , ; 7, 0, 0, 0, 1, 1, 2, 4, 4, 5, 6, 6, 6, 7, 7, 7, 8, 8, 9; 6, 0, 1, 2, 2, 2, 3, 4, 4, 5, 7, 7, 7, 7, 8, 8, , , ; 5, 0, 2, 3, 3, 4, 4, 6, 7, 7, 8, 9, , , , , , , ; 4, 2, 5, 6, 8, 8, , , , , , , , , , , , , , ; 3, 9, 9, , , , , , , , , , , , , , , , , ]
+
+(a) Find the percentile rank of the grade 75.
+(b) Find the percentile rank of the grade 57.
+[Solution given in the book: (a) 59.
+(b) 23.]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+Is the 90th percentile of a data set always equal to 90%? Why or why not?
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+The 29th percentile in a large data set is 5.
+
+(a) Approximately what percentage of the observations are less than 5?
+(b) Approximately what percentage of the observations are greater than 5?
+[Solution given in the book: (a) 29.
+(b) 71.]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+The 54th percentile in a large data set is 98.6.
+
+(a) Approximately what percentage of the observations are less than 98.6?
+(b) Approximately what percentage of the observations are greater than 98.6?
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+In a large data set the 29th percentile is 5 and the 79th percentile is 10. Approximately what percentage of observations lie between 5 and 10?
+[Solution given in the book: 50%.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+In a large data set the 40th percentile is 125 and the 82nd percentile is 158. Approximately what percentage of observations lie between 125 and 158?
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+Find the five-number summary and the IQR and sketch the box plot for the sample represented by the stem and leaf diagram in Figure 2.2 "Ordered Stem and Leaf Diagram".
+[Solution given in the book: x_min = 25 , Q_1 = 70 , Q_2 = 77.5 , Q_3 = 90 , x_max = 100 , IQR = 20]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+Find the five-number summary and the IQR and sketch the box plot for the sample explicitly displayed in Note 2.20 "Example 7" in Section 2.2 "Measures of Central Location".
+
+=================== REQUEST r000620 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Relative Position of Data
+
+Learning objectives of this section:
+1. To learn the concept of the relative position of an element of a data set.
+2. To learn the meaning of each of two measures, the percentile rank and the z-score, of the relative position of a measurement and how to compute each one.
+3. To learn the meaning of the three quartiles associated to a data set and how to compute them.
+4. To learn the meaning of the five-number summary of a data set, how to construct the box plot associated to it, and how to interpret the box plot.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Find the five-number summary and the IQR and sketch the box plot for the sample represented by the data frequency table
+
+[x, 1, 2, 5, 8, 9; f, 5, 2, 3, 6, 4]
+[Solution given in the book: x_min = 1 , Q_1 = 1.5 , Q_2 = 6.5 , Q_3 = 8 , x_max = 9 , IQR = 6.5]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+Find the five-number summary and the IQR and sketch the box plot for the sample represented by the data frequency table
+
+[x, − 5, − 3, − 2, − 1, 0, 1, 3, 4, 5; f, 2, 1, 3, 2, 4, 1, 1, 2, 1]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+Find the z-score of each measurement in the following sample data set.
+
+− 5 6 2 − 1 0
+[Solution given in the book: −1.3, 1.39, 0.4, −0.35, −0.11.]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+Find the z-score of each measurement in the following sample data set.
+
+1.6 5.2 2.8 3.7 4.0
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+The sample with data frequency table
+
+[x, 1, 2, 7; f, 1, 2, 1]
+
+has mean bar(x) = 3 and standard deviation s ≈ 2.71. Find the z-score for every value in the sample.
+[Solution given in the book: z = − 0.74 for x = 1, z = − 0.37 for x = 2, z = 1.48 for x = 7.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+The sample with data frequency table
+
+[x, − 1, 0, 1, 4; f, 1, 1, 3, 1]
+
+has mean bar(x) = 1 and standard deviation s ≈ 1.67. Find the z-score for every value in the sample.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+For the population
+
+[0, 0, 2, 2]
+
+compute each of the following.
+
+(a) The population mean μ.
+(b) The population variance σ^2.
+(c) The population standard deviation σ.
+(d) The z-score for every value in the population data set.
+[Solution given in the book: (a) 1.
+(b) 1.
+(c) 1.
+(d) z = − 1 for x = 0, z = 1 for x = 2.]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+For the population
+
+[0.5, 2.1, 4.4, 1.0]
+
+compute each of the following.
+
+(a) The population mean μ.
+(b) The population variance σ^2.
+(c) The population standard deviation σ.
+(d) The z-score for every value in the population data set.
+
+=================== REQUEST r000621 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Relative Position of Data
+
+Learning objectives of this section:
+1. To learn the concept of the relative position of an element of a data set.
+2. To learn the meaning of each of two measures, the percentile rank and the z-score, of the relative position of a measurement and how to compute each one.
+3. To learn the meaning of the three quartiles associated to a data set and how to compute them.
+4. To learn the meaning of the five-number summary of a data set, how to construct the box plot associated to it, and how to interpret the box plot.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+A measurement x in a sample with mean bar(x) = 10 and standard deviation s = 3 has z-score z = 2. Find x.
+[Solution given in the book: 16.]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+A measurement x in a sample with mean bar(x) = 10 and standard deviation s = 3 has z-score z = − 1 . Find x.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+A measurement x in a population with mean μ = 2.3 and standard deviation σ = 1.3 has z-score z = 2. Find x.
+[Solution given in the book: 4.9.]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+A measurement x in a sample with mean μ = 2.3 and standard deviation σ = 1.3 has z-score z = − 1.2 . Find x.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+The weekly sales for the last 20 weeks in a kitchen appliance store for an electric automatic rice cooker are
+
+[20, 15, 14, 14, 18; 15, 19, 12, 13, 9; 15, 17, 16, 16, 18; 19, 15, 15, 16, 15]
+
+(a) Find the percentile rank of 15.
+(b) If the sample accurately reflects the population, then what percentage of weeks would an inventory of 15 rice cookers be adequate?
+[Solution given in the book: (a) 55.
+(b) 55.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+The table shows the number of vehicles owned in a survey of 52 households.
+
+[x, 0, 1, 2, 3, 4, 5, 6, 7; f, 2, 12, 15, 11, 6, 3, 1, 2]
+
+(a) Find the percentile rank of 2.
+(b) If the sample accurately reflects the population, then what percentage of households have at most two vehicles?
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+For two months Cordelia records her daily commute time to work each day to the nearest minute and obtains the following data:
+
+[x, 26, 27, 28, 29, 30, 31, 32; f, 3, 4, 16, 12, 6, 2, 1]
+
+Cordelia is supposed to be at work at 8:00 a.m. but refuses to leave her house before 7:30 a.m.
+
+(a) Find the percentile rank of 30, the time she has to get to work.
+(b) Assuming that the sample accurately reflects the population of all of Cordelia’s commute times, use your answer to part (a) to predict the proportion of the work days she is late for work.
+[Solution given in the book: (a) 93.
+(b) 0.07.]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+The mean score on a standardized grammar exam is 49.6; the standard deviation is 1.35. Dromio is told that the z-score of his exam score is −1.19.
+
+(a) Is Dromio’s score above average or below average?
+(b) What was Dromio’s actual score on the exam?
+
+=================== REQUEST r000622 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Relative Position of Data
+
+Learning objectives of this section:
+1. To learn the concept of the relative position of an element of a data set.
+2. To learn the meaning of each of two measures, the percentile rank and the z-score, of the relative position of a measurement and how to compute each one.
+3. To learn the meaning of the three quartiles associated to a data set and how to compute them.
+4. To learn the meaning of the five-number summary of a data set, how to construct the box plot associated to it, and how to interpret the box plot.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+A random sample of 49 invoices for repairs at an automotive body shop is taken. The data are arrayed in the stem and leaf diagram shown. (Stems are thousands of dollars, leaves are hundreds, so that for example the largest observation is 3,800.)
+
+[3, 5, 6, 8, , , , , , , , ; 3, 0, 0, 1, 1, 2, 4, , , , , ; 2, 5, 6, 6, 7, 7, 8, 8, 9, 9, , ; 2, 0, 0, 0, 0, 1, 2, 2, 4, , , ; 1, 5, 5, 5, 6, 6, 7, 7, 7, 8, 8, 9; 1, 0, 0, 1, 3, 4, 4, 4, , , , ; 0, 5, 6, 8, 8, , , , , , , ; 0, 4, , , , , , , , , , ]
+
+For these data, Σ x = 101,100 , Σ x^2 = 244,830,000 .
+
+(a) Find the z-score of the repair that cost $1,100.
+(b) Find the z-score of the repairs that cost $2,700.
+[Solution given in the book: (a) −1.11.
+(b) 0.73.]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+The stem and leaf diagram shows the time in seconds that callers to a telephone-order center were on hold before their call was taken.
+
+[0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4; 0, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 8, 8, 8, 9, 9; 1, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4; 1, 5, 6, 6, 8, 9; 2, 2, 4; 2, 5; 3, 0]
+
+(a) Find the quartiles.
+(b) Give the five-number summary of the data.
+(c) Find the range and the IQR.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Additional Exercises)
+Consider the data set represented by the ordered stem and leaf diagram
+
+[10, 0, 0, , , , , , , , , , , , , , , , ; 9, 1, 1, 1, 1, 2, 3, , , , , , , , , , , , ; 8, 0, 1, 1, 2, 2, 3, 4, 5, 7, 8, 8, 9, , , , , , ; 7, 0, 0, 0, 1, 1, 2, 4, 4, 5, 6, 6, 6, 7, 7, 7, 8, 8, 9; 6, 0, 1, 2, 2, 2, 3, 4, 4, 5, 7, 7, 7, 7, 8, 8, , , ; 5, 0, 2, 3, 3, 4, 4, 6, 7, 7, 8, 9, , , , , , , ; 4, 2, 5, 6, 8, 8, , , , , , , , , , , , , , ; 3, 9, 9, , , , , , , , , , , , , , , , , ]
+
+(a) Find the three quartiles.
+(b) Give the five-number summary of the data.
+(c) Find the range and the IQR.
+[Solution given in the book: (a) Q_1 = 59 , Q_2 = 70 , Q_3 = 81 .
+(b) x_min = 39 , Q_1 = 59 , Q_2 = 70 , Q_3 = 81 , x_max = 100 .
+(c) R = 61, IQR = 22 .]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Additional Exercises)
+For the following stem and leaf diagram the units on the stems are thousands and the units on the leaves are hundreds, so that for example the largest observation is 3,800.
+
+[3, 5, 6, 8, , , , , , , , ; 3, 0, 0, 1, 1, 2, 4, , , , , ; 2, 5, 6, 6, 7, 7, 8, 8, 9, 9, , ; 2, 0, 0, 0, 0, 1, 2, 2, 4, , , ; 1, 5, 5, 5, 6, 6, 7, 7, 7, 8, 8, 9; 1, 0, 0, 1, 3, 4, 4, 4, , , , ; 0, 5, 6, 8, 8, , , , , , , ; 0, 4, , , , , , , , , , ]
+
+(a) Find the percentile rank of 800.
+(b) Find the percentile rank of 3,200.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Additional Exercises)
+Find the five-number summary for the following sample data.
+
+[x, 26, 27, 28, 29, 30, 31, 32; f, 3, 4, 16, 12, 6, 2, 1]
+[Solution given in the book: x_min = 26 , Q_1 = 28 , Q_2 = 28 , Q_3 = 29 , x_max = 32 .]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Additional Exercises)
+Find the five-number summary for the following sample data.
+
+[x, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10; f, 384, 208, 98, 56, 28, 12, 8, 2, 3, 1]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Additional Exercises)
+For the following stem and leaf diagram the units on the stems are thousands and the units on the leaves are hundreds, so that for example the largest observation is 3,800.
+
+[3, 5, 6, 8, , , , , , , , ; 3, 0, 0, 1, 1, 2, 4, , , , , ; 2, 5, 6, 6, 7, 7, 8, 8, 9, 9, , ; 2, 0, 0, 0, 0, 1, 2, 2, 4, , , ; 1, 5, 5, 5, 6, 6, 7, 7, 7, 8, 8, 9; 1, 0, 0, 1, 3, 4, 4, 4, , , , ; 0, 5, 6, 8, 8, , , , , , , ; 0, 4, , , , , , , , , , ]
+
+(a) Find the three quartiles.
+(b) Find the IQR.
+(c) Give the five-number summary of the data.
+[Solution given in the book: (a) Q_1 = 1450 , Q_2 = 2000 , Q_3 = 2800 .
+(b) IQR = 1350 .
+(c) x_min = 400 , Q_1 = 1450 , Q_2 = 2000 , Q_3 = 2800 , x_max = 3800 .]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Additional Exercises)
+Determine whether the following statement is true. “In any data set, if an observation x_1 is greater than another observation x_2 , then the z-score of x_1 is greater than the z-score of x_2 . ”
+
+=================== REQUEST r000623 (7 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Relative Position of Data
+
+Learning objectives of this section:
+1. To learn the concept of the relative position of an element of a data set.
+2. To learn the meaning of each of two measures, the percentile rank and the z-score, of the relative position of a measurement and how to compute each one.
+3. To learn the meaning of the three quartiles associated to a data set and how to compute them.
+4. To learn the meaning of the five-number summary of a data set, how to construct the box plot associated to it, and how to interpret the box plot.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Additional Exercises)
+Emilia and Ferdinand took the same freshman chemistry course, Emilia in the fall, Ferdinand in the spring. Emilia made an 83 on the common final exam that she took, on which the mean was 76 and the standard deviation 8. Ferdinand made a 79 on the common final exam that he took, which was more difficult, since the mean was 65 and the standard deviation 12. The one who has a higher z-score did relatively better. Was it Emilia or Ferdinand?
+[Solution given in the book: Emilia: z = . 875 , Ferdinand: z = 1.1 bar(6) .]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Additional Exercises)
+Refer to the previous exercise. On the final exam in the same course the following semester, the mean is 68 and the standard deviation is 9. What grade on the exam matches Emilia’s performance? Ferdinand’s?
+--- Exercise 3 (placement: end of section practice; group: Exercises > Additional Exercises)
+Rosencrantz and Guildenstern are on a weight-reducing diet. Rosencrantz, who weighs 178 lb, belongs to an age and body-type group for which the mean weight is 145 lb and the standard deviation is 15 lb. Guildenstern, who weighs 204 lb, belongs to an age and body-type group for which the mean weight is 165 lb and the standard deviation is 20 lb. Assuming z-scores are good measures for comparison in this context, who is more overweight for his age and body type?
+[Solution given in the book: Rosencrantz: z = 2.2, Guildenstern: z = 1.95. Rosencrantz is more overweight for his age and body type.]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 1 lists the SAT scores and GPAs of 1,000 students.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data1.xls
+
+(a) Compute the three quartiles and the interquartile range of the 1,000 SAT scores.
+(b) Compute the three quartiles and the interquartile range of the 1,000 GPAs.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 10 records the scores of 72 students on a statistics exam.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data10.xls
+
+(a) Compute the five-number summary of the data.
+(b) Describe in words the performance of the class on the exam in the light of the result in part (a).
+[Solution given in the book: (a) x_(m i n) = 15 , Q_1 = 51 , Q_2 = 67 , Q_3 = 82 , and x_(m a x) = 97 .
+(b) The data set appears to be skewed to the left.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Sets 3 and 3A list the heights of 174 customers entering a shoe store.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data3.xls
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data3A.xls
+
+(a) Compute the five-number summary of the heights, without regard to gender.
+(b) Compute the five-number summary of the heights of the men in the sample.
+(c) Compute the five-number summary of the heights of the women in the sample.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Sets 7, 7A, and 7B list the survival times in days of 140 laboratory mice with thymic leukemia from onset to death.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data7.xls
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data7A.xls
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data7B.xls
+
+(a) Compute the three quartiles and the interquartile range of the survival times for all mice, without regard to gender.
+(b) Compute the three quartiles and the interquartile range of the survival times for the 65 male mice (separately recorded in Large Data Set 7A).
+(c) Compute the three quartiles and the interquartile range of the survival times for the 75 female mice (separately recorded in Large Data Set 7B).
+[Solution given in the book: (a) Q_1 = 440 , Q_2 = 552.5 , Q_3 = 661 , and I Q R = 221 .
+(b) Q_1 = 641 , Q_2 = 667 , Q_3 = 700 , and I Q R = 59 .
+(c) Q_1 = 407 , Q_2 = 448 , Q_3 = 504 , and I Q R = 97 .]
+
+=================== REQUEST r000624 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Basic Concepts of Probability
+Section: Complements, Intersections, and Unions
+
+Learning objectives of this section:
+1. To learn how some events are naturally expressible in terms of other events.
+2. To learn how to use special formulas for the probability of an event that is expressed in terms of one or more other events.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 10)
+Two events connected with the experiment of rolling a single die are E: “the number rolled is even” and T: “the number rolled is greater than two.” Find the complement of each.
+[Solution given in the book: In the sample space S = { 1,2,3,4,5,6 } the corresponding sets of outcomes are E = { 2,4,6 } and T = { 3,4,5,6 } . The complements are E^c = { 1,3,5 } and T^c = { 1,2 } .
+In words the complements are described by “the number rolled is not even” and “the number rolled is not greater than two.” Of course easier descriptions would be “the number rolled is odd” and “the number rolled is less than three.”]
+--- Exercise 2 (placement: worked example; group: Example 11)
+Find the probability that at least one heads will appear in five tosses of a fair coin.
+[Solution given in the book: Identify outcomes by lists of five hs and ts, such as t t h t t and h h t t t . Although it is tedious to list them all, it is not difficult to count them. Think of using a tree diagram to do so. There are two choices for the first toss. For each of these there are two choices for the second toss, hence 2 × 2 = 4 outcomes for two tosses. For each of these four outcomes, there are two possibilities for the third toss, hence 4 × 2 = 8 outcomes for three tosses. Similarly, there are 8 × 2 = 16 outcomes for four tosses and finally 16 × 2 = 32 outcomes for five tosses.
+Let O denote the event “at le]
+--- Exercise 3 (placement: worked example; group: Example 12)
+In the experiment of rolling a single die, find the intersection E ∩ T of the events E: “the number rolled is even” and T: “the number rolled is greater than two.”
+[Solution given in the book: The sample space is S = { 1,2,3,4,5,6 } . Since the outcomes that are common to E = { 2,4,6 } and T = { 3,4,5,6 } are 4 and 6, E ∩ T = { 4,6 } .
+In words the intersection is described by “the number rolled is even and is greater than two.” The only numbers between one and six that are both even and greater than two are four and six, corresponding to E ∩ T given above.]
+--- Exercise 4 (placement: worked example; group: Example 13)
+A single die is rolled.
+(a) Suppose the die is fair. Find the probability that the number rolled is both even and greater than two.
+(b) Suppose the die has been “loaded” so that P ( 1 ) = 1 ∕ 12 , P ( 6 ) = 3 ∕ 12 , and the remaining four outcomes are equally likely with one another. Now find the probability that the number rolled is both even and greater than two.
+[Solution given in the book: In both cases the sample space is S = { 1,2,3,4,5,6 } and the event in question is the intersection E ∩ T = { 4,6 } of the previous example.
+(a) Since the die is fair, all outcomes are equally likely, so by counting we have P ( E ∩ T ) = 2 ∕ 6 .
+(b) The information on the probabilities of the six outcomes that we have so far is
+
+[Outcome, 1, 2, 3, 4, 5, 6; Probablity, 1/12, p, p, p, p, 3/12]
+Since P ( 1 ) + P ( 6 ) = 4 ∕ 12 = 1 ∕ 3 and the probabilities of all six outcomes add up to 1,
+P ( 2 ) + P ( 3 ) + P ( 4 ) + P ( 5 ) = 1 − 1/3 = 2/3
+Thus 4 p = 2 ∕ 3 , so p = 1 ∕ 6 . In particular P ( 4 )]
+--- Exercise 5 (placement: worked example; group: Example 14)
+In the experiment of rolling a single die, find three choices for an event A so that the events A and E: “the number rolled is even” are mutually exclusive.
+[Solution given in the book: Since E = { 2,4,6 } and we want A to have no elements in common with E, any event that does not contain any even number will do. Three choices are {1,3,5} (the complement E^c, the odds), {1,3}, and {5}.]
+--- Exercise 6 (placement: worked example; group: Example 15)
+In the experiment of rolling a single die, find the union of the events E: “the number rolled is even” and T: “the number rolled is greater than two.”
+[Solution given in the book: Since the outcomes that are in either E = { 2,4,6 } or T = { 3,4,5,6 } (or both) are 2, 3, 4, 5, and 6, E ∪ T = { 2,3,4,5,6 } . Note that an outcome such as 4 that is in both sets is still listed only once (although strictly speaking it is not incorrect to list it twice).
+In words the union is described by “the number rolled is even or is greater than two.” Every number between one and six except the number one is either even or is greater than two, corresponding to E ∪ T given above.]
+--- Exercise 7 (placement: worked example; group: Example 16)
+A two-child family is selected at random. Let B denote the event that at least one child is a boy, let D denote the event that the genders of the two children differ, and let M denote the event that the genders of the two children match. Find B ∪ D and B ∪ M .
+[Solution given in the book: A sample space for this experiment is S = { b b , b g , g b , g g } , where the first letter denotes the gender of the firstborn child and the second letter denotes the gender of the second child. The events B, D, and M are
+B = { b b , b g , g b } D = { b g , g b } M = { b b , g g }
+Each outcome in D is already in B, so the outcomes that are in at least one or the other of the sets B and D is just the set B itself: B ∪ D = { b b , b g , g b } = B .
+Every outcome in the whole sample space S is in at least one or the other of the sets B and M, so B ∪ M = { b b , b g , g b , g g } = S .]
+--- Exercise 8 (placement: worked example; group: Example 17)
+Two fair dice are thrown. Find the probabilities of the following events:
+(a) both dice show a four
+(b) at least one die shows a four
+[Solution given in the book: As was the case with tossing two identical coins, actual experience dictates that for the sample space to have equally likely outcomes we should list outcomes as if we could distinguish the two dice. We could imagine that one of them is red and the other is green. Then any outcome can be labeled as a pair of numbers as in the following display, where the first number in the pair is the number of dots on the top face of the green die and the second number in the pair is the number of dots on the top face of the red die.
+[11, 12, 13, 14, 15, 16; 21, 22, 23, 24, 25, 26; 31, 32, 33, 34, 35, 36; 41]
+
+=================== REQUEST r000625 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Basic Concepts of Probability
+Section: Complements, Intersections, and Unions
+
+Learning objectives of this section:
+1. To learn how some events are naturally expressible in terms of other events.
+2. To learn how to use special formulas for the probability of an event that is expressed in terms of one or more other events.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 18)
+A tutoring service specializes in preparing adults for high school equivalence tests. Among all the students seeking help from the service, 63% need help in mathematics, 34% need help in English, and 27% need help in both mathematics and English. What is the percentage of students who need help in either mathematics or English?
+[Solution given in the book: Imagine selecting a student at random, that is, in such a way that every student has the same chance of being selected. Let M denote the event “the student needs help in mathematics” and let E denote the event “the student needs help in English.” The information given is that P ( M ) = 0.63 , P ( E ) = 0.34 , and P ( M ∩ E ) = 0.27 . The Additive Rule of Probability gives
+P ( M ∪ E ) = P ( M ) + P ( E ) − P ( M ∩ E ) = 0.63 + 0.34 − 0.27 = 0.70]
+--- Exercise 2 (placement: worked example; group: Example 19)
+Volunteers for a disaster relief effort were classified according to both specialty (C: construction, E: education, M: medicine) and language ability (S: speaks a single language fluently, T: speaks two or more languages fluently). The results are shown in the following two-way classification table:
+Specialty | Language Ability
+
+S | T
+
+C | 12 | 1
+
+E | 4 | 3
+
+M | 6 | 2
+The first row of numbers means that 12 volunteers whose specialty is construction speak a single language fluently, and 1 volunteer whose specialty is construction speaks at least two languages fluently. Similarly for the other two rows.
+A volunteer is selected at random, meaning that each one has an equal chance of being chosen. Find the probability that:
+(a) his specialty is medicine and he speaks two or more languages;
+(b) either his specialty is medicine or he speaks two or more languages;
+(c) his specialty is something other than medicine.
+[Solution given in the book: When information is presented in a two-way classification table it is typically convenient to adjoin to the table the row and column totals, to produce a new table like this:
+Specialty | Language Ability | Total
+
+S | T
+
+C | 12 | 1 | 13
+
+E | 4 | 3 | 7
+
+M | 6 | 2 | 8
+
+Total | 22 | 6 | 28
+(a) The probability sought is P ( M ∩ T ) . The table shows that there are 2 such people, out of 28 in all, hence P ( M ∩ T ) = 2 ∕ 28 ≈ 0.07 or about a 7% chance.
+(b) The probability sought is P ( M ∪ T ) . The third row total and the grand total in the sample give P ( M ) = 8 ∕ 28 . The second column total and]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+For the sample space S = { a , b , c , d , e } identify the complement of each event given.
+
+(a) A = { a , d , e }
+(b) B = { b , c , d , e }
+(c) S
+[Solution given in the book: (a) { b , c }
+(b) { a }
+(c) ∅]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+For the sample space S = { r , s , t , u , v } identify the complement of each event given.
+
+(a) R = { t , u }
+(b) T = { r }
+(c) ∅ (the “empty” set that has no elements)
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+The sample space for three tosses of a coin is
+
+S = { h h h , h h t , h t h , h t t , t h h , t h t , t t h , t t t }
+
+Define events
+
+[H : at least one head is observed; M : more heads than tails are observed]
+
+(a) List the outcomes that comprise H and M.
+(b) List the outcomes that comprise H ∩ M, H ∪ M, and H^c.
+(c) Assuming all outcomes are equally likely, find P ( H ∩ M ) , P ( H ∪ M ) , and P ( H^c ) .
+(d) Determine whether or not H^c and M are mutually exclusive. Explain why or why not.
+[Solution given in the book: (a) H = { h h h , h h t , h t h , h t t , t h h , t h t , t t h } , M = { h h h , h h t , h t h , t h h }
+(b) H ∩ M = { h h h , h h t , h t h , t h h } , H ∪ M = H , H^c = { t t t }
+(c) P ( H ∩ M ) = 4 ∕ 8 , P ( H ∪ M ) = 7 ∕ 8 , P ( H^c ) = 1 ∕ 8
+(d) Mutually exclusive because they have no elements in common.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+For the experiment of rolling a single six-sided die once, define events
+
+[T : the number rolled is three; G : the number rolled is four or greater]
+
+(a) List the outcomes that comprise T and G.
+(b) List the outcomes that comprise T ∩ G, T ∪ G, T^c, and (( T ∪ G ))^c .
+(c) Assuming all outcomes are equally likely, find P ( T ∩ G ) , P ( T ∪ G ) , and P ( T^c ) .
+(d) Determine whether or not T and G are mutually exclusive. Explain why or why not.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+A special deck of 16 cards has 4 that are blue, 4 yellow, 4 green, and 4 red. The four cards of each color are numbered from one to four. A single card is drawn at random. Define events
+
+[B : the card is blue; R : the card is red; N : the number on the card is at most two]
+
+(a) List the outcomes that comprise B, R, and N.
+(b) List the outcomes that comprise B ∩ R, B ∪ R, B ∩ N, R ∪ N, B^c, and (( B ∪ R ))^c .
+(c) Assuming all outcomes are equally likely, find the probabilities of the events in the previous part.
+(d) Determine whether or not B and N are mutually exclusive. Explain why or why not.
+[Solution given in the book: (a) B = { b 1 , b 2 , b 3 , b 4 } , R = { r 1 , r 2 , r 3 , r 4 } , N = { b 1 , b 2 , y 1 , y 2 , g 1 , g 2 , r 1 , r 2 }
+(b) B ∩ R = ∅ , B ∪ R = { b 1 , b 2 , b 3 , b 4 , r 1 , r 2 , r 3 , r 4 } , B ∩ N = { b 1 , b 2 } , R ∪ N = { b 1 , b 2 , y 1 , y 2 , g 1 , g 2 , r 1 , r 2 , r 3 , r 4 } , B^c = { y 1 , y 2 , y 3 , y 4 , g 1 , g 2 , g 3 , g 4 , r 1 , r 2 , r 3 , r 4 } , (( B ∪ R ))^c = { y 1 , y 2 , y 3 , y 4 , g 1 , g 2 , g 3 , g 4 }
+(c) P ( B ∩ R ) = 0 , P ( B ∪ R ) = 8 ∕ 16 , P ( B ∩ N ) = 2 ∕ 16 , P ( R ∪ N ) = 10 ∕ 16 , P ( B^c ) = 12 ∕ 16 , P ( (( B ∪ R ))^c ) = 8 ∕ 16
+(d) Not mutuall]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+In the context of the previous problem, define events
+
+[Y : the card is yellow; I : the number on the card is not a one; J : the number on the card is a two or a four]
+
+(a) List the outcomes that comprise Y, I, and J.
+(b) List the outcomes that comprise Y ∩ I, Y ∪ J, I ∩ J, I^c, and (( Y ∪ J ))^c .
+(c) Assuming all outcomes are equally likely, find the probabilities of the events in the previous part.
+(d) Determine whether or not I^c and J are mutually exclusive. Explain why or why not.
+
+=================== REQUEST r000626 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Basic Concepts of Probability
+Section: Complements, Intersections, and Unions
+
+Learning objectives of this section:
+1. To learn how some events are naturally expressible in terms of other events.
+2. To learn how to use special formulas for the probability of an event that is expressed in terms of one or more other events.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+The Venn diagram provided shows a sample space and two events A and B. Suppose P ( a ) = 0.13 , P ( b ) = 0.09 , P ( c ) = 0.27 , P ( d ) = 0.20 , and P ( e ) = 0.31 . Confirm that the probabilities of the outcomes add up to 1, then compute the following probabilities.
+
+[image]
+
+(a) P ( A ) .
+(b) P ( B ) .
+(c) P ( A^c ) two ways: (i) by finding the outcomes in A^c and adding their probabilities, and (ii) using the Probability Rule for Complements.
+(d) P ( A ∩ B ) .
+(e) P ( A ∪ B ) two ways: (i) by finding the outcomes in A ∪ B and adding their probabilities, and (ii) using the Additive Rule of Probability.
+[Solution given in the book: (a) 0.36
+(b) 0.78
+(c) 0.64
+(d) 0.27
+(e) 0.87]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+The Venn diagram provided shows a sample space and two events A and B. Suppose P ( a ) = 0.32 , P ( b ) = 0.17 , P ( c ) = 0.28 , and P ( d ) = 0.23 . Confirm that the probabilities of the outcomes add up to 1, then compute the following probabilities.
+
+[image]
+
+(a) P ( A ) .
+(b) P ( B ) .
+(c) P ( A^c ) two ways: (i) by finding the outcomes in A^c and adding their probabilities, and (ii) using the Probability Rule for Complements.
+(d) P ( A ∩ B ) .
+(e) P ( A ∪ B ) two ways: (i) by finding the outcomes in A ∪ B and adding their probabilities, and (ii) using the Additive Rule of Probability.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+Confirm that the probabilities in the two-way contingency table add up to 1, then use it to find the probabilities of the events indicated.
+
+| U | V | W
+
+A | 0.15 | 0.00 | 0.23
+
+B | 0.22 | 0.30 | 0.10
+
+(a) P ( A ) , P ( B ) , P ( A ∩ B ) .
+(b) P ( U ) , P ( W ) , P ( U ∩ W ) .
+(c) P ( U ∪ W ) .
+(d) P ( V^c ) .
+(e) Determine whether or not the events A and U are mutually exclusive; the events A and V.
+[Solution given in the book: (a) P ( A ) = 0.38 , P ( B ) = 0.62 , P ( A ∩ B ) = 0
+(b) P ( U ) = 0.37 , P ( W ) = 0.33 , P ( U ∩ W ) = 0
+(c) 0.7
+(d) 0.7
+(e) A and U are not mutually exclusive because P ( A ∩ U ) is the nonzero number 0.15. A and V are mutually exclusive because P ( A ∩ V ) = 0 .]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+Confirm that the probabilities in the two-way contingency table add up to 1, then use it to find the probabilities of the events indicated.
+
+| R | S | T
+
+M | 0.09 | 0.25 | 0.19
+
+N | 0.31 | 0.16 | 0.00
+
+(a) P ( R ) , P ( S ) , P ( R ∩ S ) .
+(b) P ( M ) , P ( N ) , P ( M ∩ N ) .
+(c) P ( R ∪ S ) .
+(d) P ( R^c ) .
+(e) Determine whether or not the events N and S are mutually exclusive; the events N and T.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+Make a statement in ordinary English that describes the complement of each event (do not simply insert the word “not”).
+
+(a) In the roll of a die: “five or more.”
+(b) In a roll of a die: “an even number.”
+(c) In two tosses of a coin: “at least one heads.”
+(d) In the random selection of a college student: “Not a freshman.”
+[Solution given in the book: (a) “four or less”
+(b) “an odd number”
+(c) “no heads” or “all tails”
+(d) “a freshman”]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+Make a statement in ordinary English that describes the complement of each event (do not simply insert the word “not”).
+
+(a) In the roll of a die: “two or less.”
+(b) In the roll of a die: “one, three, or four.”
+(c) In two tosses of a coin: “at most one heads.”
+(d) In the random selection of a college student: “Neither a freshman nor a senior.”
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+The sample space that describes all three-child families according to the genders of the children with respect to birth order is
+
+S = { b b b , b b g , b g b , b g g , g b b , g b g , g g b , g g g } .
+
+For each of the following events in the experiment of selecting a three-child family at random, state the complement of the event in the simplest possible terms, then find the outcomes that comprise the event and its complement.
+
+(a) At least one child is a girl.
+(b) At most one child is a girl.
+(c) All of the children are girls.
+(d) Exactly two of the children are girls.
+(e) The first born is a girl.
+[Solution given in the book: (a) “All the children are boys.”
+
+Event: { b b g , b g b , b g g , g b b , g b g , g g b , g g g } ,
+
+Complement: { b b b }
+(b) “At least two of the children are girls” or “There are two or three girls.”
+
+Event: { b b b , b b g , b g b , g b b } ,
+
+Complement: { b g g , g b g , g g b , g g g }
+(c) “At least one child is a boy.”
+
+Event: { g g g } ,
+
+Complement: { b b b , b b g , b g b , b g g , g b b , g b g , g g b }
+(d) “There are either no girls, exactly one girl, or three girls.”
+
+Event: { b g g , g b g , g g b } ,
+
+Complement: { b b b , b b g , b g b , g b b , g g g }
+(e) “The first born i]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+The sample space that describes the two-way classification of citizens according to gender and opinion on a political issue is
+
+S = { m f , m a , m n , f f , f a , f n } ,
+
+where the first letter denotes gender (m: male, f: female) and the second opinion (f: for, a: against, n: neutral). For each of the following events in the experiment of selecting a citizen at random, state the complement of the event in the simplest possible terms, then find the outcomes that comprise the event and its complement.
+
+(a) The person is male.
+(b) The person is not in favor.
+(c) The person is either male or in favor.
+(d) The person is female and neutral.
+
+=================== REQUEST r000627 (7 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Basic Concepts of Probability
+Section: Complements, Intersections, and Unions
+
+Learning objectives of this section:
+1. To learn how some events are naturally expressible in terms of other events.
+2. To learn how to use special formulas for the probability of an event that is expressed in terms of one or more other events.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+A tourist who speaks English and German but no other language visits a region of Slovenia. If 35% of the residents speak English, 15% speak German, and 3% speak both English and German, what is the probability that the tourist will be able to talk with a randomly encountered resident of the region?
+[Solution given in the book: 0.47]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+In a certain country 43% of all automobiles have airbags, 27% have anti-lock brakes, and 13% have both. What is the probability that a randomly selected vehicle will have both airbags and anti-lock brakes?
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+A manufacturer examines its records over the last year on a component part received from outside suppliers. The breakdown on source (supplier A, supplier B) and quality (H: high, U: usable, D: defective) is shown in the two-way contingency table.
+
+| H | U | D
+
+A | 0.6937 | 0.0049 | 0.0014
+
+B | 0.2982 | 0.0009 | 0.0009
+
+The record of a part is selected at random. Find the probability of each of the following events.
+
+(a) The part was defective.
+(b) The part was either of high quality or was at least usable, in two ways: (i) by adding numbers in the table, and (ii) using the answer to (a) and the Probability Rule for Complements.
+(c) The part was defective and came from supplier B.
+(d) The part was defective or came from supplier B, in two ways: by finding the cells in the table that correspond to this event and adding their probabilities, and (ii) using the Additive Rule of Probability.
+[Solution given in the book: (a) 0.0023
+(b) 0.9977
+(c) 0.0009
+(d) 0.3014]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+Individuals with a particular medical condition were classified according to the presence (T) or absence (N) of a potential toxin in their blood and the onset of the condition (E: early, M: midrange, L: late). The breakdown according to this classification is shown in the two-way contingency table.
+
+| E | M | L
+
+T | 0.012 | 0.124 | 0.013
+
+N | 0.170 | 0.638 | 0.043
+
+One of these individuals is selected at random. Find the probability of each of the following events.
+
+(a) The person experienced early onset of the condition.
+(b) The onset of the condition was either midrange or late, in two ways: (i) by adding numbers in the table, and (ii) using the answer to (a) and the Probability Rule for Complements.
+(c) The toxin is present in the person’s blood.
+(d) The person experienced early onset of the condition and the toxin is present in the person’s blood.
+(e) The person experienced early onset of the condition or the toxin is present in the person’s blood, in two ways: (i) by finding the cells in the table that correspond to this event and adding their probabilities, and (ii) using the Additive Rule of Probability.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+The breakdown of the students enrolled in a university course by class (F: freshman, S o : sophomore, J: junior, S e : senior) and academic major (S: science, mathematics, or engineering, L: liberal arts, O: other) is shown in the two-way classification table.
+
+Major | Class
+
+F | So | J | Se
+
+S | 92 | 42 | 20 | 13
+
+L | 368 | 167 | 80 | 53
+
+O | 460 | 209 | 100 | 67
+
+A student enrolled in the course is selected at random. Adjoin the row and column totals to the table and use the expanded table to find the probability of each of the following events.
+
+(a) The student is a freshman.
+(b) The student is a liberal arts major.
+(c) The student is a freshman liberal arts major.
+(d) The student is either a freshman or a liberal arts major.
+(e) The student is not a liberal arts major.
+[Solution given in the book: (a) 920/1671
+(b) 668/1671
+(c) 368/1671
+(d) 1220/1671
+(e) 1003/1671]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+The table relates the response to a fund-raising appeal by a college to its alumni to the number of years since graduation.
+
+Response | Years Since Graduation
+
+0–5 | 6–20 | 21–35 | Over 35
+
+Positive | 120 | 440 | 210 | 90
+
+None | 1380 | 3560 | 3290 | 910
+
+An alumnus is selected at random. Adjoin the row and column totals to the table and use the expanded table to find the probability of each of the following events.
+
+(a) The alumnus responded.
+(b) The alumnus did not respond.
+(c) The alumnus graduated at least 21 years ago.
+(d) The alumnus graduated at least 21 years ago and responded.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Additional Exercises)
+The sample space for tossing three coins is
+
+S = { h h h , h h t , h t h , h t t , t h h , t h t , t t h , t t t }
+
+(a) List the outcomes that correspond to the statement “All the coins are heads.”
+(b) List the outcomes that correspond to the statement “Not all the coins are heads.”
+(c) List the outcomes that correspond to the statement “All the coins are not heads.”
+[Solution given in the book: (a) { h h h }
+(b) { h h t , h t h , h t t , t h h , t h t , t t h , t t t }
+(c) { t t t }]
+
+=================== REQUEST r000628 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Discrete Random Variables
+Section: The Binomial Distribution
+
+Learning objectives of this section:
+1. To learn the concept of a binomial random variable.
+2. To learn how to recognize a random variable as being a binomial random variable.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 7)
+Seventeen percent of victims of financial fraud know the perpetrator of the fraud personally.
+(a) Use the formula to construct the probability distribution for the number X of people in a random sample of five victims of financial fraud who knew the perpetrator personally.
+(b) A investigator examines five cases of financial fraud every day. Find the most frequent number of cases each day in which the victim knew the perpetrator.
+(c) A investigator examines five cases of financial fraud every day. Find the average number of cases per day in which the victim knew the perpetrator.
+[Solution given in the book: (a) The random variable X is binomial with parameters n = 5 and p = 0.17; q = 1 − p = 0.83 . The possible values of X are 0, 1, 2, 3, 4, and 5.
+
+[P ( 0 ), =, (5 !)/(0 ! 5 !) (( 0.17 ))^0 (( 0.83 ))^5; , =, (1 · 2 · 3 · 4 · 5)/(( 1 ) · ( 1 · 2 · 3 · 4 · 5 )) 1 · ( 0.3939040643 ); , =, 0.3939040643 ≈ 0.3939]
+[P ( 1 ), =, (5 !)/(1 ! 4 !) (( 0.17 ))^1 (( 0.83 ))^4; , =, (1 · 2 · 3 · 4 · 5)/(( 1 ) · ( 1 · 2 · 3 · 4 )) ( 0.17 ) · ( 0.47458321 ); , =, 5 · ( 0.17 ) · ( 0.47458321 ) = 0.4033957285 ≈ 0.4034]
+[P ( 2 ), =, (5 !)/(2 ! 3 !) (( 0.17 ))^2 (( 0.83 ))^3; , =, (1 · 2 · 3 · 4 · 5)/(( 1 · 2 ) · ( ]
+--- Exercise 2 (placement: worked example; group: Example 8)
+Find the mean and standard deviation of the random variable X of Note 4.29 "Example 7".
+[Solution given in the book: The random variable X is binomial with parameters n = 5 and p = 0.17, and q = 1 − p = 0.83 . Thus its mean and standard deviation are
+μ = n p = 5 · 0.17 = 0.85 (exactly)
+and
+σ = sqrt(n p q) = sqrt(5 · 0.17 · 0.83) = sqrt(. 7055) ≈ 0.8399]
+--- Exercise 3 (placement: worked example; group: Example 9)
+A student takes a ten-question true/false exam.
+(a) Find the probability that the student gets exactly six of the questions right simply by guessing the answer on every question.
+(b) Find the probability that the student will obtain a passing grade of 60% or greater simply by guessing.
+[Solution given in the book: Let X denote the number of questions that the student guesses correctly. Then X is a binomial random variable with parameters n = 10 and p = 0.50.
+(a) The probability sought is P ( 6 ) . The formula gives
+
+P ( 6 ) = (10 !)/(( 6 ! ) ( 4 ! )) (( . 5 ))^6 . 5^4 = 0.205078125
+
+Using the table,
+
+P ( 6 ) = P ( X ≤ 6 ) − P ( X ≤ 5 ) = 0.8281 − 0.6230 = 0.2051
+(b) The student must guess correctly on at least 60% of the questions, which is 0.60 · 10 = 6 questions. The probability sought is not P ( 6 ) (an easy mistake to make), but
+
+P ( X ≥ 6 ) = P ( 6 ) + P ( 7 ) + P ( 8 ) + P ( 9 ) + P ( 10 )
+
+Instea]
+--- Exercise 4 (placement: worked example; group: Example 10)
+An appliance repairman services five washing machines on site each day. One-third of the service calls require installation of a particular part.
+(a) The repairman has only one such part on his truck today. Find the probability that the one part will be enough today, that is, that at most one washing machine he services will require installation of this particular part.
+(b) Find the minimum number of such parts he should take with him each day in order that the probability that he have enough for the day's service calls is at least 95%.
+[Solution given in the book: Let X denote the number of service calls today on which the part is required. Then X is a binomial random variable with parameters n = 5 and p = 1 ∕ 3 = 0 . bar(3) .
+(a) Note that the probability in question is not P ( 1 ) , but rather P(X ≤ 1). Using the cumulative distribution table in Chapter 12 "Appendix",
+
+P ( X ≤ 1 ) = 0.4609
+(b) The answer is the smallest number x such that the table entry P ( X ≤ x ) is at least 0.9500. Since P ( X ≤ 2 ) = 0.7901 is less than 0.95, two parts are not enough. Since P ( X ≤ 3 ) = 0.9547 is as large as 0.95, three parts will suffice at least 95% of the tim]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Determine whether or not the random variable X is a binomial random variable. If so, give the values of n and p. If not, explain why not.
+
+(a) X is the number of dots on the top face of fair die that is rolled.
+(b) X is the number of hearts in a five-card hand drawn (without replacement) from a well-shuffled ordinary deck.
+(c) X is the number of defective parts in a sample of ten randomly selected parts coming from a manufacturing process in which 0.02% of all parts are defective.
+(d) X is the number of times the number of dots on the top face of a fair die is even in six rolls of the die.
+(e) X is the number of dice that show an even number of dots on the top face when six dice are rolled at once.
+[Solution given in the book: (a) not binomial; not success/failure.
+(b) not binomial; trials are not independent.
+(c) binomial; n = 10, p = 0.0002
+(d) binomial; n = 6, p = 0.5
+(e) binomial; n = 6, p = 0.5]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Determine whether or not the random variable X is a binomial random variable. If so, give the values of n and p. If not, explain why not.
+
+(a) X is the number of black marbles in a sample of 5 marbles drawn randomly and without replacement from a box that contains 25 white marbles and 15 black marbles.
+(b) X is the number of black marbles in a sample of 5 marbles drawn randomly and with replacement from a box that contains 25 white marbles and 15 black marbles.
+(c) X is the number of voters in favor of proposed law in a sample 1,200 randomly selected voters drawn from the entire electorate of a country in which 35% of the voters favor the law.
+(d) X is the number of fish of a particular species, among the next ten landed by a commercial fishing boat, that are more than 13 inches in length, when 17% of all such fish exceed 13 inches in length.
+(e) X is the number of coins that match at least one other coin when four coins are tossed at once.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+X is a binomial random variable with parameters n = 12 and p = 0.82. Compute the probability indicated.
+
+(a) P ( 11 )
+(b) P ( 9 )
+(c) P ( 0 )
+(d) P ( 13 )
+[Solution given in the book: (a) 0.2434
+(b) 0.2151
+(c) 0.1 8^12 ≈ 0
+(d) 0]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+X is a binomial random variable with parameters n = 16 and p = 0.74. Compute the probability indicated.
+
+(a) P ( 14 )
+(b) P ( 4 )
+(c) P ( 0 )
+(d) P ( 20 )

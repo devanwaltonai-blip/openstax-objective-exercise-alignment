@@ -1,0 +1,1139 @@
+PACKET p008.txt: 27 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000228 (8 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Fundamental Skills
+Section: Chapter Assignments and Tests
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Examine the value of using Excel to make decisions.
+2. Learn how to start Excel.
+3. Become familiar with the Excel workbook.
+4. Understand how to navigate worksheets.
+5. Examine the Excel Ribbon.
+6. Become familiar with the Quick Access Toolbar.
+7. Examine the right-click menu options.
+8. Become familiar with the commands in the File tab.
+9. Learn how to save workbooks.
+10. Save workbooks in the Excel 97-2003 file type.
+11. Examine the Status Bar.
+12. Become familiar with the features in the Excel Help window.
+13. Understand how to enter data into a worksheet.
+14. Examine how to edit data in a worksheet.
+15. Examine how Auto Fill is used when entering data.
+16. Understand how to delete data from a worksheet and use the Undo command.
+17. Examine how to adjust column widths and row heights in a worksheet.
+18. Understand how to hide columns and rows in a worksheet.
+19. Examine how to insert columns and rows into a worksheet.
+20. Understand how to delete columns and rows from a worksheet.
+21. Learn how to move data to different locations in a worksheet.
+22. Use formatting techniques to enhance the appearance of a worksheet.
+23. Understand how to align data in cell locations.
+24. Examine how to enter multiple lines of text in a cell location.
+25. Understand how to add borders to a worksheet.
+26. Examine how to use the AutoSum feature to calculate totals.
+27. Understand how to insert a chart into a worksheet.
+28. Use the Cut, Copy, and Paste commands to manipulate the data on a worksheet.
+29. Examine how to use the Sort command to rank data on a worksheet.
+30. Understand how to move, rename, insert, and delete worksheet tabs.
+31. Use the Page Layout tab to prepare a worksheet for printing.
+32. Add headers and footers to a printed worksheet.
+33. Examine how to print worksheets and workbooks.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Delete Sheet3.
+--- Exercise 2 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Move Sheet4 ahead of Sheet2 so the order of the worksheets is Sheet1, Sheet4, and Sheet2.
+--- Exercise 3 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Rename the Sheet1 worksheet tab to “Status Report.”
+--- Exercise 4 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Change the orientation of the Status Report worksheet so it prints landscape instead of portrait.
+--- Exercise 5 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Adjust the appropriate settings so the Status Report worksheet prints on one piece of paper.
+--- Exercise 6 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Add a header to the Status Report worksheet that shows the date in the upper left corner and your name in the center.
+--- Exercise 7 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Add a footer to the Status Report worksheet that shows the page number in the lower right corner.
+--- Exercise 8 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Save the workbook by adding your name in front of the current workbook name (i.e., “your name Chapter 1 Skills Test”). (Hint: you will use Save As.)
+
+=================== REQUEST r000229 (1 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Fundamental Skills
+Section: Chapter Assignments and Tests
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Examine the value of using Excel to make decisions.
+2. Learn how to start Excel.
+3. Become familiar with the Excel workbook.
+4. Understand how to navigate worksheets.
+5. Examine the Excel Ribbon.
+6. Become familiar with the Quick Access Toolbar.
+7. Examine the right-click menu options.
+8. Become familiar with the commands in the File tab.
+9. Learn how to save workbooks.
+10. Save workbooks in the Excel 97-2003 file type.
+11. Examine the Status Bar.
+12. Become familiar with the features in the Excel Help window.
+13. Understand how to enter data into a worksheet.
+14. Examine how to edit data in a worksheet.
+15. Examine how Auto Fill is used when entering data.
+16. Understand how to delete data from a worksheet and use the Undo command.
+17. Examine how to adjust column widths and row heights in a worksheet.
+18. Understand how to hide columns and rows in a worksheet.
+19. Examine how to insert columns and rows into a worksheet.
+20. Understand how to delete columns and rows from a worksheet.
+21. Learn how to move data to different locations in a worksheet.
+22. Use formatting techniques to enhance the appearance of a worksheet.
+23. Understand how to align data in cell locations.
+24. Examine how to enter multiple lines of text in a cell location.
+25. Understand how to add borders to a worksheet.
+26. Examine how to use the AutoSum feature to calculate totals.
+27. Understand how to insert a chart into a worksheet.
+28. Use the Cut, Copy, and Paste commands to manipulate the data on a worksheet.
+29. Examine how to use the Sort command to rank data on a worksheet.
+30. Understand how to move, rename, insert, and delete worksheet tabs.
+31. Use the Page Layout tab to prepare a worksheet for printing.
+32. Add headers and footers to a printed worksheet.
+33. Examine how to print worksheets and workbooks.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Close the workbook and Excel.
+
+=================== REQUEST r000230 (4 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Mathematical Computations
+Section: Formulas
+
+Learning objectives of this section:
+1. Learn how to create basic formulas.
+2. Understand relative referencing when copying and pasting formulas.
+3. Work with complex formulas by controlling the order of mathematical operations.
+4. Understand formula auditing tools.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Which of the following terms best describes how Excel is able to change the outputs of formulas and functions when one or more inputs are changed?
+
+(a) absolute references
+(b) cell references
+(c) relative references
+(d) dynamic output referencing
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Which of the following best describes the proper use of numbers when constructing formulas in Excel?
+
+(a) Numbers cannot be used in the construction of formulas. You can use only cell locations.
+(b) You cannot combine numbers and cell locations in a formula. This will produce an error.
+(c) Numbers should always be used when creating formulas in Excel.
+(d) Numbers should be used when constructing formulas with constants that do not change, such as the days in a week, months in a year, and so on.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Which of the following will be calculated first in the formula =((C10−D2)*A9)+B5*C5?
+
+(a) D2*A9
+(b) B5*C5
+(c) C10−D2
+(d) A9 * the result of (C10−D2)
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Which of the following formula auditing features would you use if you wanted to see where a specific cell location was referenced in formulas entered into a worksheet?
+
+(a) Show Formulas
+(b) Trace Precedents
+(c) Trace Dependents
+(d) Show Cell Reference Mapping
+
+=================== REQUEST r000231 (4 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Mathematical Computations
+Section: Statistical Functions
+
+Learning objectives of this section:
+1. Use the SUM function to calculate totals.
+2. Use absolute references to calculate percent of totals.
+3. Use the COUNT function to count cell locations with numerical values.
+4. Use the AVERAGE function to calculate the arithmetic mean.
+5. Use the MAX and MIN functions to find the highest and lowest values in a range of cells.
+6. Learn how to copy and paste formulas without formats applied to a cell location.
+7. Learn how to set a multiple level sort sequence for data sets that have duplicate values or outputs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+In the formula =C2/$C$24, the dollar signs used in the C24 cell reference indicate:
+
+(a) Relative referencing has been turned off for this cell reference.
+(b) Any value entered into cell C24 will be formatted with US currency.
+(c) The output of the formula will be formatted with US currency.
+(d) The value currently in C24 cannot be changed.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Which statement best explains how the following function will produce a result =AVERAGE(B1,B10)?
+
+(a) The function will calculate the average for the values in B1 and B10.
+(b) The function will calculate the average for the values in all cell locations in the range B1 through and including B10.
+(c) Commas cannot be used in statistical functions. The function cannot produce an output and will display the #DIV/0 error code.
+(d) The function will take the average of cell B1 based on the value that is entered into cell B10.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Which of the following best explains the purpose of the Paste Formulas command?
+
+(a) You cannot use the regular Paste command for formulas and functions. You need to use the Paste Formulas command when you copy and paste a formula or function to additional cell locations on a worksheet.
+(b) You would use the Paste Formulas command when you want to show the formula or function in a cell location and not the calculated output.
+(c) You would use the Paste Formulas command when you want to paste only the formula or function to a new cell location without the formatting treatments that were applied to the copied cell location.
+(d) The Paste Formulas command is required if you want to paste a formula into multiple cell locations on a worksheet.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Which of the following explains how data in a worksheet can be sorted if the primary column of data contains several duplicate values?
+
+(a) You can only sort data based on the values in one column. Excel will take the duplicate values and sort them in the order in which they were entered into the worksheet.
+(b) Excel will sort any duplicate values in the primary column based on the values one column to the right in ascending order.
+(c) You can click the Add button in the Sort dialog box and designate which column Excel should use to sort any duplicate values in the primary column.
+(d) You would sort each column in the worksheet one at a time.
+
+=================== REQUEST r000232 (4 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Mathematical Computations
+Section: Functions for Personal Finance
+
+Learning objectives of this section:
+1. Understand the fundamentals of loans and leases.
+2. Use the PMT function to calculate monthly mortgage payments on a house.
+3. Use the PMT function to calculate monthly lease payments for an automobile.
+4. Learn how to summarize data in a workbook by using worksheet links to create a summary worksheet.
+5. Understand the concept of the time value of money.
+6. Use the FV function to calculate the future value of personal investments.
+7. Use Goal Seek to conduct what-if scenarios.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Which statement best explains the setup of the following payment function: =PMT(.06,30,−200000,50000,0)? Note that the 6% annual interest rate is expressed in decimal terms as .06.
+
+(a) The function is calculating the monthly payments of a $200,000 loan, 6% interest rate, over 30 years, with a lump-sum payment of $50,000 at the end of the loan. Payments are due at the end of every month.
+(b) The function is calculating the annual payments of a $200,000 loan, 6% interest rate, over 30 years, with a lump-sum payment of $50,000 at the end of the loan. Payments are due at the end of every year.
+(c) The function is calculating the monthly payments of a $200,000 loan, 6% interest rate, over 30 years, with a lump-sum payment of $50,000 at the end of the loan. Payments are due at the beginning of every month.
+(d) The function is calculating the annual payments of a $200,000 loan, 6% interest rate, over 30 years, with a lump-sum payment of $50,000 at the end of the loan. Payments are due at the beginning of every year.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+When leasing a car, the residual value will be used to define which of the following?
+
+(a) the Pv argument in the FV function
+(b) the Pv argument in the PMT function
+(c) the Pmt argument in the FV function
+(d) the Fv argument in the PMT function
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+The recurring investments in an annuity investment would be used to define which of the following?
+
+(a) the Pmt argument in the FV function
+(b) the Pv argument in the FV function
+(c) the Fv argument in the PMT function
+(d) the Pv argument in the PMT function
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Which of the following PMT functions will accurately calculate the monthly payments on a mortgage if the price of the house is $300,000, a down payment of $60,000 is made, the interest rate is 5%, the term of the loan is 30 years, and payments are due at the end of every month?
+
+(a) =PMT(.05/12,30*12,−300000,60000,0)
+(b) =PMT(.05,30*12,−300000,60000,0)
+(c) =PMT(.05/12,30*12,−240000)
+(d) =PMT(.05/12,30,−240000,0)
+
+=================== REQUEST r000233 (8 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Mathematical Computations
+Section: Chapter Assignments and Tests
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Learn how to create basic formulas.
+2. Understand relative referencing when copying and pasting formulas.
+3. Work with complex formulas by controlling the order of mathematical operations.
+4. Understand formula auditing tools.
+5. Use the SUM function to calculate totals.
+6. Use absolute references to calculate percent of totals.
+7. Use the COUNT function to count cell locations with numerical values.
+8. Use the AVERAGE function to calculate the arithmetic mean.
+9. Use the MAX and MIN functions to find the highest and lowest values in a range of cells.
+10. Learn how to copy and paste formulas without formats applied to a cell location.
+11. Learn how to set a multiple level sort sequence for data sets that have duplicate values or outputs.
+12. Understand the fundamentals of loans and leases.
+13. Use the PMT function to calculate monthly mortgage payments on a house.
+14. Use the PMT function to calculate monthly lease payments for an automobile.
+15. Learn how to summarize data in a workbook by using worksheet links to create a summary worksheet.
+16. Understand the concept of the time value of money.
+17. Use the FV function to calculate the future value of personal investments.
+18. Use Goal Seek to conduct what-if scenarios.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Enter a function in cell B9 on the Investments worksheet that calculates the total of the values in the range B3:B8.
+--- Exercise 2 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Copy the function in cell B9 and paste it into cells C9 and G9.
+--- Exercise 3 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Enter a formula in cell E3 on the Investments worksheet that calculates the growth rate for the investments. Your formula should first subtract the value in the Invested Principal column from the value in the Current Balance column. Then, divide this result by the value in the Invested Principal column.
+--- Exercise 4 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Copy the formula in cell E3 and paste it into the range E4:E8.
+--- Exercise 5 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Copy the formula in cell E3 and paste it into cell E9 using the Paste Formulas option.
+--- Exercise 6 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Enter a formula in cell D3 on the Investments worksheet that divides the Current Balance by the total in cell C9. Add an absolute reference to C9 in this formula.
+--- Exercise 7 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Copy the formula in cell D3 and paste it into the range D4:D8.
+--- Exercise 8 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+In cell G3 on the Investments worksheet, use the Future Value function to calculate the future value of the investment in 2 years. Use the Target Growth Rate to define the Rate argument. This is not an annuity so there are no periodic investments. Use the Current Balance to define the Pv argument. Assume that the investment is made at the beginning of the period.
+
+=================== REQUEST r000234 (8 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Mathematical Computations
+Section: Chapter Assignments and Tests
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Learn how to create basic formulas.
+2. Understand relative referencing when copying and pasting formulas.
+3. Work with complex formulas by controlling the order of mathematical operations.
+4. Understand formula auditing tools.
+5. Use the SUM function to calculate totals.
+6. Use absolute references to calculate percent of totals.
+7. Use the COUNT function to count cell locations with numerical values.
+8. Use the AVERAGE function to calculate the arithmetic mean.
+9. Use the MAX and MIN functions to find the highest and lowest values in a range of cells.
+10. Learn how to copy and paste formulas without formats applied to a cell location.
+11. Learn how to set a multiple level sort sequence for data sets that have duplicate values or outputs.
+12. Understand the fundamentals of loans and leases.
+13. Use the PMT function to calculate monthly mortgage payments on a house.
+14. Use the PMT function to calculate monthly lease payments for an automobile.
+15. Learn how to summarize data in a workbook by using worksheet links to create a summary worksheet.
+16. Understand the concept of the time value of money.
+17. Use the FV function to calculate the future value of personal investments.
+18. Use Goal Seek to conduct what-if scenarios.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Copy the function in cell G3 and paste it into the range G4:G8.
+--- Exercise 2 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Enter a function in cell B10 on the Investments worksheet that calculates the average of the values in the range B3:B8.
+--- Exercise 3 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Copy the function in cell B10 and paste it into cells C10 and G10.
+--- Exercise 4 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+On the Mortgage worksheet, use the data provided to enter a formula in cell B6 to calculate the principal of the loan that will be required to purchase the house.
+--- Exercise 5 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+On the Mortgage worksheet, use the PMT function in cell B7 to calculate the monthly payments of the mortgage. Use cell locations from this worksheet to define each argument of the function. Assume that payments are made at the end of each month.
+--- Exercise 6 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+On the Auto Lease worksheet, use the PMT function in cell B6 to calculate the monthly lease payments. Use cell locations from this worksheet to define each argument of the function. Assume that the lease payments are due at the beginning of each month.
+--- Exercise 7 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+On the Auto Lease worksheet, use Goal Seek to change the Annual Interest rate in cell B2 so the monthly payments are exactly $200.
+--- Exercise 8 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+In cell E2 on the Summary worksheet, use a cell reference to display the value in cell B9 in the Investments worksheet.
+
+=================== REQUEST r000235 (8 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Mathematical Computations
+Section: Chapter Assignments and Tests
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Learn how to create basic formulas.
+2. Understand relative referencing when copying and pasting formulas.
+3. Work with complex formulas by controlling the order of mathematical operations.
+4. Understand formula auditing tools.
+5. Use the SUM function to calculate totals.
+6. Use absolute references to calculate percent of totals.
+7. Use the COUNT function to count cell locations with numerical values.
+8. Use the AVERAGE function to calculate the arithmetic mean.
+9. Use the MAX and MIN functions to find the highest and lowest values in a range of cells.
+10. Learn how to copy and paste formulas without formats applied to a cell location.
+11. Learn how to set a multiple level sort sequence for data sets that have duplicate values or outputs.
+12. Understand the fundamentals of loans and leases.
+13. Use the PMT function to calculate monthly mortgage payments on a house.
+14. Use the PMT function to calculate monthly lease payments for an automobile.
+15. Learn how to summarize data in a workbook by using worksheet links to create a summary worksheet.
+16. Understand the concept of the time value of money.
+17. Use the FV function to calculate the future value of personal investments.
+18. Use Goal Seek to conduct what-if scenarios.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+In cell E3 on the Summary worksheet, use a cell reference to display the value in cell G9 in the Investments worksheet.
+--- Exercise 2 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Enter a formula in cell F4 on the Summary worksheet that subtracts the Principal of Investments from the 2 Year Future Value of Investments.
+--- Exercise 3 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Enter a formula in cell F5 on the Summary worksheet that calculates the amount of mortgage payments that will be made over 2 years. Your formula should multiply the value in B7 on the Mortgage worksheet by 24.
+--- Exercise 4 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Enter a formula in cell F6 on the Summary worksheet that calculates the amount of lease payments that will be made over 2 years. Your formula should multiply the value in B6 on the Auto Lease worksheet by 24.
+--- Exercise 5 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Enter a formula in cell F7 on the Summary worksheet that subtracts the sum of the values in the range F5:F6 from the value in cell F4.
+--- Exercise 6 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Sort the data in the range A2:G8 on the Investments worksheet. Sort the data based on the values in the Invested Principal column in ascending order (smallest to largest). For duplicate values in this column, sort using the values in the Target Growth Rate column in descending order (largest to smallest).
+--- Exercise 7 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Save the workbook by adding your name in front of the current workbook name (i.e., “your name Chapter 2 Skills Test”).
+--- Exercise 8 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 2 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Close the workbook and Excel.
+
+=================== REQUEST r000236 (4 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Logical and Lookup Functions
+Section: Logical Functions
+
+Learning objectives of this section:
+1. Learn how to use the Freeze Panes command to lock specific columns and rows in place while scrolling through large worksheets.
+2. Understand the construction and use of formulas, basic statistical functions, and financial functions.
+3. Learn how to construct a logical test to evaluate the contents of a cell location.
+4. Learn how to use the IF function to evaluate the data in a cell location using a logical test.
+5. Learn how to use the OR function within an IF function to evaluate the data in a cell location using multiple logical tests.
+6. Learn how to use the AND function within an IF function to evaluate the data in a cell location using multiple logical tests.
+7. Review the construction of nested IF functions for evaluating data using more than one logical test.
+8. Learn how to set a conditional format rule so formatting commands are automatically applied based on the value in a cell location.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Assume the value in cell B12 is 25. Any value greater than or equal to 25 is OK, and any value below 25 is too low. Which of the following IF functions will provide an accurate result?
+
+(a) =IF(B12>25,OK,TOO LOW)
+(b) =IF(B12>25, “TOO LOW”, “OK”)
+(c) =IF(B12=25 OR B12>25, “OK”, “TOO LOW”)
+(d) =IF(B12>=25, “OK”, “TOO LOW”)
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Assume the value in cell C4 is 5 and the value in D4 is 2. If the value in C4 is greater than 10, or if the value in D4 is greater than or equal to 2, the output should read OK. Otherwise, the output should read LOW. Which of the following IF functions will provide an accurate result?
+
+(a) =IF(C4>10 or D4>2 or D4=2, “OK”, “LOW”)
+(b) =IF(OR(C4>10,D4>2,=2)=TRUE, “OK”, “LOW”)
+(c) =IF(OR(D4>=2,C4>10)=TRUE, “OK”, “LOW”)
+(d) =IF(C4>10, D4>=2, “OK”, “LOW”)
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Assume the value in cell A2 is 0 and the value in B2 is 1%. If the value in A2 is equal to 0 and the value in B2 is greater than 1%, then the output of the function should be OK. Otherwise, the output of the function should be REBAL. Which of the following IF functions will provide an accurate result?
+
+(a) =IF(A2=0, “OK”,IF(B2>1%, “OK”, “REBAL”))
+(b) =IF(AND(A2=0,B2>1)=TRUE, “OK”, “REBAL”)
+(c) =IF(AND(A2=0,B2>.01)=TRUE, “OK”, “REBAL”)
+(d) Both a and c are correct.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Assume the value in cell E3 is 5. If the value in cell E3 is less than 0, the font color of the text should be red. If the value in cell E3 is greater than or equal to 0, the font color should remain black. When establishing a conditional format for cell E3, which rule type should be selected in the New Formatting Rule dialog box?
+
+(a) Format all cells based on their values
+(b) Format only cells that contain
+(c) Format only top or bottom ranked values
+(d) Use a formula to determine which cells to format
+
+=================== REQUEST r000237 (4 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Logical and Lookup Functions
+Section: Statistical IF Functions
+
+Learning objectives of this section:
+1. Use the COUNTIF function to count selected nonblank cells in a range based on one criteria argument.
+2. Use the AVERAGEIF function to calculate the average of selected cells in a range based on the values in an alternate range of cells and one criteria argument.
+3. Use the SUMIF function to calculate the sum of selected cells in a range based on the values in an alternate range of cells and one criteria argument.
+4. Use the COUNTIFS function to count selected nonblank cells in a range based on more than one criteria argument that utilizes a logical test.
+5. Use the AVERAGEIFS function to calculate the average of selected cells in a range based on the values in an alternate range of cells using more than one criteria argument that utilizes a logical test.
+6. Use the SUMIFS function to calculate the sum of selected cells in a range based on the values in an alternate range of cells using more than one criteria argument that utilizes a logical test.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Consider the following SUMIF function: =SUMIF(B2:B10,A1,E2:E20). What cell range will be used to compute the output for the function?
+
+(a) E2:E10
+(b) B2:B10
+(c) E2:E20
+(d) B2:B20
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Which of the following is true with respect to the COUNTIF function?
+
+(a) It can only be used to sum selected cells from a range using one set of defined criteria.
+(b) It can be used to count both numeric and nonnumeric values in selected cells from a range using one set of defined criteria.
+(c) It can be used to count only numeric values in selected cells from a range given one set of defined criteria.
+(d) It can be used to count only numeric values in selected cells from a range using multiple sets of defined criteria.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+If you wanted to calculate the average of the values contained in the range B5:B20 based on any values in the range E5:E20 with a value greater than 5, which of the following functions would provide an accurate result?
+
+(a) =COUNTIF(B5:B20,>5,E5:E20)
+(b) =AVERAGEIF(B5:B20,>5,E5:E20)
+(c) =AVERAGEIF(E5:E20,>5,B5:B20)
+(d) =AVERAGEIF(E5:E20,”>5”,B5:B20)
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Suppose you wanted to sum the values in the range C3:C15 where the values in B3:B15 are equal to the word Bond and where the values in the range D3:D15 are greater than 3%. Which of the following functions would provide an accurate result?
+
+(a) =SUMIFS(C3:C15,B3:B15,“Bond”,D3:D15,“>3%”)
+(b) =SUMIFS(B3:B15,“Bond”,D3:D15,“>.03”,C3:C15)
+(c) =SUMIFS($C$3:$C$15,$B$3:$B$15,“Bond”,$D$3:$D$15,>3%)
+(d) =SUMIFS($B$3:$B$15,=Bond,$D$3:$D$15,>.03,$C$3:$C$1)
+
+=================== REQUEST r000238 (4 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Logical and Lookup Functions
+Section: Lookup Functions
+
+Learning objectives of this section:
+1. Use the VLOOKUP function to search and display the contents of a cell location for data that is organized in columns.
+2. Use the HLOOKUP function to search and display the contents of a cell location for data that is organized in rows.
+3. Create a web query that imports stock price data into a worksheet from a website.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Which of the following is true with respect to the range of cells used to define the Table_array argument when using the VLOOKUP function?
+
+(a) The lookup value must exist in the first row of this range.
+(b) The lookup value must exist in the first column of this range.
+(c) This range must be sorted in ascending order if the Range_lookup argument is defined with the word FALSE.
+(d) The range used to define the Table_array argument is the lookup value.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Assume that the range B3:E23 is used to define the Table_array argument for an HLOOKUP function. How should the Row_index_num argument be defined if the output of the function should be the contents of the cell location in Row 15 in the same column as the lookup value?
+
+(a) with the number 15
+(b) with the range B3:B15
+(c) with cell location B15
+(d) with the number 13
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Column A contains values that will be used to define the Lookup_value argument of a VLOOKUP function. The function will search for an exact match to the lookup value in the range A2:D15 in the Description List worksheet. The output of the function should be the contents in the cell location in Column C of the same row as the lookup value. Once the function is created, it will be copied and pasted to other cell locations in the same column. Which of the following VLOOKUP functions will provide an accurate result based on these criteria?
+
+(a) =VLOOKUP(A4,‘Description List’!A2:D15,2,FALSE)
+(b) =VLOOKUP($A$4,‘Description List’!$A$2:$D$15,2,FALSE)
+(c) =VLOOKUP(A4,‘Description List’!$A$2:$D$15,3,TRUE)
+(d) =VLOOKUP(A4,‘Description List’!$A$2:$D$15,3,FALSE)
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+When using a web query, what is the appropriate setting to make if you want Excel to search the website for new information every minute?
+
+(a) Click the “Refresh every” option and change the minutes to 1 in the Import Data dialog box.
+(b) Click the “Refresh every” option and change the minutes to 1 in the External Data Range Properties dialog box.
+(c) Click the “Refresh every” option and change the minutes to 1 in the New Web Query dialog box.
+(d) Click the “Refresh every” option and change the minutes to 1; also select the “Overwrite existing cells with new data, clear unused cells” option in the External Data Range Properties dialog box.
+
+=================== REQUEST r000239 (4 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Presenting Data with Charts
+Section: Choosing a Chart Type
+
+Learning objectives of this section:
+1. Construct a line chart to show a time series trend.
+2. Learn how to adjust the Y axis scale.
+3. Construct a line chart to present a comparison of two trends.
+4. Learn how to use a column chart to show a frequency distribution.
+5. Create a separate chart sheet for a chart embedded in a worksheet.
+6. Construct a column chart that compares two frequency distributions.
+7. Learn how to use a pie chart to show the percent of total for a data set.
+8. Construct a stacked column chart to show how a percent of total changes over time.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+You need to create a chart showing the past year sales results for the university bookstore. Your chart will show the total sales by month for twelve months. Which of the following is the best chart type?
+
+(a) pie chart
+(b) line chart
+(c) scatter chart
+(d) either line or column chart
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Which of the following should you do first to create an effective chart in Excel?
+
+(a) Identify a chart type.
+(b) Define the message you need to communicate.
+(c) Determine which values belong on the Y axis.
+(d) Highlight all the data on your worksheet.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Which of the following is the most efficient method for adding labels to each section of a pie chart?
+
+(a) Use the Data Labels button in the Layout tab of the Ribbon.
+(b) Click the Text Box button in the Layout tab of the Ribbon and add labels next to each section of the chart.
+(c) Use the Legend button in the Layout tab of the Ribbon to reposition the legend around each section of the chart.
+(d) Click the Select Data button in the Design tab of the Ribbon to select and arrange specific data points to be placed on the chart.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+You have established a personal budget for your household. The spending section of the budget is broken down into five major categories. To show how the percent of total for each spend category has changed over a three-year period of time, it would be best to use which of the following chart types?
+
+(a) column chart
+(b) line chart
+(c) stacked column chart
+(d) pie chart
+
+=================== REQUEST r000240 (4 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Presenting Data with Charts
+Section: Formatting Charts
+
+Learning objectives of this section:
+1. Apply formatting commands to the X and Y axes.
+2. Enhance the visual appearance of the chart title and chart legend by using various formatting techniques.
+3. Assign titles to the X and Y axes that clarify labels and numeric values for the reader.
+4. Apply labels and formatting techniques to the data series in the plot area of a chart.
+5. Apply formatting commands to the chart area and the plot area of a chart.
+6. Employ series lines and annotations to enhance trends and provide additional information on a chart.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+You need to format the numbers along the Y axis of a column chart to US dollars with zero decimal places. Which of the following describes the method that would allow you to accomplish this?
+
+(a) Activate the Y axis and use any of the number formatting commands in the Home tab of the Ribbon.
+(b) Activate the Y axis and click the Data Labels button in the Layout tab of the Ribbon.
+(c) Activate the Y axis and click the Format Selection button in the Layout tab of the Ribbon.
+(d) Activate the Y axis and click the Axis Titles button in the Layout tab of the Ribbon.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Which of the following statements is accurate with regard to changing the color of a data series on a column chart?
+
+(a) Click one bar on the column chart plot area to activate all bars for that data series. Click the Fill Color button in the Home tab of the Ribbon and select a color.
+(b) Click one bar on the column chart plot area twice to activate all bars for that data series. Click the Shape Fill button in the Format tab of the Ribbon and select a color.
+(c) Click the Legend one time and then click the name of the data series to activate it. Click the Shape Fill button in the Format tab of the Ribbon and select a color.
+(d) Both A and C are valid methods for changing the color of a data series.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Which of the following methods is accurate with respect to formatting the legend?
+
+(a) Click the legend one time and use any of the available formatting commands in the Home tab of the Ribbon.
+(b) Click the Legend button in the Layout tab of the Ribbon and select from the drop-down list of commands.
+(c) Click the legend one time to activate it and use any of the formatting commands in the Design tab of the Ribbon.
+(d) None of the above.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Which of the following is the most efficient way to add a title to the Y axis of a chart?
+
+(a) Add a text box to the plot area and drag it over to the Y axis.
+(b) Type the title into the formula bar. This adds a text box to the plot area that can be dragged over to the Y axis.
+(c) Select the vertical axis option from the Axis Titles button in the Layout tab of the Ribbon.
+(d) Select the axis title option in the Select Data Source dialog box after clicking the Select Data button in the Design tab of the Ribbon.
+
+=================== REQUEST r000241 (2 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Presenting Data with Charts
+Section: The Scatter Chart
+
+Learning objectives of this section:
+1. Construct a scatter chart to show the supply and demand curves for a market.
+2. Learn how to adjust the scale of the X and Y axes of a scatter chart.
+3. Add a trendline and line equation to a data series on a scatter chart.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Which of the following is the best chart type to use if you need to create a line chart where both the X and Y axes contain numeric values?
+
+(a) line chart
+(b) scatter chart
+(c) either a line chart or a scatter chart
+(d) area chart
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Which of the following methods allows you to set the scale of the Y axis?
+
+(a) Activate the Y axis and click the Scale button in the Page Layout tab of the Ribbon.
+(b) Activate the Y axis and click the Format Selection button in the Layout tab of the Ribbon.
+(c) Activate the Y axis and click the Axes button in the Layout tab of the Ribbon; select the Primary Vertical Axis option and then select More Primary Vertical Axis Options.
+(d) Both B and C are correct.
+
+=================== REQUEST r000242 (2 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Presenting Data with Charts
+Section: Using Charts with Microsoft® Word® and Microsoft® PowerPoint®
+
+Learning objectives of this section:
+1. Learn how to paste an image of an Excel chart into a Word document.
+2. Learn how to paste a link to an Excel chart into a PowerPoint slide.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+When pasting an image of an Excel chart into a Word document, which of the following commands would you use?
+
+(a) Click the Paste button in the Home tab of the Ribbon.
+(b) Click the down arrow below the Paste button in the Home tab of the Ribbon, and select the Picture option from the drop-down list.
+(c) Click the down arrow below the Paste button in the Home tab of the Ribbon, and select the Embed Workbook option from the drop-down list.
+(d) Click the Object button in the Insert tab of the Ribbon.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Which of the following is true with respect to creating a linked chart image in a PowerPoint slide?
+
+(a) The image will always reflect any changes that are made in the Excel workbook.
+(b) You will not be able to run PowerPoint in slide show mode unless the Excel workbook is open.
+(c) You must activate the image and click the Refresh Data button in the Design tab of the Ribbon to ensure any changes made in the Excel workbook are reflected in the image pasted into the PowerPoint slide.
+(d) You must have the Excel workbook open in order for the image to be refreshed in the PowerPoint slide.
+
+=================== REQUEST r000243 (8 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Presenting Data with Charts
+Section: Chapter Assignments and Tests
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Construct a line chart to show a time series trend.
+2. Learn how to adjust the Y axis scale.
+3. Construct a line chart to present a comparison of two trends.
+4. Learn how to use a column chart to show a frequency distribution.
+5. Create a separate chart sheet for a chart embedded in a worksheet.
+6. Construct a column chart that compares two frequency distributions.
+7. Learn how to use a pie chart to show the percent of total for a data set.
+8. Construct a stacked column chart to show how a percent of total changes over time.
+9. Apply formatting commands to the X and Y axes.
+10. Enhance the visual appearance of the chart title and chart legend by using various formatting techniques.
+11. Assign titles to the X and Y axes that clarify labels and numeric values for the reader.
+12. Apply labels and formatting techniques to the data series in the plot area of a chart.
+13. Apply formatting commands to the chart area and the plot area of a chart.
+14. Employ series lines and annotations to enhance trends and provide additional information on a chart.
+15. Construct a scatter chart to show the supply and demand curves for a market.
+16. Learn how to adjust the scale of the X and Y axes of a scatter chart.
+17. Add a trendline and line equation to a data series on a scatter chart.
+18. Learn how to paste an image of an Excel chart into a Word document.
+19. Learn how to paste a link to an Excel chart into a PowerPoint slide.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Create a pie chart using the data in the Market Share worksheet. The pie chart should show the percent of total for only the year 2000. Use the Exploded Pie in 3-D format.
+--- Exercise 2 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Move the chart so the upper left corner is in the center of cell E2.
+--- Exercise 3 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Resize the chart so the left side is locked to the left side of Column E, the right side is locked to the right side of Column M, the top is locked to the top of Row 2, and the bottom is locked to the bottom of Row 17.
+--- Exercise 4 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Remove the legend.
+--- Exercise 5 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Change the chart title to the following: Market Share for the Year 2000.
+--- Exercise 6 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Add the Category Name and Percentage data labels to the outside end of each section of the pie chart.
+--- Exercise 7 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Bold the data labels and change the font style to Arial.
+--- Exercise 8 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Create a 100% stacked column chart using the data in the Market Share worksheet. The stacked column chart should show the percentages 0% to 100% along the Y axis. The X axis should show stacks for the year 2000 and 2010. There should only be two stacks, or columns, in the plot area showing the percent of total for each company.
+
+=================== REQUEST r000244 (8 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Presenting Data with Charts
+Section: Chapter Assignments and Tests
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Construct a line chart to show a time series trend.
+2. Learn how to adjust the Y axis scale.
+3. Construct a line chart to present a comparison of two trends.
+4. Learn how to use a column chart to show a frequency distribution.
+5. Create a separate chart sheet for a chart embedded in a worksheet.
+6. Construct a column chart that compares two frequency distributions.
+7. Learn how to use a pie chart to show the percent of total for a data set.
+8. Construct a stacked column chart to show how a percent of total changes over time.
+9. Apply formatting commands to the X and Y axes.
+10. Enhance the visual appearance of the chart title and chart legend by using various formatting techniques.
+11. Assign titles to the X and Y axes that clarify labels and numeric values for the reader.
+12. Apply labels and formatting techniques to the data series in the plot area of a chart.
+13. Apply formatting commands to the chart area and the plot area of a chart.
+14. Employ series lines and annotations to enhance trends and provide additional information on a chart.
+15. Construct a scatter chart to show the supply and demand curves for a market.
+16. Learn how to adjust the scale of the X and Y axes of a scatter chart.
+17. Add a trendline and line equation to a data series on a scatter chart.
+18. Learn how to paste an image of an Excel chart into a Word document.
+19. Learn how to paste a link to an Excel chart into a PowerPoint slide.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Move the 100% stacked column chart to a separate chart sheet. The tab name for the chart sheet should read Market Share Chart.
+--- Exercise 2 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Remove the legend on the stacked column chart and add a data table with legend keys below the X axis.
+--- Exercise 3 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Add a title above the chart that reads 10-Year Change in Market Share.
+--- Exercise 4 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Format the chart title using the Subtle Effect - Red, Accent 2 preset shape style. Change the font style to Arial and the font size to 20 points.
+--- Exercise 5 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Add a Y axis title that reads Market Share. Use the Rotated Title alignment.
+--- Exercise 6 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Format the Y axis title using the Subtle Effect - Red, Accent 2 preset shape style. Change the font style to Arial and the font size to 16 points.
+--- Exercise 7 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Format the X and Y axes by changing the font style to Arial, making the font bold, and changing the font size to 14 points.
+--- Exercise 8 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Change the fill color of the chart area to Tan, Background 2, Darker 10%.
+
+=================== REQUEST r000245 (8 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Presenting Data with Charts
+Section: Chapter Assignments and Tests
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Construct a line chart to show a time series trend.
+2. Learn how to adjust the Y axis scale.
+3. Construct a line chart to present a comparison of two trends.
+4. Learn how to use a column chart to show a frequency distribution.
+5. Create a separate chart sheet for a chart embedded in a worksheet.
+6. Construct a column chart that compares two frequency distributions.
+7. Learn how to use a pie chart to show the percent of total for a data set.
+8. Construct a stacked column chart to show how a percent of total changes over time.
+9. Apply formatting commands to the X and Y axes.
+10. Enhance the visual appearance of the chart title and chart legend by using various formatting techniques.
+11. Assign titles to the X and Y axes that clarify labels and numeric values for the reader.
+12. Apply labels and formatting techniques to the data series in the plot area of a chart.
+13. Apply formatting commands to the chart area and the plot area of a chart.
+14. Employ series lines and annotations to enhance trends and provide additional information on a chart.
+15. Construct a scatter chart to show the supply and demand curves for a market.
+16. Learn how to adjust the scale of the X and Y axes of a scatter chart.
+17. Add a trendline and line equation to a data series on a scatter chart.
+18. Learn how to paste an image of an Excel chart into a Word document.
+19. Learn how to paste a link to an Excel chart into a PowerPoint slide.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Add series lines that connect each section of the two stacks in the plot area.
+--- Exercise 2 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Create a column chart showing just the Company Sales in the Sales Data worksheet. The chart should show the Company Sales in the range B3:B13 along the Y axis. The years in the range A3:A13 should appear on the X axis. Use the basic 2-D Clustered Column format. The series name should be Gross Sales.
+--- Exercise 3 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Move the column chart to a separate chart sheet. The tab name for the chart sheet should read Company Sales Chart.
+--- Exercise 4 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Remove the legend on the column chart. Then format the X and Y axes by changing the font style to Arial, making the font bold, and changing the font size to 16 points.
+--- Exercise 5 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Reduce the height of the plot area by approximately one inch. There should be about one inch of space between the bottom of the chart title and the top of the plot area.
+--- Exercise 6 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Add an annotation above the Y axis that reads Sales in Millions. Format the annotation with an Arial font style, bold font, italics font, and font size of 14 points.
+--- Exercise 7 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Change the color of the bars in the plot area to dark red.
+--- Exercise 8 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Create a line chart comparing the change in sales for the company and overall industry in the Sales Data worksheet. Construct the chart as follows:
+
+- The Y axis should show the growth percentages for the company in the range C3:C13 and the growth percentages for the industry in the range E3:E13.
+- The series name for the company growth percentages should be Company.
+- The series name for the industry growth percentages should be Industry.
+- The years in the range A3:A13 should appear on the X axis.
+- Use the Line with Markers format.
+
+=================== REQUEST r000246 (6 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Presenting Data with Charts
+Section: Chapter Assignments and Tests
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Construct a line chart to show a time series trend.
+2. Learn how to adjust the Y axis scale.
+3. Construct a line chart to present a comparison of two trends.
+4. Learn how to use a column chart to show a frequency distribution.
+5. Create a separate chart sheet for a chart embedded in a worksheet.
+6. Construct a column chart that compares two frequency distributions.
+7. Learn how to use a pie chart to show the percent of total for a data set.
+8. Construct a stacked column chart to show how a percent of total changes over time.
+9. Apply formatting commands to the X and Y axes.
+10. Enhance the visual appearance of the chart title and chart legend by using various formatting techniques.
+11. Assign titles to the X and Y axes that clarify labels and numeric values for the reader.
+12. Apply labels and formatting techniques to the data series in the plot area of a chart.
+13. Apply formatting commands to the chart area and the plot area of a chart.
+14. Employ series lines and annotations to enhance trends and provide additional information on a chart.
+15. Construct a scatter chart to show the supply and demand curves for a market.
+16. Learn how to adjust the scale of the X and Y axes of a scatter chart.
+17. Add a trendline and line equation to a data series on a scatter chart.
+18. Learn how to paste an image of an Excel chart into a Word document.
+19. Learn how to paste a link to an Excel chart into a PowerPoint slide.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Move the chart so the upper left corner is in the center of cell G2.
+--- Exercise 2 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Resize the chart so the left side is locked to the left side of Column G, the right side is locked to the right side of Column P, the top is locked to the top of Row 2, and the bottom is locked to the bottom of Row 18.
+--- Exercise 3 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Adjust the scale of the Y axis so the maximum value is set to .20.
+--- Exercise 4 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Format the values on the Y axis so there are zero decimal places.
+--- Exercise 5 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Save the workbook by adding your name in front of the current workbook name (i.e., “your name Chapter 4 Skills Test”).
+--- Exercise 6 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 4 Skills Test
+Difficulty: Level 2 Moderate
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Close the workbook and Excel.
+
+=================== REQUEST r000247 (1 exercises) ===================
+Book: Human Relations, v. 1.0
+Chapter: What Is Human Relations?
+Section: Summary and Exercise
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Be able to define human relations.
+2. Discuss why human relations skills are necessary in your future workplace.
+3. Explain how the progression of human relations studies relates to today’s human relations in your life.
+4. Be able to define personality and attitudes.
+5. Explain how your attitude and personality has an effect in the workplace.
+6. Be able to explain influencers of perception that impact your ability to relate to others.
+7. Be able to define and explain the importance of self-esteem in your career.
+8. Define and use the Johari window as a tool for self-discovery.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Chapter Exercise)
+Using the following adjectives, please select five to six that best describe you. Once you have done this, have someone who knows you well select five to six adjectives. Compare those you selected to those your friend selected, and then place in the appropriate window of Johari’s model, the open area, blind area, unknown area, or hidden area. Then answer the following questions:
+
+(a) What surprised you most about the adjectives your friend chose?
+(b) What are some ways you can make your hidden area more open? What are the advantages to doing this?
+(c) How do you think this exercise relates to your self-esteem?
+(d) How can the information you gained about yourself apply to positive human relations?
+
+=================== REQUEST r000248 (1 exercises) ===================
+Book: Human Relations, v. 1.0
+Chapter: Manage Your Stress
+Section: Reducing Stress
+
+Learning objectives of this section:
+1. Explain techniques that can help us better cope with stress.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Of the ways to handle stress listed in this chapter, which ones do you already integrate in your life? Do you engage in other methods not listed here? Share your ideas for stress reduction in small groups.
+
+=================== REQUEST r000249 (2 exercises) ===================
+Book: Human Relations, v. 1.0
+Chapter: Work with Labor Unions
+Section: The Nature of Unions
+
+Learning objectives of this section:
+1. Be able to discuss the history of labor unions.
+2. Explain some of the reasons for a decline in union membership over the past sixty years.
+3. Be able to explain the process of unionization and laws that relate to unionization.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Visit the National Labor Relations Board website. View the “weekly case summary” and discuss it in at least two paragraphs, stating your opinion on this case.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Do you agree with unionization within organizations? Why or why not? List the advantages and disadvantages of unions to the employee and the company.
+
+=================== REQUEST r000250 (1 exercises) ===================
+Book: Human Resource Management, v. 1.0
+Chapter: Diversity and Multiculturalism
+Section: Diversity and Multiculturalism
+
+Learning objectives of this section:
+1. Define, explain, and identify your own power and privilege.
+2. Provide reasoning as to why diversity is important to maintain profitability.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Visit the website http://www.diversityinc.com and find their latest “top 50 list.” What criteria are used to appear on this list? What are the top five companies for the current year?
+
+=================== REQUEST r000251 (1 exercises) ===================
+Book: Human Resource Management, v. 1.0
+Chapter: Selection
+Section: The Selection Process
+
+Learning objectives of this section:
+1. Be able to name and discuss the steps in the selection process.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+What components are included in the selection process? Which one do you think is the most important?
+
+=================== REQUEST r000252 (3 exercises) ===================
+Book: Human Resource Management, v. 1.0
+Chapter: Compensation and Benefits
+Section: Types of Pay Systems
+
+Learning objectives of this section:
+1. Explain types of job evaluation systems and their uses.
+2. Be able to define and discuss the types of pay systems and factors determining the type of pay system used.
+3. Know the laws relating to compensation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Name and describe three considerations in developing a pay system. Which do you think is best?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Which pay theory do you think is the most important when developing your pay system? Why?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Visit http://www.dol.gov/dol/topic/wages/minimumwage.htm (please note that sometimes web address change so you may need to search for the information), which publishes minimum wage data for the United States. View the map and compare your state with the federal minimum wage. Is it higher or lower? Which two states have the highest minimum wage? The lowest?
+
+=================== REQUEST r000253 (8 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Strategy and Technology
+Section: Key Framework: The Five Forces of Industry Competitive Advantage
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Diagram the five forces of competitive advantage.
+2. Apply the framework to an industry, assessing the competitive landscape and the role of technology in influencing the relative power of buyers, suppliers, competitors, and alternatives.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+What are Porter’s “Five Forces”?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Use the five forces model to illustrate competition in the newspaper industry. Are some competitors better positioned to withstand this environment than others? Why or why not? What role do technology and resources for competitive advantage play in shaping industry competition?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+What is price transparency? What is information asymmetry? How does the Internet relate to these two concepts? How does the Internet shift bargaining power among the five forces?
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+How has the rise of the Internet impacted each of the five forces for music retailers?
+--- Exercise 5 (placement: end of section practice; group: Questions and Exercises)
+In what ways is the online music buying experience superior to that of buying in stores.
+--- Exercise 6 (placement: end of section practice; group: Questions and Exercises)
+What is the substitute for music CDs? What is the comparative sound quality of the substitute? Why would a listener accept an inferior product?
+--- Exercise 7 (placement: end of section practice; group: Questions and Exercises)
+Based on Porter’s five forces, is this a good time to enter the retail music industry? Why?
+--- Exercise 8 (placement: end of section practice; group: Questions and Exercises)
+What is the cost to the music industry of music theft? Cite your source.
+
+=================== REQUEST r000254 (4 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Strategy and Technology
+Section: Key Framework: The Five Forces of Industry Competitive Advantage
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Diagram the five forces of competitive advantage.
+2. Apply the framework to an industry, assessing the competitive landscape and the role of technology in influencing the relative power of buyers, suppliers, competitors, and alternatives.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Discuss the concepts of price transparency and information asymmetry as they apply to the diamond industry as a result of the entry of BlueNile. Name another industry where the Internet has had a similar impact.
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Under what conditions can the Internet strengthen supplier bargaining power? Give an example.
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+What is the effect of switching costs on buyer bargaining power? Give an example.
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+How does the Internet impact bargaining power for providers of rare or highly differentiated goods? Why?

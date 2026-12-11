@@ -1,0 +1,758 @@
+PACKET p023.txt: 15 requests, 113 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000471 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Determine the maximum or minimum y-value.
+y = 2 x^2 − x + 2
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Rewrite in vertex form y = a (( x − h ))^2 + k and determine the vertex.
+y = x^2 − 6 x + 13
+[Solution given in the book: y = (( x − 3 ))^2 + 4 ; vertex: ( 3 , 4 )]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Rewrite in vertex form y = a (( x − h ))^2 + k and determine the vertex.
+y = x^2 + 10 x + 24
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Rewrite in vertex form y = a (( x − h ))^2 + k and determine the vertex.
+y = 2 x^2 − 4 x − 1
+[Solution given in the book: y = 2 (( x − 1 ))^2 − 3 ; vertex: ( 1 , − 3 )]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Rewrite in vertex form y = a (( x − h ))^2 + k and determine the vertex.
+y = − x^2 − 8 x − 11
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+f ( x ) = (( x − 4 ))^2 − 2
+[Solution given in the book: [image]]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+f ( x ) = − (( x + 6 ))^2 + 4
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+f ( x ) = − x^2 + 10
+[Solution given in the book: [image]]
+
+=================== REQUEST r000472 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+f ( x ) = (( x + 10 ))^2 − 20
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+f ( x ) = 2 (( x − 1 ))^2 − 3
+[Solution given in the book: [image]]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+f ( x ) = − 3 (( x + 1 ))^2 − 2
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+The value in dollars of a new car is modeled by V ( t ) = 125 t^2 − 3,000 t + 22,000 where t represents the number of years since it was purchased. Determine the age of the car when its value is at a minimum.
+[Solution given in the book: The car will have minimum value 12 years after it is purchased.]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+The height in feet of a baseball tossed upward at a speed of 48 feet per second from the ground is given by the function, h ( t ) = − 16 t^2 + 32 t , where t represents the time in seconds after it is tossed. What is the maximum height of the baseball?
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+The rectangular area in square feet that can be enclosed with 200 feet of fencing is given by A ( w ) = w ( 100 − w ) where w represents the width of the rectangular area in feet. What dimensions will maximize the area that can be enclosed?
+[Solution given in the book: Length: 50 feet; width: 50 feet]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+A manufacturing company has found that production costs in thousands of dollars are modeled by C ( x ) = 0.4 x^2 − 72 x + 8,050 where x represents the number of employees. Determine the number of employees that will minimize production costs.
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+− 2 ( x − 1 ) ( x + 3 ) < 0
+[Solution given in the book: ( − ∞ , − 3 ) ∪ ( 1 , ∞ )]
+
+=================== REQUEST r000473 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^2 + 2 x − 35 < 0
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^2 − 6 x − 16 ≤ 0
+[Solution given in the book: [ − 2 , 8 ]]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^2 + 14 x + 40 ≥ 0
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^2 − 10 x − 24 > 0
+[Solution given in the book: ( − ∞ , − 2 ) ∪ ( 12 , ∞ )]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+36 − x^2 > 0
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+1 − 9 x^2 < 0
+[Solution given in the book: ( − ∞ , − 1/3 ) ∪ ( 1/3 , ∞ )]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+8 x − 12 x^2 ≤ 0
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+5 x^2 + 3 ≤ 0
+[Solution given in the book: Ø]
+
+=================== REQUEST r000474 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^2 − 28 ≥ 0
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+9 x^2 − 30 x + 25 ≤ 0
+[Solution given in the book: 5/3]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^2 − 8 x + 18 > 0
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^2 − 2 x − 4 < 0
+[Solution given in the book: ( 1 − sqrt(5) , 1 + sqrt(5) )]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+− x^2 + 3 x + 18 > 0
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Find the domain of the function.
+f ( x ) = sqrt(x^2 − 100)
+[Solution given in the book: ( − ∞ , − 10 ] ∪ [ 10 , ∞ )]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Find the domain of the function.
+f ( x ) = sqrt(3 x − 6 x^2)
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Find the domain of the function.
+g ( x ) = sqrt(3 x^2 + 9)
+[Solution given in the book: ( − ∞ , ∞ )]
+
+=================== REQUEST r000475 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Quadratic Inequalities)
+Shared instruction: Find the domain of the function.
+g ( x ) = sqrt(8 + 2 x − x^2)
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x ( x − 5 ) ( x + 2 ) > 0
+[Solution given in the book: ( − 2 , 0 ) ∪ ( 5 , ∞ )]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+(( x + 4 ))^2 ( x − 3 ) < 0
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^2 ( x + 3 ) ≥ 0
+[Solution given in the book: [ − 3 , ∞ )]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x (( x − 1 ))^2 ≤ 0
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^3 + 4 x^2 − 9 x − 36 > 0
+[Solution given in the book: ( − 4 , − 3 ) ∪ ( 3 , ∞ )]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+2 x ( 4 x − 1 ) ≥ 3
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+4 x^3 − 12 x^2 + 9 x < 0
+[Solution given in the book: ( − ∞ , 0 )]
+
+=================== REQUEST r000476 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^3 − 9 x^2 + 20 x ≥ 0
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+x^3 − 2 x^2 − x + 2 < 0
+[Solution given in the book: ( − ∞ , − 1 ) ∪ ( 1 , 2 )]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+6 x ( x + 1 ) + 5 x ≤ 35
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+(( x − 2 ) ( 2 x + 1 ))/(x ( x − 1 )) ≤ 0
+[Solution given in the book: [ − 1/2 , 0 ) ∪ ( 1 , 2 ]]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+(x (( x − 3 ))^2)/(x − 4) ≤ 0
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+(x^2 + 4 x + 4)/(4 x^2 − 1) < 0
+[Solution given in the book: ( − 1/2 , 1/2 )]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+(x^2 − 10 x + 24)/(x^2 + 10 x + 25) > 0
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+1/(x − 2) + 3/x ≥ 0
+[Solution given in the book: ( 0 , 3/2 ] ∪ ( 2 , ∞ )]
+
+=================== REQUEST r000477 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+2/(x − 1) − 1/(x + 1) ≤ 0
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+(3 ( x + 1 ))/(x^2 + 2 x − 3) ≤ 2/(x − 1)
+[Solution given in the book: ( − ∞ , − 3 ) ∪ ( 1 , 3 ]]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Polynomial and Rational Inequalities)
+Shared instruction: Solve. Present answers using interval notation.
+(x − 4)/(x + 5) ≥ (x − 2)/(x − 5)
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Solve by extracting the roots: 2 x^2 − 5 = 0 .
+[Solution given in the book: ± (sqrt(10))/2]
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Solve by completing the square: x^2 − 16 x + 1 = 0 .
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve using the quadratic formula.
+2 x^2 − x − 4 = 0
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve using the quadratic formula.
+− 4 x^2 + 2 x − 1 = 0
+[Solution given in the book: 1/4 ± (sqrt(3))/4 i]
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve using the quadratic formula.
+( x − 4 ) ( x − 2 ) = 6
+
+=================== REQUEST r000478 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve using the quadratic formula.
+Find a quadratic equation with integer coefficients and solutions { ± sqrt(5) } .
+[Solution given in the book: x^2 − 5 = 0]
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve using the quadratic formula.
+The area of a rectangle is 22 square centimeters. If the length is 5 centimeters less than twice the width, then find the dimensions of the rectangle. Round off to the nearest tenth of a centimeter.
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve using the quadratic formula.
+Assuming dry road conditions and average reaction times, the safe stopping distance in feet of a certain car is given by d ( x ) = 1/20 x^2 + x where x represents the speed of the car in miles per hour. Determine the safe speed of the car if you expect to stop in 100 feet. Round off to the nearest mile per hour.
+[Solution given in the book: 36 miles per hour]
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Find all solutions.
+x^4 + x^2 − 12 = 0
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Find all solutions.
+3 x^(− 2) − 5 x^(− 1) − 2 = 0
+[Solution given in the book: −3, 1/2]
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Find all solutions.
+x − 3 sqrt(x) − 4 = 0
+[Solution given in the book: 16]
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Find all solutions.
+(( t/(t + 1) ))^2 + 4 ( t/(t + 1) ) − 12 = 0
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+f ( x ) = − x^2 + 2 x + 3
+
+=================== REQUEST r000479 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+Given the function defined by y = 3 x^2 − 6 x − 5 :
+
+(a) Does the function have a minimum or maximum? Explain.
+(b) Find the minimum or maximum y-value.
+[Solution given in the book: (a) Minimum
+(b) y = − 8]
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+The height in feet of a water rocket launched from the ground is given by the function h ( t ) = − 16 t^2 + 96 t where t represents the number of seconds after launch. What is the maximum height attained by the rocket?
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph and use it to solve the given inequality.
+Graph f ( x ) = (( x + 1 ))^2 − 4 and find x where f ( x ) ≥ 0 .
+[Solution given in the book: [image]
+
+( − ∞ , − 3 ] ∪ [ 1 , ∞ )]
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph and use it to solve the given inequality.
+Graph f ( x ) = − x^2 + 4 and find x where f ( x ) ≥ 0 .
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve. Present answers using interval notation.
+x^2 − 2 x − 15 < 0
+[Solution given in the book: ( − 3 , 5 )]
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve. Present answers using interval notation.
+x ( 2 x − 1 ) > 10
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve. Present answers using interval notation.
+x ( x + 3 ) (( x − 2 ))^2 ≤ 0
+[Solution given in the book: [ − 3 , 0 ] ∪ { 2 }]
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve. Present answers using interval notation.
+(x^2 − 10 x + 25)/(x + 1) ≥ 0
+
+=================== REQUEST r000480 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve. Present answers using interval notation.
+(x^2 − 5 x + 4)/(x^2 + x) ≤ 0
+[Solution given in the book: ( − 1 , 0 ) ∪ [ 1 , 4 ]]
+
+=================== REQUEST r000481 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Solving Exponential and Logarithmic Equations
+
+Learning objectives of this section:
+1. Solve exponential equations.
+2. Use the change of base formula to approximate logarithms.
+3. Solve logarithmic equations.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Solve: 3^(2 x − 1) = 27 .
+[Solution given in the book: Begin by writing 27 as a power of 3.
+[3^(2 x − 1), =, 27; 3^(2 x − 1), =, 3^3]
+Next apply the one-to-one property of exponential functions. In other words, set the exponents equal to each other and then simplify.
+[2 x − 1, =, 3; 2 x, =, 4; x, =, 2]
+Answer: 2]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Solve: 16^(1 − 3 x) = 2 .
+[Solution given in the book: Begin by writing 16 as a power of 2 and then apply the power rule for exponents.
+[16^(1 − 3 x), =, 2; (( 2^4 ))^(1 − 3 x), =, 2; 2^(4 ( 1 − 3 x )), =, 2^1]
+Now that the bases are the same we can set the exponents equal to each other and simplify.
+[4 ( 1 − 3 x ), =, 1; 4 − 12 x, =, 1; − 12 x, =, − 3; x, =, (− 3)/(− 12) = 1/4]
+Answer: 1/4]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Solve: 5^(2 x − 1) + 2 = 9 .
+[Solution given in the book: - Step 1: Isolate the exponential expression.
+
+[5^(2 x − 1) + 2, =, 9; 5^(2 x − 1), =, 7]
+- Step 2: Take the logarithm of both sides. In this case, we will take the common logarithm of both sides so that we can approximate our result on a calculator.
+
+log 5^(2 x − 1) = log 7
+- Step 3: Apply the power rule for logarithms and then solve.
+
+[log 5^(2 x − 1), =, log 7, ; ( 2 x − 1 ) log 5, =, log 7, D i s t r i b u t e .; 2 x log 5 − log 5, =, log 7, ; 2 x log 5, =, log 5 + log 7, ; x, =, (log 5 + log 7)/(2 log 5), ]
+This is an irrational number which can be approximated using a calculator. Take ca]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Solve: e^(5 x + 3) = 1 .
+[Solution given in the book: The exponential function is already isolated and the base is e. Therefore, we choose to apply the natural logarithm to both sides.
+[e^(5 x + 3), =, 1; ln e^(5 x + 3), =, ln 1]
+Apply the power rule for logarithms and then simplify.
+[ln e^(5 x + 3), =, ln 1, ; ( 5 x + 3 ) ln e, =, ln 1, R e c a l l ln e = 1 a n d ln 1 = 0 .; ( 5 x + 3 ) ⋅ 1, =, 0, ; 5 x + 3, =, 0, ; x, =, − 3/5, ]
+Answer: − 3/5]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Approximate log_7 120 the nearest hundredth.
+[Solution given in the book: Apply the change of base formula and use a calculator.
+log_7 120 = (log 120)/(log 7)
+On a calculator,
+log ( 120 ) / log ( 7 ) ≈ 2.46
+Answer: 2.46]
+--- Exercise 6 (placement: worked example; group: Example 6)
+Solve: log_2 ( 2 x − 5 ) − log_2 ( x − 2 ) = 0 .
+[Solution given in the book: We can obtain two equal logarithms base 2 by adding log_2 ( x − 2 ) to both sides of the equation.
+[log_2 ( 2 x − 5 ) − log_2 ( x − 2 ), =, 0; log_2 ( 2 x − 5 ), =, log_2 ( x − 2 )]
+Here the bases are the same and so we can apply the one-to-one property and set the arguments equal to each other.
+[log_2 ( 2 x − 5 ), =, log_2 ( x − 2 ); 2 x − 5, =, x − 2; x, =, 3]
+Checking x = 3 in the original equation:
+[log_2 ( 2 ( 3 ) − 5 ), =, log_2 ( ( 3 ) − 2 ); log_2 1, =, log_2 1; 0, =, 0 ✓]
+Answer: 3]
+--- Exercise 7 (placement: worked example; group: Example 7)
+Solve: log ( 3 x − 4 ) = log ( x − 2 ) .
+[Solution given in the book: Apply the one-to-one property of logarithms (set the arguments equal to each other) and then solve for x.
+[log ( 3 x − 4 ), =, log ( x − 2 ); 3 x − 4, =, x − 2; 2 x, =, 2; x, =, 1]
+When performing the check we encounter a logarithm of a negative number:
+[log ( x − 2 ), =, log ( 1 − 2 ), ; , =, log ( − 1 ), U n d e f i n e d]
+Try this on a calculator, what does it say? Here x = 1 is not in the domain of log ( x − 2 ) . Therefore our only possible solution is extraneous and we conclude that there are no solutions to this equation.
+Answer: No solution, Ø.]
+--- Exercise 8 (placement: worked example; group: Example 8)
+Solve: log_3 ( 2 x − 5 ) = 2 .
+[Solution given in the book: Apply the definition of the logarithm.
+[log_3 ( 2 x − 5 ) = 2, ⇒, 2 x − 5 = 3^2]
+Solve the resulting equation.
+[2 x − 5, =, 9; 2 x, =, 14; x, =, 7]
+Check.
+[log_3 ( 2 ( 7 ) − 5 ), =[?], 2; log_3 ( 9 ), =, 2 ✓]
+Answer: 7]
+
+=================== REQUEST r000482 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Solving Exponential and Logarithmic Equations
+
+Learning objectives of this section:
+1. Solve exponential equations.
+2. Use the change of base formula to approximate logarithms.
+3. Solve logarithmic equations.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+Solve: log_2 ( x − 2 ) + log_2 ( x − 3 ) = 1 .
+[Solution given in the book: - Step 1: Write all logarithmic expressions as a single logarithm with coefficient 1. In this case, apply the product rule for logarithms.
+
+[log_2 ( x − 2 ) + log_2 ( x − 3 ), =, 1; log_2 [ ( x − 2 ) ( x − 3 ) ], =, 1]
+- Step 2: Use the definition and rewrite the logarithm in exponential form.
+
+[log_2 [ ( x − 2 ) ( x − 3 ) ] = 1, ⇒, ( x − 2 ) ( x − 3 ) = 2^1]
+- Step 3: Solve the resulting equation. Here we can solve by factoring.
+
+[( x − 2 ) ( x − 3 ), =, 2, , , , ; x^2 − 5 x + 6, =, 2, , , , ; x^2 − 5 x + 4, =, 0, , , , ; ( x − 4 ) ( x − 1 ), =, 0, , , , ; x − 4, =, 0, or, x − 1, =, 0; x, =, ]
+--- Exercise 2 (placement: worked example; group: Example 10)
+Solve: log ( x + 15 ) − 1 = log ( x + 6 ) .
+[Solution given in the book: Begin by writing all logarithmic expressions on one side and constants on the other.
+[log ( x + 15 ) − 1, =, log ( x + 6 ); log ( x + 15 ) − log ( x + 6 ), =, 1]
+Apply the quotient rule for logarithms as a means to obtain a single logarithm with coefficient 1.
+[log ( x + 15 ) − log ( x + 6 ), =, 1; log ( (x + 15)/(x + 6) ), =, 1]
+This is a common logarithm; therefore use 10 as the base when applying the definition.
+[(x + 15)/(x + 6), =, 10^1; x + 15, =, 10 ( x + 6 ); x + 15, =, 10 x + 60; − 9 x, =, 45; x, =, − 5]
+Check.
+[log ( x + 15 ) − 1, =, log ( x + 6 ); log ( − 5 + 15 ) − 1, =, log ( − 5 ]
+--- Exercise 3 (placement: worked example; group: Example 11)
+Find the inverse: f ( x ) = log_2 ( 3 x − 4 ) .
+[Solution given in the book: Begin by replacing the function notation f ( x ) with y.
+[f ( x ), =, log_2 ( 3 x − 4 ); y, =, log_2 ( 3 x − 4 )]
+Interchange x and y and then solve for y.
+[x, =, log_2 ( 3 y − 4 ), ⇒, 3 y − 4, =, 2^x; , , , , 3 y, =, 2^x + 4; , , , , y, =, (2^x + 4)/3]
+The resulting function is the inverse of f. Present the answer using function notation.
+Answer: f^(− 1) ( x ) = (2^x + 4)/3]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+3^x = 81
+[Solution given in the book: 4]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+2^(− x) = 16
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+5^(x − 1) = 25
+[Solution given in the book: 3]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+3^(x + 4) = 27
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+2^(5 x − 2) = 16
+[Solution given in the book: 6/5]
+
+=================== REQUEST r000483 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Solving Exponential and Logarithmic Equations
+
+Learning objectives of this section:
+1. Solve exponential equations.
+2. Use the change of base formula to approximate logarithms.
+3. Solve logarithmic equations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+2^(3 x + 7) = 8
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+81^(2 x + 1) = 3
+[Solution given in the book: − 3/8]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+64^(3 x − 2) = 2
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+9^(2 − 3 x) − 27 = 0
+[Solution given in the book: 1/6]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+8^(1 − 5 x) − 32 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+16^(x^2) − 2 = 0
+[Solution given in the book: ± 1/2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+4^(x^2 − 1) − 64 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+9^(x ( x + 1 )) = 81
+[Solution given in the book: −2, 1]
+
+=================== REQUEST r000484 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Solving Exponential and Logarithmic Equations
+
+Learning objectives of this section:
+1. Solve exponential equations.
+2. Use the change of base formula to approximate logarithms.
+3. Solve logarithmic equations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+4^(x ( 2 x + 5 )) = 64
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+100^(x^2) − 10^(7 x − 3) = 0
+[Solution given in the book: 1/2 , 3]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve using the one-to-one property of exponential functions.
+e^(3 ( 3 x^2 − 1 )) − e = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+3^x = 5
+[Solution given in the book: (log 5)/(log 3) ≈ 1.465]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+7^x = 2
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+4^x = 9
+[Solution given in the book: (log 3)/(log 2) ≈ 1.585]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+2^x = 10
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+5^(x − 3) = 13
+[Solution given in the book: (3 log 5 + log 13)/(log 5) ≈ 4.594]
+
+=================== REQUEST r000485 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Solving Exponential and Logarithmic Equations
+
+Learning objectives of this section:
+1. Solve exponential equations.
+2. Use the change of base formula to approximate logarithms.
+3. Solve logarithmic equations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+3^(x + 5) = 17
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+7^(2 x + 5) = 2
+[Solution given in the book: (log 2 − 5 log 7)/(2 log 7) ≈ − 2.322]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+3^(5 x − 9) = 11
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+5^(4 x + 3) + 6 = 4
+[Solution given in the book: Ø]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+10^(7 x − 1) − 2 = 1
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+e^(2 x − 3) − 5 = 0
+[Solution given in the book: (3 + ln 5)/2 ≈ 2.305]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+e^(5 x + 1) − 10 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Exponential Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest thousandth.
+6^(3 x + 1) − 3 = 7
+[Solution given in the book: (1 − log 6)/(3 log 6) ≈ 0.095]

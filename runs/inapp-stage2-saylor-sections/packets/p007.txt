@@ -1,0 +1,1021 @@
+PACKET p007.txt: 25 requests, 119 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000203 (8 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Energy Changes in Chemical Reactions
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. To understand the concept of energy and its various forms.
+2. To know the relationship between energy, work, and heat.
+3. To know the key features of a state function.
+4. To use Hess’s law and thermochemical cycles to calculate enthalpy changes of chemical reactions.
+5. To use calorimetric data to calculate enthalpy changes.
+6. To understand the relationship between thermochemistry and nutrition.
+7. To use thermochemical concepts to solve environmental issues.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Application Problems)
+A 70 kg person expends 85 Cal/h watching television. If the person eats 8 cups of popcorn that contains 55 Cal per cup, how many kilojoules of energy from the popcorn will have been burned during a 2 h movie? After the movie, the person goes outside to play tennis and burns approximately 500 Cal/h. How long will that person have to play tennis to work off all the residual energy from the popcorn?
+--- Exercise 2 (placement: end of chapter practice; group: Application Problems)
+♦ Photosynthesis in higher plants is a complex process in which glucose is synthesized from atmospheric carbon dioxide and water in a sequence of reactions that uses light as an energy source. The overall reaction is as follows:
+
+6CO_2 (g) + 6H_2 O(l) →[light] C_6 H_12 O_6 (s) + 6O_2 (g)
+
+Glucose may then be used to produce the complex carbohydrates, such as cellulose, that constitute plant tissues.
+
+(a) Is the reaction endothermic or exothermic?
+(b) How many grams of glucose are produced per kilogram of carbon dioxide?
+(c) A 2.5 lb sweet potato is approximately 73% water by mass. If the remaining mass is made up of carbohydrates derived from glucose, how much carbon dioxide was needed to grow this sweet potato?
+(d) How many kilojoules of energy are stored in the potato?
+(e) Which releases more energy—digestion of the potato or combustion of the potato?
+--- Exercise 3 (placement: end of chapter practice; group: Application Problems)
+Adipose (fat) tissue consists of cellular protoplasm, which is mostly water, and fat globules. Nearly all the energy stored in adipose tissue comes from the chemical energy of its fat globules, totaling approximately 3500 Cal per pound of tissue. How many kilojoules of energy are stored in 10 g of adipose tissue? How many 50 g brownies would you need to consume to generate 10 lb of fat? (Refer to Table 5.5 "Approximate Compositions and Fuel Values of Some Common Foods" for the necessary caloric data.)
+--- Exercise 4 (placement: end of chapter practice; group: Application Problems)
+If a moderate running pace of 5 min/km expends energy at a rate of about 400 kJ/km, how many 8 oz apples would a person have to eat to have enough energy to run 5 mi? How many 4 oz hamburgers? (Refer to Table 5.5 "Approximate Compositions and Fuel Values of Some Common Foods" for the necessary caloric data.)
+--- Exercise 5 (placement: end of chapter practice; group: Application Problems)
+Proteins contain approximately 4 Cal/g, carbohydrates approximately 4 Cal/g, and fat approximately 9 Cal/g. How many kilojoules of energy are available from the consumption of one serving (8 oz) of each food in the table? (Data are shown per serving.)
+
+Food | Protein (g) | Fat (g) | Carbohydrates (g)
+
+sour cream | 7 | 48 | 10
+
+banana | 2 | 1 | 35
+
+cheeseburger | 60 | 31 | 40
+
+green peas | 8 | 1 | 21
+--- Exercise 6 (placement: end of chapter practice; group: Application Problems)
+When you eat a bowl of cereal with 500 g of milk, how many Calories must your body burn to warm the milk from 4°C to a normal body temperature of 37°C? (Assume milk has the same specific heat as water.) How many Calories are burned warming the same amount of milk in a 32°C bowl of oatmeal from 32°C to normal body temperature? In some countries that experience starvation conditions, it has been found that infants don’t starve even though the milk from their mothers doesn’t contain the number of Calories thought necessary to sustain them. Propose an explanation for this.
+--- Exercise 7 (placement: end of chapter practice; group: Application Problems)
+If a person’s fever is caused by an increase in the temperature of water inside the body, how much additional energy is needed if a 70 kg person with a normal body temperature of 37°C runs a temperature of 39.5°C? (A person’s body is approximately 79% water.) The old adage “feed a fever” may contain some truth in this case. How many 4 oz hamburgers would the person need to consume to cause this change? (Refer to Table 5.5 "Approximate Compositions and Fuel Values of Some Common Foods" for the necessary caloric data.)
+--- Exercise 8 (placement: end of chapter practice; group: Application Problems)
+Approximately 810 kJ of energy is needed to evaporate water from the leaves of a 9.2 m tree in one day. What mass of water is evaporated from the tree?
+
+=================== REQUEST r000204 (8 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Ionic versus Covalent Bonding
+Section: Lewis Acids and Bases
+
+Learning objectives of this section:
+1. To identify Lewis acids and bases.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+Identify the acid and the base in each Lewis acid–base reaction.
+(a) BH_3 + (CH_3)_2S → H_3B:S(CH_3)_2
+(b) CaO + CO_2 → CaCO_3
+(c) BeCl_2 + 2 Cl^− → BeCl_4^2−
+[Solution given in the book: Given: reactants and products
+Asked for: identity of Lewis acid and Lewis base
+In each equation, identify the reactant that is electron deficient and the reactant that is an electron-pair donor. The electron-deficient compound is the Lewis acid, whereas the other is the Lewis base.
+(a) In BH_3, boron has only six valence electrons. It is therefore electron deficient and can accept a lone pair. Like oxygen, the sulfur atom in (CH_3)_2S has two lone pairs. Thus (CH_3)_2S donates an electron pair on sulfur to the boron atom of BH_3. The Lewis base is (CH_3)_2S, and the Lewis acid is BH_3.
+(b) As ]
+--- Exercise 2 (placement: in text check; group: Example 9 > Exercise)
+Identify the acid and the base in each Lewis acid–base reaction.
+(a) (CH_3)_2O + BF_3 → (CH_3)_2O:BF_3
+(b) H_2O + SO_3 → H_2SO_4
+[Solution given in the book: (a) Lewis base: (CH_3)_2O; Lewis acid: BF_3
+(b) Lewis base: H_2O; Lewis acid: SO_3]
+--- Exercise 3 (placement: end of section practice; group: Conceptual Problems)
+Construct a table comparing how OH^−, NH_3, H_2O, and BCl_3 are classified according to the Arrhenius, the Brønsted–Lowry, and the Lewis definitions of acids and bases.
+--- Exercise 4 (placement: end of section practice; group: Conceptual Problems)
+Describe how the proton (H^+) can simultaneously behave as an Arrhenius acid, a Brønsted–Lowry acid, and a Lewis acid.
+--- Exercise 5 (placement: end of section practice; group: Conceptual Problems)
+Would you expect aluminum to form compounds with covalent bonds or coordinate covalent bonds? Explain your answer.
+--- Exercise 6 (placement: end of section practice; group: Conceptual Problems)
+Classify each compound as a Lewis acid or a Lewis base and justify your choice.
+
+(a) AlCl_3
+(b) (CH_3)_3N
+(c) IO_3^−
+--- Exercise 7 (placement: end of section practice; group: Conceptual Problems)
+Explain how a carboxylate ion (RCO_2^−) can act as both a Brønsted–Lowry base and a Lewis base.
+--- Exercise 8 (placement: end of section practice; group: Numerical Problems)
+In each reaction, identify the Lewis acid and the Lewis base and complete the reaction by writing the products(s).
+
+(a) (CH_3)_2O + AlCl_3
+(b) SnCl_4 + 2 Cl^−
+[Solution given in the book: (a) AlCl_3 is the Lewis acid, and the ether is the Lewis base; AlCl_3 + (CH_3)_2O → AlCl_3·O(CH_3)_2
+(b) SnCl_4 is the Lewis acid, and chloride is the Lewis base; SnCl_4 + 2 Cl^− → SnCl_6^2−]
+
+=================== REQUEST r000205 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Ionic versus Covalent Bonding
+Section: Lewis Acids and Bases
+
+Learning objectives of this section:
+1. To identify Lewis acids and bases.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Numerical Problems)
+Use Lewis dot symbols to depict the reaction of BCl_3 with dimethyl ether [(CH_3)_2O]. How is this reaction similar to that in which a proton is added to ammonia?
+
+=================== REQUEST r000206 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Gases
+Section: Essential Skills 5
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. To describe the characteristics of a gas.
+2. To describe and measure the pressure of a gas.
+3. To understand the relationships among pressure, temperature, volume, and the amount of a gas.
+4. To use the ideal gas law to describe the behavior of a gas.
+5. To determine the contribution of each component gas to the total pressure of a mixture of gases.
+6. To relate the amount of gas consumed or released in a chemical reaction to the stoichiometry of the reaction.
+7. To understand the significance of the kinetic molecular theory of gases.
+8. To recognize the differences between the behavior of an ideal gas and a real gas.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Skill Builder ES1)
+(a) The absorbance of light by various aqueous solutions of phosphate was measured and tabulated as follows:
+
+Absorbance (400 nm) | PO_4^3− (mol/L)
+
+0.16 | 3.2 × 10^−5
+
+0.38 | 8.4 × 10^−5
+
+0.62 | 13.8 × 10^−5
+
+0.88 | 19.4 × 10^−5
+
+Graph the data with the dependent variable on the y axis and the independent variable on the x axis and then calculate the slope. If a sample has an absorbance of 0.45, what is the phosphate concentration in the sample?
+(b) The following table lists the conductivity of three aqueous solutions with varying concentrations. Create a plot from these data and then predict the conductivity of each sample at a concentration of 15.0 × 10^3 ppm.
+
+| 0 ppm | 5.00 × 10^3 ppm | 10.00 × 10^3 ppm
+
+K_2CO_3 | 0.0 | 7.0 | 14.0
+
+Seawater | 0.0 | 8.0 | 15.5
+
+Na_2SO_4 | 0.0 | 6.0 | 11.8
+[Solution given in the book: (a) Absorbance is the dependent variable, and concentration is the independent variable. We calculate the slope using two widely separated data points:
+
+m = (Δ y)/(Δ x) = (0.62 − 0.16)/(13.8 × 10^(− 5) − 3.2 × 10^(− 5)) = 4.3 × 10^3
+
+According to our graph, the y-intercept, b, is 0.00. Thus when y = 0.45,
+
+0.45 = (4.3 × 10^3)(x) + 0.00
+
+x = 10 × 10^−5
+
+This is in good agreement with a graphical determination of the phosphate concentration at an absorbance of 0.45, which gives a value of 10.2 × 10^−5 mol/L.
+
+[image]
+(b) Conductivity is the dependent variable, and concentration is the independen]
+
+=================== REQUEST r000207 (8 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Solids
+Section: The Arrangement of Atoms in Crystalline Solids
+
+Learning objectives of this section:
+1. To recognize the unit cell of a crystalline solid.
+2. To calculate the density of a solid given its unit cell.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Metallic gold has a face-centered cubic unit cell (part (c) in Figure 12.5 "The Three Kinds of Cubic Unit Cell"). How many Au atoms are in each unit cell?
+[Solution given in the book: Given: unit cell
+Asked for: number of atoms per unit cell
+Using Figure 12.5 "The Three Kinds of Cubic Unit Cell", identify the positions of the Au atoms in a face-centered cubic unit cell and then determine how much each Au atom contributes to the unit cell. Add the contributions of all the Au atoms to obtain the total number of Au atoms in a unit cell.
+As shown in Figure 12.5 "The Three Kinds of Cubic Unit Cell", a face-centered cubic unit cell has eight atoms at the corners of the cube and six atoms on the faces. Because atoms on a face are shared by two unit cells, each counts as 1/2 atom p]
+--- Exercise 2 (placement: in text check; group: Example 1 > Exercise)
+Metallic iron has a body-centered cubic unit cell (part (b) in Figure 12.5 "The Three Kinds of Cubic Unit Cell"). How many Fe atoms are in each unit cell?
+[Solution given in the book: two]
+--- Exercise 3 (placement: worked example; group: Example 2)
+Calculate the density of metallic iron, which has a body-centered cubic unit cell (part (b) in Figure 12.5 "The Three Kinds of Cubic Unit Cell") with an edge length of 286.6 pm.
+[Solution given in the book: Given: unit cell and edge length
+Asked for: density
+A Determine the number of iron atoms per unit cell.
+B Calculate the mass of iron atoms in the unit cell from the molar mass and Avogadro’s number. Then divide the mass by the volume of the cell.
+A We know from Example 1 that each unit cell of metallic iron contains two Fe atoms.
+B The molar mass of iron is 55.85 g/mol. Because density is mass per unit volume, we need to calculate the mass of the iron atoms in the unit cell from the molar mass and Avogadro’s number and then divide the mass by the volume of the cell (making sure to use suitable]
+--- Exercise 4 (placement: in text check; group: Example 2 > Exercise)
+Calculate the density of gold, which has a face-centered cubic unit cell (part (c) in Figure 12.5 "The Three Kinds of Cubic Unit Cell") with an edge length of 407.8 pm.
+[Solution given in the book: 19.29 g/cm^3]
+--- Exercise 5 (placement: end of section practice; group: Conceptual Problems)
+Why is it valid to represent the structure of a crystalline solid by the structure of its unit cell? What are the most important constraints in selecting a unit cell?
+--- Exercise 6 (placement: end of section practice; group: Conceptual Problems)
+All unit cell structures have six sides. Can crystals of a solid have more than six sides? Explain your answer.
+--- Exercise 7 (placement: end of section practice; group: Conceptual Problems)
+Explain how the intensive properties of a material are reflected in the unit cell. Are all the properties of a bulk material the same as those of its unit cell? Explain your answer.
+--- Exercise 8 (placement: end of section practice; group: Conceptual Problems)
+The experimentally measured density of a bulk material is slightly higher than expected based on the structure of the pure material. Propose two explanations for this observation.
+
+=================== REQUEST r000208 (8 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Solids
+Section: The Arrangement of Atoms in Crystalline Solids
+
+Learning objectives of this section:
+1. To recognize the unit cell of a crystalline solid.
+2. To calculate the density of a solid given its unit cell.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Conceptual Problems)
+The experimentally determined density of a material is lower than expected based on the arrangement of the atoms in the unit cell, the formula mass, and the size of the atoms. What conclusion(s) can you draw about the material?
+--- Exercise 2 (placement: end of section practice; group: Conceptual Problems)
+Only one element (polonium) crystallizes with a simple cubic unit cell. Why is polonium the only example of an element with this structure?
+--- Exercise 3 (placement: end of section practice; group: Conceptual Problems)
+What is meant by the term coordination number in the structure of a solid? How does the coordination number depend on the structure of the metal?
+--- Exercise 4 (placement: end of section practice; group: Conceptual Problems)
+Arrange the three types of cubic unit cells in order of increasing packing efficiency. What is the difference in packing efficiency between the hcp structure and the ccp structure?
+--- Exercise 5 (placement: end of section practice; group: Conceptual Problems)
+The structures of many metals depend on pressure and temperature. Which structure—bcc or hcp—would be more likely in a given metal at very high pressures? Explain your reasoning.
+--- Exercise 6 (placement: end of section practice; group: Conceptual Problems)
+A metal has two crystalline phases. The transition temperature, the temperature at which one phase is converted to the other, is 95°C at 1 atm and 135°C at 1000 atm. Sketch a phase diagram for this substance. The metal is known to have either a ccp structure or a simple cubic structure. Label the regions in your diagram appropriately and justify your selection for the structure of each phase.
+--- Exercise 7 (placement: end of section practice; group: Numerical Problems)
+Metallic rhodium has an fcc unit cell. How many atoms of rhodium does each unit cell contain?
+[Solution given in the book: four]
+--- Exercise 8 (placement: end of section practice; group: Numerical Problems)
+Chromium has a structure with two atoms per unit cell. Is the structure of this metal simple cubic, bcc, fcc, or hcp?
+
+=================== REQUEST r000209 (8 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Solids
+Section: The Arrangement of Atoms in Crystalline Solids
+
+Learning objectives of this section:
+1. To recognize the unit cell of a crystalline solid.
+2. To calculate the density of a solid given its unit cell.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Numerical Problems)
+The density of nickel is 8.908 g/cm^3. If the metallic radius of nickel is 125 pm, what is the structure of metallic nickel?
+[Solution given in the book: fcc]
+--- Exercise 2 (placement: end of section practice; group: Numerical Problems)
+The density of tungsten is 19.3 g/cm^3. If the metallic radius of tungsten is 139 pm, what is the structure of metallic tungsten?
+--- Exercise 3 (placement: end of section practice; group: Numerical Problems)
+An element has a density of 10.25 g/cm^3 and a metallic radius of 136.3 pm. The metal crystallizes in a bcc lattice. Identify the element.
+[Solution given in the book: molybdenum]
+--- Exercise 4 (placement: end of section practice; group: Numerical Problems)
+A 21.64 g sample of a nonreactive metal is placed in a flask containing 12.00 mL of water; the final volume is 13.81 mL. If the length of the edge of the unit cell is 387 pm and the metallic radius is 137 pm, determine the packing arrangement and identify the element.
+--- Exercise 5 (placement: end of section practice; group: Numerical Problems)
+A sample of an alkali metal that has a bcc unit cell is found to have a mass of 1.000 g and a volume of 1.0298 cm^3. When the metal reacts with excess water, the reaction produces 539.29 mL of hydrogen gas at 0.980 atm and 23°C. Identify the metal, determine the unit cell dimensions, and give the approximate size of the atom in picometers.
+[Solution given in the book: sodium, unit cell edge = 428 pm, r = 185 pm]
+--- Exercise 6 (placement: end of section practice; group: Numerical Problems)
+A sample of an alkaline earth metal that has a bcc unit cell is found to have a mass 5.000 g and a volume of 1.392 cm^3. Complete reaction with chlorine gas requires 848.3 mL of chlorine gas at 1.050 atm and 25°C. Identify the metal, determine the unit cell dimensions, and give the approximate size of the atom in picometers.
+--- Exercise 7 (placement: end of section practice; group: Numerical Problems)
+Lithium crystallizes in a bcc structure with an edge length of 3.509 Å. Calculate its density. What is the approximate metallic radius of lithium in picometers?
+[Solution given in the book: d = 0.5335 g/cm^3, r =151.9 pm]
+--- Exercise 8 (placement: end of section practice; group: Numerical Problems)
+Vanadium is used in the manufacture of rust-resistant vanadium steel. It forms bcc crystals with a density of 6.11 g/cm^3 at 18.7°C. What is the length of the edge of the unit cell? What is the approximate metallic radius of the vanadium in picometers?
+
+=================== REQUEST r000210 (1 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Solids
+Section: The Arrangement of Atoms in Crystalline Solids
+
+Learning objectives of this section:
+1. To recognize the unit cell of a crystalline solid.
+2. To calculate the density of a solid given its unit cell.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Numerical Problems)
+A simple cubic cell contains one metal atom with a metallic radius of 100 pm.
+
+(a) Determine the volume of the atom(s) contained in one unit cell [the volume of a sphere = ( 4/3 ) π r^3 ].
+(b) What is the length of one edge of the unit cell? (Hint: there is no empty space between atoms.)
+(c) Calculate the volume of the unit cell.
+(d) Determine the packing efficiency for this structure.
+(e) Use the steps in Problem 11 to calculate the packing efficiency for a bcc unit cell with a metallic radius of 1.00 Å.
+
+=================== REQUEST r000211 (8 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Chemical Kinetics
+Section: Factors That Affect Reaction Rates
+
+Learning objectives of this section:
+1. To understand the factors that affect reaction rates.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Conceptual Problems)
+What information can you obtain by studying the chemical kinetics of a reaction? Does a balanced chemical equation provide the same information? Why or why not?
+[Solution given in the book: Kinetics gives information on the reaction rate and reaction mechanism; the balanced chemical equation gives only the stoichiometry of the reaction.]
+--- Exercise 2 (placement: end of section practice; group: Conceptual Problems)
+If you were tasked with determining whether to proceed with a particular reaction in an industrial facility, why would studying the chemical kinetics of the reaction be important to you?
+--- Exercise 3 (placement: end of section practice; group: Conceptual Problems)
+What is the relationship between each of the following factors and the reaction rate: reactant concentration, temperature of the reaction, physical properties of the reactants, physical and chemical properties of the solvent, and the presence of a catalyst?
+[Solution given in the book: Reaction rates generally increase with increasing reactant concentration, increasing temperature, and the addition of a catalyst. Physical properties such as high solubility also increase reaction rates. Solvent polarity can either increase or decrease the reaction rate of a reaction, but increasing solvent viscosity generally decreases reaction rates.]
+--- Exercise 4 (placement: end of section practice; group: Conceptual Problems)
+A slurry is a mixture of a finely divided solid with a liquid in which it is only sparingly soluble. As you prepare a reaction, you notice that one of your reactants forms a slurry with the solvent, rather than a solution. What effect will this have on the reaction rate? What steps can you take to try to solve the problem?
+--- Exercise 5 (placement: end of section practice; group: Conceptual Problems)
+Why does the reaction rate of virtually all reactions increase with an increase in temperature? If you were to make a glass of sweetened iced tea the old-fashioned way, by adding sugar and ice cubes to a glass of hot tea, which would you add first?
+[Solution given in the book: Increasing the temperature increases the average kinetic energy of molecules and ions, causing them to collide more frequently and with greater energy, which increases the reaction rate. First dissolve sugar in the hot tea, and then add the ice.]
+--- Exercise 6 (placement: end of section practice; group: Conceptual Problems)
+In a typical laboratory setting, a reaction is carried out in a ventilated hood with air circulation provided by outside air. A student noticed that a reaction that gave a high yield of a product in the winter gave a low yield of that same product in the summer, even though his technique did not change and the reagents and concentrations used were identical. What is a plausible explanation for the different yields?
+--- Exercise 7 (placement: end of section practice; group: Conceptual Problems)
+A very active area of chemical research involves the development of solubilized catalysts that are not made inactive during the reaction process. Such catalysts are expected to increase reaction rates significantly relative to the same reaction run in the presence of a heterogeneous catalyst. What is the reason for anticipating that the relative rate will increase?
+--- Exercise 8 (placement: end of section practice; group: Conceptual Problems)
+Water has a dielectric constant more than two times greater than that of methanol (80.1 for H_2O and 33.0 for CH_3OH). Which would be your solvent of choice for a substitution reaction between an ionic compound and a polar reagent, both of which are soluble in either methanol or water? Why?
+
+=================== REQUEST r000212 (7 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Chemical Kinetics
+Section: Using Graphs to Determine Rate Laws, Rate Constants, and Reaction Orders
+
+Learning objectives of this section:
+1. To use graphs to analyze the kinetics of a reaction.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+Dinitrogen pentoxide (N_2O_5) decomposes to NO_2 and O_2 at relatively low temperatures in the following reaction:
+2N_2O_5(soln) → 4NO_2(soln) + O_2(g)
+This reaction is carried out in a CCl_4 solution at 45°C. The concentrations of N_2O_5 as a function of time are listed in the following table, together with the natural logarithms and reciprocal N_2O_5 concentrations. Plot a graph of the concentration versus t, ln concentration versus t, and 1/concentration versus t and then determine the rate law and calculate the rate constant.
+Time (s) | [N_2O_5] (M) | ln[N_2O_5] | 1/[N_2O_5] (M^−1)
+
+0 | 0.0365 | −3.310 | 27.4
+
+600 | 0.0274 | −3.597 | 36.5
+
+1200 | 0.0206 | −3.882 | 48.5
+
+1800 | 0.0157 | −4.154 | 63.7
+
+2400 | 0.0117 | −4.448 | 85.5
+
+3000 | 0.00860 | −4.756 | 116
+
+3600 | 0.00640 | −5.051 | 156
+[Solution given in the book: Given: balanced chemical equation, reaction times, and concentrations
+Asked for: graph of data, rate law, and rate constant
+A Use the data in the table to separately plot concentration, the natural logarithm of the concentration, and the reciprocal of the concentration (the vertical axis) versus time (the horizontal axis). Compare the graphs with those in Figure 14.16 "Properties of Reactions That Obey Zeroth-, First-, and Second-Order Rate Laws" to determine the reaction order.
+B Write the rate law for the reaction. Using the appropriate data from the table and the linear graph corresponding ]
+--- Exercise 2 (placement: in text check; group: Example 9 > Exercise)
+1,3-Butadiene (CH_2=CH—CH=CH_2; C_4H_6) is a volatile and reactive organic molecule used in the production of rubber. Above room temperature, it reacts slowly to form products. Concentrations of C_4H_6 as a function of time at 326°C are listed in the following table along with ln[C_4H_6] and the reciprocal concentrations. Graph the data as concentration versus t, ln concentration versus t, and 1/concentration versus t. Then determine the reaction order in C_4H_6, the rate law, and the rate constant for the reaction.
+Time (s) | [C_4H_6] (M) | ln[C_4H_6] | 1/[C_4H_6] (M^−1)
+
+0 | 1.72 × 10^−2 | −4.063 | 58.1
+
+900 | 1.43 × 10^−2 | −4.247 | 69.9
+
+1800 | 1.23 × 10^−2 | −4.398 | 81.3
+
+3600 | 9.52 × 10^−3 | −4.654 | 105
+
+6000 | 7.30 × 10^−3 | −4.920 | 137
+[Solution given in the book: [image]
+second order in C_4H_6; rate = k[C_4H_6]^2; k = 1.3 × 10^−2 M^−1·s^−1]
+--- Exercise 3 (placement: end of section practice; group: Conceptual Problems)
+Compare first-order differential and integrated rate laws with respect to the following. Is there any information that can be obtained from the integrated rate law that cannot be obtained from the differential rate law?
+
+(a) the magnitude of the rate constant
+(b) the information needed to determine the order
+(c) the shape of the graphs
+[Solution given in the book: (a) For a given reaction under particular conditions, the magnitude of the first-order rate constant does not depend on whether a differential rate law or an integrated rate law is used.
+(b) The differential rate law requires multiple experiments to determine reactant order; the integrated rate law needs only one experiment.
+(c) Using the differential rate law, a graph of concentration versus time is a curve with a slope that becomes less negative with time, whereas for the integrated rate law, a graph of ln[reactant] versus time gives a straight line with slope = −k. The integrated rate law a]
+--- Exercise 4 (placement: end of section practice; group: Conceptual Problems)
+In the single-step, second-order reaction 2A → products, how would a graph of [A] versus time compare to a plot of 1/[A] versus time? Which of these would be the most similar to the same set of graphs for A during the single-step, second-order reaction A + B → products? Explain.
+--- Exercise 5 (placement: end of section practice; group: Conceptual Problems)
+For reactions of the same order, what is the relationship between the magnitude of the rate constant and the reaction rate? If you were comparing reactions with different orders, could the same arguments be made? Why?
+[Solution given in the book: The reaction rate increases as the rate constant increases. We cannot directly compare reaction rates and rate constants for reactions of different orders because they are not mathematically equivalent.]
+--- Exercise 6 (placement: end of section practice; group: Numerical Problems)
+One method of using graphs to determine reaction order is to use relative rate information. Plotting the log of the relative rate versus log of relative concentration provides information about the reaction. Here is an example of data from a zeroth-order reaction:
+
+Relative [A] (M) | Relative Rate (M/s)
+
+1 | 1
+
+2 | 1
+
+3 | 1
+
+Varying [A] does not alter the reaction rate. Using the relative rates in the table, generate plots of log(rate) versus log(concentration) for zeroth-, first- and second-order reactions. What does the slope of each line represent?
+--- Exercise 7 (placement: end of section practice; group: Numerical Problems)
+The table below follows the decomposition of N_2O_5 gas by examining the partial pressure of the gas as a function of time at 45°C. What is the reaction order? What is the rate constant? How long would it take for the pressure to reach 105 mmHg at 45°C?
+
+Time (s) | Pressure (mmHg)
+
+0 | 348
+
+400 | 276
+
+1600 | 156
+
+3200 | 69
+
+4800 | 33
+
+=================== REQUEST r000213 (3 exercises) ===================
+Book: Handbook for Writers, v. 1.0
+Chapter: Thinking through the Disciplines
+Section: Exploring Academic Disciplines
+
+Learning objectives of this section:
+1. Survey the landscape of academic disciplines.
+2. Appreciate how academic disciplines help shape how we understand the world.
+3. Understand that academic disciplines are constantly in flux, negotiating the terms, conditions, and standards of inquiry, attribution, and evidence.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Think about your entire course load this semester as a collection of disciplines. For each course you are taking, answer the following questions, checking your textbooks and other course materials and consulting with your instructors, if necessary:
+
+- What kinds of questions does this discipline ask?
+- What kinds of controversies exist in this discipline?
+- How does this discipline share the knowledge it constructs?
+- How do writers in this discipline demonstrate their credibility?
+
+After you’ve asked and answered these questions about each discipline in isolation, consider what underlying things your courses have in common, even if they approach the world very differently on the surface.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Based on the example at the end of this section, pick a topic that multiple disciplines study. Formulate four questions about the topic, one from each of any four different disciplines. Ideally choose a topic that might come up in four courses you are currently taking or have recently taken, or choose a topic of particular interest to you. Here are just a few examples to get you started:
+
+- Alcoholism
+- Child abuse
+- Poverty in developing nations
+- Fast food
+- Women in the workforce
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Drawing from the synopses of current research on the Arts and Letters Daily website (see the Note 2.5 "Gallery of Web-Based Texts" in Chapter 2 "Becoming a Critical Reader"), read the article referenced on a topic or theme of interest to you. Discuss how the author’s discipline affects the way the topic or theme is presented (specifically, the standards of inquiry and evidence).
+
+=================== REQUEST r000214 (2 exercises) ===================
+Book: Handbook for Writers, v. 1.0
+Chapter: Planning
+Section: Outlining
+
+Learning objectives of this section:
+1. Recognize that an outline allows you to visually see the relationships between ideas for a writing project.
+2. Understand that you can create an outline by hand but that using a computer provides useful conveniences.
+3. Understand the lettering and numbering system and the indenting system used in outlining.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Using a topic of interest to you, create an idea outline for a short paper.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Using a word processing program, present the following information in a short outline using at least two roman numerals and at least two capital letters. You will have to reorder the ideas so they make sense.
+
+- Topic: Technology should be a part of current-day education from kindergarten through all levels of college.
+- Ideas:
+
+People need a natural comfort with technology before entering the workplace.
+
+Students think in a technological way, so it’s wrong to pull them backward at school.
+
+Students live in a technology age, so they should be educated in a technology age.
+
+Students expect technology at school.
+
+Students must experience using technology rather than just being told about it.
+
+Even sixteen-year-olds are expected to be comfortable with computers on their very first jobs.
+
+Most students use some types of technology at home.
+
+Jobs ranging from waitresses to mechanics to nurses to lawyers require computer use.
+
+=================== REQUEST r000215 (2 exercises) ===================
+Book: Handbook for Writers, v. 1.0
+Chapter: Researching
+Section: Making Ethical and Effective Choices
+
+Learning objectives of this section:
+1. Know how to differentiate between common knowledge and proprietary ideas.
+2. Understand how to summarize, paraphrase, and cite sources.
+3. Recognize whether material is available for use.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Consider these two sentences:
+
+- The KOA system is a large camping organization in the United States.
+- KOA campers and staff take part in many public service activities.
+
+Explain whether each of these statements is common knowledge or proprietary and why.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Online, find a source on a topic of interest to you. Copy a paragraph from the source. Summarize the paragraph. Paraphrase the paragraph. Finally, write a paragraph about the passage that includes a direct quotation from it.
+
+=================== REQUEST r000216 (3 exercises) ===================
+Book: Handbook for Writers, v. 1.0
+Chapter: Professional Writing
+Section: Composing Memos
+
+Learning objectives of this section:
+1. Recognize the typical usage for memos.
+2. Understand the parts of a memo.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Make a list of five reasons a person might use a memo at work instead of sending an e-mail or mailing a business letter to employees.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Create a memo form in your computer. Use your form to create a handwritten memo and a typed memo.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Use a memo template for the next writer’s memo you submit with a college writing project. (See Chapter 5 "Planning" for more on how to develop a writer’s memo and a statement of purpose that describes message, audience, voice, attitude, reception, and tone.)
+
+=================== REQUEST r000217 (3 exercises) ===================
+Book: Handbook for Writers, v. 1.0
+Chapter: Sentence Building
+Section: Incorporating Core Sentence Components (Avoiding Fragments)
+
+Learning objectives of this section:
+1. Recognize fragments.
+2. Convert fragments to complete sentences.
+3. Write complete sentences.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Choose three sentences from this section and remove the subjects to create fragments. Then replace the subjects with different subjects.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Choose three sentences from this section and remove the predicates to create fragments. Then replace the predicates with different predicates.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Decide whether each of the following items is a sentence or a fragment. For each fragment, identify whether the subject or predicate is missing and then rewrite each fragment so that it is a sentence.
+
+(a) Broke his leg when he fell off his bike.
+(b) Which way are you going to go?
+(c) With her long, dark hair; her flowing dress; and her high heels.
+(d) Walked for an hour after the rain started.
+(e) Beth lives east of the high school but north of where I live.
+
+=================== REQUEST r000218 (7 exercises) ===================
+Book: Handbook for Writers, v. 1.0
+Chapter: Word Choice
+Section: Choosing Precise Wording
+
+Learning objectives of this section:
+1. Understand connotations of words and choose words with connotations that work best for your purposes.
+2. Incorporate specific and concrete words as well as figurative language into your writing.
+3. Recognize and avoid clichés and improperly used words.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Fill in the blank in this sentence with a word that carries a connotation suggesting Kelly was still full of energy after her twenty laps:
+
+Kelly ____ out of the pool at the end of her twenty laps.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Identify the general word used in this sentence and replace it with a specific word:
+
+I put my clothes somewhere and can’t find them.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Identify the abstract word used in this sentence and replace it with a concrete word:
+
+I smelled something strong when I opened the refrigerator door.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Identify the cliché used in the following sentence and rewrite the sentence using straightforward language:
+
+We should be up and running by ten o’clock tomorrow morning.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Identify the misused word in the following sentence and replace it with a correct word:
+
+I’d rather walk then have to wait an hour for the bus.
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Write a sentence using one of the types of figurative language presented in Section 17.3.3 "Enhancing Writing with Figurative Language".
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Over the course of a week, record any instances of clichés or trite, overused expressions you hear in conversations with friends, coworkers, or family; in music, magazines, or newspapers; on television, film, or the Internet; or in your own language. Share your list with members of your group or the class as a whole.
+
+=================== REQUEST r000219 (2 exercises) ===================
+Book: Handbook for Writers, v. 1.0
+Chapter: Mechanics
+Section: Using Capital Letters
+
+Learning objectives of this section:
+1. Recognize standard capitalization conventions.
+2. Utilize capitalization in proper situations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Write a (short) short story that uses five capitalization rules in this section. Use a color-coded key and word highlighting to identify where the capitalization rules are satisfied.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Make a copy of a page from a textbook. Assign each capital letter on the page to one of the capitalization rules by placing a letter from a through f (representing Section 2.1 through Section 2.6) next to each capital letter. Make sure to use a color of ink that will stand out. Circle any missing or misused capitalization.
+
+=================== REQUEST r000220 (1 exercises) ===================
+Book: Handbook for Writers, v. 1.0
+Chapter: Grammar
+Section: Using Adverbs and Adjectives
+
+Learning objectives of this section:
+1. Use general adverbs and adjectives correctly.
+2. Use comparatives and superlatives correctly.
+3. Recognize how incorrect usage of adverbs and adjectives can result in double negatives.
+4. Learn the correct use of good and well and bad and badly.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Use each of the following words in a sentence and identify the usage as adjective or adverb:
+
+(a) beautiful
+(b) quietly
+(c) low
+(d) luckily
+(e) sweetly
+(f) better
+(g) finest
+(h) never
+(i) good
+(j) well
+(k) bad
+(l) badly
+
+=================== REQUEST r000221 (4 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Fundamental Skills
+Section: An Overview of Microsoft® Excel®
+
+Learning objectives of this section:
+1. Examine the value of using Excel to make decisions.
+2. Learn how to start Excel.
+3. Become familiar with the Excel workbook.
+4. Understand how to navigate worksheets.
+5. Examine the Excel Ribbon.
+6. Become familiar with the Quick Access Toolbar.
+7. Examine the right-click menu options.
+8. Become familiar with the commands in the File tab.
+9. Learn how to save workbooks.
+10. Save workbooks in the Excel 97-2003 file type.
+11. Examine the Status Bar.
+12. Become familiar with the features in the Excel Help window.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Which of the following responses best defines the notation A1:B15?
+
+(a) The contents in cell A1 are identical to the contents in cell B15.
+(b) The cells between A1 and B15 are hidden.
+(c) A cell range or contiguous group of cells that begins with cell A1 and include all cells up to and including cell B15.
+(d) A cell link that connects cell A1 to B15.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+The Spell Check feature is in which tab of the Excel Ribbon?
+
+(a) Home
+(b) Review
+(c) Data
+(d) Formulas
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Holding down the CTRL key and pressing the F1 key on your keyboard is used to
+
+(a) minimize the Ribbon
+(b) open the Excel Help window
+(c) save a workbook
+(d) switch between open workbooks
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+If you are sending an Excel workbook created in Office 2010 to a person who is running Office 2007, you should do the following:
+
+(a) Use the Save As command to save the workbook in the Office 2007 file format.
+(b) Use the Save As command to save the workbook in the Excel 97-2003 file format.
+(c) Use the Save As command to save the workbook in the Universal Compatibility format.
+(d) Nothing. Office 2007 can open files created in Office 2010.
+
+=================== REQUEST r000222 (4 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Fundamental Skills
+Section: Entering, Editing, and Managing Data
+
+Learning objectives of this section:
+1. Understand how to enter data into a worksheet.
+2. Examine how to edit data in a worksheet.
+3. Examine how Auto Fill is used when entering data.
+4. Understand how to delete data from a worksheet and use the Undo command.
+5. Examine how to adjust column widths and row heights in a worksheet.
+6. Understand how to hide columns and rows in a worksheet.
+7. Examine how to insert columns and rows into a worksheet.
+8. Understand how to delete columns and rows from a worksheet.
+9. Learn how to move data to different locations in a worksheet.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+When entering numeric data into an Excel worksheet, you should omit symbols such as commas or dollar signs because:
+
+(a) These numbers will not be usable in mathematical functions or formulas.
+(b) Excel will convert this to text data.
+(c) Excel will not accept these entries into a cell location.
+(d) It slows down the data entry process.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Which of the following statements is true with respect to editing the content in a cell location?
+
+(a) Activate the cell location and press the F2 key on your keyboard to edit the data in the cell.
+(b) Double click the cell location to edit the data in a cell location.
+(c) Activate the cell location, click the Formula Bar, and make any edits for the cell location in the Formula Bar.
+(d) All of the above are true.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Which of the following will enable you to identify hidden columns in a worksheet?
+
+(a) The column letter appears in a tip box when the mouse pointer is moved over a hidden column.
+(b) Clicking the Page Layout View button in the View tab of the Ribbon shows all columns in the worksheet and shades hidden columns.
+(c) The column letters that appear above the columns in a worksheet will be missing for hidden columns.
+(d) Click the Hidden Columns indicator in the Status Bar.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Which of the following is true with respect to inserting blank rows into a worksheet?
+
+(a) Blank rows are inserted above the activated cell or cell range in a worksheet.
+(b) Blank rows are always inserted in the center of a cell range. At least two or more cells in a worksheet must be highlighted before a row can be inserted.
+(c) The command for inserting blank rows and columns can be found by clicking the Format button in the Home tab of the Ribbon.
+(d) When inserting blank rows into a worksheet, the Undo button is disabled. You must use the Delete button in the Home tab of the Ribbon to remove unwanted blank rows.
+
+=================== REQUEST r000223 (4 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Fundamental Skills
+Section: Formatting and Data Analysis
+
+Learning objectives of this section:
+1. Use formatting techniques to enhance the appearance of a worksheet.
+2. Understand how to align data in cell locations.
+3. Examine how to enter multiple lines of text in a cell location.
+4. Understand how to add borders to a worksheet.
+5. Examine how to use the AutoSum feature to calculate totals.
+6. Understand how to insert a chart into a worksheet.
+7. Use the Cut, Copy, and Paste commands to manipulate the data on a worksheet.
+8. Examine how to use the Sort command to rank data on a worksheet.
+9. Understand how to move, rename, insert, and delete worksheet tabs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+The pound signs (####) that appear in a cell location indicate that:
+
+(a) A computational error has occurred.
+(b) The AutoSum feature was applied to text data instead of numeric data.
+(c) A number is too long for the current width of a column.
+(d) You must click the Calculate Sheet command in the Formulas tab of the Ribbon.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Which of the following is most accurate with respect to the Wrap Text command?
+
+(a) It allows you to designate which words are placed on a second line in a cell.
+(b) It reduces the need to expand the width of the columns in a worksheet.
+(c) It converts any numeric data to text data.
+(d) It can be accessed only through the right-click menu of options.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What is the quickest way to center a title over six columns of data?
+
+(a) Type the title into the cell location over the left-most column and use the space bar to try and place the title over the center of the six columns.
+(b) Type the title into the cell location over the left-most column and click the Center alignment button in the Home tab of the Ribbon.
+(c) Type the title into the cell location over the third column and use the BACKSPACE key to place the title over the center of the six columns.
+(d) Highlight the six cell locations over each of the columns and click the Merge & Center button in the Home tab of the Ribbon.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Which of the following is true with respect to deleting worksheets?
+
+(a) You cannot use the Undo button to bring back a worksheet once it has been deleted.
+(b) Click the Select All button and press the DELETE key on your keyboard to delete a worksheet from a workbook.
+(c) Holding down the SHIFT key while pressing the F11 key on your keyboard will delete a worksheet from your workbook.
+(d) Excel will not let you delete a worksheet that contains data. All data must be removed from the worksheet before the worksheet can be deleted.
+
+=================== REQUEST r000224 (2 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Fundamental Skills
+Section: Printing
+
+Learning objectives of this section:
+1. Use the Page Layout tab to prepare a worksheet for printing.
+2. Add headers and footers to a printed worksheet.
+3. Examine how to print worksheets and workbooks.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Which of the following commands is used to print the column headings in a worksheet at the top of each printed page for a worksheet that contains 100 rows of data?
+
+(a) the Header & Footer command in the Insert tab of the Ribbon
+(b) the Print Titles command in the Page Layout tab of the Ribbon
+(c) the Insert command in the Home tab of the Ribbon
+(d) the Conditional Formatting command in the Home tab of the Ribbon
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Which of the following is true with respect to printing Excel worksheets?
+
+(a) Setting the Width and Height drop-down lists to 1 Page will ensure that all the worksheets in a workbook are printed on one page.
+(b) The page layout settings must be set for each worksheet in a workbook.
+(c) You can print only one worksheet at a time in a workbook that contains multiple worksheets.
+(d) All of the above are true.
+
+=================== REQUEST r000225 (8 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Fundamental Skills
+Section: Chapter Assignments and Tests
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Examine the value of using Excel to make decisions.
+2. Learn how to start Excel.
+3. Become familiar with the Excel workbook.
+4. Understand how to navigate worksheets.
+5. Examine the Excel Ribbon.
+6. Become familiar with the Quick Access Toolbar.
+7. Examine the right-click menu options.
+8. Become familiar with the commands in the File tab.
+9. Learn how to save workbooks.
+10. Save workbooks in the Excel 97-2003 file type.
+11. Examine the Status Bar.
+12. Become familiar with the features in the Excel Help window.
+13. Understand how to enter data into a worksheet.
+14. Examine how to edit data in a worksheet.
+15. Examine how Auto Fill is used when entering data.
+16. Understand how to delete data from a worksheet and use the Undo command.
+17. Examine how to adjust column widths and row heights in a worksheet.
+18. Understand how to hide columns and rows in a worksheet.
+19. Examine how to insert columns and rows into a worksheet.
+20. Understand how to delete columns and rows from a worksheet.
+21. Learn how to move data to different locations in a worksheet.
+22. Use formatting techniques to enhance the appearance of a worksheet.
+23. Understand how to align data in cell locations.
+24. Examine how to enter multiple lines of text in a cell location.
+25. Understand how to add borders to a worksheet.
+26. Examine how to use the AutoSum feature to calculate totals.
+27. Understand how to insert a chart into a worksheet.
+28. Use the Cut, Copy, and Paste commands to manipulate the data on a worksheet.
+29. Examine how to use the Sort command to rank data on a worksheet.
+30. Understand how to move, rename, insert, and delete worksheet tabs.
+31. Use the Page Layout tab to prepare a worksheet for printing.
+32. Add headers and footers to a printed worksheet.
+33. Examine how to print worksheets and workbooks.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+In the Sheet1 worksheet, enter the word Totals in cell C14.
+--- Exercise 2 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Format all the cells in Sheet1 to Arial font style and a 12-point font size.
+--- Exercise 3 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Set the character width for Columns A through G to 12.71.
+--- Exercise 4 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Edit the entry in cell B2 to read “Item Number.”
+--- Exercise 5 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Use AutoFill to fill the contents of cell B3 into the range B4:B13.
+--- Exercise 6 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Copy the contents of cell A3 and paste them into the range A4:A8.
+--- Exercise 7 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Delete Column F.
+--- Exercise 8 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Format the range A1:F2 so the text is Bold.
+
+=================== REQUEST r000226 (8 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Fundamental Skills
+Section: Chapter Assignments and Tests
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Examine the value of using Excel to make decisions.
+2. Learn how to start Excel.
+3. Become familiar with the Excel workbook.
+4. Understand how to navigate worksheets.
+5. Examine the Excel Ribbon.
+6. Become familiar with the Quick Access Toolbar.
+7. Examine the right-click menu options.
+8. Become familiar with the commands in the File tab.
+9. Learn how to save workbooks.
+10. Save workbooks in the Excel 97-2003 file type.
+11. Examine the Status Bar.
+12. Become familiar with the features in the Excel Help window.
+13. Understand how to enter data into a worksheet.
+14. Examine how to edit data in a worksheet.
+15. Examine how Auto Fill is used when entering data.
+16. Understand how to delete data from a worksheet and use the Undo command.
+17. Examine how to adjust column widths and row heights in a worksheet.
+18. Understand how to hide columns and rows in a worksheet.
+19. Examine how to insert columns and rows into a worksheet.
+20. Understand how to delete columns and rows from a worksheet.
+21. Learn how to move data to different locations in a worksheet.
+22. Use formatting techniques to enhance the appearance of a worksheet.
+23. Understand how to align data in cell locations.
+24. Examine how to enter multiple lines of text in a cell location.
+25. Understand how to add borders to a worksheet.
+26. Examine how to use the AutoSum feature to calculate totals.
+27. Understand how to insert a chart into a worksheet.
+28. Use the Cut, Copy, and Paste commands to manipulate the data on a worksheet.
+29. Examine how to use the Sort command to rank data on a worksheet.
+30. Understand how to move, rename, insert, and delete worksheet tabs.
+31. Use the Page Layout tab to prepare a worksheet for printing.
+32. Add headers and footers to a printed worksheet.
+33. Examine how to print worksheets and workbooks.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Set the alignment in the range A2:F2 to Wrap Text.
+--- Exercise 2 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Change the fill color of the cells in the range A1:F1 to Red, Accent 2, Darker 25%.
+--- Exercise 3 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Make the following font changes to the range A1:F1: set the font color to white, add italics, and set the font size to 14.
+--- Exercise 4 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Merge and center the cells in the range A1:F1.
+--- Exercise 5 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Enter the title for this worksheet in the range A1:F1. The title should appear on two lines. The first line should read Status Report. The second line should read Sales and Inventory by Item.
+--- Exercise 6 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Increase the height of Row 1 so the entire title is visible.
+--- Exercise 7 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Insert a blank row above Row 14.
+--- Exercise 8 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Format the values in the range C3:C13 with a US dollar sign and two decimal places.
+
+=================== REQUEST r000227 (8 exercises) ===================
+Book: How to Use Microsoft Excel: The Careers in Practice Series, v. 1.0
+Chapter: Fundamental Skills
+Section: Chapter Assignments and Tests
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Examine the value of using Excel to make decisions.
+2. Learn how to start Excel.
+3. Become familiar with the Excel workbook.
+4. Understand how to navigate worksheets.
+5. Examine the Excel Ribbon.
+6. Become familiar with the Quick Access Toolbar.
+7. Examine the right-click menu options.
+8. Become familiar with the commands in the File tab.
+9. Learn how to save workbooks.
+10. Save workbooks in the Excel 97-2003 file type.
+11. Examine the Status Bar.
+12. Become familiar with the features in the Excel Help window.
+13. Understand how to enter data into a worksheet.
+14. Examine how to edit data in a worksheet.
+15. Examine how Auto Fill is used when entering data.
+16. Understand how to delete data from a worksheet and use the Undo command.
+17. Examine how to adjust column widths and row heights in a worksheet.
+18. Understand how to hide columns and rows in a worksheet.
+19. Examine how to insert columns and rows into a worksheet.
+20. Understand how to delete columns and rows from a worksheet.
+21. Learn how to move data to different locations in a worksheet.
+22. Use formatting techniques to enhance the appearance of a worksheet.
+23. Understand how to align data in cell locations.
+24. Examine how to enter multiple lines of text in a cell location.
+25. Understand how to add borders to a worksheet.
+26. Examine how to use the AutoSum feature to calculate totals.
+27. Understand how to insert a chart into a worksheet.
+28. Use the Cut, Copy, and Paste commands to manipulate the data on a worksheet.
+29. Examine how to use the Sort command to rank data on a worksheet.
+30. Understand how to move, rename, insert, and delete worksheet tabs.
+31. Use the Page Layout tab to prepare a worksheet for printing.
+32. Add headers and footers to a printed worksheet.
+33. Examine how to print worksheets and workbooks.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Format the values in the range E3:F13 with zero decimal places and a comma at each thousands place.
+--- Exercise 2 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+In cell E15, use AutoSum to calculate the sum of the values in the range E3:E14.
+--- Exercise 3 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Add vertical and horizontal lines to the range A1:F15.
+--- Exercise 4 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Add a bold line border around the perimeter of the range A1:F15.
+--- Exercise 5 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Insert a column chart using the data in the range D2:E13.
+--- Exercise 6 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Move the chart so the upper left corner is in the middle of cell H2.
+--- Exercise 7 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Sort the data in the range A2:F13 based on the values in the Sales in Units column. Sort the values in descending order or largest to smallest.
+--- Exercise 8 (placement: end of chapter practice; group: Chapter Skills Test)
+Shared instruction: Starter File: Chapter 1 Skills Test
+Difficulty: Level 2
+Answer the following questions by executing the skills on the starter file required for this test. Answer each question in the order in which it appears. If you do not know the answer, skip to the next question. Open the starter file listed above before you begin this test.
+Insert a new blank worksheet in the workbook.

@@ -72,7 +72,7 @@ The OpenStax reader ran over all 53 repositories with no parse errors.
 
 ### Procedure
 
-1. **Model labelling.** `04_annotate.py prepare` builds one request per section (its objectives, with any lead-in sentence, and up to eight of its exercises). Since 11 December 2026 the coding is done in stages by assistant sessions inside the Claude Duet app, not through the API: `04b_inapp_labels.py` puts the requests into text packets, each packet goes to a fresh coder session with the codebook, and the same script validates every returned row. One section in ten is coded a second time by a separate session for a consistency figure. Compared with an API batch run, the model's settings are not fixed or visible, each session also runs under the app's own instructions, and only a token total per session is recorded, so exact reproduction is harder; the packets, label files and checker are published for that reason. How much of the corpus gets labelled depends on the author's credit; if it is a part, it will be a documented random sample of whole sections within discipline. OpenStax text is on hold until the publisher's guidance on AI tools is settled. See the [run book](credit_plan.md).
+1. **Model labelling.** `04_annotate.py prepare` builds one request per section (its objectives, with any lead-in sentence, and up to eight of its exercises). Since 11 December 2026 the coding is done in stages by assistant sessions inside the Claude Duet app, not through the API: `04b_inapp_labels.py` puts the requests into text packets, each packet goes to a fresh coder session with the codebook, and the same script validates every returned row. About a tenth of each stage is coded a second time by a separate session for a consistency figure. Compared with an API batch run, the model's settings are not fixed or visible, each session also runs under the app's own instructions, and only a token total per session is recorded, so exact reproduction is harder; the packets, label files and checker are published for that reason. How much of the corpus gets labelled depends on the author's credit; if it is a part, it will be a documented random sample of whole sections within discipline. OpenStax text is on hold until the publisher's guidance on AI tools is settled. See the [run book](credit_plan.md).
 2. **Human validation.** `05_gold_sample.py` drew 600 core exercises and 300 objectives from the OpenStax books (version 0.2), stratified by discipline with square-root allocation (so mathematics, 62% of that core set, takes 37% of the sample), one exercise per section. For version 0.3 a supplementary sample of 240 exercises and 121 objectives was drawn from the Saylor Academy books with the same design, leaving the first sample untouched. Two people code them independently from the same codebook, disagreements are settled by discussion, and the settled codes are the reference. The 120 pilot exercises are excluded because they shaped the codebook. Sampling weights are in the key files.
 3. **Reporting.** `06_agreement.py` gives raw agreement and Cohen's kappa per field, quadratic-weighted kappa for the ordered Bloom scale, and set overlap for the objective links. The paper should report human–human, model–human and model–model agreement, by discipline and by publisher.
 4. **Structural checks.** Objective numbers returned by a coder must exist in the section; every exercise in a request must come back exactly once; refusals and truncated outputs are logged and re-queued.
@@ -104,6 +104,22 @@ Two separate sessions of one model (Claude Opus 5.5, as the sessions reported) e
 | Objective links | 0.887 exact match | mean Jaccard 0.929 |
 
 Of the 15 Bloom disagreements, 6 were understand against analyze and 4 understand against apply; 26 of the 30 alignment disagreements were direct against partial. Each coder flagged 39 exercises as depending on material that is not shown. This is test-retest consistency of one model on a second publisher. It says nothing yet about validity, which waits for the human coding of the same 240 exercises.
+
+### Stage 2 of the in-app labelling (11 December 2026)
+
+One coder session per packet labelled 5,007 Saylor Academy exercises: every exercise of 528 sections, with 15 to 18 sections drawn at random in each of the 31 subjects (seed 20261210). Sections differ greatly in size, so algebra and precalculus supplies 45% of the exercises; `sample_design.json` in the run folder gives per-subject weights. Files: `runs/inapp-stage2-saylor-sections/`.
+
+Separate sessions coded two subsamples a second time. The first is a random tenth of the sampled sections (502 exercises, 99 sections, 29 subjects; seed 20261211). Its rule skipped sections with more than 60 exercises, which excluded all algebra and precalculus sections and the sampled political science sections. The second (230 exercises from those two subjects; seed 20261212) was drawn after the first figures were seen, to cover that gap, and is reported apart.
+
+| Field | Random tenth, n = 502 (raw / kappa) | Algebra add-on, n = 230 (raw / kappa) |
+|---|---:|---:|
+| Bloom level | 0.902 / 0.868 (quadratic-weighted 0.893; 95.8% within one level) | 0.996 / 0.898 |
+| Knowledge type | 0.926 / 0.878 | 1.000 / 1.000 |
+| Format | 0.952 / 0.932 | 0.957 / 0.816 |
+| Alignment | 0.855 / 0.730 | 0.987 / 0.926 |
+| Objective links | 0.859 exact match, mean Jaccard 0.907 | 0.870 exact match, mean Jaccard 0.930 |
+
+In the random tenth, 40 of the 49 Bloom disagreements have understand on one side, and 55 of the 73 alignment disagreements are direct against partial. Algebra agreement is near 1 because almost every algebra exercise is coded apply and procedural; its kappa rests on very few exercises. Coder A flagged 11% of the stage's exercises as depending on material the request does not show, and the two coders agreed on that flag for 89% of the random tenth, the weakest result of any field. As in stage 1, both coders are sessions of one model: this is consistency, not validity. More detail is in the [run book](credit_plan.md).
 
 ### Leading-verb baseline
 

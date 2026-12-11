@@ -1,0 +1,510 @@
+PACKET p043.txt: 19 requests, 71 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000920 (8 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Form: Developing the Foundations of Close Reading
+Section: Literary Snapshot: Through the Looking-Glass
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the theory of New Criticism as the foundation for close reading.
+2. Apply the New Critical methodology to works of literature.
+3. Engage in the writing process of a peer writer, including peer review.
+4. Review and evaluate a variety of New Critical papers by peer writers.
+5. Draft and revise a New Critical paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Class Process)
+Read “The Emperor of Ice-Cream” aloud in class at least three times.
+--- Exercise 2 (placement: other; group: Class Process)
+Break up students into groups of three or four. If in an online class, set up a method for students to share ideas in a similar group and then a way to discuss the results with the entire class.
+--- Exercise 3 (placement: other; group: Class Process)
+Have the students discuss the poem, eventually making a claim about what the poem means.
+--- Exercise 4 (placement: other; group: Class Process)
+List the student-group interpretations on the blackboard, whiteboard, or other high- or low-tech medium.
+--- Exercise 5 (placement: other; group: Class Process)
+Guide the students through potential interpretations of the poem.
+--- Exercise 6 (placement: other; group: Class Process)
+Compare the class’s interpretations with those of literary critics, which are summarized at http://www.english.illinois.edu/maps/poets/s_z/stevens/emperor.htm.
+--- Exercise 7 (placement: other; group: Class Process)
+Discuss differences in the interpretation.
+--- Exercise 8 (placement: in text check; group: Your Process)
+Do you remember a literary work you read that seemed difficult to understand? What was the work? Why did—or do—you have trouble interpreting the work?
+
+=================== REQUEST r000921 (1 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Form: Developing the Foundations of Close Reading
+Section: Literary Snapshot: Through the Looking-Glass
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the theory of New Criticism as the foundation for close reading.
+2. Apply the New Critical methodology to works of literature.
+3. Engage in the writing process of a peer writer, including peer review.
+4. Review and evaluate a variety of New Critical papers by peer writers.
+5. Draft and revise a New Critical paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+Would you be up to a challenge—to take that work and venture a close reading of it? If not, choose a literary work that you find interesting to write a paper on.
+
+=================== REQUEST r000922 (2 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Form: Developing the Foundations of Close Reading
+Section: Close Reading Strategies: A Process Approach
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the theory of New Criticism as the foundation for close reading.
+2. Apply the New Critical methodology to works of literature.
+3. Engage in the writing process of a peer writer, including peer review.
+4. Review and evaluate a variety of New Critical papers by peer writers.
+5. Draft and revise a New Critical paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+Have you partaken in peer review before? Describe this experience.
+--- Exercise 2 (placement: in text check; group: Your Process)
+Do you regularly get feedback from others on your writing (no matter for which class)? Why or why not?
+
+=================== REQUEST r000923 (4 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Character and Motivation: Psychoanalytic Literary Criticism
+Section: End-of-Chapter Assessment
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the varieties of psychoanalytic literary theories.
+2. Apply a psychoanalytic theory to a literary work.
+3. Engage in the writing process of a peer writer, including peer review.
+4. Review and evaluate a variety of model papers by peer writers.
+5. Draft and revise a psychoanalytic paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Writing Exercises)
+Freewriting exercise. Choose a short poem (no more than fifteen lines) you’ve never read before. Read through it several times. As you read the poem, jot down ideas that may relate to a psychoanalytic reading; in particular, consider how the poem could be read from a Freudian, Lacanian, and Jungian perspective.
+--- Exercise 2 (placement: end of chapter practice; group: Writing Exercises)
+Make a claim about the poem for each theory. What claim seems the most productive? The least productive? Discuss why a particular theory works best for the poem.
+--- Exercise 3 (placement: chapter review; group: Instructor Supplement: Class Peer Review)
+Have students conduct peer review on one of the sample papers using the organizational peer-review guide found in Chapter 10 "Appendix A: Peer Review Sheets", Section 10.2 "Chapter 3: Psychoanalysis":
+
+(a) Place students in groups of three to four and have them reread the paper for peer review and fill out the guide sheet.
+(b) Have students discuss their feedback responses to the sample paper.
+(c) Have students list the major feedback they discussed.
+(d) Put the major issues on the blackboard or whiteboard.
+(e) Discuss these responses. Make certain that you let students know that any paper can be improved.
+--- Exercise 4 (placement: chapter review; group: Instructor Supplement: Class Peer Review)
+Plan to have your students conduct peer review on the drafts of their papers that they are writing in your class. Use the peer-review guide from Chapter 10 "Appendix A: Peer Review Sheets", Section 10.2 "Chapter 3: Psychoanalysis" and have them work in groups of three and do the following:
+
+(a) Bring two hard copies of their paper so that each member can read the paper, OR work in a computer lab where students can share their papers online. You may want to use the educational software that your campus supports—for example, Blackboard or Moodle—or you can have students use Google Drive to set up their peer-review groups.
+(b) Have two students focus on the first paper in the group. While these students are reading, have the other student read the other two student papers.
+(c) The two students should quickly fill out the peer-review sheet and then have a brief conversation about the strengths of the paper and ways the paper could be improved.
+(d) Move to the next student and follow the same process. Depending on the length of your class, you may have to reduce the peer-review groups to two students.
+(e) If time permits, ask the students to provide general comments—or ask questions—about the specific papers or the assignment overall.
+(f) You may want to use peer review for each paper in your class.
+
+=================== REQUEST r000924 (3 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Gender and Sexuality: Applying Feminist and Gender Criticism
+Section: Literary Snapshot: Alice’s Adventures in Wonderland
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the theory of feminism.
+2. Understand the theory of gender criticism, including queer theory and masculinity studies.
+3. Apply a feminist and/or gender methodology to works of literature.
+4. Engage in the writing process of a peer writer, including peer review.
+5. Review and evaluate a variety of feminist and gender papers by peer writers.
+6. Draft and revise a feminist or gender paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Class Process)
+Have each student in the class keep a “gender log” for one week. In that log have students write down their observations about the gender relationships they see on campus.
+--- Exercise 2 (placement: other; group: Class Process)
+Do gender stereotypes hold true?
+--- Exercise 3 (placement: other; group: Class Process)
+What happens when someone defies such stereotypes?
+
+=================== REQUEST r000925 (8 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Gender and Sexuality: Applying Feminist and Gender Criticism
+Section: End-of-Chapter Assessment
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the theory of feminism.
+2. Understand the theory of gender criticism, including queer theory and masculinity studies.
+3. Apply a feminist and/or gender methodology to works of literature.
+4. Engage in the writing process of a peer writer, including peer review.
+5. Review and evaluate a variety of feminist and gender papers by peer writers.
+6. Draft and revise a feminist or gender paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Writing Exercises)
+Freewriting exercise. Read “Sonnet 130” by William Shakespeare:
+
+My mistress’ eyes are nothing like the sun;
+
+Coral is far more red, than her lips red:
+
+If snow be white, why then her breasts are dun;
+
+If hairs be wires, black wires grow on her head.
+
+I have seen roses damasked, red and white,
+
+But no such roses see I in her cheeks;
+
+And in some perfumes is there more delight
+
+Than in the breath that from my mistress reeks.
+
+I love to hear her speak, yet well I know
+
+That music hath a far more pleasing sound:
+
+I grant I never saw a goddess go,
+
+My mistress, when she walks, treads on the ground:
+
+And yet by heaven, I think my love as rare,
+
+As any she belied with false compare.
+--- Exercise 2 (placement: end of chapter practice; group: Writing Exercises)
+Read through the poem several times. As you read the poem, jot down the stereotypes that Shakespeare uses to depict women, particularly woman as an object of beauty.
+--- Exercise 3 (placement: end of chapter practice; group: Writing Exercises)
+The poem is obviously ironic, painting a negative picture of his love to highlight her essential beauty. Even so, write down your attitudes toward Shakespeare’s depiction of the woman. Does he embrace the very objectification of women that he satirizes?
+--- Exercise 4 (placement: end of chapter practice; group: Writing Exercises)
+Does the poem reflect a particular notion of masculinity? Define the poem’s attitude toward masculinity. Does the very notion of a love poem force the poet to perform an accepted gender role?
+--- Exercise 5 (placement: end of chapter practice; group: Writing Exercises)
+How might a queer theorist approach this poem? Does this approach complement the feminist and masculinity interpretations? Or does a queer reading challenge conventional interpretations of the poem?
+--- Exercise 6 (placement: end of chapter practice; group: Writing Exercises)
+If you were to write a paper on the poem, what approach do you think would be most helpful to you—feminist, gender, or masculinity focus? Explain.
+--- Exercise 7 (placement: end of chapter practice; group: Instructor Supplement: Class Exercises)
+Have the students read Hemingway’s “Hills like White Elephants.” The story is a popular one, so you will find it reprinted in many literature anthologies.
+--- Exercise 8 (placement: end of chapter practice; group: Instructor Supplement: Class Exercises)
+Once the students have read the story, have a general discussion about their interpretation of the story. Many students will miss the point that the male is trying to convince the female to have an abortion, so part of the class discussion might examine how the text guides us to this interpretation (if you are using the reader-response chapter in this book, you can bring in the idea of gap filling).
+
+=================== REQUEST r000926 (5 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Gender and Sexuality: Applying Feminist and Gender Criticism
+Section: End-of-Chapter Assessment
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the theory of feminism.
+2. Understand the theory of gender criticism, including queer theory and masculinity studies.
+3. Apply a feminist and/or gender methodology to works of literature.
+4. Engage in the writing process of a peer writer, including peer review.
+5. Review and evaluate a variety of feminist and gender papers by peer writers.
+6. Draft and revise a feminist or gender paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Instructor Supplement: Class Exercises)
+Ask the students to write down their opinions of each character: Do they like the characters? Do they sympathize with one character over the other?
+--- Exercise 2 (placement: end of chapter practice; group: Instructor Supplement: Class Exercises)
+Then ask the students to write down their opinion of Hemingway from reading this story.
+--- Exercise 3 (placement: end of chapter practice; group: Instructor Supplement: Class Exercises)
+Finally, ask the students to read Paige’s paper that follows. This feminist paper is a more nuanced reading of the story—she critiques Hemingway’s perceived negative attitudes toward the women, yet Paige finds in the story a redemptive quality. Do your students agree with Paige’s assessment?
+--- Exercise 4 (placement: chapter review; group: Instructor Supplement: Class Peer Review)
+Have students conduct peer review on one of the sample papers using the organizational peer-review guide found in Chapter 10 "Appendix A: Peer Review Sheets", Section 10.3 "Chapter 4: Feminist and Gender":
+
+(a) Place students in groups of three to four and have them reread the paper for peer review and fill out the guide sheet.
+(b) Have students discuss their feedback responses to the sample paper.
+(c) Have students list the major feedback they discussed.
+(d) Put the major issues on the blackboard or whiteboard.
+(e) Discuss these responses. Make certain that you let students know that any paper can be improved.
+--- Exercise 5 (placement: chapter review; group: Instructor Supplement: Class Peer Review)
+Plan to have your students conduct peer review on the drafts of their papers that they are writing in your class. Use the peer-review guide from Chapter 10 "Appendix A: Peer Review Sheets", Section 10.3 "Chapter 4: Feminist and Gender" and have them work in groups of three and do the following:
+
+(a) Bring two hard copies of their paper so that each member can read the paper, OR work in a computer lab where students can share their papers online. You may want to use the educational software that your campus supports—for example, Blackboard or Moodle—or you can have students use Google Drive to set up their peer-review groups.
+(b) Have two students focus on the first paper in the group. While these students are reading, have the other student read the other two student papers.
+(c) The two students should quickly fill out the peer-review sheet and then have a brief conversation about the strengths of the paper and ways the paper could be improved.
+(d) Move to the next student and follow the same process. Depending on the length of your class, you may have to reduce the peer-review groups to two students.
+(e) If time permits, ask the students to provide general comments—or ask questions—about the specific papers or the assignment overall.
+(f) You may want to use peer review for each paper in your class.
+
+=================== REQUEST r000927 (2 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Racial, Ethnic, and Cultural Identity
+Section: Student Writer at Work: Hannah Schmitt’s Ethnic Studies Paper in Action
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the concerns of scholars working with African American, ethnic, and postcolonial theories.
+2. Apply various cultural theories to works of literature.
+3. Review works of poetry and fiction that explore issues of racial, ethnic, and cultural identity.
+4. Learn how to respectfully disagree with other scholars within an academic argument.
+5. Draft and revise a critique of a work of literature based on racial, ethnic, or cultural issues within the work.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+As we’ve suggested throughout this text, these process papers will make more sense if you are familiar with the literary work under discussion. In most sections, we’ve provided links to public, electronic editions of the texts under discussion. The following paper, however, discusses a modern work that is still under copyright, Louise Erdrich’s novel Tracks. The interpretive moves in the paper should make sense whether you’ve read the novel or not, but we highly recommend that you buy and read the novel to accompany your work with the sample paper. You can buy Tracks at Amazon (http://www.amazon.com/gp/product/0060972459/ref=as_li_ss_tl?ie=UTF8&tag=ryacorsonlhom- 20&linkCode=as2&camp=1789&creative=390957&creativeASIN=0060972459).
+--- Exercise 2 (placement: in text check; group: Your Process)
+As you read Hannah’s paper, keep Ashley’s Heart of Darkness paper in mind. Jot down your ideas about how the two compare. Keep in mind that while Heart of Darkness was written by an author from the imperial culture, Tracks was written by a minority writer. How does this difference shape the two arguments written about the works? Can you spot common concerns between the two papers? Where do they diverge?
+
+=================== REQUEST r000928 (6 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Readers: Applying Reader-Response Theory
+Section: Literary Snapshot: Alice’s Adventures in Wonderland
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the theory of reader response, which focuses on the reader’s reading experience.
+2. Apply the reader-response methodology to works of literature.
+3. Engage in the writing process of a peer writer, including peer review.
+4. Review and evaluate a variety of reader-response papers by peer writers.
+5. Draft and revise a reader-response paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Class Process)
+Read Wallace Stevens’s “Anecdote of the Jar.”
+--- Exercise 2 (placement: other; group: Class Process)
+Write down your reading experience: What went on in your mind while you were reading the poem? Did you like the poem? Dislike it? Were you confused by the poem?
+--- Exercise 3 (placement: other; group: Class Process)
+Jot down what you think the poem is about—the theme of the poem.
+--- Exercise 4 (placement: other; group: Class Process)
+Break into groups of three or four. Compare your experiences with each other. Then compare your interpretations.
+--- Exercise 5 (placement: other; group: Class Process)
+List the student-group interpretations on the blackboard, whiteboard, or other high- or low-tech medium into two categories: Experiences While Reading and Interpretation of the Poem.
+--- Exercise 6 (placement: other; group: Class Process)
+Discuss the differences between the reading experience and the ways the students interpreted the poem.
+
+=================== REQUEST r000929 (6 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about the Natural World
+Section: Ecocriticism: An Overview
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the concerns of scholars working to understand literary representations of the natural world.
+2. Apply ecocriticism to works of literature.
+3. Review works of poetry and fiction that explore the relationships between human beings and animals, plants, natural features, and natural phenomena.
+4. Learn how to revise an academic argument for clarity, persuasiveness, and stylistic grace.
+5. Draft and revise a critique of a work of literature based on environmental concerns.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+What do you think Wordsworth means by “the world” in this poem? How is “the world” distinct from “Nature”? Why do you think Wordsworth splits these two ideas apart? Record your thoughts.
+--- Exercise 2 (placement: in text check; group: Your Process)
+A related question: Why do you think Wordsworth capitalizes “Nature” and “Sea” in the poem? What other words are capitalized, and how might they relate to these two words? Jot down your ideas.
+--- Exercise 3 (placement: in text check; group: Your Process)
+As we’ve suggested throughout this text, these process papers will make more sense if you are familiar with the literary work under discussion. For this section, you should read Rebecca Harding Davis’s short story, Life in the Iron Mills, which you can find in full as an e-text provided by Project Gutenberg (http://www.gutenberg.org/files/876/876-h/876-h.htm) and as a free audiobook provided by Librivox (http://librivox.org/life-in-the-iron-mills-by-rebecca-harding-davis/).
+--- Exercise 4 (placement: in text check; group: Your Process)
+As you read the story, keep a running list of all the references you find to the natural world. You can list natural features described, discussions of the characters’ attitudes toward nature, or anything else that seems to comment on humanity’s relationship to its environment.
+--- Exercise 5 (placement: in text check; group: Your Process)
+You might also be interested to look at the magazine in which Life in the Iron Mills originally appeared: The Atlantic for April 1861. You can find this historical text for free at the Internet Archive (http://archive.org/details/atlantic07bostuoft). Harding Davis’s story appears on page 430. Look at the articles that appear around this short story—how might those contexts help you build a “thick description” of Harding Davis’s text? For more on “thick description,” see Chapter 7 "Writing about History and Culture from a New Historical Perspective".
+--- Exercise 6 (placement: in text check; group: Your Process)
+After looking at these two examples, what seem to be the primary questions that ecocritics ask of literary works? In the notes box, make a list of priorities (i.e., things to look out for) for you to follow when you read as an ecocritic.
+
+=================== REQUEST r000930 (2 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about the Natural World
+Section: Student Writer at Work: Jens Paasen’s Ecocritical Paper in Development
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the concerns of scholars working to understand literary representations of the natural world.
+2. Apply ecocriticism to works of literature.
+3. Review works of poetry and fiction that explore the relationships between human beings and animals, plants, natural features, and natural phenomena.
+4. Learn how to revise an academic argument for clarity, persuasiveness, and stylistic grace.
+5. Draft and revise a critique of a work of literature based on environmental concerns.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+As we’ve suggested throughout this text, these process papers will make more sense if you are familiar with the work under discussion. In most sections we’ve provided links to public, electronic editions of the texts under discussion. The film discussed in Jens’s paper, however, is still under copyright. The interpretive moves in the paper should make sense whether you’ve seen the movie or not, but we highly recommend that you watch the movie before studying the sample paper. You can rent or buy a digital copy of Disney’s Pocahontas online.
+--- Exercise 2 (placement: in text check; group: Your Process)
+As you read Jens’s paper, pay particular attention to the claims that Jens makes. Perhaps list his main claims on a separate sheet of paper. How many distinct ideas do you count?
+
+=================== REQUEST r000931 (4 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about the Natural World
+Section: End-of-Chapter Assessment
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the concerns of scholars working to understand literary representations of the natural world.
+2. Apply ecocriticism to works of literature.
+3. Review works of poetry and fiction that explore the relationships between human beings and animals, plants, natural features, and natural phenomena.
+4. Learn how to revise an academic argument for clarity, persuasiveness, and stylistic grace.
+5. Draft and revise a critique of a work of literature based on environmental concerns.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Writing Exercise)
+Freewriting exercise. Make a list of all the “natural” words and/or phrases in a work of literature that you’ve read for class. These might include animal names, plant names, descriptions of natural features, or accounts of natural phenomena. Look over this list—what relationships do you see among the words you identified? How might these words help you craft an ecocritical research question?
+--- Exercise 2 (placement: end of chapter practice; group: Instructor Supplement: Class Exercise)
+It can be difficult for students to see the environmental nuances in works that are not explicitly about nature. To help students see the ways that literature about, say, the industrial city can be read through an ecocritical lens, ask them to rewrite a passage from such a work in the mode of a Romantic writer. For instance, you might ask them to rewrite a passage from Life in the Iron Mills as a poem in the style of Walt Whitman. Such “mashups” can help expose the hidden elements of a work they might not otherwise notice. For more on this idea, see Ryan Cordell’s ProfHacker post on the subject (http://chronicle.com/blogs/profhacker/mashups-in-the-literature-classroom/29252).
+--- Exercise 3 (placement: chapter review; group: Instructor Supplement: Class Peer Review)
+Have students conduct peer review on one of the sample papers using the organizational peer-review guide found in Chapter 10 "Appendix A: Peer Review Sheets", Section 10.7 "Chapter 8: Ecocritical":
+
+(a) Place students in groups of three to four and have them reread the paper for peer review and fill out the guide sheet
+(b) Have students discuss their feedback responses to the sample paper.
+(c) Have students list the major feedback they discussed.
+(d) Put the major issues on the blackboard or whiteboard.
+(e) Discuss these responses. Make certain that you let students know that any paper can be improved.
+--- Exercise 4 (placement: chapter review; group: Instructor Supplement: Class Peer Review)
+Plan to have your students conduct peer review on the drafts of their papers that they are writing in your class. Use the peer-review guide from Chapter 10 "Appendix A: Peer Review Sheets", Section 10.7 "Chapter 8: Ecocritical" and have them work in groups of three and do the following:
+
+(a) Bring two hard copies of their paper so that each member can read the paper, OR work in a computer lab where students can share their papers on line. You may want to use the educational software that your campus supports—for example, Blackboard or Moodle—or you can have students use Google Drive to set up their peer-review groups.
+(b) Have two students focus on the first paper in the group. While these students are reading, have the other student read the other two student papers.
+(c) The two students should quickly fill out the peer-review sheet and then have a brief conversation about the strengths of the paper and ways the paper could be improved.
+(d) Move to the next student and follow the same process. Depending on the length of your class, you may have to reduce the peer-review groups to two students.
+(e) If time permits, ask the students to provide general comments—or ask questions—about the specific papers or the assignment overall.
+(f) You may want to use peer review for each paper in your class.
+
+=================== REQUEST r000932 (1 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Reading and Writing in the Digital Age
+Section: Literary Snapshot: Alice’s Adventures in Wonderland
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the ways literary scholars are using new technologies to investigate literary works.
+2. Contrast the conventions of writing for the web with the conventions of typical research-paper writing.
+3. Review the process of creating a thematic research collection.
+4. Explore the uses of geospatial technology in understanding literary works.
+5. Develop a plan for a digital research project focusing on a specific literary work.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+Have you ever experienced a “literary” app? Had you read the book, story, or poem beforehand? How did the app edition change your ideas about the work? Jot down your ideas.
+
+=================== REQUEST r000933 (1 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Reading and Writing in the Digital Age
+Section: Digital Literary Studies: An Overview
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the ways literary scholars are using new technologies to investigate literary works.
+2. Contrast the conventions of writing for the web with the conventions of typical research-paper writing.
+3. Review the process of creating a thematic research collection.
+4. Explore the uses of geospatial technology in understanding literary works.
+5. Develop a plan for a digital research project focusing on a specific literary work.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+Have you used digital resources when doing research for a literary paper? Have you ever written about a particular technology? Jot down two or three examples from previous classes.
+
+=================== REQUEST r000934 (8 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Reading and Writing in the Digital Age
+Section: Mapping a Text
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the ways literary scholars are using new technologies to investigate literary works.
+2. Contrast the conventions of writing for the web with the conventions of typical research-paper writing.
+3. Review the process of creating a thematic research collection.
+4. Explore the uses of geospatial technology in understanding literary works.
+5. Develop a plan for a digital research project focusing on a specific literary work.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Maria’s Process)
+After speaking with her professor about how to start such a project, Maria downloads the free Google Earth software (http://www.google.com/earth/index.html), which will give her a platform to plotting spatial data and visualizing the voyage on an accurate, interactive globe.
+--- Exercise 2 (placement: other; group: Maria’s Process)
+Maria then combs through the novel, looking for places where Melville specifically names the Pequod’s location. Maria uses a map hand-drawn by Everett Henry in 1956 (and available online at http://www.loc.gov/exhibits/treasures/tri064.html) to double-check her findings from the text.
+--- Exercise 3 (placement: other; group: Maria’s Process)
+Maria then begins adding place markers in Google Earth for each of these locations from the novel. She adds some descriptive text to each place marker describing what event from the novel happened there. For a tutorial on adding place markers in Google Earth, see the following video: http://support.google.com/earth/bin/answer.py?hl=en&answer=148142&topic=2376990&ctx=topic.
+--- Exercise 4 (placement: other; group: Maria’s Process)
+Maria also draws paths between the place markers she has created, so that the events in the novel can be followed in chronological order. For a tutorial on drawing paths, see the following video: http://support.google.com/earth/bin/answer.py?hl=en&answer=148072.
+--- Exercise 5 (placement: in text check; group: Your Process)
+Pick a work that you’ve read in class recently. Download Google Earth and begin adding place markers from that work. What new ideas about the work begin to emerge as you create these place markers? Does working with the text in this way change the kinds of questions you ask about it? Jot down your thoughts.
+--- Exercise 6 (placement: other; group: Maria’s Process)
+Maria downloads the Rumsey Map Collection into Google Earth. Now she can turn on map layers that depict the globe as it was drawn during the nineteenth century, the time of Moby Dick’s composition. These historical maps give her project a greater visual punch and ground her map in the time and place of the literature she’s working with.
+--- Exercise 7 (placement: other; group: Maria’s Process)
+Maria puts her work—the place markers and historical map—together in a KMZ file that she can upload to her website, share with her peers, and submit to her professor (for a basic tutorial on creating a KMZ file, see the following instructions: http://support.google.com/earth/bin/answer.py?hl=en&answer=148150).
+--- Exercise 8 (placement: other; group: Maria’s Process)
+Finally, Maria considered what new insights she has gained on Melville’s novel by mapping it and writes a short reflection paper describing those insights. That reflection paper is included here.
+
+=================== REQUEST r000935 (1 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Reading and Writing in the Digital Age
+Section: Mapping a Text
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the ways literary scholars are using new technologies to investigate literary works.
+2. Contrast the conventions of writing for the web with the conventions of typical research-paper writing.
+3. Review the process of creating a thematic research collection.
+4. Explore the uses of geospatial technology in understanding literary works.
+5. Develop a plan for a digital research project focusing on a specific literary work.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+Download the Rumsey Collection’s KMZ file and open it in Google Earth. Explore the historical maps in the file. Do any of them strike you as applicable to particular literary works you’ve read in class? Which ones and why? Add your thoughts.
+
+=================== REQUEST r000936 (3 exercises) ===================
+Book: Writing for Success, v. 1.0
+Chapter: Introduction to Writing
+Section: Developing Study Skills
+
+Learning objectives of this section:
+1. Use strategies for managing time effectively as a college student.
+2. Understand and apply strategies for taking notes efficiently.
+3. Determine the specific time-management, study, and note-taking strategies that work best for you individually.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 1)
+Now that you have learned some time-management basics, it is time to apply those skills. For this exercise, you will develop a weekly schedule and a semester calendar.
+(1) Working with your class schedule, map out a week-long schedule of study time. Try to apply the “two- to three-hour” rule. Be sure to include any other nonnegotiable responsibilities, such as a job or child care duties.
+(2) Use your course syllabi to record exam dates and due dates for major assignments in a calendar (paper or electronic). Use a star, highlighting, or other special marking to set off any days or weeks that look especially demanding.
+--- Exercise 2 (placement: in text check; group: Exercise 2)
+The key to managing your time effectively is consistency. Completing the following tasks will help you stay on track throughout the semester.
+(1) Establish regular times to “check in” with yourself to identify and prioritize tasks and plan how to accomplish them. Many people find it is best to set aside a few minutes for this each day and to take some time to plan at the beginning of each week.
+(2) For the next two weeks, focus on consistently using whatever time-management system you have set up. Check in with yourself daily and weekly, stick to your schedule, and take note of anything that interferes. At the end of the two weeks, review your schedule and determine whether you need to adjust it.
+(3) Review the preceeding list of dos and don’ts.
+
+(a) Identify at least two habits from the “Dos” list that you could use to improve your time-management skills.
+(b) Identify the habit from the “Don’ts” list that you are most likely to slip into as the semester gets busier. What could you do to combat this habit?
+--- Exercise 3 (placement: in text check; group: Exercise 3)
+Over the next few weeks, establish a note-taking system that works for you.
+(1) If you are not already doing so, try using one of the aforementioned techniques. (Remember that the Cornell system can be combined with other note-taking formats.)
+(2) It can take some trial and error to find a note-taking system that works for you. If you find that you are struggling to keep up with lectures, consider whether you need to switch to a different format or be more careful about distinguishing key concepts from unimportant details.
+(3) If you find that you are having trouble taking notes effectively, set up an appointment with your school’s academic resource center.
+
+=================== REQUEST r000937 (3 exercises) ===================
+Book: Writing for Success, v. 1.0
+Chapter: Rhetorical Modes
+Section: Narration
+
+Learning objectives of this section:
+1. Determine the purpose and structure of narrative writing.
+2. Understand how to write a narrative essay.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 1)
+On a separate sheet of paper, start brainstorming ideas for a narrative. First, decide whether you want to write a factual or fictional story. Then, freewrite for five minutes. Be sure to use all five minutes, and keep writing the entire time. Do not stop and think about what to write.
+The following are some topics to consider as you get going:
+(1) Childhood
+(2) School
+(3) Adventure
+(4) Work
+(5) Love
+(6) Family
+(7) Friends
+(8) Vacation
+(9) Nature
+(10) Space
+--- Exercise 2 (placement: in text check; group: Exercise 2)
+Take your freewriting exercise from the last section and start crafting it chronologically into a rough plot summary. To read more about a summary, see Chapter 6 "Writing Paragraphs: Separating Ideas and Shaping Content". Be sure to use the time transition words and phrases listed in Table 10.1 "Transition Words and Phrases for Expressing Time" to sequence the events.
+Collaboration
+Please share with a classmate and compare your rough plot summary.
+--- Exercise 3 (placement: in text check; group: Exercise 3)
+On a separate sheet of paper, add two or three paragraphs to the plot summary you started in the last section. Describe in detail the main character and the setting of the first scene. Try to use all five senses in your descriptions.
+
+=================== REQUEST r000938 (3 exercises) ===================
+Book: Writing for Success, v. 1.0
+Chapter: Rhetorical Modes
+Section: Description
+
+Learning objectives of this section:
+1. Determine the purpose and structure of the description essay.
+2. Understand how to write a description essay.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 1)
+On a separate sheet of paper, describe the following five items in a short paragraph. Use at least three of the five senses for each description.
+(1) Night
+(2) Beach
+(3) City
+(4) Dinner
+(5) Stranger
+--- Exercise 2 (placement: in text check; group: Exercise 2)
+On a separate sheet of paper, choose an organizing strategy and then execute it in a short paragraph for three of the following six items:
+(1) Train station
+(2) Your office
+(3) Your car
+(4) A coffee shop
+(5) Lobby of a movie theater
+(6) Mystery Option*
+
+*Choose an object to describe but do not indicate it. Describe it, but preserve the mystery.
+--- Exercise 3 (placement: in text check; group: Exercise 3)
+On a separate sheet of paper, choose one of the topics that you started in Note 10.37 "Exercise 2", and expand it into a five-paragraph essay. Expanding on ideas in greater detail can be difficult. Sometimes it is helpful to look closely at each of the sentences in a summary paragraph. Those sentences can often serve as topic sentences to larger paragraphs.
+Mystery Option: Here is an opportunity to collaborate. Please share with a classmate and compare your thoughts on the mystery descriptions. Did your classmate correctly guess your mystery topic? If not, how could you provide more detail to describe it and lead them to the correct conclusion?

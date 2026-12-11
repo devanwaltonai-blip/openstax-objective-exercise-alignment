@@ -1,0 +1,656 @@
+PACKET p017.txt: 15 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000381 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+2 + 3/x + 7/(x ( x − 3 )) = 0
+[Solution given in the book: − 1/2 , 2]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+20/x − (x + 44)/(x ( x + 2 )) = 3
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+(2 x)/(2 x − 3) + 4/x = (x − 18)/(x ( 2 x − 3 ))
+[Solution given in the book: −2, − 3/2]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+(2 x)/(x − 5) + (2 ( 4 x + 7 ))/(x ( x − 5 )) = − 1/x
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+4/(4 x − 1) − 1/(x − 1) = 2/(4 x − 1)
+[Solution given in the book: − 1/2]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+5/(2 x − 3) − 1/(x + 3) = 2/(2 x − 3)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+(4 x)/(x − 3) + 4/(x^2 − 2 x − 3) = − 1/(x + 1)
+[Solution given in the book: − 1/4]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+(2 x)/(x − 2) − 15/(x + 4) = 24/(x^2 + 2 x − 8)
+
+=================== REQUEST r000382 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+x/(x − 8) − 8/(x − 1) = 56/(x^2 − 9 x + 8)
+[Solution given in the book: Ø]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+(2 x)/(x − 1) + 9/(3 x − 1) + 11/(3 x^2 − 4 x + 1) = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+(3 x)/(x − 2) − 14/(2 x^2 − x − 6) = 2/(2 x + 3)
+[Solution given in the book: −2, 5/6]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+x/(x − 4) − 4/(x − 5) = − 4/(x^2 − 9 x + 20)
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+(2 x)/(5 + x) − 1/(5 − x) = (2 x)/(x^2 − 25)
+[Solution given in the book: 1/2]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+(2 x)/(2 x + 3) − 1/(2 x − 3) = 6/(9 − 4 x^2)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+1 + 1/(x + 1) = 8/(x − 1) − 16/(x^2 − 1)
+[Solution given in the book: 6]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+1 − 1/(3 x + 5) = (2 x)/(3 x − 5) − (2 ( 6 x + 5 ))/(9 x^2 − 25)
+
+=================== REQUEST r000383 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+x/(x − 2) − 3/(x + 8) = (x + 2)/(x + 8) + (5 ( x + 3 ))/(x^2 + 6 x − 16)
+[Solution given in the book: Ø]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+(2 x)/(x − 10) + 1/(x − 3) = (x + 3)/(x − 10) + (x^2 − 5 x + 5)/(x^2 − 13 x + 30)
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+5/(x^2 + 9 x + 18) + (x + 3)/(x^2 + 7 x + 6) = 5/(x^2 + 4 x + 3)
+[Solution given in the book: −8, 2]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+1/(x^2 + 4 x − 60) + (x − 6)/(x^2 + 16 x + 60) = 1/(x^2 − 36)
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+4/(x^2 + 10 x + 21) + (2 ( x + 3 ))/(x^2 + 6 x − 7) = (x + 7)/(x^2 + 2 x − 3)
+[Solution given in the book: 5]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+(x − 1)/(x^2 − 11 x + 28) + (x − 1)/(x^2 − 5 x + 4) = (x − 4)/(x^2 − 8 x + 7)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+5/(x^2 + 5 x + 4) + (x + 1)/(x^2 + 3 x − 4) = 5/(x^2 − 1)
+[Solution given in the book: −6, 4]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+1/(x^2 − 2 x − 63) + (x − 9)/(x^2 + 10 x + 21) = 1/(x^2 − 6 x − 27)
+
+=================== REQUEST r000384 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+4/(x^2 − 4) + (2 ( x − 2 ))/(x^2 − 4 x − 12) = (x + 2)/(x^2 − 8 x + 12)
+[Solution given in the book: 10]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+(x + 2)/(x^2 − 5 x + 4) + (x + 2)/(x^2 + x − 2) = (x − 1)/(x^2 − 2 x − 8)
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve the following equations involving negative exponents.
+2 x^(− 1) = 2 x^(− 2) − x^(− 1)
+[Solution given in the book: 2/3]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve the following equations involving negative exponents.
+3 + x (( x + 1 ))^(− 1) = 2 (( x + 1 ))^(− 1)
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve the following equations involving negative exponents.
+x^(− 2) − 64 = 0
+[Solution given in the book: ± 1/8]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve the following equations involving negative exponents.
+1 − 4 x^(− 2) = 0
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve the following equations involving negative exponents.
+x − (( x + 2 ))^(− 1) = − 2
+[Solution given in the book: −3, −1]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve the following equations involving negative exponents.
+2 x − 9 (( 2 x − 1 ))^(− 1) = 1
+
+=================== REQUEST r000385 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve the following equations involving negative exponents.
+2 x^(− 2) + (( x − 12 ))^(− 1) = 0
+[Solution given in the book: −6, 4]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve the following equations involving negative exponents.
+− 2 x^(− 2) + 3 (( x + 4 ))^(− 1) = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+5/n = − 3/(n − 2)
+[Solution given in the book: 5/4]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(2 n − 1)/(2 n) = − 1/2
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+− 3 = (5 n + 2)/(3 n)
+[Solution given in the book: − 1/7]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(n + 1)/(2 n − 1) = 1/3
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(x + 2)/(x − 5) = (x + 4)/(x − 2)
+[Solution given in the book: −16]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(x + 1)/(x + 5) = (x − 5)/x
+
+=================== REQUEST r000386 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(2 x + 1)/(6 x − 1) = (x + 5)/(3 x − 2)
+[Solution given in the book: 1/10]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(6 ( 2 x + 3 ))/(4 x − 1) = (3 x)/(x + 2)
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(3 ( x + 1 ))/(1 − x) = (x + 3)/(x + 1)
+[Solution given in the book: −2, 0]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(8 ( x − 2 ))/(x + 1) = (5 − x)/(x − 2)
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(x + 3)/(x + 7) = (x + 3)/(3 ( 5 − x ))
+[Solution given in the book: −3, 2]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(x + 1)/(x + 4) = (− 8 ( x + 4 ))/(x + 7)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Simplify or solve, whichever is appropriate.
+1/x + 2/(x − 3) = − 2/3
+[Solution given in the book: Solve; −3, 3/2]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Simplify or solve, whichever is appropriate.
+1/(x − 3) − 3/4 = 1/x
+
+=================== REQUEST r000387 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Simplify or solve, whichever is appropriate.
+(x − 2)/(3 x − 1) − (2 − x)/x
+[Solution given in the book: Simplify; (( 4 x − 1 ) ( x − 2 ))/(x ( 3 x − 1 ))]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Simplify or solve, whichever is appropriate.
+5/2 + x/(2 x − 1) − 1/(2 x)
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Simplify or solve, whichever is appropriate.
+(x − 1)/(3 x) + 2/(x + 1) − 5/6
+[Solution given in the book: Simplify; − (( x − 2 ) ( 3 x − 1 ))/(6 x ( x + 1 ))]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Simplify or solve, whichever is appropriate.
+(2 x + 1)/(2 x − 3) + 2 = 1/(2 x)
+[Solution given in the book: Solve; 1/2]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Simplify or solve, whichever is appropriate.
+5 − (3 x + 1)/(2 x) + 1/(x + 1)
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the roots of the given function.
+f ( x ) = (2 x − 1)/(x − 1)
+[Solution given in the book: 1/2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the roots of the given function.
+f ( x ) = (3 x + 1)/(x + 2)
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the roots of the given function.
+g ( x ) = (x^2 − 81)/(x^2 − 5 x)
+[Solution given in the book: ±9]
+
+=================== REQUEST r000388 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the roots of the given function.
+g ( x ) = (x^2 − x − 20)/(x^2 − 9)
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the roots of the given function.
+f ( x ) = (4 x^2 − 9)/(2 x − 3)
+[Solution given in the book: − 3/2]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the roots of the given function.
+f ( x ) = (3 x^2 − 2 x − 1)/(x^2 − 1)
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the roots of the given function.
+Given f ( x ) = 1/x + 5 , find x when f ( x ) = 2 .
+[Solution given in the book: x = − 1/3]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the roots of the given function.
+Given f ( x ) = 1/(x − 4) , find x when f ( x ) = 1/2 .
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the roots of the given function.
+Given f ( x ) = 1/(x + 3) + 2 , find x when f ( x ) = 1 .
+[Solution given in the book: x = − 4]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the roots of the given function.
+Given f ( x ) = 1/(x − 2) + 5 , find x when f ( x ) = 3 .
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the x- and y-intercepts.
+f ( x ) = 1/(x + 1) + 4
+[Solution given in the book: x-intercept: ( − 5/4 , 0 ) ; y-intercept: (0, 5)]
+
+=================== REQUEST r000389 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the x- and y-intercepts.
+f ( x ) = 1/(x − 2) − 6
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the x- and y-intercepts.
+f ( x ) = 1/(x − 3) + 2
+[Solution given in the book: x-intercept: ( 5/2 , 0 ) ; y-intercept: ( 0 , 5/3 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the x- and y-intercepts.
+f ( x ) = 1/(x + 1) − 1
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the x- and y-intercepts.
+f ( x ) = 1/x − 3
+[Solution given in the book: x-intercept: ( 1/3 , 0 ) ; y-intercept: none]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the x- and y-intercepts.
+f ( x ) = 1/(x + 5)
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the points where the given functions coincide. (Hint: Find the points where f ( x ) = g ( x ) . )
+f ( x ) = 1/x , g ( x ) = x
+[Solution given in the book: (−1, −1) and (1, 1)]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the points where the given functions coincide. (Hint: Find the points where f ( x ) = g ( x ) . )
+f ( x ) = 1/(x − 2) + 3 , g ( x ) = x + 1
+[Solution given in the book: (1, 2) and (3, 4)]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Find the points where the given functions coincide. (Hint: Find the points where f ( x ) = g ( x ) . )
+f ( x ) = 1/(x + 3) − 1 , g ( x ) = x + 2
+
+=================== REQUEST r000390 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Recall that if | X | = p , then X = − p or X = p . Use this to solve the following absolute value equations.
+| 1/(x + 1) | = 2
+[Solution given in the book: − 3/2 , − 1/2]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Recall that if | X | = p , then X = − p or X = p . Use this to solve the following absolute value equations.
+| (2 x)/(x + 2) | = 1
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Recall that if | X | = p , then X = − p or X = p . Use this to solve the following absolute value equations.
+| (3 x − 2)/(x − 3) | = 4
+[Solution given in the book: 2, 10]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Recall that if | X | = p , then X = − p or X = p . Use this to solve the following absolute value equations.
+| (5 x − 3)/(2 x + 1) | = 3
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Recall that if | X | = p , then X = − p or X = p . Use this to solve the following absolute value equations.
+| (x^2)/(5 x + 6) | = 1
+[Solution given in the book: −3, −2, −1, 6]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Recall that if | X | = p , then X = − p or X = p . Use this to solve the following absolute value equations.
+| (x^2 − 48)/x | = 2
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the given variable.
+Solve for P: w = (P − 2 l)/2
+[Solution given in the book: P = 2 l + 2 w]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the given variable.
+Solve for A: t = (A − P)/(P r)
+
+=================== REQUEST r000391 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the given variable.
+Solve for t: 1/t_1 + 1/t_2 = 1/t
+[Solution given in the book: t = (t_1 t_2)/(t_1 + t_2)]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the given variable.
+Solve for n: P = 1 + r/n
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the given variable.
+Solve for y: m = (y − y_0)/(x − x_0)
+[Solution given in the book: y = m ( x − x_0 ) + y_0]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the given variable.
+Solve for m_1 : F = G (m_1 m_2)/(r^2)
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the given variable.
+Solve for y: x = (2 y − 1)/(y − 1)
+[Solution given in the book: y = (x − 1)/(x − 2)]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the given variable.
+Solve for y: x = (3 y + 2)/(y + 3)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the given variable.
+Solve for y: x = (2 y)/(2 y + 5)
+[Solution given in the book: y = − (5 x)/(2 x − 2)]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the given variable.
+Solve for y: x = (5 y + 1)/(3 y)
+
+=================== REQUEST r000392 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the given variable.
+Solve for x: a/x + c/b = a/c
+[Solution given in the book: x = (a b c)/(a b − c^2)]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the given variable.
+Solve for y: a/y − 1/a = b
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Use algebra to solve the following applications.
+The value in dollars of a tablet computer is given by the function V ( t ) = 460 (( t + 1 ))^(− 1) , where t represents the age of the tablet. Determine the age of the tablet if it is now worth $100.
+[Solution given in the book: 3.6 years old]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Use algebra to solve the following applications.
+The value in dollars of a car is given by the function V ( t ) = 24,000 (( 0.5 t + 1 ))^(− 1) , where t represents the age of the car. Determine the age of the car if it is now worth $6,000.
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the unknowns.
+When 2 is added to 5 times the reciprocal of a number, the result is 12. Find the number.
+[Solution given in the book: 1/2]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the unknowns.
+When 1 is subtracted from 4 times the reciprocal of a number, the result is 11. Find the number.
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the unknowns.
+The sum of the reciprocals of two consecutive odd integers is 12/35 . Find the integers.
+[Solution given in the book: 5, 7]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the unknowns.
+The sum of the reciprocals of two consecutive even integers is 9/40 . Find the integers.
+
+=================== REQUEST r000393 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the unknowns.
+An integer is 4 more than another. If 2 times the reciprocal of the larger is subtracted from 3 times the reciprocal of the smaller, then the result is 1/8 . Find the integers.
+[Solution given in the book: {−8, −4} and {12, 16}]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the unknowns.
+An integer is 2 more than twice another. If 2 times the reciprocal of the larger is subtracted from 3 times the reciprocal of the smaller, then the result is 5/14 . Find the integers.
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the unknowns.
+If 3 times the reciprocal of the larger of two consecutive integers is subtracted from 2 times the reciprocal of the smaller, then the result is 1/2 . Find the two integers.
+[Solution given in the book: {1, 2} or {−4, −3}]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the unknowns.
+If 3 times the reciprocal of the smaller of two consecutive integers is subtracted from 7 times the reciprocal of the larger, then the result is 1/2 . Find the two integers.
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the unknowns.
+A positive integer is 5 less than another. If the reciprocal of the smaller integer is subtracted from 3 times the reciprocal of the larger, then the result is 1/12 . Find the two integers.
+[Solution given in the book: {4, 9} or {15, 20}]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Solving Literal Equations)
+Shared instruction: Solve for the unknowns.
+A positive integer is 6 less than another. If the reciprocal of the smaller integer is subtracted from 10 times the reciprocal of the larger, then the result is 3/7 . Find the two integers.
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Explain how we can tell the difference between a rational expression and a rational equation. How do we treat them differently? Give an example of each.
+[Solution given in the book: Answer may vary]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Research and discuss reasons why multiplying both sides of a rational equation by the LCD sometimes produces extraneous solutions.
+
+=================== REQUEST r000394 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Sally traveled 15 miles on the bus and then another 72 miles on a train. The train was 18 miles per hour faster than the bus, and the total trip took 2 hours. What was the average speed of the train?
+[Solution given in the book: First, identify the unknown quantity and organize the data.
+Let x represent the average speed (in miles per hour) of the bus.
+Let x + 18 represent the average speed of the train.
+[image]
+To avoid introducing two more variables for the time column, use the formula t = D/r . The time for each leg of the trip is calculated as follows:
+[T i m e s p e n t o n t h e b u s :, , t, =, D/r, =, 15/x; T i m e s p e n t o n t h e t r a i n :, , t, =, D/r, =, 72/(x + 18)]
+Use these expressions to complete the chart.
+[image]
+The algebraic setup is defined by the time column. Add the time spent on each leg o]
+--- Exercise 2 (placement: worked example; group: Example 2)
+A boat can average 12 miles per hour in still water. On a trip downriver the boat was able to travel 29 miles with the current. On the return trip the boat was only able to travel 19 miles in the same amount of time against the current. What was the speed of the current?
+[Solution given in the book: First, identify the unknown quantities and organize the data.
+Let c represent the speed of the river current.
+Next, organize the given data in a chart. Traveling downstream, the current will increase the speed of the boat, so it adds to the average speed of the boat. Traveling upstream, the current slows the boat, so it will subtract from the average speed of the boat.
+[image]
+Use the formula t = D/r to fill in the time column.
+[t r i p d o w n r i v e r :, , , t, =, D/r, =, 29/(12 + c); t r i p u p r i v e r :, , , t, =, D/r, =, 19/(12 − c)]
+[image]
+Because the boat traveled the same amount o]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Joe can paint a typical room in 2 hours less time than Mark. If Joe and Mark can paint 5 rooms working together in a 12 hour shift, how long does it take each to paint a single room?
+[Solution given in the book: Let x represent the time it takes Mark to paint a typical room.
+Let x − 2 represent the time it takes Joe to paint a typical room.
+Therefore, Mark’s individual work-rate is 1/x rooms per hour and Joe’s is 1/(x − 2) rooms per hour. Both men worked for 12 hours. We can organize the data in a chart, just as we did with distance problems.
+[image]
+Working together, they can paint 5 total rooms in 12 hours. This leads us to the following algebraic setup:
+12/(x − 2) + 12/x = 5
+Multiply both sides by the LCD, x ( x − 2 ) .
+[x ( x − 2 ) ⋅ ( 12/(x − 2) + 12/x ), =, x ( x − 2 ) ⋅ 5; x ( x − 2 ) ⋅ 12/(x −]
+--- Exercise 4 (placement: worked example; group: Example 4)
+It takes Bill twice as long to lay a tile floor by himself as it does Manny. After working together with Bill for 4 hours, Manny was able to complete the job in 2 additional hours. How long would it have taken Manny working alone?
+[Solution given in the book: Let x represent the time it takes Manny to lay the floor alone.
+Let 2x represent the time it takes Bill to lay the floor alone.
+Manny’s work rate is 1/x of the floor per hour and Bill’s work rate is 1/(2 x) . Bill worked on the job for 4 hours and Manny worked on the job for 6 hours.
+[image]
+This leads us to the following algebraic setup:
+1/x ⋅ 6 + 1/(2 x) ⋅ 4 = 1
+Solve.
+[6/x + 4/(2 x), =, 1; x ⋅ ( 6/x + 2/x ), =, x ⋅ 1; 6 + 2, =, x; 8, =, x]
+Answer: It would have taken Manny 8 hours to complete the floor by himself.]
+--- Exercise 5 (placement: worked example; group: Example 5)
+An object’s weight on Earth varies directly to its weight on the Moon. If a man weighs 180 pounds on Earth, then he will weigh 30 pounds on the Moon. Set up an algebraic equation that expresses the weight on Earth in terms of the weight on the Moon and use it to determine the weight of a woman on the Moon if she weighs 120 pounds on Earth.
+[Solution given in the book: Let y represent weight on Earth.
+Let x represent weight on the Moon.
+We are given that the “weight on Earth varies directly to the weight on the Moon.”
+y = k x
+To find the constant of variation k, use the given information. A 180-lb man on Earth weighs 30 pounds on the Moon, or y = 180 when x = 30 .
+180 = k ⋅ 30
+Solve for k.
+[180/30, =, k; 6, =, k]
+Next, set up a formula that models the given information.
+y = 6 x
+This implies that a person’s weight on Earth is 6 times his weight on the Moon. To answer the question, use the woman’s weight on Earth, y = 120 lbs, and solve for x.
+[120, =, 6 x; 12]
+--- Exercise 6 (placement: worked example; group: Example 6)
+The weight of an object varies inversely as the square of its distance from the center of Earth. If an object weighs 100 pounds on the surface of Earth (approximately 4,000 miles from the center), how much will it weigh at 1,000 miles above Earth’s surface?
+[Solution given in the book: Let w represent the weight of the object.
+Let d represent the object’s distance from the center of Earth.
+Since “w varies inversely as the square of d,” we can write
+w = k/(d^2)
+Use the given information to find k. An object weighs 100 pounds on the surface of Earth, approximately 4,000 miles from the center. In other words, w = 100 when d = 4,000:
+100 = k/((( 4,000 ))^2)
+Solve for k.
+[(( 4,000 ))^2 ⋅ 100, =, (( 4,000 ))^2 ⋅ k/((( 4,000 ))^2); 1,600,000,000, =, k; 1.6 × 10^9, =, k]
+Therefore, we can model the problem with the following formula:
+w = (1.6 × 10^9)/(d^2)
+To use the formula to find]
+--- Exercise 7 (placement: worked example; group: Example 7)
+The area of an ellipse varies jointly as a, half of the ellipse’s major axis, and b, half of the ellipse’s minor axis as pictured. If the area of an ellipse is 300 π cm^2 , where a = 10 cm and b = 30 cm , what is the constant of proportionality? Give a formula for the area of an ellipse.
+[image]
+[Solution given in the book: If we let A represent the area of an ellipse, then we can use the statement “area varies jointly as a and b” to write
+A = k a b
+To find the constant of variation k, use the fact that the area is 300 π when a = 10 and b = 30 .
+[300 π, =, k ( 10 ) ( 30 ); 300 π, =, 300 k; π, =, k]
+Therefore, the formula for the area of an ellipse is
+A = π a b
+Answer: The constant of proportionality is π and the formula for the area of an ellipse is A = a b π .]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+Every morning Jim spends 1 hour exercising. He runs 2 miles and then he bikes 16 miles. If Jim can bike twice as fast as he can run, at what speed does he average on his bike?
+[Solution given in the book: 20 miles per hour]
+
+=================== REQUEST r000395 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+Sally runs 3 times as fast as she walks. She ran for 3/4 of a mile and then walked another 3 1/2 miles. The total workout took 1 1/2 hours. What was Sally’s average walking speed?
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+On a business trip, an executive traveled 720 miles by jet and then another 80 miles by helicopter. If the jet averaged 3 times the speed of the helicopter, and the total trip took 4 hours, what was the average speed of the jet?
+[Solution given in the book: 240 miles per hour]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+A triathlete can run 3 times as fast as she can swim and bike 6 times as fast as she can swim. The race consists of a 1/4 mile swim, 3 mile run, and a 12 mile bike race. If she can complete all of these events in 1 5/8 hour, then how fast can she swim, run and bike?
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+On a road trip, Marty was able to drive an average 4 miles per hour faster than George. If Marty was able to drive 39 miles in the same amount of time George drove 36 miles, what was Marty’s average speed?
+[Solution given in the book: 52 miles per hour]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+The bus is 8 miles per hour faster than the trolley. If the bus travels 9 miles in the same amount of time the trolley can travel 7 miles, what is the average speed of each?
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+Terry decided to jog the 5 miles to town. On the return trip, she walked the 5 miles home at half of the speed that she was able to jog. If the total trip took 3 hours, what was her average jogging speed?
+[Solution given in the book: 5 miles per hour]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+James drove the 24 miles to town and back in 1 hour. On the return trip, he was able to average 20 miles per hour faster than he averaged on the trip to town. What was his average speed on the trip to town?
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+A light aircraft was able to travel 189 miles with a 14 mile per hour tailwind in the same time it was able to travel 147 miles against it. What was the speed of the aircraft in calm air?
+[Solution given in the book: 112 miles per hour]

@@ -1,0 +1,700 @@
+PACKET p001.txt: 17 requests, 118 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000035 (2 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Civil Liberties
+Section: Civil Liberties in the Information Age
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. Which civil liberty is vital to media operations and why?
+2. Why are civil liberties vulnerable to media frames?
+3. Why is the media’s depiction of civil liberties ambivalent?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How do the television programs and movies you have seen about the legal system treat the issue of civil liberties? Who are the heroes of these shows, and what are they fighting for?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+To what extent do you think there is a tradeoff between civil liberties and law and order? To what extent is it possible to protect individual rights and maintain civil order at the same time?
+
+=================== REQUEST r000036 (3 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Civil Rights
+Section: Civil Rights in the Information Age
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. How do media portrayals of civil rights activities vary?
+2. How and why do civil rights organizers exert pressure on media outlets?
+3. How are new media being used to serve the interests of civil rights groups and raise awareness of civil rights issues?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What do you think makes people sympathetic to discrimination claims? What makes them more likely to dismiss them?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How are people of the same race, gender, sexual orientation, or disability as you portrayed in the media? Do you think they are portrayed realistically?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Do you support any civil rights groups? How do these groups use the media to bring attention to their cause?
+
+=================== REQUEST r000301 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Solving Absolute Value Equations and Inequalities
+
+Learning objectives of this section:
+1. Review the definition of absolute value.
+2. Solve absolute value equations.
+3. Solve absolute value inequalities.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| x + 12 | = 0
+[Solution given in the book: −12]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| x + 8 | = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| x + 6 | = − 1
+[Solution given in the book: Ø]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 2 y − 1 | = 13
+[Solution given in the book: −6, 7]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 3 y − 5 | = 16
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| − 5 t + 1 | = 6
+[Solution given in the book: −1, 7/5]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| − 6 t + 2 | = 8
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 1/2 x − 2/3 | = 1/6
+[Solution given in the book: 1, 5/3]
+
+=================== REQUEST r000303 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Solving Absolute Value Equations and Inequalities
+
+Learning objectives of this section:
+1. Review the definition of absolute value.
+2. Solve absolute value equations.
+3. Solve absolute value inequalities.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+4 − | 2 x − 3 | = 4
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+3 | x − 8 | + 4 = 25
+[Solution given in the book: 1, 15]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+2 | x + 6 | − 3 = 17
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+9 + 5 | x − 1 | = 4
+[Solution given in the book: Ø]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+11 + 6 | x − 4 | = 5
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+8 − 2 | x + 1 | = 4
+[Solution given in the book: −3, 1]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+12 − 5 | x − 2 | = 2
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+1/2 | x − 5 | − 2/3 = − 1/6
+[Solution given in the book: 4, 6]
+
+=================== REQUEST r000305 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Solving Absolute Value Equations and Inequalities
+
+Learning objectives of this section:
+1. Review the definition of absolute value.
+2. Solve absolute value equations.
+3. Solve absolute value inequalities.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 8 x − 3 | = | 7 x − 12 |
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 5 y + 8 | = | 2 y + 3 |
+[Solution given in the book: − 5/3 , − 11/7]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 7 y + 2 | = | 5 y − 2 |
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 5 ( x − 2 ) | = | 3 x |
+[Solution given in the book: 5/4 , 5]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 3 ( x + 1 ) | = | 7 x |
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 2/3 x + 1/2 | = | 3/2 x − 1/3 |
+[Solution given in the book: − 1/13 , 1]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 3/5 x − 5/2 | = | 1/2 x + 2/5 |
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 1.5 t − 3.5 | = | 2.5 t + 0.5 |
+[Solution given in the book: −4, 0.75]
+
+=================== REQUEST r000325 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+2/3 | 2 x − 1/2 | + 1/3 = 2
+[Solution given in the book: −1, 3/2]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+1/4 | x + 5/2 | − 2 = 1/8
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+| 3 x − 9 | = | 4 x + 3 |
+[Solution given in the book: −12, 6/7]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+| 9 x − 7 | = | 3 + 8 x |
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+| 2 x + 3 | < 1
+[Solution given in the book: ( − 2 , − 1 ) ;
+
+[image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+| 10 x − 15 | ≤ 25
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+| 6 x − 1 | ≤ 11
+[Solution given in the book: [ − 5/3 , 2 ] ;
+
+[image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+| x − 12 | > 7
+
+=================== REQUEST r000345 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Determine whether or not ( − 2 , 3/4 ) is a solution to { [2 x − 8 y = − 10; 3 x + 4 y = − 3] .
+[Solution given in the book: Yes]
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Determine whether or not ( − 3 , 2 , − 5 ) is a solution to { [x − y + 2 z = − 15; 2 x − 3 y + z = − 17; 3 x + 5 y − 2 z = 10] .
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve by graphing.
+{ [x − y = − 5; x + y = − 3]
+[Solution given in the book: (−4, 1)]
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve by graphing.
+{ [6 x − 8 y = 48; 1/2 x − 2/3 y = 1]
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve by graphing.
+{ [1/2 x + y = − 6; − 2 x − 4 y = 24]
+[Solution given in the book: ( x , − 1/2 x − 6 )]
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve by substitution.
+{ [x − 8 y = 10; 3 x + 2 y = 17]
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve by substitution.
+{ [3/2 x − 1/6 y = − 23/2; 3/8 x + 5/6 y = − 11/2]
+[Solution given in the book: (−8, −3)]
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve by substitution.
+{ [5 x − y = 15; 2 x − 2/5 y = 6]
+
+=================== REQUEST r000348 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use algebra to solve the following.
+A mechanic wishes to mix 6 gallons of a 22% antifreeze solution. In stock he has a 60% and an 80% antifreeze concentrate. Water is to be added in the amount that is equal to twice the amount of both concentrates combined. How much water is needed?
+[Solution given in the book: 4 gallons of water is needed.]
+
+=================== REQUEST r000349 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Find the GCF of 25 x^7 y^2 z and 15 x^3 y^4 z^2 .
+[Solution given in the book: Begin by finding the GCF of the coefficients. In this case, 25 = 5 ⋅ 5 and 15 = 3 ⋅ 5 . It should be clear that
+GCF ( 25 , 15 ) = 5
+Next determine the common variable factors with the smallest exponents.
+25 x^7 y^2 z and 15 x^3 y^4 z^2
+The common variable factors are x^3 , y^2 , and z . Therefore, given the two monomials,
+GCF = 5 x^3 y^2 z
+Answer: 5 x^3 y^2 z]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Determine the GCF of the following three expressions: 12 a^5 b^2 (( a + b ))^5 , 60 a^4 b^3 c (( a + b ))^3 , and 24 a^2 b^7 c^3 (( a + b ))^2 .
+[Solution given in the book: Begin by finding the GCF of the coefficients. To do this, determine the prime factorization of each and then multiply the common factors with the smallest exponents.
+[12, =, 2^2 ⋅ 3; 60, =, 2^2 ⋅ 3 ⋅ 5; 24, =, 2^3 ⋅ 3]
+Therefore, the GCF of the coefficients of the three monomials is
+GCF ( 12 , 60 , 24 ) = 2^2 ⋅ 3 = 12
+Next, determine the common factors of the variables.
+12 a^5 b^2 (( a + b ))^5 and 60 a^4 b^3 c (( a + b ))^3 and 24 a^2 b^7 c^3 (( a + b ))^2
+The variable factors in common are a^2 , b^2 , and (( a + b ))^2 . Therefore,
+GCF = 12 ⋅ a^2 ⋅ b^2 ⋅ (( a + b ))^2
+Note that the variable ]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Factor out the GCF: 18 x^7 − 30 x^5 + 6 x^3 .
+[Solution given in the book: In this case, the GCF(18, 30, 6) = 6, and the common variable factor with the smallest exponent is x^3 . The GCF of the polynomial is 6 x^3 .
+18 x^7 − 30 x^5 + 6 x^3 = 6 x^3 ( ? )
+The missing factor can be found by dividing each term of the original expression by the GCF.
+(18 x^7)/(6 x^3) = 3 x^4 (− 30 x^5)/(6 x^3) = − 5 x^2 (+ 6 x^3)/(6 x^3) = + 1
+Apply the distributive property (in reverse) using the terms found in the previous step.
+18 x^7 − 30 x^5 + 6 x^3 = 6 x^3 ( 3 x^4 − 5 x^2 + 1 )
+If the GCF is the same as one of the terms, then, after the GCF is factored out, a constant term 1 will re]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Factor out the GCF: 27 x^5 y^5 z + 54 x^5 y z − 63 x^3 y^4 .
+[Solution given in the book: The GCF of the terms is 9 x^3 y . The last term does not have a variable factor of z, and thus z cannot be a part of the greatest common factor. If we divide each term by 9 x^3 y , we obtain
+(27 x^5 y^5 z)/(9 x^3 y) = 3 x^2 y^4 z (54 x^5 y z)/(9 x^3 y) = 6 x^2 z (− 63 x^3 y^4)/(9 x^3 y) = − 7 y^3
+and can write
+[27 x^5 y^5 z + 54 x^5 y z − 63 x^3 y^4, =, 9 x^3 y ( ? ); , =, 9 x^3 y ( 3 x^2 y^4 z + 6 x^2 z − 7 y^3 )]
+Answer: 9 x^3 y ( 3 x^2 y^4 z + 6 x^2 z − 7 y^3 )]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Factor: 7 x ( 3 x − 2 ) − ( 3 x − 2 ) .
+[Solution given in the book: Begin by rewriting the second term − ( 3 x − 2 ) as − 1 ( 3 x − 2 ) . Next, consider ( 3 x − 2 ) as a common binomial factor and factor it out as follows:
+[7 x ( 3 x − 2 ) − ( 3 x − 2 ), =, 7 x ( 3 x − 2 ) − 1 ( 3 x − 2 ); , =, ( 3 x − 2 ) ( ? ); , =, ( 3 x − 2 ) ( 7 x − 1 )]
+Answer: ( 3 x − 2 ) ( 7 x − 1 )]
+--- Exercise 6 (placement: worked example; group: Example 6)
+Factor by grouping: 24 a^4 − 18 a^3 − 20 a + 15 .
+[Solution given in the book: The GCF for the first group is 6 a^3 . We have to choose 5 or −5 to factor out of the second group.
+[image]
+Factoring out +5 does not result in a common binomial factor. If we choose to factor out −5, then we obtain a common binomial factor and can proceed. Note that when factoring out a negative number, we change the signs of the factored terms.
+[image]
+Answer: ( 4 a − 3 ) ( 6 a^3 − 5 ) . Check by multiplying; this is left to the reader as an exercise.]
+--- Exercise 7 (placement: worked example; group: Example 7)
+Factor: a b − 2 a^2 b + a^3 − 2 b^2 .
+[Solution given in the book: Simply factoring the GCF out of the first group and last group does not yield a common binomial factor.
+[image]
+We must rearrange the terms, searching for a grouping that produces a common factor. In this example, we have a workable grouping if we switch the terms a^3 and a b .
+[image]
+Answer: ( a − 2 b ) ( a^2 + b )]
+--- Exercise 8 (placement: worked example; group: Example 8)
+Factor: x^2 − 9 y^2 .
+[Solution given in the book: Identify the binomial as difference of squares and determine the square factors of each term.
+[image]
+Here we can write
+x^2 − 9 y^2 = (( x ))^2 − (( 3 y ))^2
+Substitute into the difference of squares formula where a = x and b = 3 y .
+[a^2 − b^2, =, (, a, +, b, ), (, a, −, b, ); , , , ↓, , ↓, , , ↓, , ↓, ; x^2 − 9 y^2, =, (, x, +, 3 y, ), (, x, −, 3 y, )]
+Multiply to check.
+[( x + 3 y ) ( x − 3 y ), =, x^2 − 3 x y + 3 y x − 9 y^2; , =, x^2 − 3 x y + 3 x y − 9 y^2; , =, x^2 − 9 y^2 ✓]
+Answer: ( x + 3 y ) ( x − 3 y )]
+
+=================== REQUEST r000360 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+y^2 − (( 2 y + 1 ))^2
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+(( 2 x + 5 ))^2 − (( x − 3 ))^2
+[Solution given in the book: ( 3 x + 2 ) ( x + 8 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+(( 3 x − 1 ))^2 − (( 2 x − 3 ))^2
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+81 x^4 − 1
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^4 y^4 − 1
+[Solution given in the book: ( x^2 y^2 + 1 ) ( x y + 1 ) ( x y − 1 )]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^8 − y^8
+[Solution given in the book: ( x^4 + y^4 ) ( x^2 + y^2 ) ( x + y ) ( x − y )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+y^8 − 1
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^(2 n) − y^(2 n)
+[Solution given in the book: ( x^n + y^n ) ( x^n − y^n )]
+
+=================== REQUEST r000369 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^4 − 8 x^2 − 48
+[Solution given in the book: ( x^2 + 4 ) ( x^2 − 12 )]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^4 + 25 x^2 + 24
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+y^4 − 20 y^2 + 100
+[Solution given in the book: (( y^2 − 10 ))^2]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+y^4 + 14 y^2 + 49
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^4 + 3 x^2 y^2 + 2 y^4
+[Solution given in the book: ( x^2 + y^2 ) ( x^2 + 2 y^2 )]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^4 − 8 x^2 y^2 + 15 y^4
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+a^4 b^4 − 4 a^2 b^2 + 4
+[Solution given in the book: (( a^2 b^2 − 2 ))^2]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+a^4 + 6 a^2 b^2 + 9 b^4
+
+=================== REQUEST r000370 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^6 − 18 x^3 − 40
+[Solution given in the book: ( x^3 − 20 ) ( x^3 + 2 )]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^6 + 18 x^3 + 45
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^6 − x^3 y^3 − 6 y^6
+[Solution given in the book: ( x^3 + 2 y^3 ) ( x^3 − 3 y^3 )]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^6 + x^3 y^3 − 20 y^6
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^6 y^6 + 2 x^3 y^3 − 15
+[Solution given in the book: ( x^3 y^3 − 3 ) ( x^3 y^3 + 5 )]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^6 y^6 + 16 x^3 y^3 + 48
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^(2 n) + 12 x^n + 32
+[Solution given in the book: ( x^n + 4 ) ( x^n + 8 )]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^(2 n) + 41 x^n + 40
+
+=================== REQUEST r000374 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+7 (( x − y ))^2 + 15 ( x − y ) − 18
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+7 x^4 − 22 x^2 + 3
+[Solution given in the book: ( x^2 − 3 ) ( 7 x^2 − 1 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+5 x^4 − 41 x^2 + 8
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+4 y^6 − 3 y^3 − 10
+[Solution given in the book: ( y^3 − 2 ) ( 4 y^3 + 5 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+12 y^6 + 4 y^3 − 5
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+5 a^4 b^4 − a^2 b^2 − 18
+[Solution given in the book: ( a^2 b^2 − 2 ) ( 5 a^2 b^2 + 9 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+21 a^4 b^4 + 5 a^2 b^2 − 4
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+6 x^6 y^6 + 17 x^3 y^3 + 10
+[Solution given in the book: ( 6 x^3 y^3 + 5 ) ( x^3 y^3 + 2 )]
+
+=================== REQUEST r000385 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve the following equations involving negative exponents.
+2 x^(− 2) + (( x − 12 ))^(− 1) = 0
+[Solution given in the book: −6, 4]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve the following equations involving negative exponents.
+− 2 x^(− 2) + 3 (( x + 4 ))^(− 1) = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+5/n = − 3/(n − 2)
+[Solution given in the book: 5/4]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(2 n − 1)/(2 n) = − 1/2
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+− 3 = (5 n + 2)/(3 n)
+[Solution given in the book: − 1/7]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(n + 1)/(2 n − 1) = 1/3
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(x + 2)/(x − 5) = (x + 4)/(x − 2)
+[Solution given in the book: −16]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve by cross multiplying.
+(x + 1)/(x + 5) = (x − 5)/x
+
+=================== REQUEST r000395 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+Sally runs 3 times as fast as she walks. She ran for 3/4 of a mile and then walked another 3 1/2 miles. The total workout took 1 1/2 hours. What was Sally’s average walking speed?
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+On a business trip, an executive traveled 720 miles by jet and then another 80 miles by helicopter. If the jet averaged 3 times the speed of the helicopter, and the total trip took 4 hours, what was the average speed of the jet?
+[Solution given in the book: 240 miles per hour]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+A triathlete can run 3 times as fast as she can swim and bike 6 times as fast as she can swim. The race consists of a 1/4 mile swim, 3 mile run, and a 12 mile bike race. If she can complete all of these events in 1 5/8 hour, then how fast can she swim, run and bike?
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+On a road trip, Marty was able to drive an average 4 miles per hour faster than George. If Marty was able to drive 39 miles in the same amount of time George drove 36 miles, what was Marty’s average speed?
+[Solution given in the book: 52 miles per hour]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+The bus is 8 miles per hour faster than the trolley. If the bus travels 9 miles in the same amount of time the trolley can travel 7 miles, what is the average speed of each?
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+Terry decided to jog the 5 miles to town. On the return trip, she walked the 5 miles home at half of the speed that she was able to jog. If the total trip took 3 hours, what was her average jogging speed?
+[Solution given in the book: 5 miles per hour]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+James drove the 24 miles to town and back in 1 hour. On the return trip, he was able to average 20 miles per hour faster than he averaged on the trip to town. What was his average speed on the trip to town?
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+A light aircraft was able to travel 189 miles with a 14 mile per hour tailwind in the same time it was able to travel 147 miles against it. What was the speed of the aircraft in calm air?
+[Solution given in the book: 112 miles per hour]
+
+=================== REQUEST r000399 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+The volume V of a sphere varies directly as the cube of its radius r.
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+The volume V of a given mass of gas is inversely proportional to the pressure p exerted on it.
+[Solution given in the book: V = k/p]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+Every particle of matter in the universe attracts every other particle with a force F that is directly proportional to the product of the masses m_1 and m_2 of the particles, and it is inversely proportional to the square of the distance d between them.
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+Simple interest I is jointly proportional to the annual interest rate r and the time t in years a fixed amount of money is invested.
+[Solution given in the book: I = k r t]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+The time t it takes an object to fall is directly proportional to the square root of the distance d it falls.
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies directly as x, and y = 30 when x = 6.
+[Solution given in the book: y = 5 x]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies directly as x, and y = 52 when x = 4.
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y is directly proportional to x, and y = 12 when x = 3.
+[Solution given in the book: y = 4 x]
+
+=================== REQUEST r000408 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+Divide: (1 − 5 i)/(4 + i) .
+[Solution given in the book: [(1 − 5 i)/(4 + i), =, (( 1 − 5 i ))/(( 4 + i )) ⋅ (( 4 − i ))/(( 4 − i )); , =, (4 − i − 20 i + 5 i^2)/(4^2 + 1^2); , =, (4 − 21 i + 5 ( − 1 ))/(16 + 1); , =, (4 − 21 i − 5)/17; , =, (− 1 − 21 i)/17; , =, − 1/17 − 21/17 i]
+Answer: − 1/17 − 21/17 i]
+--- Exercise 2 (placement: worked example; group: Example 10)
+Divide: (8 − 3 i)/(2 i) .
+[Solution given in the book: Here we can think of 2 i = 0 + 2 i and thus we can see that its conjugate is − 2 i = 0 − 2 i .
+[(8 − 3 i)/(2 i), =, (( 8 − 3 i ))/(( 2 i )) ⋅ (( − 2 i ))/(( − 2 i )); , =, (− 16 i + 6 i^2)/(− 4 i^2); , =, (− 16 i + 6 ( − 1 ))/(− 4 ( − 1 )); , =, (− 16 i − 6)/4; , =, (− 6 − 16 i)/4; , =, (− 6)/4 − (16 i)/4; , =, − 3/2 − 4 i]
+Because the denominator is a monomial, we could multiply numerator and denominator by 1 in the form of i/i and save some steps reducing in the end.
+[(8 − 3 i)/(2 i), =, (( 8 − 3 i ))/(( 2 i )) ⋅ i/i; , =, (8 i − 3 i^2)/(2 i^2); , =, (8 i − 3 ( − 1 ))/(2 ( − 1 )); , =, (8 i ]
+--- Exercise 3 (placement: worked example; group: Example 11)
+Multiply: sqrt(− 6) ⋅ sqrt(− 15) .
+[Solution given in the book: Begin by writing the radicals in terms of the imaginary unit i.
+sqrt(− 6) ⋅ sqrt(− 15) = i sqrt(6) ⋅ i sqrt(15)
+Now the radicands are both positive and the product rule for radicals applies.
+[sqrt(− 6) ⋅ sqrt(− 15), =, i sqrt(6) ⋅ i sqrt(15); , =, i^2 sqrt(6 ⋅ 15); , =, ( − 1 ) sqrt(90); , =, ( − 1 ) sqrt(9 ⋅ 10); , =, ( − 1 ) ⋅ 3 ⋅ sqrt(10); , =, − 3 sqrt(10)]
+Answer: − 3 sqrt(10)]
+--- Exercise 4 (placement: worked example; group: Example 12)
+Multiply: sqrt(− 10) ( sqrt(− 6) − sqrt(10) ) .
+[Solution given in the book: Begin by writing the radicals in terms of the imaginary unit i and then distribute.
+[sqrt(− 10) ( sqrt(− 6) − sqrt(10) ), =, i sqrt(10) ( i sqrt(6) − sqrt(10) ); , =, i^2 sqrt(60) − i sqrt(100); , =, ( − 1 ) sqrt(4 ⋅ 15) − i sqrt(100); , =, ( − 1 ) ⋅ 2 ⋅ sqrt(15) − i ⋅ 10; , =, − 2 sqrt(15) − 10 i]
+Answer: − 2 sqrt(15) − 10 i]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+sqrt(− 81)
+[Solution given in the book: 9 i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+sqrt(− 64)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+− sqrt(− 4)
+[Solution given in the book: − 2 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+− sqrt(− 36)

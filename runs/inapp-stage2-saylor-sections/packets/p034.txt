@@ -1,0 +1,1063 @@
+PACKET p034.txt: 25 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000662 (7 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: The Least Squares Regression Line
+
+Learning objectives of this section:
+1. To learn how to measure how well a straight line fits a collection of data.
+2. To learn how to construct the least squares regression line, the straight line that best fits a collection of data.
+3. To learn the meaning of the slope of the least squares regression line.
+4. To learn how to use the least squares regression line to estimate the response variable y in terms of the predictor variable x.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 21 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) The 28-day strength of concrete used on a certain job must be at least 3,200 psi. If the 3-day strength is 1,300 psi, would we anticipate that the concrete will be sufficiently strong on the 28th day? Explain fully.
+[Solution given in the book: (a) hat(y) = 2.550 x + 1.993 ,
+(b) Predicted 28-day strength is 3,514 psi; sufficiently strong]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 22 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) If the power facility is called upon to provide more than 95 million watt-hours tomorrow then energy will have to be purchased from elsewhere at a premium. The forecast is for an average temperature of 42 degrees. Should the company plan on purchasing power at a premium?
+--- Exercise 3 (placement: end of section practice; group: Exercises > Additional Exercises)
+Verify that no matter what the data are, the least squares regression line always passes through the point with coordinates ( bar(x) , bar(y) ) . Hint: Find the predicted value of y when x = bar(x) .
+--- Exercise 4 (placement: end of section practice; group: Exercises > Additional Exercises)
+In Exercise 1 you computed the least squares regression line for the data in Exercise 1 of Section 10.2 "The Linear Correlation Coefficient".
+
+(a) Reverse the roles of x and y and compute the least squares regression line for the new data set
+
+[x, 2, 4, 6, 5, 9; y, 0, 1, 3, 5, 8]
+(b) Interchanging x and y corresponds geometrically to reflecting the scatter plot in a 45-degree line. Reflecting the regression line for the original data the same way gives a line with the equation hat(y) = 1.346 x − 3.600 . Is this the equation that you got in part (a)? Can you figure out why not? Hint: Think about how x and y are treated differently geometrically in the computation of the goodness of fit.
+(c) Compute S S E for each line and see if they fit the same, or if one fits the data better than the other.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 1 lists the SAT scores and GPAs of 1,000 students.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data1.xls
+
+(a) Compute the least squares regression line with SAT score as the independent variable (x) and GPA as the dependent variable (y).
+(b) Interpret the meaning of the slope (hat(β))_1 of regression line in the context of problem.
+(c) Compute S S E , the measure of the goodness of fit of the regression line to the sample data.
+(d) Estimate the GPA of a student whose SAT score is 1350.
+[Solution given in the book: (a) hat(y) = 0.0016 x + 0.022
+(b) On average, every 100 point increase in SAT score adds 0.16 point to the GPA.
+(c) S S E = 432.10
+(d) hat(y) = 2.182]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 12 lists the golf scores on one round of golf for 75 golfers first using their own original clubs, then using clubs of a new, experimental design (after two months of familiarization with the new clubs).
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data12.xls
+
+(a) Compute the least squares regression line with scores using the original clubs as the independent variable (x) and scores using the new clubs as the dependent variable (y).
+(b) Interpret the meaning of the slope (hat(β))_1 of regression line in the context of problem.
+(c) Compute S S E , the measure of the goodness of fit of the regression line to the sample data.
+(d) Estimate the score with the new clubs of a golfer whose score with the old clubs is 73.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 13 records the number of bidders and sales price of a particular type of antique grandfather clock at 60 auctions.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data13.xls
+
+(a) Compute the least squares regression line with the number of bidders present at the auction as the independent variable (x) and sales price as the dependent variable (y).
+(b) Interpret the meaning of the slope (hat(β))_1 of regression line in the context of problem.
+(c) Compute S S E , the measure of the goodness of fit of the regression line to the sample data.
+(d) Estimate the sales price of a clock at an auction at which the number of bidders is seven.
+[Solution given in the book: (a) hat(y) = 116.62 x + 6955.1
+(b) On average, every 1 additional bidder at an auction raises the price by 116.62 dollars.
+(c) S S E = 1850314.08
+(d) hat(y) = 7771.44]
+
+=================== REQUEST r000663 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: The Coefficient of Determination
+
+Learning objectives of this section:
+1. To learn what the coefficient of determination is, how to compute it, and what it tells us about the relationship between two variables x and y.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 10)
+The value of used vehicles of the make and model discussed in Note 10.19 "Example 3" in Section 10.4 "The Least Squares Regression Line" varies widely. The most expensive automobile in the sample in Table 10.3 "Data on Age and Value of Used Automobiles of a Specific Make and Model" has value $30,500, which is nearly half again as much as the least expensive one, which is worth $20,400. Find the proportion of the variability in value that is accounted for by the linear relationship between age and value.
+[Solution given in the book: The proportion of the variability in value y that is accounted for by the linear relationship between it and age x is given by the coefficient of determination, r^2. Since the correlation coefficient r was already computed in Note 10.19 "Example 3" as r = − 0.819 , r^2 = (( − 0.819 ))^2 = 0.671 . About 67% of the variability in the value of this vehicle can be explained by its age.]
+--- Exercise 2 (placement: worked example; group: Example 11)
+Use each of the three formulas for the coefficient of determination to compute its value for the example of ages and values of vehicles.
+[Solution given in the book: In Note 10.19 "Example 3" in Section 10.4 "The Least Squares Regression Line" we computed the exact values
+S S_(x x) = 14 S S_(x y) = − 28.7 S S_(y y) = 87.781 (hat(β))_1 = − 2.05
+In Note 10.24 "Example 5" in Section 10.4 "The Least Squares Regression Line" we computed the exact value
+S S E = 28.946
+Inserting these values into the formulas in the definition, one after the other, gives
+[r^2, =, (S S_(y y) − S S E)/(S S_(y y)) = (87.781 − 28.946)/87.781 = 0.6702475479; r^2, =, (S S_(x y)^2)/(S S_(x x) S S_(y y)) = ((( − 28.7 ))^2)/(( 14 ) ( 87.781 )) = 0.6702475479; r^2, =, (hat(β))_1 (S S_(x y)]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient", Section 10.4 "The Least Squares Regression Line", and Section 10.5 "Statistical Inferences About ".
+For the sample data set of Exercise 1 of Section 10.2 "The Linear Correlation Coefficient" find the coefficient of determination using the formula r^2 = (hat(β))_1 S S_(x y) ∕ S S_(y y) . Confirm your answer by squaring r as computed in that exercise.
+[Solution given in the book: 0.848]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient", Section 10.4 "The Least Squares Regression Line", and Section 10.5 "Statistical Inferences About ".
+For the sample data set of Exercise 2 of Section 10.2 "The Linear Correlation Coefficient" find the coefficient of determination using the formula r^2 = (hat(β))_1 S S_(x y) ∕ S S_(y y) . Confirm your answer by squaring r as computed in that exercise.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient", Section 10.4 "The Least Squares Regression Line", and Section 10.5 "Statistical Inferences About ".
+For the sample data set of Exercise 3 of Section 10.2 "The Linear Correlation Coefficient" find the coefficient of determination using the formula r^2 = (hat(β))_1 S S_(x y) ∕ S S_(y y) . Confirm your answer by squaring r as computed in that exercise.
+[Solution given in the book: 0.631]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient", Section 10.4 "The Least Squares Regression Line", and Section 10.5 "Statistical Inferences About ".
+For the sample data set of Exercise 4 of Section 10.2 "The Linear Correlation Coefficient" find the coefficient of determination using the formula r^2 = (hat(β))_1 S S_(x y) ∕ S S_(y y) . Confirm your answer by squaring r as computed in that exercise.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient", Section 10.4 "The Least Squares Regression Line", and Section 10.5 "Statistical Inferences About ".
+For the sample data set of Exercise 5 of Section 10.2 "The Linear Correlation Coefficient" find the coefficient of determination using the formula r^2 = (hat(β))_1 S S_(x y) ∕ S S_(y y) . Confirm your answer by squaring r as computed in that exercise.
+[Solution given in the book: 0.5]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient", Section 10.4 "The Least Squares Regression Line", and Section 10.5 "Statistical Inferences About ".
+For the sample data set of Exercise 6 of Section 10.2 "The Linear Correlation Coefficient" find the coefficient of determination using the formula r^2 = (hat(β))_1 S S_(x y) ∕ S S_(y y) . Confirm your answer by squaring r as computed in that exercise.
+
+=================== REQUEST r000664 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: The Coefficient of Determination
+
+Learning objectives of this section:
+1. To learn what the coefficient of determination is, how to compute it, and what it tells us about the relationship between two variables x and y.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient", Section 10.4 "The Least Squares Regression Line", and Section 10.5 "Statistical Inferences About ".
+For the sample data set of Exercise 7 of Section 10.2 "The Linear Correlation Coefficient" find the coefficient of determination using the formula r^2 = ( S S_(y y) − S S E ) ∕ S S_(y y) . Confirm your answer by squaring r as computed in that exercise.
+[Solution given in the book: 0.766]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient", Section 10.4 "The Least Squares Regression Line", and Section 10.5 "Statistical Inferences About ".
+For the sample data set of Exercise 8 of Section 10.2 "The Linear Correlation Coefficient" find the coefficient of determination using the formula r^2 = ( S S_(y y) − S S E ) ∕ S S_(y y) . Confirm your answer by squaring r as computed in that exercise.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient", Section 10.4 "The Least Squares Regression Line", and Section 10.5 "Statistical Inferences About ".
+For the sample data set of Exercise 9 of Section 10.2 "The Linear Correlation Coefficient" find the coefficient of determination using the formula r^2 = ( S S_(y y) − S S E ) ∕ S S_(y y) . Confirm your answer by squaring r as computed in that exercise.
+[Solution given in the book: 0.715]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 11 of Section 10.2 "The Linear Correlation Coefficient" compute the coefficient of determination and interpret its value in the context of age and vocabulary.
+[Solution given in the book: 0.898; about 90% of the variability in vocabulary is explained by age]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 12 of Section 10.2 "The Linear Correlation Coefficient" compute the coefficient of determination and interpret its value in the context of vehicle weight and braking distance.
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 13 of Section 10.2 "The Linear Correlation Coefficient" compute the coefficient of determination and interpret its value in the context of age and resting heart rate. In the age range of the data, does age seem to be a very important factor with regard to heart rate?
+[Solution given in the book: 0.503; about 50% of the variability in heart rate is explained by age. Age is a significant but not dominant factor in explaining heart rate.]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 14 of Section 10.2 "The Linear Correlation Coefficient" compute the coefficient of determination and interpret its value in the context of wind speed and wave height. Does wind speed seem to be a very important factor with regard to wave height?
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 15 of Section 10.2 "The Linear Correlation Coefficient" find the proportion of the variability in revenue that is explained by level of advertising.
+[Solution given in the book: The proportion is r^2 = 0.692.]
+
+=================== REQUEST r000665 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: The Coefficient of Determination
+
+Learning objectives of this section:
+1. To learn what the coefficient of determination is, how to compute it, and what it tells us about the relationship between two variables x and y.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 16 of Section 10.2 "The Linear Correlation Coefficient" find the proportion of the variability in adult height that is explained by the variation in length at age two.
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 17 of Section 10.2 "The Linear Correlation Coefficient" compute the coefficient of determination and interpret its value in the context of course average before the final exam and score on the final exam.
+[Solution given in the book: 0.563; about 56% of the variability in final exam scores is explained by course average before the final exam]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 18 of Section 10.2 "The Linear Correlation Coefficient" compute the coefficient of determination and interpret its value in the context of acres planted and acres harvested.
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 19 of Section 10.2 "The Linear Correlation Coefficient" compute the coefficient of determination and interpret its value in the context of the amount of the medication consumed and blood concentration of the active ingredient.
+[Solution given in the book: 0.931; about 93% of the variability in the blood concentration of the active ingredient is explained by the amount of the medication consumed]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 20 of Section 10.2 "The Linear Correlation Coefficient" compute the coefficient of determination and interpret its value in the context of tree size and age.
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 21 of Section 10.2 "The Linear Correlation Coefficient" find the proportion of the variability in 28-day strength of concrete that is accounted for by variation in 3-day strength.
+[Solution given in the book: The proportion is r^2 = 0.984.]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 22 of Section 10.2 "The Linear Correlation Coefficient" find the proportion of the variability in energy demand that is accounted for by variation in average temperature.
+--- Exercise 8 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 1 lists the SAT scores and GPAs of 1,000 students. Compute the coefficient of determination and interpret its value in the context of SAT scores and GPAs.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data1.xls
+[Solution given in the book: r^2 = 21.17 % .]
+
+=================== REQUEST r000666 (2 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: The Coefficient of Determination
+
+Learning objectives of this section:
+1. To learn what the coefficient of determination is, how to compute it, and what it tells us about the relationship between two variables x and y.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 12 lists the golf scores on one round of golf for 75 golfers first using their own original clubs, then using clubs of a new, experimental design (after two months of familiarization with the new clubs). Compute the coefficient of determination and interpret its value in the context of golf scores with the two kinds of golf clubs.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data12.xls
+--- Exercise 2 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 13 records the number of bidders and sales price of a particular type of antique grandfather clock at 60 auctions. Compute the coefficient of determination and interpret its value in the context of the number of bidders at an auction and the price of this type of antique grandfather clock.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data13.xls
+[Solution given in the book: r^2 = 81.04 % .]
+
+=================== REQUEST r000667 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Chi-Square Tests and F-Tests
+Section: F-tests for Equality of Two Variances
+
+Learning objectives of this section:
+1. To understand what F-distributions are.
+2. To understand how to use an F-test to judge whether two population variances are equal.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 3)
+Suppose F is an F random variable with degrees of freedom d f_1 = 5 and d f_2 = 4 . Use the tables to find
+(a) F_0.10
+(b) F_0.95
+[Solution given in the book: (a) The column headings of all the tables contain d f_1 = 5 . Look for the table for which 0.10 is one of the entries on the extreme left (a table of upper critical values) and that has a row heading d f_2 = 4 in the left margin of the table. A portion of the relevant table is provided. The entry in the intersection of the column with heading d f_1 = 5 and the row with the headings 0.10 and d f_2 = 4 , which is shaded in the table provided, is the answer, F_0.10 = 4.05 .
+
+F Tail Area | d f_1 | 1 | 2 | · · · | 5 | · · ·
+
+d f_2
+
+⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮
+
+0.005 | 4 | · · · | · · · | · · · | 22.5]
+--- Exercise 2 (placement: worked example; group: Example 4)
+Suppose F is an F random variable with degrees of freedom d f_1 = 2 and d f_2 = 20 . Let α = 0.05 . Use the tables to find
+(a) F_α
+(b) F_(α ∕ 2)
+(c) F_(1 − α)
+(d) F_(1 − α ∕ 2)
+[Solution given in the book: (a) The column headings of all the tables contain d f_1 = 2 . Look for the table for which α = 0.05 is one of the entries on the extreme left (a table of upper critical values) and that has a row heading d f_2 = 20 in the left margin of the table. A portion of the relevant table is provided. The shaded entry, in the intersection of the column with heading d f_1 = 2 and the row with the headings 0.05 and d f_2 = 20 is the answer, F_0.05 = 3.49 .
+
+F Tail Area | d f_1 | 1 | 2 | · · ·
+
+d f_2
+
+⋮ | ⋮ | ⋮ | ⋮ | ⋮
+
+0.005 | 20 | · · · | 6.99 | · · ·
+
+0.01 | 20 | · · · | 5.85 | · · ·
+
+0.025 | 20 | · · ·]
+--- Exercise 3 (placement: worked example; group: Example 5)
+Use the tables to find
+(a) F_0.01 for an F random variable with d f_1 = 13 and d f_2 = 8
+(b) F_0.975 for an F random variable with d f_1 = 40 and d f_2 = 10
+[Solution given in the book: (a) There is no table with d f_1 = 13 , but there is one with d f_1 = 8 . Thus we use the fact that
+
+F_0.01 ( 13,8 ) = 1/(F_0.99 ( 8,13 ))
+
+Using the relevant table we find that F_0.99 ( 8,13 ) = 0.18 , hence F_0.01 ( 13,8 ) = 0.1 8^(− 1) = 5.556 .
+(b) There is no table with d f_1 = 40 , but there is one with d f_1 = 10 . Thus we use the fact that
+
+F_0.975 ( 40,10 ) = 1/(F_0.025 ( 10,40 ))
+
+Using the relevant table we find that F_0.025 ( 10,40 ) = 3.31 , hence F_0.975 ( 40,10 ) = 3.3 1^(− 1) = 0.302 .]
+--- Exercise 4 (placement: worked example; group: Example 6)
+One of the quality measures of blood glucose meter strips is the consistency of the test results on the same sample of blood. The consistency is measured by the variance of the readings in repeated testing. Suppose two types of strips, A and B, are compared for their respective consistencies. We arbitrarily label the population of Type A strips Population 1 and the population of Type B strips Population 2. Suppose 15 Type A strips were tested with blood drops from a well-shaken vial and 20 Type B strips were tested with the blood from the same vial. The results are summarized in Table 11.16 "Two Types of Test Strips". Assume the glucose readings using Type A strips follow a normal distribution with variance σ_1^2 and those using Type B strips follow a normal distribution with variance with σ_2^2 . Test, at the 10% level of significance, whether the data provide sufficient evidence to conclude that the consistencies of the two types of strips are different.
+Table 11.16 Two Types of Test Strips
+
+Strip Type | Sample Size | Sample Variance
+
+A | n_1 = 16 | s_1^2 = 2.09
+
+B | n_2 = 21 | s_2^2 = 1.10
+[Solution given in the book: - Step 1. The test of hypotheses is
+
+[H_0, :, σ_1^2 = σ_2^2; vs. H_a, :, σ_1^2 ≠ σ_2^2 @ α = 0.10]
+- Step 2. The distribution is the F-distribution with degrees of freedom d f_1 = 16 − 1 = 15 and d f_2 = 21 − 1 = 20 .
+- Step 3. The test is two-tailed. The left or lower critical value is F_(1 − α ∕ 2) = F_0.95 = 0.43 . The right or upper critical value is F_(α ∕ 2) = F_0.05 = 2.20 . Thus the rejection region is [ 0 , − 0.43 ] ∪ [ 2.20 , ∞ ) , as illustrated in Figure 11.10 "Rejection Region and Test Statistic for ".
+Figure 11.10 Rejection Region and Test Statistic for Note 11.27 "Example 6"
+
+[i]
+--- Exercise 5 (placement: worked example; group: Example 7)
+In the context of Note 11.27 "Example 6", suppose Type A test strips are the current market leader and Type B test strips are a newly improved version of Type A. Test, at the 10% level of significance, whether the data given in Table 11.16 "Two Types of Test Strips" provide sufficient evidence to conclude that Type B test strips have better consistency (lower variance) than Type A test strips.
+[Solution given in the book: - Step 1. The test of hypotheses is now
+
+[H_0, :, σ_1^2 = σ_2^2; vs. H_a, :, σ_1^2 > σ_2^2 @ α = 0.10]
+- Step 2. The distribution is the F-distribution with degrees of freedom d f_1 = 16 − 1 = 15 and d f_2 = 21 − 1 = 20 .
+- Step 3. The value of the test statistic is
+
+F = (s_1^2)/(s_2^2) = 2.09/1.10 = 1.90
+- Step 4. The test is right-tailed. The single critical value is F_α = F_0.10 = 1.84 . Thus the rejection region is [ 1.84 , ∞ ) , as illustrated in Figure 11.11 "Rejection Region and Test Statistic for ".
+Figure 11.11 Rejection Region and Test Statistic for Note 11.28 "Example 7"
+
+[image]
+- ]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Find F_0.01 for each of the following degrees of freedom.
+
+(a) d f_1 = 5 and d f_2 = 5
+(b) d f_1 = 5 and d f_2 = 12
+(c) d f_1 = 12 and d f_2 = 20
+[Solution given in the book: (a) 11.0,
+(b) 5.06,
+(c) 3.23]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+Find F_0.05 for each of the following degrees of freedom.
+
+(a) d f_1 = 6 and d f_2 = 6
+(b) d f_1 = 6 and d f_2 = 12
+(c) d f_1 = 12 and d f_2 = 30
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+Find F_0.95 for each of the following degrees of freedom.
+
+(a) d f_1 = 6 and d f_2 = 6
+(b) d f_1 = 6 and d f_2 = 12
+(c) d f_1 = 12 and d f_2 = 30
+[Solution given in the book: (a) 0.23,
+(b) 0.25,
+(c) 0.40]
+
+=================== REQUEST r000668 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Chi-Square Tests and F-Tests
+Section: F-tests for Equality of Two Variances
+
+Learning objectives of this section:
+1. To understand what F-distributions are.
+2. To understand how to use an F-test to judge whether two population variances are equal.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Find F_0.90 for each of the following degrees of freedom.
+
+(a) d f_1 = 5 and d f_2 = 5
+(b) d f_1 = 5 and d f_2 = 12
+(c) d f_1 = 12 and d f_2 = 20
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+For d f_1 = 7 , d f_2 = 10 and α = 0.05 , find
+
+(a) F_α
+(b) F_(1 − α)
+(c) F_(α ∕ 2)
+(d) F_(1 − α ∕ 2)
+[Solution given in the book: (a) 3.14,
+(b) 0.27,
+(c) 3.95,
+(d) 0.21]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+For d f_1 = 15 , d f_2 = 8 , and α = 0.01 , find
+
+(a) F_α
+(b) F_(1 − α)
+(c) F_(α ∕ 2)
+(d) F_(1 − α ∕ 2)
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+For each of the two samples
+
+[Sample 1 :, { 8,2,11,0 , − 2 , }; Sample 2 :, { − 2,0,0,0,2,4 , − 1 }]
+
+find
+
+(a) the sample size,
+(b) the sample mean,
+(c) the sample variance.
+[Solution given in the book: Sample 1:
+
+(a) n_1 = 5 ,
+(b) (bar(x))_1 = 3.8 ,
+(c) s_1^2 = 30.2 .
+
+Sample 2:
+
+(a) n_2 = 7 ,
+(b) (bar(x))_2 = 0.4286 ,
+(c) s_2^2 = 3.95]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+For each of the two samples
+
+[Sample 1 :, { 0 . 8,1 . 2,1 . 1,0 . 8 , − 2.0 }; Sample 2 :, { − 2 . 0,0 . 0,0 . 7,0 . 8,2 . 2,4 . 1 , − 1.9 }]
+
+find
+
+(a) the sample size,
+(b) the sample mean,
+(c) the sample variance.
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Two random samples taken from two normal populations yielded the following information:
+
+Sample | Sample Size | Sample Variance
+
+1 | n_1 = 16 | s_1^2 = 53
+
+2 | n_2 = 21 | s_2^2 = 32
+
+(a) Find the statistic F = s_1^2 ∕ s_2^2 .
+(b) Find the degrees of freedom d f_1 and d f_2 .
+(c) Find F_0.05 using d f_1 and d f_2 computed above.
+(d) Perform the test the hypotheses H_0 : σ_1^2 = σ_2^2 vs. H_a : σ_1^2 > σ_2^2 at the 5% level of significance.
+[Solution given in the book: (a) 1.6563,
+(b) d f_1 = 15 , d f_2 = 20 ,
+(c) F_0.05 = 2.2
+(d) do not reject H_0]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+Two random samples taken from two normal populations yielded the following information:
+
+Sample | Sample Size | Sample Variance
+
+1 | n_1 = 11 | s_1^2 = 61
+
+2 | n_2 = 8 | s_2^2 = 44
+
+(a) Find the statistic F = s_1^2 ∕ s_2^2 .
+(b) Find the degrees of freedom d f_1 and d f_2 .
+(c) Find F_0.05 using d f_1 and d f_2 computed above.
+(d) Perform the test the hypotheses H_0 : σ_1^2 = σ_2^2 vs. H_a : σ_1^2 > σ_2^2 at the 5% level of significance.
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+Two random samples taken from two normal populations yielded the following information:
+
+Sample | Sample Size | Sample Variance
+
+1 | n_1 = 10 | s_1^2 = 12
+
+2 | n_2 = 13 | s_2^2 = 23
+
+(a) Find the statistic F = s_1^2 ∕ s_2^2 .
+(b) Find the degrees of freedom d f_1 and d f_2 .
+(c) For α = 0.05 find F_(1 − α) using d f_1 and d f_2 computed above.
+(d) Perform the test the hypotheses H_0 : σ_1^2 = σ_2^2 vs. H_a : σ_1^2 < σ_2^2 at the 5% level of significance.
+[Solution given in the book: (a) 0.5217
+(b) d f_1 = 9 , d f_2 = 12 ,
+(c) F_0.95 = 0.3254 ,
+(d) do not reject H_0]
+
+=================== REQUEST r000669 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Chi-Square Tests and F-Tests
+Section: F-tests for Equality of Two Variances
+
+Learning objectives of this section:
+1. To understand what F-distributions are.
+2. To understand how to use an F-test to judge whether two population variances are equal.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Two random samples taken from two normal populations yielded the following information:
+
+Sample | Sample Size | Sample Variance
+
+1 | n_1 = 8 | s_1^2 = 102
+
+2 | n_2 = 8 | s_2^2 = 603
+
+(a) Find the statistic F = s_1^2 ∕ s_2^2 .
+(b) Find the degrees of freedom d f_1 and d f_2 .
+(c) For α = 0.05 find F_(1 − α) using d f_1 and d f_2 computed above.
+(d) Perform the test the hypotheses H_0 : σ_1^2 = σ_2^2 vs. H_a : σ_1^2 < σ_2^2 at the 5% level of significance.
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+Two random samples taken from two normal populations yielded the following information:
+
+Sample | Sample Size | Sample Variance
+
+1 | n_1 = 9 | s_1^2 = 123
+
+2 | n_2 = 31 | s_2^2 = 543
+
+(a) Find the statistic F = s_1^2 ∕ s_2^2 .
+(b) Find the degrees of freedom d f_1 and d f_2 .
+(c) For α = 0.05 find F_(1 − α ∕ 2) and F_(α ∕ 2) using d f_1 and d f_2 computed above.
+(d) Perform the test the hypotheses H_0 : σ_1^2 = σ_2^2 vs. H_a : σ_1^2 ≠ σ_2^2 at the 5% level of significance.
+[Solution given in the book: (a) 0.1692
+(b) d f_1 = 8 , d f_2 = 30
+(c) F_0.975 = 0.26 , F_0.025 = 2.65 ,
+(d) reject H_0]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+Two random samples taken from two normal populations yielded the following information:
+
+Sample | Sample Size | Sample Variance
+
+1 | n_1 = 21 | s_1^2 = 199
+
+2 | n_2 = 21 | s_2^2 = 66
+
+(a) Find the statistic F = s_1^2 ∕ s_2^2 .
+(b) Find the degrees of freedom d f_1 and d f_2 .
+(c) For α = 0.05 find F_(1 − α ∕ 2) and F_(α ∕ 2) using d f_1 and d f_2 computed above.
+(d) Perform the test the hypotheses H_0 : σ_1^2 = σ_2^2 vs. H_a : σ_1^2 ≠ σ_2^2 at the 5% level of significance.
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+Japanese sturgeon is a subspecies of the sturgeon family indigenous to Japan and the Northwest Pacific. In a particular fish hatchery newly hatched baby Japanese sturgeon are kept in tanks for several weeks before being transferred to larger ponds. Dissolved oxygen in tank water is very tightly monitored by an electronic system and rigorously maintained at a target level of 6.5 milligrams per liter (mg/l). The fish hatchery looks to upgrade their water monitoring systems for tighter control of dissolved oxygen. A new system is evaluated against the old one currently being used in terms of the variance in measured dissolved oxygen. Thirty-one water samples from a tank operated with the new system were collected and 16 water samples from a tank operated with the old system were collected, all during the course of a day. The samples yield the following information:
+
+[New, Sample 1:, n_1 = 31, s_1^2 = 0.0121; Old, Sample 2:, n_2 = 16, s_2^2 = 0.0319; ]
+
+Test, at the 10% level of significance, whether the data provide sufficient evidence to conclude that the new system will provide a tighter control of dissolved oxygen in the tanks.
+[Solution given in the book: F = 0.3793, F_0.90 = 0.58 , reject H_0]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+The risk of investing in a stock is measured by the volatility, or the variance, in changes in the price of that stock. Mutual funds are baskets of stocks and offer generally lower risk to investors. Different mutual funds have different focuses and offer different levels of risk. Hippolyta is deciding between two mutual funds, A and B, with similar expected returns. To make a final decision, she examined the annual returns of the two funds during the last ten years and obtained the following information:
+
+[Mutual Fund A, , ; Sample 1 :, n_1 = 10, s_1^2 = 0.012; Mutual Fund B, , ; Sample 2 :, n_2 = 10, s_2^2 = 0.005]
+
+Test, at the 5% level of significance, whether the data provide sufficient evidence to conclude that the two mutual funds offer different levels of risk.
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+It is commonly acknowledged that grading of the writing part of a college entrance examination is subject to inconsistency. Every year a large number of potential graders are put through a rigorous training program before being given grading assignments. In order to gauge whether such a training program really enhances consistency in grading, a statistician conducted an experiment in which a reference essay was given to 61 trained graders and 31 untrained graders. Information on the scores given by these graders is summarized below:
+
+[Trained, Sample 1:, n_1 = 61, s_1^2 = 2.15; Untrained, Sample 2:, n_2 = 31, s_2^2 = 3.91; ]
+
+Test, at the 5% level of significance, whether the data provide sufficient evidence to conclude that the training program enhances the consistency in essay grading.
+[Solution given in the book: F = 0.5499, F_0.95 = 0.61 , reject H_0]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+A common problem encountered by many classical music radio stations is that their listeners belong to an increasingly narrow band of ages in the population. The new general manager of a classical music radio station believed that a new playlist offered by a professional programming agency would attract listeners from a wider range of ages. The new list was used for a year. Two random samples were taken before and after the new playlist was adopted. Information on the ages of the listeners in the sample are summarized below:
+
+[Before, Sample 1:, n_1 = 21, s_1^2 = 56.25; After, Sample 2:, n_2 = 16, s_2^2 = 76.56; ]
+
+Test, at the 10% level of significance, whether the data provide sufficient evidence to conclude that the new playlist has expanded the range of listener ages.
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+A laptop computer maker uses battery packs supplied by two companies, A and B. While both brands have the same average battery life between charges (LBC), the computer maker seems to receive more complaints about shorter LBC than expected for battery packs supplied by company B. The computer maker suspects that this could be caused by higher variance in LBC for Brand B. To check that, ten new battery packs from each brand are selected, installed on the same models of laptops, and the laptops are allowed to run until the battery packs are completely discharged. The following are the observed LBCs in hours.
+
+[Brand A, Brand B; 3.2, 3.0; 3.4, 3.5; 2.8, 2.9; 3.0, 3.1; 3.0, 2.3; 3.0, 2.0; 2.8, 3.0; 2.9, 2.9; 3.0, 3.0; 3.0, 4.1]
+
+Test, at the 5% level of significance, whether the data provide sufficient evidence to conclude that the LBCs of Brand B have a larger variance that those of Brand A.
+[Solution given in the book: F = 0.0971, F_0.95 = 0.31 , reject H_0]
+
+=================== REQUEST r000670 (3 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Chi-Square Tests and F-Tests
+Section: F-tests for Equality of Two Variances
+
+Learning objectives of this section:
+1. To understand what F-distributions are.
+2. To understand how to use an F-test to judge whether two population variances are equal.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+A manufacturer of a blood-pressure measuring device for home use claims that its device is more consistent than that produced by a leading competitor. During a visit to a medical store a potential buyer tried both devices on himself repeatedly during a short period of time. The following are readings of systolic pressure.
+
+[Manufacturer, Competitor; 132, 129; 134, 132; 129, 129; 129, 138; 130, ; 132, ]
+
+(a) Test, at the 5% level of significance, whether the data provide sufficient evidence to conclude that the manufacturer’s claim is true.
+(b) Repeat the test at the 10% level of significance. Quote as many computations from part (a) as possible.
+--- Exercise 2 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Sets 1A and 1B record SAT scores for 419 male and 581 female students. Test, at the 1% level of significance, whether the data provide sufficient evidence to conclude that the variances of scores of male and female students differ.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data1A.xls
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data1B.xls
+[Solution given in the book: F = 0.893131. d f_1 = 418 and d f_2 = 580 . Rejection Region: ( 0,0 . 7897 ] ∪ [ 1.2614 , ∞ ) . Decision: Fail to reject H_0 of equal variances.]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Sets 7, 7A, and 7B record the survival times of 140 laboratory mice with thymic leukemia. Test, at the 10% level of significance, whether the data provide sufficient evidence to conclude that the variances of survival times of male mice and female mice differ.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data7.xls
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data7A.xls
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data7B.xls
+
+=================== REQUEST r000671 (4 exercises) ===================
+Book: Launch! Advertising and Promotion in Real Time, v. 1.0
+Chapter: A User’s Manual: Advertising, Promotion, and Marketing Essentials
+Section: Advertising Is Old—and Brand New
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section, students should be able to do the following:")
+1. Understand how the background and history of U.S. advertising impacts modern advertising and its clients.
+2. Define the various types of advertising and promotion agencies employ in today’s marketplace.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Describe the differences between advertising and other forms of marketing communication.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Explain how guerrilla marketing can be used to bring advertising to the “street.”
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+It is said that the true rise of advertising coincided with the Industrial Revolution for three reasons. Briefly list and comment on those reasons.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Characterize print advertising, broadcast television (TV), radio, and online advertising. Be sure to cite characteristics that distinguish the four terms.
+
+=================== REQUEST r000672 (3 exercises) ===================
+Book: Launch! Advertising and Promotion in Real Time, v. 1.0
+Chapter: Segment, Target, and Position Your Audience: SS+K Identifies the Most Valuable News Consumer
+Section: Target Your Customer: Who’s Going to Want It?
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section, students should be able to do the following:")
+1. Identify who customers are by following the targeting process.
+2. Review the properties of a good market target in order to select the optimal target for marketing and advertising efforts.
+3. Examine behavioral targeting as a means of determining what consumers want and like.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Targeting helps define who the customers are. Targeting calls for the advertiser to take three steps. Describe and detail each of those three steps.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Good target markets have a series of properties that make them very attractive to advertisers and marketers. Describe and detail the four properties of a good target market.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Discuss the logic of using behavioral targeting to reach consumers. Be specific in your discussion.
+
+=================== REQUEST r000673 (4 exercises) ===================
+Book: Launch! Advertising and Promotion in Real Time, v. 1.0
+Chapter: Decide What You Can Afford to Say: msnbc.com Sets the Budget
+Section: Budgeting Methods
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section, students should be able to do the following:")
+1. Recognize the two primary top-down budgeting methods.
+2. Identify the pros and cons of the top-down budgeting methods.
+3. Recognize the two primary bottom-up budgeting methods.
+4. Discuss budget allocation and the importance of timing in budgeting.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Compare and contrast top-down budgeting with bottom-up budgeting.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Describe when advertisers should use the percentage of sales and industry averages methods for budgeting.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Describe when advertisers should use the objective-and-task and stage-based spending methods for budgeting.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Describe and explain the factors that contribute to proper budget allocation and timing.
+
+=================== REQUEST r000674 (2 exercises) ===================
+Book: Macroeconomics: Theory Through Applications, v. 1.0
+Chapter: The State of the Economy
+Section: Measuring Prices and Inflation
+
+Learning objectives of this section:
+(The book introduces them with: "After you have read this section, you should be able to answer the following questions:")
+1. How are price indices such as the Consumer Price Index (CPI) calculated?
+2. What is the difference between the CPI and gross domestic product (GDP) deflator?
+3. What are some of the difficulties of measuring changes in prices?
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checking Your Understanding)
+The BLS has an inflation calculator on its website (http://data.bls.gov/cgi-bin/cpicalc.pl), which is shown in Figure 3.10 "BLS Inflation Calculator".
+
+Figure 3.10 BLS Inflation Calculator
+
+[image]
+
+You enter an amount and two different years, and then it tells you the other amount. Explain the calculation that this program performs.
+--- Exercise 2 (placement: in text check; group: Checking Your Understanding)
+In Table 3.7 "Sales Data Corrected for Inflation, 2000–2005", calculate the inflation rate (that is, the percentage change in the price index) and the growth rate of sales in each year. What is the relationship between these two variables (a) when real sales are increasing and (b) when real sales are decreasing?
+
+=================== REQUEST r000675 (1 exercises) ===================
+Book: Macroeconomics: Theory Through Applications, v. 1.0
+Chapter: The Global Financial Crisis
+Section: From Financial Crisis to Recession
+
+Learning objectives of this section:
+(The book introduces them with: "After you have read this section, you should be able to answer the following questions:")
+1. How did the financial crisis spread to the aggregate economy?
+2. What was the fiscal policy response?
+3. What was the monetary policy response?
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checking Your Understanding)
+In Table 15.2 "State of the Economy: Growth Rates from 2006 to 2010", what items are counted as investment?
+
+=================== REQUEST r000676 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: What Is Managerial Accounting?
+Section: Planning and Control Functions Performed by Managers
+
+Learning objectives of this section:
+1. Describe the planning and control functions performed by managers.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 1.2)
+Assume you are preparing a personal budget of all income and expenses for next month.
+(1) Describe the planning and control functions of this process.
+(2) What benefits might be derived from performing the planning and control functions for a personal budget?
+[Solution given in the book: (1) The planning function would involve establishing income and expense goals for next month. Possible sources of income include wages, scholarships, or student loans. Expenses might include rent, textbooks, tuition, food, entertainment, and transportation.
+
+The control function occurs after the end of the month and involves comparing actual income and expenses with budgeted income and expenses. This allows for the evaluation of whether income and expense goals were achieved.
+(2) There are several benefits to using a planning and control process. The planning function establishes income and ex]
+
+=================== REQUEST r000677 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: What Is Managerial Accounting?
+Section: Key Finance and Accounting Personnel
+
+Learning objectives of this section:
+1. Describe the functions of key finance and accounting personnel.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 1.3)
+For each of the six questions listed at the beginning of this section for Sportswear Company, determine who within the company would be responsible for providing the appropriate information. Assume Sportswear has the same organizational structure as the one shown in Figure 1.1 "A Typical Organization Chart".
+[Solution given in the book: (1) The tax accountant is responsible for determining the income taxes to be paid to various government agencies.
+(2) The financial accountant prepares the annual report, which includes the income statement where net income can be found.
+(3) Although several personnel would likely be involved, the managerial accountant is responsible for providing financial projections. However, the financial accountant might provide historical information for existing geographic segments, which would form the basis for the managerial accountant’s estimates.
+(4) The treasurer handles financing decisions.
+(5) D]
+
+=================== REQUEST r000678 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Does an Organization Use Activity-Based Costing to Allocate Overhead Costs?
+Section: Using Activity-Based Management to Improve Operations
+
+Learning objectives of this section:
+1. Understand the concept of activity-based management.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 3.4)
+Label each of the following activities as value-added or non-value-added:
+(a) Placing customers who call to order a pizza on hold
+(b) Assembling desks to be sold to customers
+(c) Storing raw materials to be used in production the next month
+(d) Designing a car to maximize comfort
+(e) Scrapping defective production materials
+(f) Waiting for a phone call from a customer
+(g) Moving raw materials from one end of a factory to the other
+[Solution given in the book: (a) Non-value-added activity
+(b) Value-added activity
+(c) Non-value-added activity
+(d) Value-added activity
+(e) Non-value-added activity
+(f) Non-value-added activity
+(g) Non-value-added activity]
+
+=================== REQUEST r000679 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Is Process Costing Used to Track Production Costs?
+Section: Determining Equivalent Units
+
+Learning objectives of this section:
+1. Understand the concept of an equivalent unit.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 4.3)
+Soap Production Company’s Mixing department shows the following information for the 1,000 units of product remaining in work in process at the end of the period. Assume there was no beginning inventory.
+Direct materials | 90 percent complete
+
+Direct labor | 30 percent complete
+
+Overhead | 60 percent complete
+Calculate the equivalent units for each of the three product costs—direct materials, direct labor, and overhead.
+[Solution given in the book: The formula used to calculate equivalent units is as follows:
+Equivalent units = Number of partially completed units × Percentage of completion
+Materials | 900 equivalent units = 1,000 partially completed units × 90 percent
+
+Labor | 300 equivalent units = 1,000 partially completed units × 30 percent
+
+Overhead | 600 equivalent units = 1,000 partially completed units × 60 percent]
+
+=================== REQUEST r000680 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Is Capital Budgeting Used to Make Decisions?
+Section: Capital Budgeting and Decision Making
+
+Learning objectives of this section:
+1. Apply the concept of the time value of money to capital budgeting decisions.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 8.1)
+For each of the following independent scenarios, calculate the present value of the cash flow described. Round to the nearest dollar.
+(1) You will receive $5,000, 5 years from today, and the interest rate is 8 percent.
+(2) You will receive $80,000, 9 years from today, and the interest rate is 10 percent.
+(3) You will receive $400,000, 20 years from today, and the interest rate is 20 percent.
+(4) You will receive $250,000, 10 years from today, and the interest rate is 15 percent.
+[Solution given in the book: Two approaches can be used to find the present value of a cash flow. The first requires using the formula P = F_n ÷ (1 + r)^n. The second requires using Figure 8.9 "Present Value of $1 Received at the End of " in the appendix to find the present value factor and inserting it in the following formula:
+Present value = Amount received in the future × Present value factor (from Figure 8.9 "Present Value of $1 Received at the End of ")
+We show both approaches in the following solutions.
+(1) Using the formula P = F_n ÷ (1 + r)^n, we get
+
+$3 , 4 0 3 = $5 , 000 ÷ (( 1 + .0 8 ))^5
+
+Using Figure 8.9 "Pr]
+
+=================== REQUEST r000681 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Are Operating Budgets Created?
+Section: Budgeting in Nonmanufacturing Organizations
+
+Learning objectives of this section:
+1. Describe operating budgets for merchandising, service, and not-for-profit organizations.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 9.8)
+Patel and Company performs accounting services for its customers. The company had the following net income for the most recent year:
+[image]
+The following information was gathered to help prepare next year’s budgeted income statement:
+- Service revenue will increase 10 percent (e.g., first quarter service revenue for next year will be 10 percent higher than the first quarter shown previously).
+- Manager and staff salaries will increase 5 percent, and a new staff accountant will be hired at the beginning of the second quarter at a quarterly salary of $12,000.
+- Administrative staff wages will increase 10 percent.
+- Supplies and rent will remain the same.
+- Utilities will increase 5 percent.
+- Insurance will increase 25 percent.
+- Miscellaneous expenses will decrease 10 percent.
+Prepare a quarterly budgeted income statement for Patel and Company; include a column summarizing the year.
+[Solution given in the book: [image]
+
+*First quarter budget of $148,500 = $135,000 in last year’s first quarter revenue × (1 + .10).
+
+**Quarterly budget of $63,000 = $60,000 in last year’s quarterly salaries × (1 + .05).
+
+***First quarter budget of $26,250 = $25,000 in last year’s first quarter salaries × (1 + .05). Second, third, and fourth quarter budgets include newly hired staff at $12,000 a quarter.
+
+^Quarterly budget of $11,000 = $10,000 in last year’s quarterly budget × (1 + .10).
+
+^^ No change from last year.
+
+^^^ Quarterly budget of $2,100 = $2,000 in last year’s quarterly budget × (1 + .05).
+
+^@ Quarterly budget]
+
+=================== REQUEST r000682 (8 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Do Managers Evaluate Performance Using Cost Variance Analysis?
+Section: Appendix: Recording Standard Costs and Variances
+
+Learning objectives of this section:
+1. Explain how to record standard costs and variances using journal entries.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 10.9)
+(1) Using the solution to Note 10.30 "Review Problem 10.3", prepare a journal entry to record the purchase of raw materials.
+(2) Using the solution to Note 10.30 "Review Problem 10.3", prepare a journal entry to record the use of raw materials.
+(3) Using the solution to Note 10.40 "Review Problem 10.4", prepare a journal entry to record direct labor costs.
+(4) Using the solutions to Note 10.49 "Review Problem 10.5" and Note 10.67 "Review Problem 10.8", prepare a journal entry to record actual variable and fixed manufacturing overhead expenditures.
+(5) Using the solutions to Note 10.49 "Review Problem 10.5" and Note 10.67 "Review Problem 10.8", prepare a journal entry to record variable and fixed manufacturing overhead applied to products.
+(6) Based on the entries shown in items 1 through 5, prepare a journal entry to transfer all work-in-process inventory costs to finished goods inventory.
+(7) Assume all finished goods are sold during the period. Prepare a journal entry to transfer all finished goods inventory costs to cost of goods sold.
+(8) Based on the entries shown in items 1 through 7, close manufacturing overhead and all variance accounts to cost of goods sold.
+[Solution given in the book: (1) The following is a journal entry to record purchase of raw materials:
+
+[image]
+(2) The following is a journal entry to record usage of raw materials:
+
+[image]
+(3) The following is a journal entry to record direct labor costs:
+
+[image]
+(4) The following is a journal entry to record actual overhead expenditures:
+
+[image]
+(5) The following is a journal entry to record overhead applied to production:
+
+[image]
+(6) The product cost data recorded in work-in-process inventory for the period is as follows:
+
+[image]
+
+Thus the journal entry to transfer these production costs from work in process to f]
+--- Exercise 2 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+Explain how a flexible budget differs from a master budget.
+--- Exercise 3 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+Assume you are the production manager for a manufacturing company that anticipated selling 40,000 units of product for the master budget and actually sold 50,000 units. Why would you prefer to be evaluated using a flexible budget for direct labor rather than the master budget?
+--- Exercise 4 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+What is a standard cost, and how does it differ from a budgeted cost?
+--- Exercise 5 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+How are standards established for direct materials, direct labor, and variable manufacturing overhead?
+--- Exercise 6 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+Explain what management is trying to evaluate in reviewing the materials price variance and materials quantity variance. Be sure to include the formula for each variance in your explanation.
+--- Exercise 7 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+Explain what management is trying to evaluate in reviewing the labor rate variance and labor efficiency variance. Be sure to include the formula for each variance in your explanation.
+--- Exercise 8 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+Explain how an unfavorable labor rate variance might cause a favorable labor efficiency variance and favorable materials quantity variance.
+
+=================== REQUEST r000683 (8 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Do Managers Evaluate Performance Using Cost Variance Analysis?
+Section: Appendix: Recording Standard Costs and Variances
+
+Learning objectives of this section:
+1. Explain how to record standard costs and variances using journal entries.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+The production manager just received a report indicating an unfavorable labor rate variance. Further investigation reveals that the sales department accepted a large rush order. Who should be held responsible for the unfavorable variance? Explain.
+--- Exercise 2 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+Refer to Note 10.38 "Business in Action 10.3" Why is direct labor variance analysis particularly important for United Airlines?
+--- Exercise 3 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+Are favorable variances always a result of good management decisions? Explain.
+--- Exercise 4 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+Do most companies investigate all variances? Explain.
+--- Exercise 5 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+How is variable overhead variance analysis similar for companies using activity-based costing and companies using traditional costing?
+--- Exercise 6 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+What causes the fixed overhead production volume variance?
+--- Exercise 7 (placement: end of chapter practice; group: End-of-Chapter Exercises > Questions)
+(Appendix). Why are direct materials and direct labor variance accounts needed in a standard costing system? What happens to these accounts at the end of the period?
+--- Exercise 8 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Analyzing Costs at Jerry’s Ice Cream. Refer to the dialogue at Jerry’s Ice Cream presented at the beginning of the chapter. What happened with direct labor and direct materials costs at Jerry’s Ice Cream? What did Jerry, the owner, ask Michelle to do?
+
+=================== REQUEST r000684 (8 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Do Managers Evaluate Performance Using Cost Variance Analysis?
+Section: Appendix: Recording Standard Costs and Variances
+
+Learning objectives of this section:
+1. Explain how to record standard costs and variances using journal entries.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Direct Materials Standard Cost and Flexible Budget. Manhattan Company produces high-quality chairs. Each chair requires a standard quantity of 10 board feet of wood at $5 per board foot. Production for July totaled 3,000 units. Calculate (a) standard cost per unit for direct materials and (b) flexible budget amount for direct materials for the month of July.
+--- Exercise 2 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Direct Labor Standard Cost and Flexible Budget. Manhattan Company produces high-quality chairs. Each chair requires a standard quantity of 8 direct labor hours at $15 per hour. Production for July totaled 3,000 units. Calculate (a) standard cost per unit for direct labor and (b) flexible budget amount for direct labor for the month of July.
+--- Exercise 3 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Variable Overhead Standard Cost and Flexible Budget. Manhattan Company produces high-quality chairs. Variable manufacturing overhead is applied at a standard rate of $10 per machine hour. Each chair requires a standard quantity of three machine hours. Production for July totaled 3,000 units. Calculate (a) standard cost per unit for variable overhead and (b) flexible budget amount for variable overhead for the month of July.
+--- Exercise 4 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Materials Price Variance. Sweets Company produces boxes of chocolate. The company expects to pay $5 a pound for chocolate. Sweets purchased 4,000 pounds of chocolate during the month of April for $4.80 per pound. Calculate the materials price variance for the month of April.
+--- Exercise 5 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Materials Quantity Variance. Sweets Company produces boxes of chocolate. A standard of 2 pounds of material is expected to be used for each box produced, at a cost of $5 per pound. Sweets produced 1,000 boxes of chocolate during the month of April and used 2,200 pounds of chocolate. Calculate the materials quantity variance for the month of April.
+--- Exercise 6 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Labor Rate Variance. Tech Company produces computer servers. The company’s standards show an expected direct labor rate of $20 per hour. Tech’s direct labor workforce worked 3,200 hours to produce 300 units during the month of August and was paid $22 per direct labor hour. Calculate the labor rate variance for the month of August.
+--- Exercise 7 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Labor Efficiency Variance. Tech Company produces computer servers. The company’s standards show that each server will require 10 hours of direct labor at $20 per hour. Tech produced 300 units during the month of August and direct labor hours totaled 3,200 for the month. Calculate the labor efficiency variance for the month of August.
+--- Exercise 8 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Variable Overhead Spending Variance. Tech Company produces computer servers. Variable overhead is allocated to each server based on a standard of $100 per machine hour. A total of 850 machine hours were used during the month of August and variable overhead costs totaled $96,000. Calculate the variable overhead spending variance for the month of August.
+
+=================== REQUEST r000685 (8 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Do Managers Evaluate Performance Using Cost Variance Analysis?
+Section: Appendix: Recording Standard Costs and Variances
+
+Learning objectives of this section:
+1. Explain how to record standard costs and variances using journal entries.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Variable Overhead Efficiency Variance. Tech Company produces computer servers. Variable overhead is allocated to each server based on a standard of $100 per machine hour and 3 machine hours per server. A total of 850 machine hours were used during the month of August to produce 300 servers. Calculate the variable overhead efficiency variance for the month of August.
+--- Exercise 2 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Investigating Variances. Fiber Optic, Inc., investigates all variances above 10 percent of the flexible budget. The flexible budget for direct materials is $50,000. The direct materials price variance is $4,000 unfavorable and the direct materials quantity variance is $(6,000) favorable. Which variances should be investigated according to company policy? Show calculations to support your answer.
+--- Exercise 3 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Spending Variance Using Activity-Based Costing. Albany, Inc., uses activity-based costing to allocate variable manufacturing overhead costs to products. One of the activities used to allocate these costs is product testing. The standard rate is $15 per test hour. The cost for this activity during June totaled $2,000, and actual test time during June totaled 120 hours. Calculate the spending variance for this activity for the month of June, and clearly label whether the variance is favorable or unfavorable.
+--- Exercise 4 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+Fixed Overhead Spending Variance. Sampson Company applies fixed manufacturing overhead costs to products based on direct labor hours. Budgeted direct labor hours for the month of January totaled 30,000 hours, with a standard cost per direct labor hour of $12. Actual fixed overhead costs totaled $350,000 for January. Calculate the fixed overhead spending variance for January, and clearly label whether the variance is favorable or unfavorable.
+--- Exercise 5 (placement: end of chapter practice; group: End-of-Chapter Exercises > Brief Exercises)
+(Appendix) Journalizing the Purchase of Raw Materials. Mill Company purchased 40,000 pounds of raw materials on account for $3.40 per pound. The standard price is $3 per pound. Prepare a journal entry to record this transaction assuming the company uses a standard costing system.
+--- Exercise 6 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set A)
+Standard Cost and Flexible Budget. Hal’s Heating produces furnaces for commercial buildings. The company’s master budget shows the following standards information.
+
+Expected production for January | 300 furnaces
+
+Direct materials | 3 heating elements at $40 per element
+
+Direct labor | 35 hours per furnace at $18 per hour
+
+Variable manufacturing overhead | 35 direct labor hours per furnace at $15 per hour
+
+Required:
+
+(a) Calculate the standard cost per unit for direct materials, direct labor, and variable manufacturing overhead using the format shown in Figure 10.1 "Standard Costs at Jerry’s Ice Cream".
+(b) Assume Hal’s Heating produced 320 furnaces during January. Prepare a flexible budget for direct materials, direct labor, and variable manufacturing overhead using the format shown in Figure 10.2 "Flexible Budget for Variable Production Costs at Jerry’s Ice Cream".
+--- Exercise 7 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set A)
+Materials and Labor Variances. Hal’s Heating produces furnaces for commercial buildings. (This is the same company as the previous exercise. This exercise can be assigned independently.)
+
+For direct materials, the standard price for a heating element part is $40. A standard quantity of 3 heating elements is expected to be used in each furnace produced. During January, Hal’s Heating purchased 1,000 heating elements for $38,000 and used 980 heating elements to produce 320 furnaces.
+
+For direct labor, Hal’s Heating established a standard number of direct labor hours at 35 hours per furnace. The standard rate is $18 per hour. A total of 10,000 direct labor hours were worked during January, at a cost of $190,000, to produce 320 furnaces.
+
+Required:
+
+(a) Calculate the materials price variance and materials quantity variance using the format shown in Figure 10.4 "Direct Materials Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(b) Calculate the labor rate variance and labor efficiency variance using the format shown in Figure 10.6 "Direct Labor Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+--- Exercise 8 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set A)
+Variable Overhead Variances. Hal’s Heating produces furnaces for commercial buildings. (This is the same company as the previous exercises. This exercise can be assigned independently.) The company applies variable manufacturing overhead at a standard rate of $15 per direct labor hour. The standard quantity of direct labor is 35 hours per unit. Variable overhead costs totaled $190,000 for the month of January. A total of 10,000 direct labor hours were worked during January to produce 320 furnaces.
+
+Required:
+
+Calculate the variable overhead spending variance and variable overhead efficiency variance using the format shown in Figure 10.8 "Variable Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+
+=================== REQUEST r000686 (8 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Do Managers Evaluate Performance Using Cost Variance Analysis?
+Section: Appendix: Recording Standard Costs and Variances
+
+Learning objectives of this section:
+1. Explain how to record standard costs and variances using journal entries.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set A)
+Fixed Overhead Variance Analysis. Hal’s Heating produces furnaces for commercial buildings. (This is the same company as the previous exercises. This exercise can be assigned independently.) The company applies fixed manufacturing overhead costs to products based on direct labor hours. Information for the month of January appears as follows. Hal’s expected to produce and sell 300 units for the month.
+
+[image]
+
+Required:
+
+Calculate the fixed overhead spending variance and production volume variance using the format shown in Figure 10.13 "Fixed Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+--- Exercise 2 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set A)
+Journalizing Direct Materials and Direct Labor Transactions (Appendix). Hal’s Heating produces furnaces for commercial buildings. (This is the same company as the previous exercises. This exercise can be assigned independently.)
+
+Direct materials and direct labor variances for the month of January are shown as follows.
+
+Materials price variance | $(2,000) favorable
+
+Materials quantity variance | $ 800 unfavorable
+
+Labor rate variance | $ 10,000 unfavorable
+
+Labor efficiency variance | $(21,600) favorable
+
+Required:
+
+(a) The company purchased 1,000 elements during the month for $38 each. Assuming a standard price of $40 per element, prepare a journal entry to record the purchase of raw materials for the month.
+(b) The company used 980 elements in production for the month, and the flexible budget shows the company expected to use 960 elements. Assuming a standard price of $40 per element, prepare a journal entry to record the usage of raw materials in production for the month.
+(c) The company used 10,000 direct labor hours during the month with an actual rate of $19 per hour. The flexible budget shows the company expected to use 11,200 direct labor hours at a standard rate of $18 per hour. Prepare a journal entry to record direct labor costs for the month.
+--- Exercise 3 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set A)
+Investigating Variances. Quality Tables, Inc., produces high-end coffee tables. Standard cost information for each table is presented as follows.
+
+[image]
+
+Quality Tables produced and sold 2,000 tables for the year and encountered the following production variances:
+
+[image]
+
+Required:
+
+Company policy is to investigate all unfavorable variances above 10 percent of the flexible budget amount for direct materials, direct labor, and variable overhead.
+
+(a) Identify the variances that should be investigated according to company policy. Show calculations to support your answer.
+(b) What potential weakness exists in the company’s current policy?
+--- Exercise 4 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set A)
+Variance Analysis with Activity-Based Costing. Assume Mammoth Company uses activity-based costing to allocate variable manufacturing overhead costs to products. The company identified three activities with the following information for last quarter.
+
+Activity | Standard Rate | Standard Quantity per Unit Produced | Actual Costs | Actual Quantity
+
+Indirect materials | $2.40 per yard | 7 yards per unit | $691,650 | 265,000 yards
+
+Product testing | $1.50 per test minute | 5 minutes per unit | $301,000 | 215,000 test minutes
+
+Indirect labor | $4.50 per direct labor hour | 4 hours per unit | $930,000 | 180,000 direct labor hours
+
+Required:
+
+Assume Mammoth Company produced 40,000 units last quarter. Prepare a variance analysis using the format shown in Figure 10.11 "Variable Overhead Variance Analysis for Jerry’s Ice Cream Using Activity-Based Costing". Clearly label each variance as favorable or unfavorable.
+--- Exercise 5 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set A)
+Closing Variance and Overhead Accounts (Appendix). Gonzaga Products had the following balances at the end of its fiscal year.
+
+| Debit | Credit
+
+Materials price variance | $10,000 |
+
+Materials quantity variance | | $8,000
+
+Labor rate variance | | 6,000
+
+Labor efficiency variance | 5,000 |
+
+Manufacturing overhead | 14,000 |
+
+Required:
+
+(a) Prepare a journal entry to close the variance and manufacturing overhead accounts. Assume the balances are not significant and thus are closed to cost of goods sold.
+(b) Assume all products were sold and the company has no ending inventories. After making the entry in requirement a, does the balance of cost of goods sold on the income statement reflect standard costs or actual costs? Explain.
+--- Exercise 6 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set B)
+Standard Cost and Flexible Budget. Outdoor Products, Inc., produces extreme-weather sleeping bags. The company’s master budget shows the following standards information.
+
+Expected production for September | 5,000 units
+
+Direct materials | 8 yards per unit at $5 per yard
+
+Direct labor | 3 hours per unit at $16 per hour
+
+Variable manufacturing overhead | 3 direct labor hours per unit at $2 per hour
+
+Required:
+
+(a) Calculate the standard cost per unit for direct materials, direct labor, and variable manufacturing overhead using the format shown in Figure 10.1 "Standard Costs at Jerry’s Ice Cream".
+(b) Assume Outdoor Products produced 5,100 sleeping bags during the month of September. Prepare a flexible budget for direct materials, direct labor, and variable manufacturing overhead using the format shown in Figure 10.2 "Flexible Budget for Variable Production Costs at Jerry’s Ice Cream".
+--- Exercise 7 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set B)
+Materials and Labor Variances. Outdoor Products, Inc., produces extreme-weather sleeping bags. (This is the same company as the previous exercise. This exercise can be assigned independently.)
+
+For direct materials, the standard price for 1 yard of material is $5 per yard. A standard quantity of 8 yards of material is expected to be used for each sleeping bag produced. During September, Outdoor Products, Inc., purchased 45,000 yards of material for $238,500 and used 39,000 yards to produce 5,100 sleeping bags.
+
+For direct labor, Outdoor Products, Inc., established a standard number of direct labor hours at three hours per sleeping bag. The standard rate is $16 per hour. A total of 14,700 direct labor hours were worked during September, at a cost of $238,140, to produce 5,100 sleeping bags.
+
+Required:
+
+(a) Calculate the materials price variance and materials quantity variance using the format shown in Figure 10.4 "Direct Materials Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(b) Calculate the labor rate variance and labor efficiency variance using the format shown in Figure 10.6 "Direct Labor Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+--- Exercise 8 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set B)
+Variable Overhead Variances. Outdoor Products, Inc., produces extreme-weather sleeping bags. (This is the same company as the previous exercises. This exercise can be assigned independently.) The company applies variable manufacturing overhead at a standard rate of $2 per direct labor hour. The standard quantity of direct labor is three hours per unit. Variable overhead costs totaled $32,000 for the month of September. A total of 14,700 direct labor hours were worked during September to produce 5,100 sleeping bags.
+
+Required:
+
+Calculate the variable overhead spending variance and variable overhead efficiency variance using the format shown in Figure 10.8 "Variable Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.

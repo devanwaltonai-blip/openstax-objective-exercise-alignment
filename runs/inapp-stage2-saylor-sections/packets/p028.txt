@@ -1,0 +1,806 @@
+PACKET p028.txt: 17 requests, 117 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000546 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Circles)
+Shared instruction: Graph.
+x^2 + (( y − 7 ))^2 = 27
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Circles)
+Shared instruction: Graph.
+(( x + 1 ))^2 + (( y − 1 ))^2 = 2
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Circles)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 − 6 x + 4 y − 3 = 0
+[Solution given in the book: (( x − 3 ))^2 + (( y + 2 ))^2 = 16 ;
+
+[image]]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Circles)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 + 8 x − 10 y + 16 = 0
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Circles)
+Shared instruction: Rewrite in standard form and graph.
+2 x^2 + 2 y^2 − 2 x − 6 y − 3 = 0
+[Solution given in the book: (( x − 1/2 ))^2 + (( y − 3/2 ))^2 = 4 ;
+
+[image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Circles)
+Shared instruction: Rewrite in standard form and graph.
+4 x^2 + 4 y^2 + 8 y + 1 = 0
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Circles)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 − 5 x + y − 1/2 = 0
+[Solution given in the book: (( x − 5/2 ))^2 + (( y + 1/2 ))^2 = 7 ;
+
+[image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Circles)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 + 12 x − 8 y = 0
+
+=================== REQUEST r000547 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Given the equation of an ellipse in standard form, determine its center, orientation, major radius, and minor radius.
+((( x + 12 ))^2)/16 + ((( y − 10 ))^2)/4 = 1
+[Solution given in the book: Center: ( − 12 , 10 ) ; orientation: horizontal; major radius: 4 units; minor radius: 2 units]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Given the equation of an ellipse in standard form, determine its center, orientation, major radius, and minor radius.
+((( x + 3 ))^2)/3 + (y^2)/25 = 1
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Given the equation of an ellipse in standard form, determine its center, orientation, major radius, and minor radius.
+x^2 + ((( y − 5 ))^2)/12 = 1
+[Solution given in the book: Center: ( 0 , 5 ) ; orientation: vertical; major radius: 2 sqrt(3) units; minor radius: 1 unit]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Given the equation of an ellipse in standard form, determine its center, orientation, major radius, and minor radius.
+((( x − 8 ))^2)/5 + (( y + 8 ))/18 = 1
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Determine the standard form for the equation of the ellipse given the following information.
+Center ( 0 , − 4 ) with a = 3 and b = 4 .
+[Solution given in the book: (x^2)/9 + ((( y + 4 ))^2)/16 = 1]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Determine the standard form for the equation of the ellipse given the following information.
+Center ( 3 , 8 ) with a = 1 and b = sqrt(7) .
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Determine the standard form for the equation of the ellipse given the following information.
+Center ( 0 , 0 ) with a = 5 and b = sqrt(2) .
+[Solution given in the book: (x^2)/25 + (y^2)/2 = 1]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Determine the standard form for the equation of the ellipse given the following information.
+Center ( − 10 , − 30 ) with a = 10 and b = 1 .
+
+=================== REQUEST r000548 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Find the x- and y-intercepts.
+((( x + 2 ))^2)/4 + (y^2)/9 = 1
+[Solution given in the book: x-intercepts: ( − 4 , 0 ) , ( 0 , 0 ) ; y-intercepts: ( 0 , 0 )]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Find the x- and y-intercepts.
+((( x − 1 ))^2)/2 + ((( y + 1 ))^2)/3 = 1
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Find the x- and y-intercepts.
+5 x^2 + 2 y^2 = 20
+[Solution given in the book: x-intercepts: ( ± 2 , 0 ) ; y-intercepts: ( 0 , ± sqrt(10) )]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Find the x- and y-intercepts.
+5 (( x − 3 ))^2 + 6 y^2 = 120
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Graph.
+((( x − 10 ))^2)/25 + ((( y + 5 ))^2)/4 = 1
+[Solution given in the book: [image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Graph.
+((( x + 6 ))^2)/9 + ((( y − 8 ))^2)/36 = 1
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Graph.
+((( x − 3/2 ))^2)/4 + (( y − 7/2 ))^2 = 1
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Graph.
+(( x − 2/3 ))^2 + (y^2)/4 = 1
+
+=================== REQUEST r000549 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Graph.
+(x^2)/2 + (y^2)/5 = 1
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Graph.
+((( x + 2 ))^2)/8 + ((( y − 3 ))^2)/12 = 1
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Rewrite in standard form and graph.
+4 x^2 + 9 y^2 − 8 x + 90 y + 193 = 0
+[Solution given in the book: ((( x − 1 ))^2)/9 + ((( y + 5 ))^2)/4 = 1 ;
+
+[image]]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Rewrite in standard form and graph.
+9 x^2 + 4 y^2 + 108 x − 80 y + 580 = 0
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + 9 y^2 + 6 x + 108 y + 324 = 0
+[Solution given in the book: ((( x + 3 ))^2)/9 + (( y + 6 ))^2 = 1 ;
+
+[image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Rewrite in standard form and graph.
+25 x^2 + y^2 − 350 x − 8 y + 1,216 = 0
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Rewrite in standard form and graph.
+8 x^2 + 12 y^2 − 16 x − 36 y − 13 = 0
+[Solution given in the book: ((( x − 1 ))^2)/6 + ((( y − 3/2 ))^2)/4 = 1 ;
+
+[image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Ellipses)
+Shared instruction: Rewrite in standard form and graph.
+10 x^2 + 2 y^2 − 50 x + 14 y + 7 = 0
+
+=================== REQUEST r000550 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Given the equation of a hyperbola in standard form, determine its center, which way the graph opens, and the vertices.
+((( x − 10 ))^2)/4 − ((( y + 5 ))^2)/16 = 1
+[Solution given in the book: Center: ( 10 , − 5 ) ; opens left and right; vertices: ( 8 , − 5 ) , ( 12 , − 5 )]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Given the equation of a hyperbola in standard form, determine its center, which way the graph opens, and the vertices.
+((( x + 7 ))^2)/2 − ((( y − 8 ))^2)/8 = 1
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Given the equation of a hyperbola in standard form, determine its center, which way the graph opens, and the vertices.
+((( y − 20 ))^2)/3 − (( x − 15 ))^2 = 1
+[Solution given in the book: Center: ( 15 , 20 ) ; opens upward and downward; vertices: ( 15 , 20 − sqrt(3) ) , ( 15 , 20 + sqrt(3) )]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Given the equation of a hyperbola in standard form, determine its center, which way the graph opens, and the vertices.
+3 y^2 − 12 (( x − 1 ))^2 = 36
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Determine the standard form for the equation of the hyperbola.
+Center ( − 25 , 10 ) , a = 3 , b = sqrt(5) , opens up and down.
+[Solution given in the book: ((( y − 10 ))^2)/5 − ((( x + 25 ))^2)/9 = 1]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Determine the standard form for the equation of the hyperbola.
+Center ( 9 , − 12 ) , a = 5 sqrt(3) , b = 7 , opens left and right.
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Determine the standard form for the equation of the hyperbola.
+Center ( − 4 , 0 ) , a = 1 , b = 6 , opens left and right.
+[Solution given in the book: (( x + 4 ))^2 − (y^2)/36 = 1]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Determine the standard form for the equation of the hyperbola.
+Center ( − 2 , − 3 ) , a = 10 sqrt(2) , b = 2 sqrt(3) , opens up and down.
+
+=================== REQUEST r000551 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Find the x- and y-intercepts.
+((( x − 1 ))^2)/4 − ((( y + 3 ))^2)/9 = 1
+[Solution given in the book: x-intercepts: ( 1 ± 2 sqrt(2) , 0 ) ; y-intercepts: none]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Find the x- and y-intercepts.
+((( x + 4 ))^2)/8 − ((( y − 2 ))^2)/12 = 1
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Find the x- and y-intercepts.
+4 (( y − 2 ))^2 − x^2 = 16
+[Solution given in the book: x-intercepts: ( 0 , 0 ) ; y-intercepts: ( 0 , 0 ) , ( 0 , 4 )]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Find the x- and y-intercepts.
+6 (( y + 1 ))^2 − 3 (( x − 1 ))^2 = 18
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Graph.
+((( x − 10 ))^2)/25 − ((( y + 5 ))^2)/100 = 1
+[Solution given in the book: [image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Graph.
+((( x − 4 ))^2)/4 − ((( y − 8 ))^2)/16 = 1
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Graph.
+((( y − 3 ))^2)/9 − ((( x − 6 ))^2)/81 = 1
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Graph.
+((( y + 1 ))^2)/4 − ((( x + 1 ))^2)/25 = 1
+
+=================== REQUEST r000552 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Graph.
+(y^2)/27 − ((( x − 3 ))^2)/9 = 1
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Graph.
+(x^2)/2 − (y^2)/3 = 1
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Rewrite in standard form and graph.
+4 x^2 − 9 y^2 − 8 x − 90 y − 257 = 0
+[Solution given in the book: ((( x − 1 ))^2)/9 − ((( y + 5 ))^2)/4 = 1 ;
+
+[image]]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Rewrite in standard form and graph.
+9 x^2 − y^2 − 108 x + 16 y + 224 = 0
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Rewrite in standard form and graph.
+25 y^2 − 2 x^2 − 100 y + 50 = 0
+[Solution given in the book: ((( y − 2 ))^2)/2 − (x^2)/25 = 1 ;
+
+[image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Rewrite in standard form and graph.
+3 y^2 − x^2 − 2 x − 10 = 0
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Rewrite in standard form and graph.
+8 y^2 − 12 x^2 + 24 y − 12 x − 33 = 0
+[Solution given in the book: ((( y + 3/2 ))^2)/6 − ((( x + 1/2 ))^2)/4 = 1 ;
+
+[image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Rewrite in standard form and graph.
+4 y^2 − 4 x^2 − 16 y − 28 x − 37 = 0
+
+=================== REQUEST r000553 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Identify the conic sections and rewrite in standard form.
+x^2 + y^2 − 2 x − 8 y + 16 = 0
+[Solution given in the book: Circle; (( x − 1 ))^2 + (( y − 4 ))^2 = 1]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Identify the conic sections and rewrite in standard form.
+x^2 + 2 y^2 + 4 x − 24 y + 74 = 0
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Identify the conic sections and rewrite in standard form.
+x^2 − y^2 − 6 x − 4 y + 3 = 0
+[Solution given in the book: Hyperbola; ((( x − 3 ))^2)/2 − ((( y + 2 ))^2)/2 = 1]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Identify the conic sections and rewrite in standard form.
+x^2 + y − 10 x + 22 = 0
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Identify the conic sections and rewrite in standard form.
+x^2 + 12 y^2 − 12 x + 24 = 0
+[Solution given in the book: Ellipse; ((( x − 6 ))^2)/12 + y^2 = 1]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Identify the conic sections and rewrite in standard form.
+x^2 + y^2 + 10 y + 22 = 0
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Identify the conic sections and rewrite in standard form.
+4 y^2 − 20 x^2 + 16 y + 20 x − 9 = 0
+[Solution given in the book: Hyperbola; ((( y + 2 ))^2)/5 − (( x − 1/2 ))^2 = 1]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Identify the conic sections and rewrite in standard form.
+16 x − 16 y^2 + 24 y − 25 = 0
+
+=================== REQUEST r000554 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Identify the conic sections and rewrite in standard form.
+9 x^2 − 9 y^2 − 6 x − 18 y − 17 = 0
+[Solution given in the book: Hyperbola; (( x − 1/3 ))^2 − (( y + 1 ))^2 = 1]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Identify the conic sections and rewrite in standard form.
+4 x^2 + 4 y^2 + 4 x − 8 y + 1 = 0
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Hyperbolas)
+Shared instruction: Given the graph, write the equation in general form.
+[image]
+[Solution given in the book: x^2 + y^2 + 18 x − 6 y + 9 = 0]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [x^2 + y^2 = 8; x − y = 4]
+[Solution given in the book: ( 2 , − 2 )]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [x^2 + y^2 = 1; x + 2 y = 1]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [x^2 + 3 y^2 = 4; 2 x − y = 1]
+[Solution given in the book: ( − 1/13 , − 15/13 ) , ( 1 , 1 )]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [2 x^2 + y^2 = 5; x + y = 3]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [3 x^2 − 2 y^2 = 1; x − y = 2]
+[Solution given in the book: ( − 9 , − 11 ) , ( 1 , − 1 )]
+
+=================== REQUEST r000555 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [x^2 − 3 y^2 = 10; x − 2 y = 1]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [2 x^2 + y^2 = 11; 4 x + y^2 = 5]
+[Solution given in the book: ( − 1 , − 3 ) , ( − 1 , 3 )]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [x^2 + 4 y^2 = 1; 2 x^2 + 4 y = 5]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [5 x^2 − y^2 = 10; x^2 + y = 2]
+[Solution given in the book: ( − sqrt(2) , 0 ) , ( sqrt(2) , 0 ) , ( − sqrt(7) , − 5 ) , ( sqrt(7) , − 5 )]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [2 x^2 + y^2 = 1; 2 x − 4 y^2 = − 3]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [x^2 + 4 y^2 = 10; x y = 2]
+[Solution given in the book: ( sqrt(2) , sqrt(2) ) , ( − sqrt(2) , − sqrt(2) ) , ( 2 sqrt(2) , (sqrt(2))/2 ) , ( − 2 sqrt(2) , − (sqrt(2))/2 )]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [y + x^2 = 0; x y − 8 = 0]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [1/x + 1/y = 10; 1/x − 1/y = 6]
+[Solution given in the book: ( 1/8 , 1/2 )]
+
+=================== REQUEST r000556 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [1/x + 1/y = 1; y − x = 2]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [x − 2 y^2 = 3; y = sqrt(x − 4)]
+[Solution given in the book: ( 5 , 1 )]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Nonlinear Systems)
+Shared instruction: Solve.
+{ [(( x − 1 ))^2 + y^2 = 1; y − sqrt(x) = 0]
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Given two points ( − 4 , − 6 ) and ( 2 , − 8 ) :
+
+(a) Calculate the distance between them.
+(b) Find the midpoint between them.
+[Solution given in the book: (a) 2 sqrt(10) units;
+(b) ( − 1 , − 7 )]
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Determine the area of a circle whose diameter is defined by the points ( 4 , − 3 ) and ( − 1 , 2 ) .
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Rewrite in standard form and graph. Find the vertex and all intercepts if any.
+y = − x^2 + 6 x − 5
+[Solution given in the book: y = − (( x − 3 ))^2 + 4 ;
+
+[image]]
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Rewrite in standard form and graph. Find the vertex and all intercepts if any.
+x = 2 y^2 + 4 y − 6
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Rewrite in standard form and graph. Find the vertex and all intercepts if any.
+x = − 3 y^2 + 3 y + 1
+[Solution given in the book: x = − 3 (( y − 1/2 ))^2 + 7/4 ;
+
+[image]]
+
+=================== REQUEST r000557 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Rewrite in standard form and graph. Find the vertex and all intercepts if any.
+Find the equation of a circle in standard form with center ( − 6 , 3 ) and radius 2 sqrt(5) units.
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph of the conic section given its equation in standard form.
+(( x − 4 ))^2 + (( y + 1 ))^2 = 45
+[Solution given in the book: [image]]
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph of the conic section given its equation in standard form.
+((( x + 3 ))^2)/4 + (y^2)/9 = 1
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph of the conic section given its equation in standard form.
+(y^2)/3 − (x^2)/9 = 1
+[Solution given in the book: [image]]
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph of the conic section given its equation in standard form.
+(x^2)/16 − (( y − 2 ))^2 = 1
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Rewrite in standard form and graph.
+9 x^2 + 4 y^2 − 144 x + 16 y + 556 = 0
+[Solution given in the book: ((( x − 8 ))^2)/4 + ((( y + 2 ))^2)/9 = 1 ;
+
+[image]]
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Rewrite in standard form and graph.
+x − y^2 + 6 y + 7 = 0
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 + 20 x − 20 y + 100 = 0
+[Solution given in the book: (( x + 10 ))^2 + (( y − 10 ))^2 = 100 ;
+
+[image]]
+
+=================== REQUEST r000558 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Rewrite in standard form and graph.
+4 y^2 − x^2 + 40 y − 30 x − 225 = 0
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Shared instruction: Find the x- and y-intercepts.
+x = − 2 (( y − 4 ))^2 + 9
+[Solution given in the book: x-intercept: ( − 23 , 0 ) ; y-intercepts: ( 0 , (8 ± 3 sqrt(2))/2 )]
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Find the x- and y-intercepts.
+((( y − 1 ))^2)/12 − (( x + 1 ))^2 = 1
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+{ [x + y = 2; y = − x^2 + 4]
+[Solution given in the book: ( − 1 , 3 ) , ( 2 , 0 )]
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+{ [y − x^2 = − 3; x^2 + y^2 = 9]
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+{ [2 x − y = 1; (( x + 1 ))^2 + 2 y^2 = 1]
+[Solution given in the book: Ø]
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+{ [x^2 + y^2 = 6; x y = 3]
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+Find the equation of an ellipse in standard form with vertices ( − 3 , − 5 ) and ( 5 , − 5 ) and a minor radius 2 units in length.
+[Solution given in the book: ((( x − 1 ))^2)/16 + ((( y + 5 ))^2)/4 = 1]
+
+=================== REQUEST r000559 (4 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Apply the distance and midpoint formulas.
+2. Graph a parabola using its equation given in standard from.
+3. Determine standard form for the equation of a parabola given general form.
+4. Graph a circle in standard form.
+5. Determine the equation of a circle given its graph.
+6. Rewrite the equation of a circle in standard form.
+7. Graph an ellipse in standard form.
+8. Determine the equation of an ellipse given its graph.
+9. Rewrite the equation of an ellipse in standard form.
+10. Graph a hyperbola in standard form.
+11. Determine the equation of a hyperbola given its graph.
+12. Rewrite the equation of a hyperbola in standard form.
+13. Identify a conic section given its equation.
+14. Identify nonlinear systems.
+15. Solve nonlinear systems using the substitution method.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+Find the equation of a hyperbola in standard form opening left and right with vertices ( ± sqrt(5) , 0 ) and a conjugate axis that measures 10 units.
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+Given the graph of the ellipse, determine its equation in general form.
+
+[image]
+[Solution given in the book: 4 x^2 + 25 y^2 − 24 x − 100 y + 36 = 0]
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+A rectangular deck has an area of 80 square feet and a perimeter that measures 36 feet. Find the dimensions of the deck.
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+The diagonal of a rectangle measures 2 sqrt(13) centimeters and the perimeter measures 20 centimeters. Find the dimensions of the rectangle.
+[Solution given in the book: 6 centimeters by 4 centimeters]
+
+=================== REQUEST r000560 (3 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Introduction
+Section: Introduction
+
+Learning objectives of this chapter (the section lists none of its own):
+1. What is international business?
+2. Who has an interest in international business?
+3. What forms do international businesses take?
+4. What is the globalization debate?
+5. What is the relationship between international business and ethics?
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Opening Case Exercises)
+Shared instruction: (AACSB: Ethical Reasoning, Multiculturalism, Reflective Thinking, Analytical Skills)
+Can Google afford not to do business in China?
+--- Exercise 2 (placement: in text check; group: Opening Case Exercises)
+Shared instruction: (AACSB: Ethical Reasoning, Multiculturalism, Reflective Thinking, Analytical Skills)
+Which stakeholders would be affected by Google’s managers’ possible decision to shut down its China operations? How would they be affected? What trade-offs would Google be making?
+--- Exercise 3 (placement: in text check; group: Opening Case Exercises)
+Shared instruction: (AACSB: Ethical Reasoning, Multiculturalism, Reflective Thinking, Analytical Skills)
+Should Google’s managers be surprised by the China predicament?
+
+=================== REQUEST r000561 (3 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Introduction
+Section: What Is International Business?
+
+Learning objectives of this section:
+1. Know the definition of international business.
+2. Comprehend how strategic management is related to international business.
+3. Understand how entrepreneurship is related to international business.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What is international business?
+--- Exercise 2 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Why is an understanding of strategy management important in the context of international business?
+--- Exercise 3 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Why is an understanding of entrepreneurship important in the context of international business?
+
+=================== REQUEST r000562 (3 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Culture and Business
+Section: What Is Culture, Anyhow? Values, Customs, and Language
+
+Learning objectives of this section:
+1. Understand what is meant by culture.
+2. Know that there are different kinds of culture.
+3. Identify several different kinds of culture.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What is culture?
+--- Exercise 2 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What are the different levels or types of cultures?
+--- Exercise 3 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Identify your national culture and describe the subcultures within it.

@@ -4,6 +4,7 @@
 
 - **Labelling moved into the Claude Duet app.** It runs in stages by assistant sessions instead of through the API. `pipeline/04b_inapp_labels.py` packs requests for coder sessions and validates what they return. The [run book](docs/credit_plan.md) is rewritten as a staged plan and says what this route makes harder to reproduce.
 - **Stage 1 labels:** the 240 Saylor Academy validation exercises, coded twice by separate sessions of one model, in `runs/inapp-stage1-saylor-validation/`. Cohen's kappa between the two: 0.91 cognitive level, 0.92 knowledge type, 0.91 format, 0.76 alignment.
+- **Stage 2 labels:** 5,007 Saylor Academy exercises (every exercise of 528 sections, 15 to 18 sections per subject in 31 subjects), in `runs/inapp-stage2-saylor-sections/`. 732 were coded twice. On the random tenth (502 exercises, no algebra): kappa 0.87 cognitive level, 0.88 knowledge type, 0.93 format, 0.73 alignment. On 230 added algebra and political science exercises: the coders agreed on cognitive level for all but one. The run book reports the sample's make-up, the weights and what the coders flagged.
 - **OpenStax and AI tools.** OpenStax's help article on AI tools was read in full. Its condition on training language models is now in the licence file and in [sources](docs/sources.md), and labelling of OpenStax exercises is on hold.
 
 ## Version 0.3 (11 December 2026)

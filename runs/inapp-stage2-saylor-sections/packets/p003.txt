@@ -1,0 +1,1129 @@
+PACKET p003.txt: 30 requests, 118 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000062 (3 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Intercultural and International Business Communication
+Section: Getting Started
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define and discuss how to facilitate intercultural communication.
+2. Define and discuss the effects of ethnocentrism.
+3. Describe strategies to understand intercultural communication, prejudice, and ethnocentrism.
+4. Understand the concept of common cultural characteristics and list several examples of such characteristics in your life.
+5. Discuss divergent cultural characteristics and list several examples of such characteristics in the culture(s) you identify with.
+6. Describe international communication and the global marketplace, including political, legal, economic, and ethical systems.
+7. Understand and discuss how various styles of management, including Theory X, Y, and Z, influence workplace culture.
+8. Describe how to prepare for an international assignment.
+9. Discuss the acculturation process as an expatriate.
+10. Describe effective strategies for living and working abroad.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Introductory Exercises)
+Find a film where one person overcomes all obstacles. Make notes of your observations on how he or she approaches the world, solves problems, and rises triumphant
+--- Exercise 2 (placement: other; group: Introductory Exercises)
+Find a film where a group of people overcomes obstacles through joint effort. Make notes of your observations on how they approach the world, solve problems, and rise triumphant.
+--- Exercise 3 (placement: other; group: Introductory Exercises)
+Consider a culture with which you have had little interaction. Write down at least five terms to describe that culture.
+
+=================== REQUEST r000063 (3 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Intercultural and International Business Communication
+Section: Intercultural Communication
+
+Learning objectives of this section:
+1. Define and discuss how to facilitate intercultural communication.
+2. Define and discuss the effects of ethnocentrism.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Please list five words to describe your dominant culture. Please list five words to describe a culture with which you are not a member, have little or no contact, or have limited knowledge. Now, compare and contrast the terms noting their inherent value statements.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Identify a country you would like to visit. Research the country and find one interesting business fact and share it with the class.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Write a brief summary about a city, region, state, or country you have visited that is not like where you live. Share and compare with classmates.
+
+=================== REQUEST r000064 (5 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Intercultural and International Business Communication
+Section: Divergent Cultural Characteristics
+
+Learning objectives of this section:
+1. Discuss divergent cultural characteristics and list several examples of such characteristics in the culture(s) you identify with.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Take a business letter or a page of a business report from a U.S. organization and try rewriting it as someone from a highly indirect, relational culture might have written it. Share and discuss your result with your classmates.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Conduct an online search for translated movie titles. Share and compare your results with your classmates.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Consider the movie you noted in the first of the Note 18.1 "Introductory Exercises" for this chapter. In what ways does it exemplify this individualistic viewpoint? Share your observations with your classmates.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Think of a movie where one or more characters exemplify individualism. Write a brief statement and share with classmates.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Think of a movie where one or more characters exemplify community-oriented values. Write a brief statement and share with classmates.
+
+=================== REQUEST r000065 (5 exercises) ===================
+Book: Business English for Success, v. 1.0
+Chapter: Help for English Language Learners
+Section: Word Order
+
+Learning objectives of this section:
+1. Identify the basic structures of sentences.
+2. Determine ways to turn sentences into questions.
+3. Define adjectives and how they are used.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 1)
+Copy the following sentences onto your own sheet of paper and underline the prepositional phrases.
+(1) Linda and Javier danced under the stars.
+(2) Each person has an opinion about the topic.
+(3) The fans walked through the gates.
+(4) Jamyra ran around the track.
+(5) Maria celebrated her birthday in January.
+--- Exercise 2 (placement: in text check; group: Exercise 2)
+On a separate sheet of paper, identify the subject, verb, direct object, and indirect object in the following sentences.
+(1) Captain Kirk told the crew a story.
+(2) Jermaine gave his girlfriend a dozen yellow tulips.
+(3) That hospital offers nurses better pay.
+(4) Dad served Grandma a delicious dinner.
+(5) Mom bought herself a new car.
+--- Exercise 3 (placement: in text check; group: Exercise 3)
+On a separate sheet of paper, rewrite the sentences in the correct order. If the sentence is correct as it is, write OK.
+(1) The pizza Jeannine burnt.
+(2) To the Mexican restaurant we had to go for dinner.
+(3) Jeannine loved the food.
+(4) So full were we during the walk home.
+(5) I will make the pizza next time.
+--- Exercise 4 (placement: in text check; group: Exercise 4)
+On a separate sheet of paper, create questions from the following sentences.
+(1) Slumdog Millionaire is a film directed by Danny Boyle.
+(2) The story centers on a character named Jamal Malik.
+(3) He and his older brother find different ways to escape the slums.
+(4) His brother, Salim, pursues a life of crime.
+(5) Jamal ends up on the game show Who Wants to Be a Millionaire?
+--- Exercise 5 (placement: in text check; group: Exercise 5)
+On a separate sheet of paper, place the following sets of adjectives in the correct order before the noun. The first one has been done for you.
+(1) book: old, small, Spanish
+
+a small old Spanish book (age, size, ethnicity)
+(2) photograph: new, strange
+(3) suit: wool, green, funny
+(4) opinion: refreshing, new
+(5) dress: fashionable, purple
+
+=================== REQUEST r000066 (3 exercises) ===================
+Book: Business English for Success, v. 1.0
+Chapter: Help for English Language Learners
+Section: Negative Statements
+
+Learning objectives of this section:
+1. Identify a negative statement.
+2. Write negative statements.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 1)
+On a separate sheet of paper, rewrite the positive sentences as negative sentences. Be sure to keep the sentences in the present tense.
+(1) Everybody is happy about the mandatory lunch.
+(2) Deborah likes to visit online dating sites.
+(3) Jordan donates blood every six months.
+(4) Our writing instructor is very effective.
+(5) That beautiful papaya is cheap.
+--- Exercise 2 (placement: in text check; group: Exercise 2)
+Rewrite the following paragraph by correcting the errors in the past-tense negative sentences.
+Celeste no did call me when she reached North Carolina. I was worried because she not drove alone before. She was going to meet her friend, Terry, who lived in a town called Asheville, North Carolina. I did never want to worry, but she said she was going to call when she reached there. Finally, four hours later, she called and said, “Mom, I’m sorry I did not call. I lost track of time because I was so happy to see Terry!” I was relieved.
+Collaboration
+Once you have found all the errors you can, please share with a classmate and compare your answers. Did your partner find an error you missed? Did you find an error your partner missed? Compare with your instructor’s answers.
+--- Exercise 3 (placement: in text check; group: Exercise 3)
+On your own sheet of paper, correct the double negatives and rewrite the following sentences.
+(1) Jose didn’t like none of the choices on the menu.
+(2) Brittany can’t make no friends with nobody.
+(3) The Southwest hardly had no rain last summer.
+(4) My kids never get into no trouble.
+(5) I could not do nothing about the past.
+
+=================== REQUEST r000067 (1 exercises) ===================
+Book: Business English for Success, v. 1.0
+Chapter: Help for English Language Learners
+Section: Slang and Idioms
+
+Learning objectives of this section:
+1. Recognize slang and idioms.
+2. Learn to avoid using slang and idioms in formal writing.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 1)
+Edit the business e-mail by replacing any slang words and phrases with more formal language.
+Dear Ms. O’Connor:
+
+I am writing to follow up on my interview from last week. First of all, it was awesome to meet you. You are a really cool lady. I believe I would be a pro at all the stuff you mentioned that would be required of me in this job. I am not a workaholic, but I do work hard and “take care of business.” Haha. Please contact me if you have any questions or concerns.
+
+Sincerely,
+
+M. Ernest Anderson
+
+=================== REQUEST r000068 (5 exercises) ===================
+Book: Business English for Success, v. 1.0
+Chapter: Writing Paragraphs: Separating Ideas and Shaping Content
+Section: Writing Paragraphs: End-of-Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Identify the four common academic purposes.
+2. Identify audience, tone, and content.
+3. Apply purpose, audience, tone, and content to a specific assignment.
+4. Identify characteristics of a good topic sentence.
+5. Identify the three parts of a developed paragraph.
+6. Apply knowledge of topic sentences and parts of a developed paragraph in an assignment.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Exercises)
+Select one of the following topics or choose a topic of your choice:
+
+- Drilling for oil in Alaska
+- Health care reform
+- Introducing a four-day work week
+- Bringing pets to work
+- Charging airline passengers to use the in-flight bathroom
+
+Create a topic sentence based on the topic you chose, remembering to include both a main idea and a controlling idea. Next, write an alternative topic sentence using the same main idea but a different controlling idea. Explain how each fully developed paragraph might differ in tone and content.
+
+Collaboration
+
+Please share with a classmate and compare your answers.
+--- Exercise 2 (placement: end of chapter practice; group: Exercises)
+At some point during your career, you may be asked to write a report or complete a presentation. Imagine that you have been asked to report on the issue of health and safety in the workplace. Using the information in Section 5.1.2 "Identifying the Audience", complete an analysis of your intended audience—your fellow office workers. Consider how demographics, education, prior knowledge, and expectations will influence your report and explain how you will tailor it to your audience accordingly.
+
+Collaboration
+
+Please share with a classmate and compare your answers.
+--- Exercise 3 (placement: end of chapter practice; group: Exercises)
+Group activity. Working in a group of four or five, assign each group member the task of collecting one document each. These documents might include magazine or newspaper articles, workplace documents, academic essays, chapters from a reference book, film or book reviews, or any other type of writing. As a group, read through each document and discuss the author’s purpose for writing. Use the information you have learned in this chapter to decide whether the main purpose is to summarize, analyze, synthesize, or evaluate. Write a brief report on the purpose of each document, using supporting evidence from the text.
+--- Exercise 4 (placement: end of chapter practice; group: Exercises)
+Group activity. Working in a small group, select a workplace document or academic essay that has a clear thesis. Examine each paragraph and identify the topic sentence, supporting sentences, and concluding sentence. Then, choose one particular paragraph and discuss the following questions:
+
+- Is the topic sentence clearly identifiable or is it implied?
+- Do all the supporting sentences relate to the topic sentence?
+- Does the writer use effective transitions to link his or her ideas?
+- Does the concluding sentence accurately summarize the main point of the paragraph?
+
+As a group, identify the weakest areas of the paragraph and rewrite them. Focus on the relationship among the topic sentence, supporting sentences, and concluding sentence. Use transitions to illustrate the connection between each sentence in the paragraph.
+--- Exercise 5 (placement: end of chapter practice; group: Exercises)
+Peer activity. Using the information you have learned in this chapter, write a paragraph about a current event. Underline the topic sentence in your paragraph. Now, rewrite the paragraph, placing the topic sentence in a different part of the paragraph. Read the two paragraphs aloud to a peer and have him or her identify the topic sentence. Discuss which paragraph is more effective and why.
+
+Collaboration
+
+Please share with a classmate, compare your answers, and discuss the contrasting results.
+
+=================== REQUEST r000069 (3 exercises) ===================
+Book: Business Information Systems: Design an App for That, v. 1.0
+Chapter: Information Systems in Your Life: Types of Systems and Careers
+Section: What Are Information Systems?
+
+Learning objectives of this section:
+1. Understand the parts of an information system
+2. Identify companies that practice user centered design
+3. Identify typical careers for information systems graduates
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Search for news stories on the Bristol Palin vote controversy. What systems did ABC put in place to catch voter fraud?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Pick a user centered web site other than Amazon.com and explain why you think it is well designed.
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+Find job descriptions for two information systems jobs. Do the job descriptions emphasize soft skills or technical skills or both?
+
+=================== REQUEST r000070 (1 exercises) ===================
+Book: Business Information Systems: Design an App for That, v. 1.0
+Chapter: Writing the Business Case: Design a Report for the App
+Section: Schematic Report
+
+Learning objectives of this section:
+1. Create a schematic report used in business communications
+2. Make a business case to have investors or a bank provide development funds for your iPhone app
+3. Integrate deliverables produced earlier in the course to help make the business case
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Write an executive summary of your decision process in choosing your university.
+
+=================== REQUEST r000071 (8 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Liability of Principal and Agent; Termination of Agency
+Section: Summary and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. The principal’s liability in contract
+2. The principal’s liability in tort
+3. The principal’s criminal liability
+4. The agent’s personal liability in tort and contract
+5. How agency relationships are terminated
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Exercises)
+Parke-Bernet Galleries, acting as agent for an undisclosed principal, sold a painting to Weisz. Weisz later discovered that the painting was a forgery and sued Parke-Bernet for breach of contract. In defense, Parke-Bernet argued that as a general rule, agents are not liable on contracts made for principals. Is this a good defense? Explain.
+--- Exercise 2 (placement: end of chapter practice; group: Exercises)
+Lynch was the loan officer at First Bank. Patterson applied to borrow $25,000. Bank policy required that Lynch obtain a loan guaranty from Patterson’s employer, a milk company. The manager of the milk company visited the bank and signed a guaranty on behalf of the company. The last paragraph of the guaranty stated, “This guaranty is signed by an officer having legal right to bind the company through authorization of the Board of Directors.” Should Lynch be satisfied with this guaranty? Would he be satisfied if the president of the milk company, who was also a director, affirmed that the manager had authority to sign the guaranty? Explain.
+--- Exercise 3 (placement: end of chapter practice; group: Exercises)
+Ralph owned a retail meat market. Ralph’s agent Sam, without authority but purporting to act on Ralph’s behalf, borrowed $7,500 from Ted. Although he never received the money, Ralph repaid $700 of the alleged loan and promised to repay the rest. If Sam had no authority to make the loan, is Ralph liable? Why?
+--- Exercise 4 (placement: end of chapter practice; group: Exercises)
+A guest arrived early one morning at the Hotel Ohio. Clemens, a person in the hotel office who appeared to be in charge, walked behind the counter, registered the guest, gave him a key, and took him to his room. The guest also checked valuables (a diamond pin and money) with Clemens, who signed a receipt on behalf of the hotel. Clemens in fact was a roomer at the hotel, not an employee, and had no authority to act on behalf of the hotel. When Clemens absconded with the valuables, the guest sued the hotel. Is the hotel liable? Why?
+--- Exercise 5 (placement: end of chapter practice; group: Exercises)
+A professional basketball player punched an opposing player in the face during the course of a game. The opponent, who was seriously injured, sued the owner of the team for damages. A jury awarded the player $222,000 [about $800,000 in 2010 dollars] for medical expenses, $200,000 [$700,000] for physical pain, $275,000 [$963,000] for mental anguish, $1,000,000 [$3.5 million] for lost earnings, and $1,500,000 [$5.2 million] in punitive damages (which was $500,000 more than requested by the player). The jury also awarded $50,000 [$150,000] to the player’s wife for loss of companionship. If we assume that the player who threw the punch acted out of personal anger and had no intention to further the business, how could the damage award against his principal be legally justified?
+--- Exercise 6 (placement: end of chapter practice; group: Exercises)
+A doctor in a University of Chicago hospital seriously assaulted a patient in an examining room. The patient sued the hospital on the theory that the doctor was an agent or employee of the hospital and the assault occurred within the hospital. Is the hospital liable for the acts of its agent? Why?
+--- Exercise 7 (placement: end of chapter practice; group: Exercises)
+Hector was employed by a machine shop. One day he made a delivery for his employer and proceeded back to the shop. When he was four miles from the shop and on the road where it was located, he turned left onto another road to visit a friend. The friend lived five miles off the turnoff. On the way to the friend’s house, Hector caused an accident. The injured person sued Hector’s employer. Is the employer liable? Discuss.
+--- Exercise 8 (placement: end of chapter practice; group: Exercises)
+A fourteen-year-old boy, who had no driver’s license, took his parents’ car without permission and caused an automobile accident. A person injured in the accident sued the boy’s parents under the relevant state’s Parental Responsibility Law (mentioned in Section 12.2.1 "Principal’s Tort Liability"). Are the parents liable? Discuss.
+
+=================== REQUEST r000072 (6 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Liability of Principal and Agent; Termination of Agency
+Section: Summary and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. The principal’s liability in contract
+2. The principal’s liability in tort
+3. The principal’s criminal liability
+4. The agent’s personal liability in tort and contract
+5. How agency relationships are terminated
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Exercises)
+In the past decades the Catholic Church has paid out hundreds of millions of dollars in damage awards to people—mostly men—who claimed that when they were boys and teenagers they were sexually abused by their local parish priests, often on Church premises. That is, the men claimed they had been victims of child rape. Obviously, such behavior is antithetical to any reasonable standard of clergy behavior: the priests could not have been in the scope of employment. How is the Church liable?
+--- Exercise 2 (placement: end of chapter practice; group: Self-Test Questions)
+Authority that legally may bind the principal includes
+
+(a) implied authority
+(b) express authority
+(c) apparent authority
+(d) all of the above
+[Solution given in the book: d]
+--- Exercise 3 (placement: end of chapter practice; group: Self-Test Questions)
+As a general rule, a principal is not
+
+(a) liable for tortious acts of an agent, even when the principal is negligent
+(b) liable for acts of a servant within the scope of employment
+(c) criminally liable for acts of the agent
+(d) liable for nondelegable duties performed by independent contractors
+[Solution given in the book: c]
+--- Exercise 4 (placement: end of chapter practice; group: Self-Test Questions)
+An agent may be held personally liable on contracts signed on behalf of a principal when
+
+(a) the agent is serving an undisclosed or partially disclosed principal
+(b) the agent exceeds his authority
+(c) the agent entered into the contract in a personal capacity
+(d) all of the above are true
+[Solution given in the book: d]
+--- Exercise 5 (placement: end of chapter practice; group: Self-Test Questions)
+An agency relationship may be terminated by
+
+(a) an implied agreement arising out of the circumstances
+(b) mutual consent of parties
+(c) death of the principal or agent
+(d) all of the above
+[Solution given in the book: c]
+--- Exercise 6 (placement: end of chapter practice; group: Self-Test Questions)
+The principal’s liability for the agent’s acts of which the principal had no knowledge or intention to commit is called
+
+(a) contract liability
+(b) implied liability
+(c) respondeat superior
+(d) all of the above
+[Solution given in the book: b]
+
+=================== REQUEST r000073 (3 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Legal Aspects of Corporate Finance
+Section: Bonds
+
+Learning objectives of this section:
+1. Discuss the basics of corporate bonds.
+2. Review the advantages and disadvantages to the corporation of issuing bonds.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Describe a bond.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What are some advantages to the corporation in issuing bonds?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What are some disadvantages to the corporation in using bonds?
+
+=================== REQUEST r000074 (2 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Corporate Powers and Management
+Section: Duties and Powers of Directors and Officers
+
+Learning objectives of this section:
+1. Examine the responsibility of directors and the delegation of decisions.
+2. Discuss the qualifications, election, and removal of directors.
+3. Determine what requirements are placed on directors for meetings and compensation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What are the fiduciary duties required of a director? What measuring comparison is used to evaluate whether a director is meeting these fiduciary duties?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How would a staggered board prevent a hostile takeover?
+
+=================== REQUEST r000075 (7 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Corporate Expansion, State and Federal Regulation of Foreign Corporations, and Corporate Dissolution
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. How a corporation can expand by purchasing assets of another company without purchasing stock or otherwise merging with the company whose assets are purchased
+2. The benefits of expanding through a purchase of assets rather than stock
+3. Both the benefits and potential detriments of merging with another company
+4. How a merger differs from a stock purchase or a consolidation
+5. Takeovers and tender offers
+6. Appraisal rights
+7. Foreign corporations and the requirements of the US Constitution
+8. The taxation of foreign corporations
+9. Corporate dissolution and its various types
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+What is the general rule regarding successor liability?
+--- Exercise 2 (placement: end of chapter practice; group: Case Questions)
+How does the Ray court deviate from this general rule?
+--- Exercise 3 (placement: end of chapter practice; group: Case Questions)
+What is the court’s rationale for this deviation?
+--- Exercise 4 (placement: end of chapter practice; group: Case Questions)
+What are some possible consequences for corporations considering expansion?
+--- Exercise 5 (placement: end of chapter practice; group: Case Questions)
+What is the main constitutional issue in this case?
+--- Exercise 6 (placement: end of chapter practice; group: Case Questions)
+What are the four prongs to test whether a tax violates the Constitution, as laid out in Complete Auto?
+--- Exercise 7 (placement: end of chapter practice; group: Case Questions)
+Does this case hold for the proposition that a state may levy any tax upon a foreign corporation?
+
+=================== REQUEST r000076 (3 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Antitrust Law
+Section: Horizontal Restraints of Trade
+
+Learning objectives of this section:
+1. Know why competitors are the likely actors in horizontal restraints of trade.
+2. Explain what it means when the Supreme Court declares a certain practice to be a per se violation of the antitrust laws.
+3. Describe at least three ways in which otherwise competing parties can fix prices.
+4. Recognize why dividing territories is a horizontal restraint of trade.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Suppose that BMW of North America tells its dealers that the prestigious M100 cannot be sold for more than $230,000. Explain why this could be a violation of antitrust law.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Suppose that JPMorgan Chase, the Bank of England, and the Bank of China agree that they will not compete for investment services, and that JPMorgan Chase is given an exclusive right to North and South America, Bank of England is given access rights to Europe, and Bank of China is given exclusive rights to Asia, India, and Australia. Is there a violation of US antitrust law here? If not, why not? If so, what act does it violate, and how?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+“It’s a free country.” Why are agreements by competitors to boycott (to refuse to deal with) certain others considered a problem that needs to be dealt with by law?
+
+=================== REQUEST r000077 (4 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Unfair Trade Practices and the Federal Trade Commission
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. The general powers of the Federal Trade Commission
+2. The general principles of law that govern deceptive acts and practices
+3. Several categories of deceptive acts and practices, with examples
+4. The remedies that the Federal Trade Commission has at its disposal to police unfair trade practices
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+Did the defendant actually make statements that were false? If so, what were they? Or, rather than being clearly false, were the statements deceptive? If so, how so?
+--- Exercise 2 (placement: end of chapter practice; group: Case Questions)
+Whether or not you feel that you have “tired blood” or “iron-poor blood,” you may be amused by a Geritol ad from 1960. See Video 49.1. Do the disclaimers at the start of the ad that “the majority of tired people don’t feel that way because of iron-poor blood” sound like corrective advertising? Is the ad still deceptive in some way? If so, how? If not, why not?
+--- Exercise 3 (placement: end of chapter practice; group: Case Questions)
+From a practical perspective, what (if anything) is wrong with caveat emptor—”let the buyer beware”? The careful consumer could have looked at the Reader’s Digest article; the magazine was widely available in libraries and newsstands.
+--- Exercise 4 (placement: end of chapter practice; group: Case Questions)
+Why isn’t this just an example of “puffing” the company’s wares? (Puffing presents opinions rather than facts; statements like “This car is a real winner” and “Your wife will love this watch” constitute puffing.)
+
+=================== REQUEST r000078 (8 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Employment Law
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. How common-law employment at will is modified by common-law doctrine, federal statutes, and state statutes
+2. Various kinds of prohibited discrimination under Title VII and examples of each kind
+3. The various other protections for employees imposed by federal statute, including the Age Discrimination in Employment Act (ADEA) and the Americans with Disabilities Act (ADA)
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+Madison County contended that Barbano needed to provide “direct evidence” of discrimination that had played a motivating or substantial part in the decision. What would such evidence look like? Is it likely that most plaintiffs who are discriminated against because of their gender would be able to get “direct evidence” that gender was a motivating or substantial factor?
+--- Exercise 2 (placement: end of chapter practice; group: Case Questions)
+The “clearly erroneous” standard is applied here, as it is in many cases where appellate courts review trial court determinations. State the test, and say why the appellate court believed that the trial judge’s ruling was not “clearly erroneous.”
+--- Exercise 3 (placement: end of chapter practice; group: Case Questions)
+Which opinion is more persuasive to you—the majority opinion or the dissenting opinion?
+--- Exercise 4 (placement: end of chapter practice; group: Case Questions)
+“Numerous cases have rejected hostile work environment claims premised upon facts equally or more egregious than the conduct at issue here.” By what standard or criteria does the majority opinion conclude that Duncan’s experiences were no worse than those mentioned in the other cases?
+--- Exercise 5 (placement: end of chapter practice; group: Case Questions)
+Should the majority on the appeals court substitute its judgment for that of the jury?
+--- Exercise 6 (placement: end of chapter practice; group: Case Questions)
+What is the practical effect of this decision? Will plaintiffs with age-discrimination cases find it harder to win after Gross?
+--- Exercise 7 (placement: end of chapter practice; group: Case Questions)
+As Justice Thomas writes about it, does “but-for” cause here mean the “sole cause”? Must plaintiffs now eliminate any other possible cause in order to prevail in an ADEA lawsuit?
+--- Exercise 8 (placement: end of chapter practice; group: Case Questions)
+Based on this opinion, if the employer provides a nondiscriminatory reason for the change in the employee’s status (such as “corporate restructuring” or “better alignment of skills”), does the employer bear any burden of showing that those are not just words but that, for example, the restructuring really does make sense or that the “skills” really do line up better in the new arrangement?
+
+=================== REQUEST r000079 (4 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Employment Law
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. How common-law employment at will is modified by common-law doctrine, federal statutes, and state statutes
+2. Various kinds of prohibited discrimination under Title VII and examples of each kind
+3. The various other protections for employees imposed by federal statute, including the Age Discrimination in Employment Act (ADEA) and the Americans with Disabilities Act (ADA)
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+If the plaintiff was retained at the same salary as before, how could he have a “discrimination” complaint, since he still made the same amount of money?
+--- Exercise 2 (placement: end of chapter practice; group: Case Questions)
+The case was decided by a 5-4 majority. A dissent was filed by Justice Stevens, and a separate dissent by Justice Breyer, joined by Justices Ginsburg and Souter. You can access those at http://www.law.cornell.edu/supct/pdf/08-441P.ZD1.
+--- Exercise 3 (placement: end of chapter practice; group: Case Questions)
+What is the court’s most important “finding of fact” relative to hands and arms? How does this relate to the statutory language that Congress created in the ADA?
+--- Exercise 4 (placement: end of chapter practice; group: Case Questions)
+The case is remanded to the lower courts “for further proceedings consistent with this opinion.” In practical terms, what does that mean for this case?
+
+=================== REQUEST r000080 (4 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: You and Your College Experience
+Section: What Is College, Really?
+
+Learning objectives of this section:
+1. Describe differences between large and small college classes and discuss the implications for learning.
+2. Understand courses within your own college program: core courses, electives, and major courses.
+3. Describe different skills needed for online courses.
+4. Know how to learn your college’s policies and understand their importance.
+5. Know what resources your college makes available to students and how to access them.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checkpoint Exercises)
+For each of the following statements, circle T for true or F for false:
+
+T | F | If your instructor in a large lecture class is boring, there’s nothing you can do except to try to stay awake and hope you never have him or her for another class.
+
+T | F | In a large lecture hall, if you sit near the back and pretend to listen, you can write e-mails or send text messages without your instructor noticing.
+--- Exercise 2 (placement: in text check; group: Checkpoint Exercises)
+List three things a college student should be good at in order to succeed in an online course.
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 3 (placement: in text check; group: Checkpoint Exercises)
+Use your imagination and describe three different actions that would violate of your college’s academic honesty policy.
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 4 (placement: in text check; group: Checkpoint Exercises)
+Where on campus would you first go for help choosing your courses for next term?
+
+__________________________________________________________________
+
+For help with your math class?
+
+__________________________________________________________________
+
+For a problem coping with a lot of stress?
+
+__________________________________________________________________
+
+To learn about your options for student loans?
+
+__________________________________________________________________
+
+To find a better apartment?
+
+__________________________________________________________________
+
+=================== REQUEST r000081 (4 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Thinking about Thought
+Section: Types of Thinking
+
+Learning objectives of this section:
+1. Understand that there are different types of thinking.
+2. Identify how each type of thinking contributes to learning.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise: Thought Inventory)
+Think about Figure 3.2 "Types of Thinking Skills". Are you using all six thinking skills? Reflect on your schoolwork in the past three weeks and identify specific examples where you used each of the thinking skills. Use the comment column to write notes about the skills that are second nature to you and those you would like to develop further.
+Skill Set | How You Used It in the Past Three Weeks | Comments
+
+Remembering and Recalling | |
+
+Understanding | |
+
+Applying | |
+
+Analyzing | |
+
+Evaluating | |
+
+Creating | |
+Look at the lists of things you actually did in each case. Notice that there are certain verbs that apply to each skill set. When you see those verbs as a prompt in an assignment or an exam, you will know what kind of thinking the instructor expects from you. Table 3.1 "Thinking Verbs" lists some of the most common verbs associated with each thinking skill.
+Table 3.1 Thinking Verbs
+
+Skill Set | Verbs
+
+1. Remembering and Recalling | Bookmark, count, describe, draw, enumerate, find, google, identify, label, list, match, name, quote, recall, recite, search, select, sequence, tell, write
+
+2. Understanding | Blog, conclude, describe, discuss, explain, generalize, identify, illustrate, interpret, paraphrase, predict, report, restate, review, summarize, tell, tweet
+
+3. Applying | Apply, articulate, change, chart, choose, collect, compute, control, demonstrate, determine, do, download, dramatize, imitate, implement, interview, install (as in software), participate, prepare, produce, provide, report, role-play, run (software), select, share, show, solve, transfer, use
+
+4. Analyzing | Analyze, break down, characterize, classify, compare, contrast, debate, deduce, diagram, differentiate, discriminate, distinguish, examine, infer, link, outline, relate, research, reverse-engineer, separate, subdivide, tag
+
+5. Evaluating | Appraise, argue, assess, beta test, choose, collaborate, compare, contrast, conclude, critique, criticize, decide, defend, “friend/de-friend,” evaluate, judge, justify, network, post, predict, prioritize, prove, rank, rate, review, select, support
+
+6. Creating | Adapt, animate, blog, combine, compose, construct, create, design, develop, devise, film, formulate, integrate, invent, make, model, modify, organize, perform, plan, podcast, produce, program, propose, rearrange, remix, revise, rewrite, structure
+--- Exercise 2 (placement: in text check; group: Checkpoint Exercises)
+List three verbs that are associated with application skills.
+
+____________________
+
+____________________
+
+____________________
+--- Exercise 3 (placement: in text check; group: Checkpoint Exercises)
+What is another name for “evaluation” thinking skills?
+
+__________________________________________________________________
+--- Exercise 4 (placement: in text check; group: Checkpoint Exercises)
+What thinking skills are associated with each of the following?
+
+(a) Compose and design: _______________________________________
+(b) Tweet and describe: _________________________________________
+(c) Break down and discriminate: __________________________________
+(d) Rank and beta test: _________________________________________
+(e) Enumerate and google: ______________________________________
+
+=================== REQUEST r000082 (4 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Listening, Taking Notes, and Remembering
+Section: Remembering Course Materials
+
+Learning objectives of this section:
+1. Identify what is important to remember.
+2. Understand the difference between short- and long-term memory.
+3. Use a variety of strategies to build your memory power.
+4. Identify the four key types of mnemonic devices.
+5. Use mnemonics to remember lists of information.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Just for Fun)
+Choose a specific fact from each of your classes on a given day. Now find a way of working that information into your casual conversations during the rest of the day in a way that is natural. Can you do it? What effect do you think that will have on your memory of that information?
+--- Exercise 2 (placement: end of section practice; group: Exercise Your Memory)
+Read the following list for about twenty seconds. After you have read it, cover it and write down all the items you remember.
+Arch | | | | Pen
+
+Chowder | | | | Maple
+
+Airplane | | | | Window
+
+Kirk | | | | Scotty
+
+Paper clip | | | | Thumb drive
+
+Column | | | | Brownies
+
+Oak | | | | Door
+
+Subway | | | | Skateboard
+
+Leia | | | | Cedar
+
+Fries | | | | Luke
+How many were you able to recall? Most people can remember only a fraction of the items.
+Now read the following list for about twenty seconds, cover it, and see how many you remember.
+Fries | | | | Skateboard
+
+Chowder | | | | Subway
+
+Brownies | | | | Luke
+
+Paper clip | | | | Leia
+
+Pen | | | | Kirk
+
+Thumb drive | | | | Scotty
+
+Oak | | | | Column
+
+Cedar | | | | Window
+
+Maple | | | | Door
+
+Airplane | | | | Arch
+Did your recall improve? Why do you think you did better? Was it easier? Most people take much less time doing this version of the list and remember almost all the terms. The list is the same as the first list, but the words have now been grouped into categories. Use this grouping method to help you remember lists of mixed words or ideas.
+--- Exercise 3 (placement: end of section practice; group: Creative Memory Challenge)
+Create an acrostic to remember the noble gasses: helium (He), neon (Ne), argon (Ar), krypton (Kr), xenon (Xe), and the radioactive radon (Rn).
+Create an acronym to remember the names of the G8 group of countries: France, the United States, the United Kingdom, Russia, Germany, Japan, Italy, and Canada. (Hint: Sometimes it helps to substitute terms with synonyms—“America” for the United States or “England” for the United Kingdom—to get additional options.)
+Create a jingle to remember the names of the Seven Dwarfs: Bashful, Doc, Dopey, Grumpy, Happy, Sleepy, and Sneezy.
+--- Exercise 4 (placement: in text check; group: Checkpoint Exercise)
+For each of the following statements, circle T for true or F for false:
+
+T | F | Preparing for class is important for listening, for taking notes, and for memory.
+
+T | F | Multitasking enhances your active memory.
+
+T | F | If you listen carefully, you will remember most of what was said for three days.
+
+T | F | “Use it or lose it” applies to information you want to remember.
+
+T | F | Mnemonics should be applied whenever possible.
+
+=================== REQUEST r000083 (8 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Listening, Taking Notes, and Remembering
+Section: Chapter Activities
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Identify the roles of listening and note taking in the learning cycle.
+2. Prepare for listening in class and taking notes.
+3. Use a syllabus.
+4. Listen actively in social situations and in class environments.
+5. Apply strategies that make listening more effective.
+6. Ask good questions.
+7. Explain why taking notes is important.
+8. Use the four primary methods of note taking: lists, outlines, concept maps, and the Cornell method.
+9. Define which methods support your learning style and the instructor’s teaching style.
+10. Apply strategies to make note taking more effective.
+11. Use some effective strategies if you happen to miss a class.
+12. Organize your notes into effective study guides.
+13. Use teacher handouts to complement your notes.
+14. Determine what to do with your notes after the course is complete.
+15. Identify what is important to remember.
+16. Understand the difference between short- and long-term memory.
+17. Use a variety of strategies to build your memory power.
+18. Identify the four key types of mnemonic devices.
+19. Use mnemonics to remember lists of information.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Chapter Review)
+Describe the four steps of active listening.
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 2 (placement: chapter review; group: Chapter Review)
+How is listening defined?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 3 (placement: chapter review; group: Chapter Review)
+List three things you should do to prepare to listen in class.
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 4 (placement: chapter review; group: Chapter Review)
+Where should you sit in a class? Why?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 5 (placement: chapter review; group: Chapter Review)
+What should you do with your notes soon after each class?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 6 (placement: chapter review; group: Chapter Review)
+Why do you think the Cornell method of note taking is recommended by so many colleges?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 7 (placement: chapter review; group: Chapter Review)
+How do short-term and long-term memory differ?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 8 (placement: chapter review; group: Chapter Review)
+List three ways in which you can create links to help remember ideas.
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+=================== REQUEST r000084 (3 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Listening, Taking Notes, and Remembering
+Section: Chapter Activities
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Identify the roles of listening and note taking in the learning cycle.
+2. Prepare for listening in class and taking notes.
+3. Use a syllabus.
+4. Listen actively in social situations and in class environments.
+5. Apply strategies that make listening more effective.
+6. Ask good questions.
+7. Explain why taking notes is important.
+8. Use the four primary methods of note taking: lists, outlines, concept maps, and the Cornell method.
+9. Define which methods support your learning style and the instructor’s teaching style.
+10. Apply strategies to make note taking more effective.
+11. Use some effective strategies if you happen to miss a class.
+12. Organize your notes into effective study guides.
+13. Use teacher handouts to complement your notes.
+14. Determine what to do with your notes after the course is complete.
+15. Identify what is important to remember.
+16. Understand the difference between short- and long-term memory.
+17. Use a variety of strategies to build your memory power.
+18. Identify the four key types of mnemonic devices.
+19. Use mnemonics to remember lists of information.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Chapter Review)
+Why is multitasking dangerous to memorization?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 2 (placement: chapter review; group: Chapter Review)
+What is a mnemonic?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 3 (placement: end of chapter practice; group: Make an Action List)
+Two things I will do to improve | Action | By when I expect to take the action | How I will know I accomplished the action
+
+My listening | 1. | |
+
+2. | |
+
+My note taking | 1. | |
+
+2. | |
+
+My memory | 1. | |
+
+2. | |
+
+=================== REQUEST r000085 (8 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Reading to Learn
+Section: Chapter Activities
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Explain how reading in college is different from reading in high school.
+2. Understand the importance of reading for college learning.
+3. Understand the four steps of active learning.
+4. Develop strategies to help you read effectively and quickly.
+5. Recognize strategies for reading special types of material and special situations, such as the following:
+
+- Mathematics texts
+- Science texts
+- Social studies texts
+- Primary sources
+- Foreign language texts
+- Integrating reading with your family life
+- Online reading
+6. Recognize the importance of building your vocabulary.
+7. Master techniques for building your vocabulary.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Chapter Review)
+Describe the four steps of active reading.
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 2 (placement: chapter review; group: Chapter Review)
+What part of a textbook should you compare with a class syllabus? Why?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 3 (placement: chapter review; group: Chapter Review)
+Why is it important to know something about a textbook’s author?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 4 (placement: chapter review; group: Chapter Review)
+What time of the day should you plan to do your reading? Why?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 5 (placement: chapter review; group: Chapter Review)
+What is the difference between using the Cornell method for taking class notes and using the Cornell method for reading notes?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 6 (placement: chapter review; group: Chapter Review)
+Why do you think it is important to pose some questions about the material before you read?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 7 (placement: chapter review; group: Chapter Review)
+What should you do if you are getting tired when reading?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 8 (placement: chapter review; group: Chapter Review)
+List three requirements for a good reading location.
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+=================== REQUEST r000086 (3 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Reading to Learn
+Section: Chapter Activities
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Explain how reading in college is different from reading in high school.
+2. Understand the importance of reading for college learning.
+3. Understand the four steps of active learning.
+4. Develop strategies to help you read effectively and quickly.
+5. Recognize strategies for reading special types of material and special situations, such as the following:
+
+- Mathematics texts
+- Science texts
+- Social studies texts
+- Primary sources
+- Foreign language texts
+- Integrating reading with your family life
+- Online reading
+6. Recognize the importance of building your vocabulary.
+7. Master techniques for building your vocabulary.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Chapter Review)
+Can you multitask while doing a reading assignment? Why or why not?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 2 (placement: chapter review; group: Chapter Review)
+Describe the process of evaluating a Web-based reading selection.
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 3 (placement: end of chapter practice; group: Make an Action List)
+Two things I will do to improve | Actions | By when I expect to take the action | How I will know I accomplished the action
+
+My reading comprehension/understanding | 1. | |
+
+2. | |
+
+My reading speed | 1. | |
+
+2. | |
+
+My vocabulary | 1. | |
+
+2. | |
+
+=================== REQUEST r000087 (3 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Preparing for and Taking Tests
+Section: Studying to Learn (Not Just for Tests)
+
+Learning objectives of this section:
+1. Face tests with confidence, not anxiety.
+2. Learn how to use your class and reading notes to learn the material, not just to pass the test.
+3. Gain key strategies for effective studying.
+4. Form and participate in study groups.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checkpoint Exercises)
+What do we mean by “gathering your knowledge”?
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 2 (placement: in text check; group: Checkpoint Exercises)
+What study habits recommended in this section do you want to develop or improve? What specific steps will you take to start working on them?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 3 (placement: in text check; group: Checkpoint Exercises)
+Think of your toughest course. Which students in that class would you want to include in a study group? Why?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+=================== REQUEST r000088 (1 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Preparing for and Taking Tests
+Section: The Secrets of the Q and A’s
+
+Learning objectives of this section:
+1. Understand the five principal types of questions.
+2. Gain specific strategies for addressing each type of question.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checkpoint Exercise)
+Test your test knowledge.
+Figure 6.6 Crossword
+
+[image]
+Across | Down
+
+2. “Always,” “never,” and “every” are words that usually indicate the answer is ___________. | 1. It helps to group words in matching columns by ___________________ ___ _______________.
+
+3. A way to organize your thoughts for an essay | 4. Clarify, give reasons for something
+
+6. Short answer questions require a __________ answer. | 5. Essay questions often have more than one ________ answer.
+
+8. Describe the meaning of a word | 7. Show similarities and differences
+
+9. Give a brief, precise description of an idea or concept | 12. Most common answer in true and false questions
+
+10. Type of question used to evaluate thinking and reasoning |
+
+11. Since instructors need to read many essays, it is important to write _________. |
+
+=================== REQUEST r000089 (2 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Preparing for and Taking Tests
+Section: The Honest Truth
+
+Learning objectives of this section:
+1. Understand the importance of academic integrity and the consequences of dishonesty.
+2. Identify most common types of academic dishonesty.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checkpoint Exercises)
+What are the most common forms of academic dishonesty you have heard about at your school? What should be done about them?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 2 (placement: in text check; group: Checkpoint Exercises)
+What resources do you have on campus to learn about correct forms of referencing other people’s work in your own?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+=================== REQUEST r000090 (3 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Writing for Classes
+Section: What’s Different about College Writing?
+
+Learning objectives of this section:
+1. Define “academic writing.”
+2. Identify key differences between writing in college and writing in high school or on the job.
+3. Identify different types of papers that are commonly assigned.
+4. Describe what instructors expect from student writing.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checkpoint Exercises)
+What kind(s) of writing have you practiced most in your recent past?
+
+____________________________________________________________________
+
+____________________________________________________________________
+--- Exercise 2 (placement: in text check; group: Checkpoint Exercises)
+Name two things that make academic writing in college different from writing in high school.
+
+____________________________________________________________________
+
+____________________________________________________________________
+--- Exercise 3 (placement: in text check; group: Checkpoint Exercises)
+Explain how the word “what” asks for a different kind of paper than the word “why.”
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+=================== REQUEST r000091 (1 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Writing for Classes
+Section: How Can I Become a Better Writer?
+
+Learning objectives of this section:
+1. Describe how a writing class can help you succeed in other courses.
+2. Define what instructors expect of a college student’s writing.
+3. Explain why learning to write is an ongoing task.
+4. Understand writing as a process.
+5. Develop productive prewriting and revision strategies.
+6. Distinguish between revision and editing.
+7. Access and use available resources.
+8. Understand how to integrate research in your writing.
+9. Define plagiarism.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checkpoint Exercise)
+For each of the following statements, circle T for true or F for false:
+
+T | F | Intellectual freedom means that college instructors have no specific expectations for student writing.
+
+T | F | Since your instructor knows what you are writing about, you do not need to worry about titling your paper.
+
+T | F | The writing process begins when you start writing the first paragraph of a paper.
+
+T | F | If you discover at some point in the writing process that you have to make significant organizational changes or even change your thesis, then you must have misunderstood the assignment.
+
+T | F | Copying directly from another’s text is the only serious form of plagiarism.
+
+T | F | The Internet is a free zone of information; Web sources need not be cited.
+
+T | F | All college instructors expect citations to be made in exactly the same way.

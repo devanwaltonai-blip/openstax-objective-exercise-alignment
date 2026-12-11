@@ -1,0 +1,61 @@
+{
+ "n_common_items": 732,
+ "bloom": {
+  "n": 732,
+  "raw_agreement": 0.932,
+  "cohen_kappa": 0.89,
+  "quadratic_weighted_kappa": 0.889,
+  "within_one_level": 0.97,
+  "confusion": {
+   "remember|understand": 10,
+   "understand|apply": 9,
+   "understand|analyze": 8,
+   "understand|evaluate": 6,
+   "analyze|apply": 4,
+   "apply|understand": 2,
+   "evaluate|understand": 2,
+   "apply|evaluate": 2,
+   "analyze|understand": 2,
+   "apply|create": 1,
+   "create|understand": 1,
+   "evaluate|create": 1,
+   "analyze|evaluate": 1,
+   "understand|remember": 1
+  },
+  "distribution_a": {
+   "understand": 156,
+   "evaluate": 56,
+   "analyze": 29,
+   "apply": 409,
+   "remember": 70,
+   "create": 12
+  },
+  "distribution_b": {
+   "understand": 149,
+   "evaluate": 62,
+   "analyze": 30,
+   "apply": 417,
+   "remember": 61,
+   "create": 13
+  }
+ },
+ "knowledge": {
+  "n": 732,
+  "raw_agreement": 0.949,
+  "cohen_kappa": 0.911
+ },
+ "format": {
+  "n": 732,
+  "raw_agreement": 0.954,
+  "cohen_kappa": 0.936
+ },
+ "alignment": {
+  "n": 732,
+  "raw_agreement": 0.896,
+  "cohen_kappa": 0.779
+ },
+ "objectives": {
+  "exact_set_match": 0.862,
+  "mean_jaccard": 0.914
+ }
+}

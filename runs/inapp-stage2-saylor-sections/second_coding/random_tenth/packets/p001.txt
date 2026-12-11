@@ -1,0 +1,941 @@
+PACKET p001.txt: 36 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000000 (5 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: From Populism to the Progressive Era, 1900–1912
+Section: The Progressives
+
+Learning objectives of this section:
+1. Identify the various methods used by Progressive reformers and list the various issues they supported. Describe the perspectives and ideas that united the Progressives, and evaluate their effectiveness in promoting the reforms they supported.
+2. Summarize the campaigns for Prohibition, public education, and other leading Progressive reforms. Describe Progressive efforts to promote more efficient and responsive government at the local and national levels.
+3. Describe the ways that Progressives sought to protect children and end child labor. Explain the obstacles they faced, and evaluate the effectiveness of their strategies.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+Who were the Muckrakers? Why would a Progressive leader such as Teddy Roosevelt offer both praise and criticism for the Muckrakers?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+How did Progressive reformers influence the political culture of the 1900s? How effective were they in promoting their ideas?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+Did women have a unique role within the Progressive movement, or were their efforts and contributions similar to those of men? What can we learn about the Progressive movement by considering the history of the early 1900s from the perspective of various women?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+Summarize the efforts of Progressives in passing child labor laws. What can one learn about the political environment of the early 1900s and prevailing notions about the role of government from these campaigns?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+Why were new laws permitting citizens to directly submit legislation through referendum and the initiative important? What was “municipal socialism,” and why did it attract so many supporters who opposed socialism in general?
+
+=================== REQUEST r000001 (4 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: The Cold War at Home and Abroad, 1945–1953
+Section: Postwar Europe, Asia, and the Middle East
+
+Learning objectives of this section:
+1. Explain the origins of the Cold War in terms of diplomatic, political, and military history.
+2. Using examples from Europe, Asia, and the Middle East, explain how the Cold War affected global history in the years following World War II.
+3. Describe the creation of the United Nations and outline its organizational structure.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+What were the causes of the Cold War? To what degree were the interests of the United States and Soviet Union incompatible? Could the Cold War have been avoided? If so, how?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+What motivated the United States to establish the Marshall Plan? Why might Stalin have insisted that Eastern European nations reject US aid?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+What was the immediate and the long-term impact of covert CIA operations around the globe?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+The shah of Iran embraced the West, while King Saud sought to spread puritanical Islam and Sharia law. Why would the United States form alliances with both of these leaders? What motivated them to form alliances with the United States?
+
+=================== REQUEST r000002 (1 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Corporate Social Responsibility and Business Ethics
+Section: An Ethical Decision Model
+
+Learning objectives of this section:
+1. Understand one model for ethical decision making: a process to arrive at the most ethical option for an individual or a business organization, using a virtue ethics approach combined with some elements of stakeholder analysis and utilitarianism.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Consider XYZ in the exercises for Section 2.2.5 "Josephson’s Core Values Analysis and Decision Process" and use the core values decision-making model. What are XYZ’s options when they first notice that two of their models are causing sudden acceleration incidents that put their customers at risk? Who are the stakeholders? What options most clearly meet the criteria for each of the core values?
+
+=================== REQUEST r000003 (8 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Introduction to Sales and Leases
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. Why the law of commercial transactions is separate from the common law
+2. What is meant by “commercial transactions” and how the Uniform Commercial Code (UCC) deals with them in general
+3. The scope of Article 2, Article 2A, and the Convention on Contracts for the International Sale of Goods
+4. What obligations similar to the common law’s are imposed on parties to a UCC contract, and what obligations different from the common law’s are imposed
+5. The difference between a consumer lease and a finance lease
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+You may recall in (Reference mayer_1.0-ch15 not found in Book) the discussion of the “substantial performance” doctrine. It says that if a common-law contract is not completely, but still “substantially,” performed, the nonbreaching party still owes something on the contract. And it was noted there that under the UCC, there is no such doctrine. Instead, the “perfect tender” rule applies: the goods delivered by the seller must be exactly right. Does the distinction between the substantial performance doctrine and the perfect tender rule shed light on what difference applying the common law or the UCC would make in this case?
+--- Exercise 2 (placement: end of chapter practice; group: Case Questions)
+If Pittsley won on remand, what would she get?
+--- Exercise 3 (placement: end of chapter practice; group: Case Questions)
+In discussing the predominant factor test, the court here quotes from the Ninth Circuit, a federal court of appeals. What is a federal court doing making rules for a state court?
+--- Exercise 4 (placement: end of chapter practice; group: Case Questions)
+How is the UCC’s ten-day-reply doctrine in issue here?
+--- Exercise 5 (placement: end of chapter practice; group: Case Questions)
+Five justices thought the farmers here should be classified as “merchants,” and four of them thought otherwise. What argument did the majority have against calling the farmers “merchants”? What argument did the dissent have as to why they should not be called merchants?
+--- Exercise 6 (placement: end of chapter practice; group: Case Questions)
+Each side marshaled persuasive precedent from other jurisdictions to support its contention. As a matter of public policy, is one argument better than another?
+--- Exercise 7 (placement: end of chapter practice; group: Case Questions)
+What does the court mean when it says the defendants are not excluded from the definition of merchants “as a matter of law”?
+--- Exercise 8 (placement: end of chapter practice; group: Case Questions)
+Why would a finance lease have such an iron-clad, “hell or high water” noncancellation clause as is apparently common and demonstrated here?
+
+=================== REQUEST r000004 (4 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Introduction to Sales and Leases
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. Why the law of commercial transactions is separate from the common law
+2. What is meant by “commercial transactions” and how the Uniform Commercial Code (UCC) deals with them in general
+3. The scope of Article 2, Article 2A, and the Convention on Contracts for the International Sale of Goods
+4. What obligations similar to the common law’s are imposed on parties to a UCC contract, and what obligations different from the common law’s are imposed
+5. The difference between a consumer lease and a finance lease
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+On what basis did the lower court rule in the defendant’s favor?
+--- Exercise 2 (placement: end of chapter practice; group: Case Questions)
+What is an acceleration clause?
+--- Exercise 3 (placement: end of chapter practice; group: Case Questions)
+What was Mr. Arora’s main defense? What concern did the court have with it?
+--- Exercise 4 (placement: end of chapter practice; group: Case Questions)
+The appeals court helpfully suggested several arguments the defendant might make on remand to be relieved of his contract obligations. What were they?
+
+=================== REQUEST r000005 (3 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Products Liability
+Section: Introduction: Why Products-Liability Law Is Important
+
+Learning objectives of this section:
+1. Understand why products-liability law underwent a revolution in the twentieth century.
+2. Recognize that courts play a vital role in policing the free enterprise system by adjudicating how the true costs of modern consumer culture are allocated.
+3. Know the names of the modern causes of action for products-liability cases.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How does the separation of production from consumption affect products-liability issues?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What other changes in production and consumption have caused the need for the development of products-liability law?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+How can it be said that courts adjudicate the allocation of the costs of a consumer-oriented economy?
+
+=================== REQUEST r000006 (2 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Effective Business Communication
+Section: Why Is It Important to Communicate Well?
+
+Learning objectives of this section:
+1. Recognize the importance of communication in gaining a better understanding of yourself and others.
+2. Explain how communication skills help you solve problems, learn new things, and build your career.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Imagine that you have been hired to make “cold calls” to ask people whether they are familiar with a new restaurant that has just opened in your neighborhood. Write a script for the phone call. Ask a classmate to copresent as you deliver the script orally in class, as if you were making a phone call to the classmate. Discuss your experience with the rest of the class.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Imagine you have been assigned the task of creating a job description. Identify a job, locate at least two sample job descriptions, and create one. Please present the job description to the class and note to what degree communication skills play a role in the tasks or duties you have included.
+
+=================== REQUEST r000007 (4 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Writing
+Section: Organization
+
+Learning objectives of this section:
+1. Understand how to develop and organize content in patterns that are appropriate for your document and audience.
+2. Demonstrate your ability to order, outline, and emphasize main points in one or more written assignments.
+3. Demonstrate how to compose logically organized paragraphs, sentences, and transitions in one or more written assignments.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What functions does organization serve in a document? Can they be positive or negative? Explain and discuss with a classmate.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Create an outline from a sample article or document. Do you notice an organizational pattern? Explain and discuss with a classmate.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Which of the following sentences are good examples of correct and clear business English? For sentences needing improvement, describe what is wrong and write a sentence that corrects the problem. Discuss your answers with your classmates.
+
+(a) Marlys has been chosen to receive a promotion next month.
+(b) Because her work is exemplary.
+(c) At such time as it becomes feasible, it is the intention of our department to facilitate a lunch meeting to congratulate Marlys
+(d) As a result of budget allocation analysis and examination of our financial condition, it is indicated that salary compensation for Marlys can be increased to a limited degree.
+(e) When will Marlys’s promotion be official?
+(f) I am so envious!
+(g) Among those receiving promotions, Marlys, Bob, Germaine, Terry, and Akiko.
+(h) The president asked all those receiving promotions come to the meeting.
+(i) Please attend a meeting for all employees who will be promoted next month.
+(j) Marlys intends to use her new position to mentor employees joining the firm, which will encourage commitment and good work habits.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Find an example of a poor sentence or a spelling or grammar error that was published online or in print and share your finding with the class.
+
+=================== REQUEST r000008 (5 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Presentations to Inform
+Section: Preparing Your Speech to Inform
+
+Learning objectives of this section:
+1. Discuss and provide examples of ways to incorporate ethics in a speech.
+2. Construct an effective speech to inform.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Identify an event or issue in the news that interests you. On at least three different news networks or Web sites, find and watch video reports about this issue. Compare and contrast the coverage of the issue. Do the networks or Web sites differ in their assumptions about viewers’ prior knowledge? Do they give credit to any sources of information? To what extent do they each measure up to the ethical principles described in this section? Discuss your findings with your classmates.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Find an example of reciprocity in a television program and write two to three paragraphs describing it. Share and compare with your classmates.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Find an example of honesty in a television program and write two to three paragraphs describing it. Share and compare with your classmates.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Find an example of exploitation depicted in the media. Describe how the exploitation is communicated with words and images and share with the class.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Compose a general purpose statement and thesis statement for a speech to inform. Now create a sample outline. Share with a classmate and see if he or she offers additional points to consider.
+
+=================== REQUEST r000009 (3 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Business Presentations in Action
+Section: Sound Bites and Quotables
+
+Learning objectives of this section:
+1. Discuss elements that make a sound bite effective.
+2. Choose a sound bite or quote from a written or verbal message.
+3. Prepare a quote that is memorable.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Choose a product or service that you find appealing. Try to come up with several sound bites, slogans, or quotes that meet all four criteria. You may look to company sales materials or interviews as a source for this exercise, and if you pull a quote from an online interview, please post the link when you complete your assignment. Discuss how the sound bite, slogan, or quote meets all four criteria in your response.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Match these phrases with their sources.
+
+Product, Business or Person | Sound Bite, Slogan, or Memorable Quote
+
+A. Nike | 1. Where’s the beef?
+
+B. Barack Obama | 2. Ask not what your country can do for you, but what you can do for your country.
+
+C. Homer Simpson | 3. Huge. That’s huge, or huge.
+
+D. Wendy’s | 4. Just do it!
+
+E. John F. Kennedy | 5. It’s amazing how much you can get done when you’re not trying to take credit for it.
+
+F. Neil Armstrong | 6. D’oh!
+
+G. Paris Hilton | 7. That’s one small step for a man; one giant leap for mankind.
+
+H. Franklin D. Roosevelt | 8. A diamond is forever.
+
+I. De Beers Consolidated | 9. The only thing we have to fear is fear itself.
+
+Answers: A-4, B-5, C-6, D-1, E-2, F-7, G-3, H-9, I-8
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Indicate at least one sound bite or memorable quote and who said it. Please share your results with classmates and compare your results.
+
+=================== REQUEST r000010 (3 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Intercultural and International Business Communication
+Section: Getting Started
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define and discuss how to facilitate intercultural communication.
+2. Define and discuss the effects of ethnocentrism.
+3. Describe strategies to understand intercultural communication, prejudice, and ethnocentrism.
+4. Understand the concept of common cultural characteristics and list several examples of such characteristics in your life.
+5. Discuss divergent cultural characteristics and list several examples of such characteristics in the culture(s) you identify with.
+6. Describe international communication and the global marketplace, including political, legal, economic, and ethical systems.
+7. Understand and discuss how various styles of management, including Theory X, Y, and Z, influence workplace culture.
+8. Describe how to prepare for an international assignment.
+9. Discuss the acculturation process as an expatriate.
+10. Describe effective strategies for living and working abroad.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Introductory Exercises)
+Find a film where one person overcomes all obstacles. Make notes of your observations on how he or she approaches the world, solves problems, and rises triumphant
+--- Exercise 2 (placement: other; group: Introductory Exercises)
+Find a film where a group of people overcomes obstacles through joint effort. Make notes of your observations on how they approach the world, solve problems, and rise triumphant.
+--- Exercise 3 (placement: other; group: Introductory Exercises)
+Consider a culture with which you have had little interaction. Write down at least five terms to describe that culture.
+
+=================== REQUEST r000011 (5 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Intercultural and International Business Communication
+Section: Divergent Cultural Characteristics
+
+Learning objectives of this section:
+1. Discuss divergent cultural characteristics and list several examples of such characteristics in the culture(s) you identify with.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Take a business letter or a page of a business report from a U.S. organization and try rewriting it as someone from a highly indirect, relational culture might have written it. Share and discuss your result with your classmates.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Conduct an online search for translated movie titles. Share and compare your results with your classmates.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Consider the movie you noted in the first of the Note 18.1 "Introductory Exercises" for this chapter. In what ways does it exemplify this individualistic viewpoint? Share your observations with your classmates.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Think of a movie where one or more characters exemplify individualism. Write a brief statement and share with classmates.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Think of a movie where one or more characters exemplify community-oriented values. Write a brief statement and share with classmates.
+
+=================== REQUEST r000012 (3 exercises) ===================
+Book: Business English for Success, v. 1.0
+Chapter: Help for English Language Learners
+Section: Negative Statements
+
+Learning objectives of this section:
+1. Identify a negative statement.
+2. Write negative statements.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 1)
+On a separate sheet of paper, rewrite the positive sentences as negative sentences. Be sure to keep the sentences in the present tense.
+(1) Everybody is happy about the mandatory lunch.
+(2) Deborah likes to visit online dating sites.
+(3) Jordan donates blood every six months.
+(4) Our writing instructor is very effective.
+(5) That beautiful papaya is cheap.
+--- Exercise 2 (placement: in text check; group: Exercise 2)
+Rewrite the following paragraph by correcting the errors in the past-tense negative sentences.
+Celeste no did call me when she reached North Carolina. I was worried because she not drove alone before. She was going to meet her friend, Terry, who lived in a town called Asheville, North Carolina. I did never want to worry, but she said she was going to call when she reached there. Finally, four hours later, she called and said, “Mom, I’m sorry I did not call. I lost track of time because I was so happy to see Terry!” I was relieved.
+Collaboration
+Once you have found all the errors you can, please share with a classmate and compare your answers. Did your partner find an error you missed? Did you find an error your partner missed? Compare with your instructor’s answers.
+--- Exercise 3 (placement: in text check; group: Exercise 3)
+On your own sheet of paper, correct the double negatives and rewrite the following sentences.
+(1) Jose didn’t like none of the choices on the menu.
+(2) Brittany can’t make no friends with nobody.
+(3) The Southwest hardly had no rain last summer.
+(4) My kids never get into no trouble.
+(5) I could not do nothing about the past.
+
+=================== REQUEST r000013 (1 exercises) ===================
+Book: Business Information Systems: Design an App for That, v. 1.0
+Chapter: Writing the Business Case: Design a Report for the App
+Section: Schematic Report
+
+Learning objectives of this section:
+1. Create a schematic report used in business communications
+2. Make a business case to have investors or a bank provide development funds for your iPhone app
+3. Integrate deliverables produced earlier in the course to help make the business case
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Write an executive summary of your decision process in choosing your university.
+
+=================== REQUEST r000014 (8 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Liability of Principal and Agent; Termination of Agency
+Section: Summary and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. The principal’s liability in contract
+2. The principal’s liability in tort
+3. The principal’s criminal liability
+4. The agent’s personal liability in tort and contract
+5. How agency relationships are terminated
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Exercises)
+Parke-Bernet Galleries, acting as agent for an undisclosed principal, sold a painting to Weisz. Weisz later discovered that the painting was a forgery and sued Parke-Bernet for breach of contract. In defense, Parke-Bernet argued that as a general rule, agents are not liable on contracts made for principals. Is this a good defense? Explain.
+--- Exercise 2 (placement: end of chapter practice; group: Exercises)
+Lynch was the loan officer at First Bank. Patterson applied to borrow $25,000. Bank policy required that Lynch obtain a loan guaranty from Patterson’s employer, a milk company. The manager of the milk company visited the bank and signed a guaranty on behalf of the company. The last paragraph of the guaranty stated, “This guaranty is signed by an officer having legal right to bind the company through authorization of the Board of Directors.” Should Lynch be satisfied with this guaranty? Would he be satisfied if the president of the milk company, who was also a director, affirmed that the manager had authority to sign the guaranty? Explain.
+--- Exercise 3 (placement: end of chapter practice; group: Exercises)
+Ralph owned a retail meat market. Ralph’s agent Sam, without authority but purporting to act on Ralph’s behalf, borrowed $7,500 from Ted. Although he never received the money, Ralph repaid $700 of the alleged loan and promised to repay the rest. If Sam had no authority to make the loan, is Ralph liable? Why?
+--- Exercise 4 (placement: end of chapter practice; group: Exercises)
+A guest arrived early one morning at the Hotel Ohio. Clemens, a person in the hotel office who appeared to be in charge, walked behind the counter, registered the guest, gave him a key, and took him to his room. The guest also checked valuables (a diamond pin and money) with Clemens, who signed a receipt on behalf of the hotel. Clemens in fact was a roomer at the hotel, not an employee, and had no authority to act on behalf of the hotel. When Clemens absconded with the valuables, the guest sued the hotel. Is the hotel liable? Why?
+--- Exercise 5 (placement: end of chapter practice; group: Exercises)
+A professional basketball player punched an opposing player in the face during the course of a game. The opponent, who was seriously injured, sued the owner of the team for damages. A jury awarded the player $222,000 [about $800,000 in 2010 dollars] for medical expenses, $200,000 [$700,000] for physical pain, $275,000 [$963,000] for mental anguish, $1,000,000 [$3.5 million] for lost earnings, and $1,500,000 [$5.2 million] in punitive damages (which was $500,000 more than requested by the player). The jury also awarded $50,000 [$150,000] to the player’s wife for loss of companionship. If we assume that the player who threw the punch acted out of personal anger and had no intention to further the business, how could the damage award against his principal be legally justified?
+--- Exercise 6 (placement: end of chapter practice; group: Exercises)
+A doctor in a University of Chicago hospital seriously assaulted a patient in an examining room. The patient sued the hospital on the theory that the doctor was an agent or employee of the hospital and the assault occurred within the hospital. Is the hospital liable for the acts of its agent? Why?
+--- Exercise 7 (placement: end of chapter practice; group: Exercises)
+Hector was employed by a machine shop. One day he made a delivery for his employer and proceeded back to the shop. When he was four miles from the shop and on the road where it was located, he turned left onto another road to visit a friend. The friend lived five miles off the turnoff. On the way to the friend’s house, Hector caused an accident. The injured person sued Hector’s employer. Is the employer liable? Discuss.
+--- Exercise 8 (placement: end of chapter practice; group: Exercises)
+A fourteen-year-old boy, who had no driver’s license, took his parents’ car without permission and caused an automobile accident. A person injured in the accident sued the boy’s parents under the relevant state’s Parental Responsibility Law (mentioned in Section 12.2.1 "Principal’s Tort Liability"). Are the parents liable? Discuss.
+
+=================== REQUEST r000015 (6 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Liability of Principal and Agent; Termination of Agency
+Section: Summary and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. The principal’s liability in contract
+2. The principal’s liability in tort
+3. The principal’s criminal liability
+4. The agent’s personal liability in tort and contract
+5. How agency relationships are terminated
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Exercises)
+In the past decades the Catholic Church has paid out hundreds of millions of dollars in damage awards to people—mostly men—who claimed that when they were boys and teenagers they were sexually abused by their local parish priests, often on Church premises. That is, the men claimed they had been victims of child rape. Obviously, such behavior is antithetical to any reasonable standard of clergy behavior: the priests could not have been in the scope of employment. How is the Church liable?
+--- Exercise 2 (placement: end of chapter practice; group: Self-Test Questions)
+Authority that legally may bind the principal includes
+
+(a) implied authority
+(b) express authority
+(c) apparent authority
+(d) all of the above
+[Solution given in the book: d]
+--- Exercise 3 (placement: end of chapter practice; group: Self-Test Questions)
+As a general rule, a principal is not
+
+(a) liable for tortious acts of an agent, even when the principal is negligent
+(b) liable for acts of a servant within the scope of employment
+(c) criminally liable for acts of the agent
+(d) liable for nondelegable duties performed by independent contractors
+[Solution given in the book: c]
+--- Exercise 4 (placement: end of chapter practice; group: Self-Test Questions)
+An agent may be held personally liable on contracts signed on behalf of a principal when
+
+(a) the agent is serving an undisclosed or partially disclosed principal
+(b) the agent exceeds his authority
+(c) the agent entered into the contract in a personal capacity
+(d) all of the above are true
+[Solution given in the book: d]
+--- Exercise 5 (placement: end of chapter practice; group: Self-Test Questions)
+An agency relationship may be terminated by
+
+(a) an implied agreement arising out of the circumstances
+(b) mutual consent of parties
+(c) death of the principal or agent
+(d) all of the above
+[Solution given in the book: c]
+--- Exercise 6 (placement: end of chapter practice; group: Self-Test Questions)
+The principal’s liability for the agent’s acts of which the principal had no knowledge or intention to commit is called
+
+(a) contract liability
+(b) implied liability
+(c) respondeat superior
+(d) all of the above
+[Solution given in the book: b]
+
+=================== REQUEST r000016 (7 exercises) ===================
+Book: Business Law and the Legal Environment (EMBA Edition), v. 1.0
+Chapter: Corporate Expansion, State and Federal Regulation of Foreign Corporations, and Corporate Dissolution
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. How a corporation can expand by purchasing assets of another company without purchasing stock or otherwise merging with the company whose assets are purchased
+2. The benefits of expanding through a purchase of assets rather than stock
+3. Both the benefits and potential detriments of merging with another company
+4. How a merger differs from a stock purchase or a consolidation
+5. Takeovers and tender offers
+6. Appraisal rights
+7. Foreign corporations and the requirements of the US Constitution
+8. The taxation of foreign corporations
+9. Corporate dissolution and its various types
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+What is the general rule regarding successor liability?
+--- Exercise 2 (placement: end of chapter practice; group: Case Questions)
+How does the Ray court deviate from this general rule?
+--- Exercise 3 (placement: end of chapter practice; group: Case Questions)
+What is the court’s rationale for this deviation?
+--- Exercise 4 (placement: end of chapter practice; group: Case Questions)
+What are some possible consequences for corporations considering expansion?
+--- Exercise 5 (placement: end of chapter practice; group: Case Questions)
+What is the main constitutional issue in this case?
+--- Exercise 6 (placement: end of chapter practice; group: Case Questions)
+What are the four prongs to test whether a tax violates the Constitution, as laid out in Complete Auto?
+--- Exercise 7 (placement: end of chapter practice; group: Case Questions)
+Does this case hold for the proposition that a state may levy any tax upon a foreign corporation?
+
+=================== REQUEST r000017 (1 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Preparing for and Taking Tests
+Section: The Secrets of the Q and A’s
+
+Learning objectives of this section:
+1. Understand the five principal types of questions.
+2. Gain specific strategies for addressing each type of question.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checkpoint Exercise)
+Test your test knowledge.
+Figure 6.6 Crossword
+
+[image]
+Across | Down
+
+2. “Always,” “never,” and “every” are words that usually indicate the answer is ___________. | 1. It helps to group words in matching columns by ___________________ ___ _______________.
+
+3. A way to organize your thoughts for an essay | 4. Clarify, give reasons for something
+
+6. Short answer questions require a __________ answer. | 5. Essay questions often have more than one ________ answer.
+
+8. Describe the meaning of a word | 7. Show similarities and differences
+
+9. Give a brief, precise description of an idea or concept | 12. Most common answer in true and false questions
+
+10. Type of question used to evaluate thinking and reasoning |
+
+11. Since instructors need to read many essays, it is important to write _________. |
+
+=================== REQUEST r000018 (2 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Preparing for and Taking Tests
+Section: The Honest Truth
+
+Learning objectives of this section:
+1. Understand the importance of academic integrity and the consequences of dishonesty.
+2. Identify most common types of academic dishonesty.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checkpoint Exercises)
+What are the most common forms of academic dishonesty you have heard about at your school? What should be done about them?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 2 (placement: in text check; group: Checkpoint Exercises)
+What resources do you have on campus to learn about correct forms of referencing other people’s work in your own?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+=================== REQUEST r000019 (4 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Taking Control of Your Future
+Section: Career Exploration
+
+Learning objectives of this section:
+1. Define the difference between a job and a career.
+2. Identify the primary types of work and which you are best suited for.
+3. Learn how to explore work options.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 2: What’s My Type?)
+Using the descriptions above, choose the three types that most closely describe you and list them in order in the following table. Most people are combinations of two or sometimes three types. Then list the specific words or attributes that made you think you fit in that type description.
+| Occupational type | Words and attributes that closely describe me
+
+Primary type (the one I identify with most closely) | |
+
+Secondary type | |
+
+Tertiary type | |
+Note: Your Holland occupational code is made up of the initials of the three personality types you selected, in order.
+--- Exercise 2 (placement: in text check; group: Checkpoint Exercises)
+Using your occupational type, identify a career opportunity you might be suited for that you have not yet considered. Now write a paragraph on what life might be like if you were to pursue that career.
+--- Exercise 3 (placement: in text check; group: Checkpoint Exercises)
+Name the six Holland occupational types, and then circle what each type likes to work with:
+
+1. | data | ideas | people | process | tools
+
+2. | data | ideas | people | process | tools
+
+3. | data | ideas | people | process | tools
+
+4. | data | ideas | people | process | tools
+
+5. | data | ideas | people | process | tools
+
+6. | data | ideas | people | process | tools
+--- Exercise 4 (placement: in text check; group: Checkpoint Exercises)
+Visit O*Net (http://online.onetcenter.org/find) and look up one of the careers you may be considering. What kinds of things does O*Net tell you about a career? ________________________________________________________________
+
+=================== REQUEST r000020 (3 exercises) ===================
+Book: College Success, v. 1.0
+Chapter: Taking Control of Your Future
+Section: Getting the Right Stuff
+
+Learning objectives of this section:
+1. Explore the benefits of a four-year college education.
+2. Understand the difference between work-based skills and transferable skills.
+3. Learn how to use jobs, internships, and volunteering.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 3: Transferable Skills Inventory)
+In the list of forty transferable skills that follows, underline five skills you believe you have mastered and then describe specific ways in which you have used each skill successfully. Then circle five skills you think are important to your career that you have not mastered yet. Describe specific steps you plan to take to master those skills.
+Active listening | Decision making | Negotiating | Researching
+
+Active learning | Editing | Observing | Selling
+
+Analyzing | Evaluating | Organizing | Speaking a second language
+
+Budgeting | Forecasting | Perceiving Feelings | Supervising
+
+Coaching | Goal setting | Persuading | Teaching
+
+Communicating | Handling a crisis | Planning | Teamwork
+
+Consulting | Handling details | Problem solving | Time management
+
+Creative thinking | Manipulating numbers | Public speaking | Training
+
+Critical thinking | Mentoring | Reading | Visualizing
+
+Customer service | Motivating | Reporting | Writing
+Skills I have mastered | Examples of how I used them
+
+|
+
+|
+
+|
+
+|
+
+|
+Skills I still need to master | How I will master them
+
+|
+
+|
+
+|
+
+|
+
+|
+--- Exercise 2 (placement: in text check; group: Checkpoint Exercises)
+Read the famous “fence whitewashing” story in Mark Twain’s The Adventures of Tom Sawyer (http://www.inspirational-short-stories.com/tom-sawyer-fence.html). What transferable skills does Tom demonstrate? What work-related skills does he demonstrate?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+--- Exercise 3 (placement: in text check; group: Checkpoint Exercises)
+Why is having a written internship agreement important?
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+__________________________________________________________________
+
+=================== REQUEST r000021 (4 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Introduction to Criminal Law
+Section: The Difference between Civil and Criminal Law
+
+Learning objectives of this section:
+1. Compare civil and criminal law.
+2. Ascertain the primary differences between civil litigation and a criminal prosecution.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Law and Ethics: The O. J. Simpson Case)
+Shared instruction: Two Different Trials—Two Different Results
+O. J. Simpson was prosecuted criminally and sued civilly for the murder and wrongful death of victims Ron Goldman and his ex-wife, Nicole Brown Simpson. In the criminal prosecution, which came first, the US Constitution provided O. J. Simpson with the right to a fair trial (due process) and the right to remain silent (privilege against self-incrimination). Thus the burden of proof was beyond a reasonable doubt, and O. J. Simpson did not have to testify. O. J. Simpson was acquitted, or found not guilty, in the criminal trial.
+In the subsequent civil la
+Do you think it is ethical to give criminal defendants more legal protection than civil defendants? Why or why not?
+--- Exercise 2 (placement: end of section practice; group: Law and Ethics: The O. J. Simpson Case)
+Shared instruction: Two Different Trials—Two Different Results
+O. J. Simpson was prosecuted criminally and sued civilly for the murder and wrongful death of victims Ron Goldman and his ex-wife, Nicole Brown Simpson. In the criminal prosecution, which came first, the US Constitution provided O. J. Simpson with the right to a fair trial (due process) and the right to remain silent (privilege against self-incrimination). Thus the burden of proof was beyond a reasonable doubt, and O. J. Simpson did not have to testify. O. J. Simpson was acquitted, or found not guilty, in the criminal trial.
+In the subsequent civil la
+Why do you think the criminal trial of O. J. Simpson took place before the civil trial? Check your answers to both questions using the answer key at the end of the chapter.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Jerry, a law enforcement officer, pulls Juanita over for speeding. When Jerry begins writing Juanita’s traffic ticket, she starts to berate him and accuse him of racial profiling. Jerry surreptitiously reaches into his pocket and activates a tape recorder. Juanita later calls the highway patrol where Jerry works and files a false complaint against Jerry. Jerry sues Juanita for $500 in small claims court for filing the false report. He uses the tape recording as evidence. Is this a civil litigation matter or a criminal prosecution?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Johnson v. Pearce, 148 N.C.App. 199 (2001). In this case, the plaintiff sued the defendant for criminal conversation. Is this a civil litigation matter or a criminal prosecution? The case is available at this link: http://scholar.google.com/scholar_case?case=10159013992593966605&q= Johnson+v.+Pearce&hl=en&as_sdt=2,5.
+
+=================== REQUEST r000022 (4 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Constitutional Protections
+Section: The Due Process and Equal Protection Clauses
+
+Learning objectives of this section:
+1. Define the Bill of Rights.
+2. Define the principle of selective incorporation.
+3. Distinguish between substantive and procedural due process.
+4. Compare void for vagueness and overbreadth.
+5. Ascertain the purpose of the equal protection clause as it applies to criminal laws.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+A local ordinance makes it a misdemeanor to dress in “gang attire.” Is this ordinance constitutional? Why or why not?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Smith v. Goguen, 415 U.S. 566 (1974). Why did the US Supreme Court strike down the Massachusetts flag misuse statute? The case is available at this link: http://scholar.google.com/scholar_case?case=14723025391522670978&hl=en&as_sdt=2&as_vis=1&oi=scholarr.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Grayned v. City of Rockford, 408 U.S. 104 (1972). In Grayned, the US Supreme Court analyzed an ordinance prohibiting individuals from willfully making a noise or disturbance on grounds adjacent to a school building that disturbs the peace or good order of the school session. Did the Court hold that this ordinance was constitutional? Why or why not? The case is available at this link: http://supreme.justia.com/us/408/104/case.html.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Justice Sandra Day O’Connor’s concurring opinion in Lawrence v. Texas, 539 U.S. 558 (2003). Why did Justice O’Conner feel that Texas’s sodomy law was unconstitutional? The case is available at this link: http://www.law.cornell.edu/supct/html/02-102.ZC.html.
+
+=================== REQUEST r000023 (2 exercises) ===================
+Book: Criminal Law, v. 1.0
+Chapter: Criminal Homicide
+Section: Homicide
+
+Learning objectives of this section:
+1. Define homicide.
+2. Recognize that all homicides are not criminal.
+3. Identify the corpus delicti components in a criminal homicide.
+4. Compare the definition of fetus in criminal homicide and feticide statutes.
+5. Compare common-law feticide and suicide with modern views.
+6. Ascertain whether it is constitutional to criminalize assisted suicide.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+What is the fundamental difference between homicide and suicide?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following questions. Check your answers using the answer key at the end of the chapter.
+Read Washington v. Glucksberg, 521 U.S. 702 (1997). Which part of the Constitution did the US Supreme Court analyze when it held that it is constitutional to criminalize assisted suicide? The case is available at this link: http://scholar.google.com/scholar_case?case=17920279791882194984&q= Washington+v.+Glucksberg&hl=en&as_sdt=2,5.
+
+=================== REQUEST r000024 (2 exercises) ===================
+Book: Essentials of Geographic Information Systems, v. 1.0
+Chapter: Data, Information, and Where to Find Them
+Section: Data about Data
+
+Learning objectives of this section:
+1. The objective of this section is to highlight the difference between primary and secondary data sources and to understand the importance of metadata and data standards.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What are the costs and benefits of using primary data instead of secondary data?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Refer to the Federal Geographic Data Committee website (http://www.fgdc.gov) and describe in detail what information should be included in a metadata file. Why are metadata and standards important?
+
+=================== REQUEST r000025 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Achieving a Healthy Diet
+Section: Recommendations for Optimal Health
+
+Learning objectives of this section:
+1. Design a quality diet plan using MyPlate Daily Food Plan.
+2. State recommendation(s) for fruit and vegetable consumption and list the potential benefits of this eating program.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+As you analyze the new MyPlate, how do your regular dietary habits compare to this new format? What changes, if any, will you have to make to your breakfast? Lunch? Dinner?
+
+=================== REQUEST r000026 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition and the Human Body
+Section: Nutrients Are Essential for Organ Function
+
+Learning objectives of this section:
+1. Generalize how the body distributes nutrients to the rest of the body.
+2. Summarize the importance of adequate nutrition on other organ systems.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+Find out how fat supports brain function and protects nerves by visiting the Franklin Institute Resources for Science Learning website.
+
+http://www.fi.edu/learn/brain/fats.html
+
+Now look at the websites below to see how too much of the wrong kind of fats may be bad for the brain, while other types of fat are good for the brain.
+
+http://archneur.ama-assn.org/cgi/content/full/60/2/194
+
+http://www.sciencedaily.com/releases/2007/12/071210163251.htm
+
+http://www.webmd.com/alzheimers/news/20070418/omeg-3-fatty-acid-slows-alzheimers
+
+After viewing all of the videos, discuss the importance of “good fats” in the diet for optimizing brain function and preventing diseases such as Alzheimer’s.
+
+=================== REQUEST r000027 (8 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Energy Balance and Body Weight
+Section: End-of-Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Calculate body mass index given a particular weight and height.
+2. Name the factors that affect body fat composition and distribution.
+3. Estimate your daily energy requirement.
+4. Define basal metabolism and explain the factors that affect basal metabolic rate.
+5. Summarize why the amount of food we eat (appetite) is not completely under our conscious control.
+6. Discern the differences in health risks associated with being underweight and being overweight.
+7. Explain the complementary actions of dietary changes and increased physical activity level on health.
+8. Formulate an exercise plan that fits your lifestyle and that follows the 2008 Physical Activity Guidelines for Americans.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: It’s Your Turn)
+Record in a dietary assessment diary the calories you consumed in one week. This can be done on your cell phone.
+--- Exercise 2 (placement: end of chapter practice; group: It’s Your Turn)
+Calculate your EER by visiting http://www.health-calc.com/diet/energy-expenditure-advanced and determine whether your average daily intake of calories falls below, meets, or exceeds your EER.
+--- Exercise 3 (placement: end of chapter practice; group: It’s Your Turn)
+Make a list of five strategies your local schools and community could implement to effectively address the childhood obesity problem.
+--- Exercise 4 (placement: end of chapter practice; group: Apply It)
+Calculate your BMI and waist-to-hip ratio. Make a list of five behavioral changes you can make to meet your goal of maintaining weight, reducing weight, or increasing weight.
+--- Exercise 5 (placement: end of chapter practice; group: Apply It)
+Summarize in a paragraph or two why (with respect to reducing future chronic disease burden) it is of utmost importance to combat childhood obesity. Watch this video of First Lady Michelle Obama’s unveiling of the initiative to combat childhood obesity to assist you in this assignment.
+
+US First Lady Michelle Obama Unveils Initiative to Battle Childhood Obesity
+
+(click to see video)
+--- Exercise 6 (placement: end of chapter practice; group: Apply It)
+The CDC website provides a list of physical activities and categorizes them as moderate or vigorous (http://www.cdc.gov/nccdphp/dnpa/physical/pdf/PA_Intensity_table_2_1.pdf). Use this source to develop an exercise program that fits your lifestyle and follows the recommended amounts of physical activity.
+--- Exercise 7 (placement: end of chapter practice; group: Expand Your Knowledge)
+Make a daily log of your physical activities using the spreadsheet available at http://www.health-calc.com/Calculate_daily_energy_expenditure.pdf. Then calculate your EER by visiting http://www.health-calc.com/diet/energy-expenditure-advanced.
+--- Exercise 8 (placement: end of chapter practice; group: Expand Your Knowledge)
+Harvard Health Publications has a document that lists the calories burned for various physical activities. It is available at http://www.health.harvard.edu/newsweek/Calories-burned-in-30-minutes-of-leisure-and -routine-activities.htm. Use it to develop a physical activity program that is attractive to you and follows the recommended physical activity guidelines.
+
+=================== REQUEST r000028 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition through the Life Cycle: From Childhood to the Elderly Years
+Section: The Human Life Cycle Continues
+
+Learning objectives of this section:
+1. Identify and define the different stages of the human life cycle.
+2. Explain how the human body develops from childhood through the elderly years.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+In preparation for this chapter, predict how nutrient needs might change as a healthy young adult matures into old age. Then, after reading the text, discuss if your predictions were correct or incorrect.
+
+=================== REQUEST r000029 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition through the Life Cycle: From Childhood to the Elderly Years
+Section: Middle Age and Nutrition
+
+Learning objectives of this section:
+1. Summarize nutritional requirements and dietary recommendations for middle-aged adults.
+2. Discuss the most important nutrition-related concerns during middle age.
+3. Define “preventive nutrition” and give an applied example.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+Visit the following websites to learn more about nutrition during the years of perimenopause and menopause. Discuss with classmates what you believe to be the three most important nutritional concerns for women during this phase of life.
+
+http://www.medicinenet.com/script/main/art.asp?articlekey=59895
+
+http://www.webmd.com/menopause/guide/staying-healthy-through-good-nuitrition
+
+=================== REQUEST r000030 (1 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: In a Set of Financial Statements, What Information Is Conveyed about Property and Equipment?
+Section: The Reporting of Property and Equipment
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Recognize that tangible operating assets with lives of over one year (such as property and equipment) are initially reported at historical cost.
+2. Understand the rationale for assigning the cost of these operating assets to expense over time if the item has a finite life.
+3. Recognize that these assets are reported on the balance sheet at book value, which is cost less accumulated depreciation.
+4. Explain the reason for not reporting property and equipment at fair value except in specified circumstances.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092935.html
+
+=================== REQUEST r000031 (3 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: In a Set of Financial Statements, What Information Is Conveyed about Equity Investments?
+Section: Accounting for Investments in Securities That Are Available for Sale
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Identify the types of investments classified as available-for-sale.
+2. Record the receipt of dividends from an investment that is viewed as available-for-sale.
+3. Explain the handling of changes in the fair value of investments in available-for-sale securities.
+4. Calculate the gain or loss to be reported when available-for-sale securities are eventually sold.
+5. Understand the need for reporting comprehensive income as well as net income.
+6. Explain the adjustment of net income utilized to arrive at comprehensive income.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092972.html
+--- Exercise 2 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092950.html
+--- Exercise 3 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092951.html
+
+=================== REQUEST r000032 (1 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: In a Set of Financial Statements, What Information Is Conveyed about Shareholders’ Equity?
+Section: Selecting a Legal Form for a Business
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Describe the three primary legal forms available for a business.
+2. List and discuss the advantages and disadvantages of incorporating a business rather than maintaining a sole proprietorship or partnership.
+3. Explain the double taxation that is inherent in operating a corporate organization.
+4. Describe the impact that the possibility of issuing capital stock has on a corporation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092983.html
+
+=================== REQUEST r000033 (4 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Rhythm: Sound, Symbol, and Time
+Section: Music Notation Practices
+
+Learning objectives of this section:
+1. Defining and understanding measures and bar lines.
+2. Defining and recognizing sectional directions: “Roadmaps” in music.
+3. Learning basic conducting patterns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Using a metronome to provide a background pulse, practice conducting patterns in 2, 3, 4, 6. Vary the tempo.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Incomplete rhythms are given in each of the following measures. Add the appropriate durational value to complete the measure. See example.
+
+Figure 1.38 Incomplete Measures
+
+[image]
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+For each of the following examples write in the missing time signature and label the meter type.
+
+Figure 1.39 Identify Meter
+
+[image]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+In each example below using “roadmaps”, draw arrows to indicate what segment is repeated and how the segment concludes. See example.
+
+Figure 1.40 “Roadmaps”
+
+[image]
+
+=================== REQUEST r000034 (2 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Foundations Scale-Steps and Scales
+Section: Scales and Scale-Steps
+
+Learning objectives of this section:
+1. Define scales and foundation scale-steps.
+2. Define scale types.
+3. The Chromatic Scale.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Obtain a three-ring binder and fill with staff paper. If you wish, purchase a music manuscript notebook, at least 8.5 x 11. This will become your Scale Thesaurus.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Draw the ascending and descending Chromatic scale. Use half notes. Use the appropriate accidentals and enharmonic equivalents ascending and descending.
+
+=================== REQUEST r000035 (3 exercises) ===================
+Book: Handbook for Writers, v. 1.0
+Chapter: Thinking through the Disciplines
+Section: Exploring Academic Disciplines
+
+Learning objectives of this section:
+1. Survey the landscape of academic disciplines.
+2. Appreciate how academic disciplines help shape how we understand the world.
+3. Understand that academic disciplines are constantly in flux, negotiating the terms, conditions, and standards of inquiry, attribution, and evidence.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Think about your entire course load this semester as a collection of disciplines. For each course you are taking, answer the following questions, checking your textbooks and other course materials and consulting with your instructors, if necessary:
+
+- What kinds of questions does this discipline ask?
+- What kinds of controversies exist in this discipline?
+- How does this discipline share the knowledge it constructs?
+- How do writers in this discipline demonstrate their credibility?
+
+After you’ve asked and answered these questions about each discipline in isolation, consider what underlying things your courses have in common, even if they approach the world very differently on the surface.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Based on the example at the end of this section, pick a topic that multiple disciplines study. Formulate four questions about the topic, one from each of any four different disciplines. Ideally choose a topic that might come up in four courses you are currently taking or have recently taken, or choose a topic of particular interest to you. Here are just a few examples to get you started:
+
+- Alcoholism
+- Child abuse
+- Poverty in developing nations
+- Fast food
+- Women in the workforce
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Drawing from the synopses of current research on the Arts and Letters Daily website (see the Note 2.5 "Gallery of Web-Based Texts" in Chapter 2 "Becoming a Critical Reader"), read the article referenced on a topic or theme of interest to you. Discuss how the author’s discipline affects the way the topic or theme is presented (specifically, the standards of inquiry and evidence).

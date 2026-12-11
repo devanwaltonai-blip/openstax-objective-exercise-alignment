@@ -1,0 +1,908 @@
+PACKET p014.txt: 15 requests, 113 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000336 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve using any method.
+{ [5 x − 3 y = 10; − 10 x + 6 y = 3]
+[Solution given in the book: Ø]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve using any method.
+{ [1/2 x − y = 3; 3 x − 6 y = 18]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve using any method.
+{ [3/5 x − 1/2 y = − 1; 1/10 x + 3/4 y = − 1]
+[Solution given in the book: ( − 5/2 , − 1 )]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve using any method.
+{ [4/3 x − 2/5 y = − 8/15; 1/2 x − 2/3 y = − 11/24]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Applications of Linear Systems with Two Variables)
+Shared instruction: Set up a linear system and solve.
+The sum of two integers is 32. The larger is 4 less than twice the smaller. Find the integers.
+[Solution given in the book: 12, 20]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Applications of Linear Systems with Two Variables)
+Shared instruction: Set up a linear system and solve.
+The sum of 2 times a larger integer and 3 times a smaller integer is 54. When twice the smaller integer is subtracted from the larger, the result is −1. Find the integers.
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Applications of Linear Systems with Two Variables)
+Shared instruction: Set up a linear system and solve.
+The length of a rectangle is 2 centimeters less than three times its width and the perimeter measures 44 centimeters. Find the dimensions of the rectangle.
+[Solution given in the book: Length: 16 centimeters; width: 6 centimeters]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Applications of Linear Systems with Two Variables)
+Shared instruction: Set up a linear system and solve.
+The width of a rectangle is one-third of its length. If the perimeter measures 53 1/3 centimeters, then find the dimensions of the rectangle.
+
+=================== REQUEST r000337 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Applications of Linear Systems with Two Variables)
+Shared instruction: Set up a linear system and solve.
+The sum of a larger integer and 3 times a smaller is 61. When twice the smaller integer is subtracted from the larger, the result is 1. Find the integers.
+[Solution given in the book: 12, 25]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Applications of Linear Systems with Two Variables)
+Shared instruction: Set up a linear system and solve.
+A total of $8,600 was invested in two accounts. One account earned 4 3/4 % annual interest and the other earned 6 1/2 % annual interest. If the total interest for one year was $431.25, how much was invested in each account?
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Applications of Linear Systems with Two Variables)
+Shared instruction: Set up a linear system and solve.
+A jar consisting of only nickels and dimes contains 76 coins. If the total value is $6, how many of each coin are in the jar?
+[Solution given in the book: The jar contains 32 nickels and 44 dimes.]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Applications of Linear Systems with Two Variables)
+Shared instruction: Set up a linear system and solve.
+A nurse wishes to obtain 32 ounces of a 1.2% saline solution. How much of a 1% saline solution must she mix with a 2.6% saline solution to achieve the desired mixture?
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Applications of Linear Systems with Two Variables)
+Shared instruction: Set up a linear system and solve.
+A light aircraft flying with the wind can travel 330 miles in 2 hours. The aircraft can fly the same distance against the wind in 3 hours. Find the speed of the wind.
+[Solution given in the book: 27.5 miles per hour]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Applications of Linear Systems with Two Variables)
+Shared instruction: Set up a linear system and solve.
+An executive was able to average 52 miles per hour to the airport in her car and then board an airplane that averaged 340 miles per hour. If the total 640-mile business trip took 4 hours, how long did she spend on the airplane?
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Determine whether the given ordered triple is a solution to the given system.
+( − 2 , − 1 , 3 ) ;
+
+{ [4 x − y + 2 z = − 1; x − 4 y + 3 z = 11; 3 x + 5 y − 4 z = 1]
+[Solution given in the book: No]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Determine whether the given ordered triple is a solution to the given system.
+( 5 , − 3 , − 2 ) ;
+
+{ [x − 4 y + 6 z = 5; 2 x + 5 y − z = − 3; 3 x − 4 y + z = 25]
+
+=================== REQUEST r000338 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Determine whether the given ordered triple is a solution to the given system.
+( 1 , − 3/2 , − 4/3 ) ;
+
+{ [5 x − 4 y + 3 z = 7; x + 2 y − 6 z = 6; 12 x − 6 y + 6 z = 13]
+[Solution given in the book: Yes]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Determine whether the given ordered triple is a solution to the given system.
+( 5/4 , − 1/3 , 2 ) ;
+
+{ [8 x + 9 y + z = 9; 4 x + 12 y − 4 z = − 7; 12 x − 6 y − z = − 5]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Solve.
+{ [2 x + 3 y − z = 1; 5 y + 2 z = 12; 3 z = 18]
+[Solution given in the book: ( 7/2 , 0 , 6 )]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Solve.
+{ [3 x − 5 y − 2 z = 21; y − 7 z = 18; 4 z = − 12]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Solve.
+{ [4 x − 5 y − z = − 6; 3 x + 6 y + 5 z = 3; 5 x − 2 y − 3 z = − 17]
+[Solution given in the book: (−2, −1, 3)]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Solve.
+{ [x − 6 y + 3 z = − 2; 5 x + 4 y − 2 z = 24; 6 x − 8 y − 5 z = 25]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Solve.
+{ [x + 2 y − 2 z = 1; 2 x − y − z = − 2; 6 x − 3 y − 3 z = 12]
+[Solution given in the book: Ø]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Solve.
+{ [3 x + y + 2 z = − 1; 9 x + 3 y + 6 z = − 3; 4 x + y + 4 z = − 3]
+
+=================== REQUEST r000339 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Solve.
+{ [3 a − 2 b + 5 c = − 3; 6 a + 4 b − c = − 2; − 6 a + 6 b + 24 c = 7]
+[Solution given in the book: ( − 2/3 , 1/2 , 0 )]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Solve.
+{ [9 a − 2 b − 6 c = 10; 5 a − 3 b − 10 c = 14; − 3 a + 4 b + 12 c = − 20]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Set up a linear system and solve.
+The sum of three integers is 24. The larger is equal to the sum of the two smaller integers. Three times the smaller is equal to the larger. Find the integers.
+[Solution given in the book: 4, 8, 12]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Set up a linear system and solve.
+The sports center sold 120 tickets to the Friday night basketball game for a total of $942. A general admission ticket cost $12, a student ticket cost $6, and a child ticket cost $4. If the sum of the general admission and student tickets totaled 105, then how many of each ticket were sold?
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Set up a linear system and solve.
+A 16-ounce mixed nut product containing 13.5% peanuts is to be packaged. The packager has a three-mixed nut product containing 6%, 10%, and 50% peanut concentrations in stock. If the amount of 50% peanut product is to be one-quarter that of the 10% peanut product, then how much of each will be needed to produce the desired peanut concentration?
+[Solution given in the book: 6 oz of the 6% peanut stock, 8 oz of the 10% peanut stock, and 2 oz of the 50% peanut stock should be mixed.]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Three Variables)
+Shared instruction: Set up a linear system and solve.
+Water is to be mixed with two acid solutions to produce a 25-ounce solution containing 6% acid. The acid mixtures on hand contain 10% and 25% acid. If the amount of 25% acid is to be one-half the amount of the 10% acid solution, how much water will be needed?
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Matrices and Gaussian Elimination)
+Shared instruction: Construct the corresponding augmented matrix.
+{ [9 x − 7 y = 4; 3 x − y = − 1]
+[Solution given in the book: [ [9, − 7, |, 4; 3, − 1, |, − 1] ]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Matrices and Gaussian Elimination)
+Shared instruction: Construct the corresponding augmented matrix.
+{ [x − 5 y = 12; 3 y = − 5]
+
+=================== REQUEST r000340 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Matrices and Gaussian Elimination)
+Shared instruction: Construct the corresponding augmented matrix.
+{ [x − y + 2 z = − 6; 3 x − 6 y − z = 3; − x + y − 5 z = 10]
+[Solution given in the book: [ [1, − 1, 2 |, − 6; 3, − 6, − 1 |, 3; − 1, 1, − 5 |, 10] ]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Matrices and Gaussian Elimination)
+Shared instruction: Construct the corresponding augmented matrix.
+{ [5 x + 7 y − z = 0; − 8 y + z = − 1; − x + 3 z = − 9]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Matrices and Gaussian Elimination)
+Shared instruction: Solve using matrices and Gaussian elimination.
+{ [4 x + 5 y = 0; 2 x − 3 y = 22]
+[Solution given in the book: (5, −4)]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Matrices and Gaussian Elimination)
+Shared instruction: Solve using matrices and Gaussian elimination.
+{ [3 x − 8 y = 20; 2 x + 5 y = 3]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Matrices and Gaussian Elimination)
+Shared instruction: Solve using matrices and Gaussian elimination.
+{ [x − y + 4 z = 1; − 2 x + 3 y − 2 z = 0; x − 6 y + 8 z = 8]
+[Solution given in the book: ( − 2 , − 1 , 1/2 )]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Matrices and Gaussian Elimination)
+Shared instruction: Solve using matrices and Gaussian elimination.
+{ [− x + 3 y − z = 1; 3 x − 6 y + 2 z = − 4; 4 x − 3 y + 2 z = − 7]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Matrices and Gaussian Elimination)
+Shared instruction: Solve using matrices and Gaussian elimination.
+{ [5 x − 3 y − z = 2; x − 6 y + z = 7; 2 x + 6 y − 2 z = − 8]
+[Solution given in the book: ( x , 2/3 x − 1 , 3 x + 1 )]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Matrices and Gaussian Elimination)
+Shared instruction: Solve using matrices and Gaussian elimination.
+{ [x + 2 y + 3 z = 4; x + 3 y + z = 3; 2 x + 5 y + 4 z = 8]
+
+=================== REQUEST r000341 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Matrices and Gaussian Elimination)
+Shared instruction: Solve using matrices and Gaussian elimination.
+{ [2 a + 5 b − c = 4; 2 a + c = − 2; a + b + 3 c = 6]
+[Solution given in the book: (−2, 2, 2)]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Matrices and Gaussian Elimination)
+Shared instruction: Solve using matrices and Gaussian elimination.
+{ [a + 2 b + 3 c = − 7; 4 b − 2 c = 8; 3 a − c = − 7]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Calculate the determinant.
+| [− 9, 5; − 1, 3] |
+[Solution given in the book: −22]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Calculate the determinant.
+| [− 5, 5; − 3, 3] |
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Calculate the determinant.
+| [0, 7; 2, 3] |
+[Solution given in the book: −14]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Calculate the determinant.
+| [2, − 3, 0; 1, − 2, − 1; 0, 1, 3] |
+[Solution given in the book: −1]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Calculate the determinant.
+| [3, 2, − 1; 1, − 1, 0; 5, − 2, − 4] |
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Calculate the determinant.
+| [5, − 3, − 1; 1, − 6, 1; 2, 6, − 2] |
+[Solution given in the book: 0]
+
+=================== REQUEST r000342 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Solve using Cramer’s rule.
+{ [2 x − 3 y = − 4; 3 x + 5 y = 1]
+[Solution given in the book: ( − 17/19 , 14/19 )]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Solve using Cramer’s rule.
+{ [3 x − y = 2; − 2 x + 6 y = 1]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Solve using Cramer’s rule.
+{ [3 x + 5 y = 6; 6 x + y = − 6]
+[Solution given in the book: ( − 4/3 , 2 )]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Solve using Cramer’s rule.
+{ [6 x − 4 y = − 1; − 3 x + 2 y = 2]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Solve using Cramer’s rule.
+{ [5 x + 2 y + 4 z = 4; 4 x + 3 y + 2 z = − 5; − 5 x − 3 y − 5 z = 0]
+[Solution given in the book: (2, −5, 1)]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Solve using Cramer’s rule.
+{ [2 x − y + 2 z = 1; x − 3 y + z = 2; 3 x − y − 4 z = − 2]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Solve using Cramer’s rule.
+{ [4 x − y − 2 z = − 7; 2 x + y + 6 z = 0; 2 x + 2 y + 4 z = − 1]
+[Solution given in the book: ( − 3/2 , 0 , 1/2 )]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Solve using Cramer’s rule.
+{ [x − y − z = 1; 2 x − y + 3 z = 2; x + y + z = − 1]
+
+=================== REQUEST r000343 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Solve using Cramer’s rule.
+{ [4 x − y + 2 z = − 1; 2 x + 3 y − z = 3; 6 x + 2 y + z = 2]
+[Solution given in the book: ( x , − 8/5 x + 1 , − 14/5 x )]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Determinants and Cramer’s Rule)
+Shared instruction: Solve using Cramer’s rule.
+{ [x − y + 2 z = 1; 2 x + 2 y − z = 2; 3 x + y + z = 1]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Determine whether or not the given point is a solution to the system of inequalities.
+(−6, 1);
+
+{ [− x + y > 2; x − 2 y ≤ − 1]
+[Solution given in the book: Yes]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Determine whether or not the given point is a solution to the system of inequalities.
+( 1/2 , − 3 ) ;
+
+{ [4 x − 2 y ≥ 8; 6 x + 2 y < − 3]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Determine whether or not the given point is a solution to the system of inequalities.
+(−4, −2);
+
+{ [x − y > − 3; 2 x + 3 y ≤ 0; − 3 x + 4 y ≥ 4]
+[Solution given in the book: Yes]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Determine whether or not the given point is a solution to the system of inequalities.
+( 5 , − 1/5 ) ;
+
+{ [y < x^2 − 25; y > 2/3 x − 1]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Determine whether or not the given point is a solution to the system of inequalities.
+(−3, −2);
+
+{ [y < (( x − 1 ))^2; y ≤ | x + 1 | − 3]
+[Solution given in the book: Yes]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Determine whether or not the given point is a solution to the system of inequalities.
+( 2 , − 2/3 ) ;
+
+{ [y < 0; x^2 + y ≥ 3]
+
+=================== REQUEST r000344 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+{ [y ≤ − 4; x − 2 y > 8]
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+{ [x + 4 y > 8; 2 x − y ≤ 4]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+{ [y − 3 < 0; − 2 x + 3 y > − 9; x + y ≥ 1]
+[Solution given in the book: [image]]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+{ [y ≤ 0; 2 x − 6 y < 9; − 2 x + 6 y < 9]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+{ [2 x + y < 3; y > (( x − 2 ))^2 − 5]
+[Solution given in the book: [image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+{ [y > | x |; y ≥ − x^2 + 6]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+{ [x − 2 y < 12; y ≤ (( x − 4 ))^3]
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Systems of Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+{ [y + 6 > 0; y < sqrt(x)]
+
+=================== REQUEST r000345 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Determine whether or not ( − 2 , 3/4 ) is a solution to { [2 x − 8 y = − 10; 3 x + 4 y = − 3] .
+[Solution given in the book: Yes]
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Determine whether or not ( − 3 , 2 , − 5 ) is a solution to { [x − y + 2 z = − 15; 2 x − 3 y + z = − 17; 3 x + 5 y − 2 z = 10] .
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve by graphing.
+{ [x − y = − 5; x + y = − 3]
+[Solution given in the book: (−4, 1)]
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve by graphing.
+{ [6 x − 8 y = 48; 1/2 x − 2/3 y = 1]
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve by graphing.
+{ [1/2 x + y = − 6; − 2 x − 4 y = 24]
+[Solution given in the book: ( x , − 1/2 x − 6 )]
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve by substitution.
+{ [x − 8 y = 10; 3 x + 2 y = 17]
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve by substitution.
+{ [3/2 x − 1/6 y = − 23/2; 3/8 x + 5/6 y = − 11/2]
+[Solution given in the book: (−8, −3)]
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve by substitution.
+{ [5 x − y = 15; 2 x − 2/5 y = 6]
+
+=================== REQUEST r000346 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+{ [3 x − 5 y = 27; 7 x + 2 y = 22]
+[Solution given in the book: (4, −3)]
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+{ [12 x + 3 y = − 3; 5 x + 2 y = 1]
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+{ [5 x − 3 y = − 1; − 15 x + 9 y = 5]
+[Solution given in the book: Ø]
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+{ [6 a − 3 b + 2 c = 11; 2 a − b − 4 c = − 15; 4 a − 5 b + 3 c = 23]
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+{ [4 x + y − 6 z = 8; 5 x + 4 y − 2 z = 10; 2 x + y − 2 z = 4]
+[Solution given in the book: ( x , − x + 2 , 1/2 x − 1 )]
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve using any method.
+{ [x − 5 y + 8 z = 1; 2 x + 9 y − 4 z = − 8; − 3 x + 11 y + 12 z = 15]
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve using any method.
+{ [2 x − y + z = 1; x − y + 3 z = 2; 3 x − 2 y + 4 z = 5]
+[Solution given in the book: Ø]
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve using any method.
+{ [− 5 x + 3 y = 2; 4 x + 2 y = − 1]
+
+=================== REQUEST r000347 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve using any method.
+{ [2 x − 3 y + 2 z = 2; x + 2 y − 3 z = 0; − x − y + z = − 2]
+[Solution given in the book: (2, 2, 2)]
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Shared instruction: Graph the solution set.
+{ [3 x + 4 y < 24; 2 x − 3 y ≤ 3; y + 1 > 0]
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Graph the solution set.
+{ [x + y < 4; y > − (( x + 6 ))^2 + 4]
+[Solution given in the book: [image]]
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use algebra to solve the following.
+The length of a rectangle is 1 inch less than twice that of its width. If the perimeter measures 49 inches, then find the dimensions of the rectangle.
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use algebra to solve the following.
+Joe’s $4,000 savings is in two accounts. One account earns 3.1% annual interest and the other earns 4.9% annual interest. His total interest for the year is $174.40. How much does he have in each account?
+[Solution given in the book: Joe has $1,200 in the account earning 3.1% interest and $2,800 in the account earning 4.9% interest.]
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use algebra to solve the following.
+One solution contains 40% alcohol and another contains 72% alcohol. How much of each should be mixed together to obtain 16 ounces of a 62% alcohol solution?
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use algebra to solve the following.
+Jerry took two buses on the 193-mile trip to visit his grandmother. The first bus averaged 46 miles per hour and the second bus was able to average 52 miles per hour. If the total trip took 4 hours, then how long was spent in each bus?
+[Solution given in the book: Jerry spent 2.5 hours in the first bus and 1.5 hours in the second.]
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use algebra to solve the following.
+A total of $8,500 was invested in three interest earning accounts. The interest rates were 2%, 3%, and 6%. If the total simple interest for one year was $380 and the amount invested at 6% was equal to the sum of the amounts in the other two accounts, then how much was invested in each account?
+
+=================== REQUEST r000348 (1 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use algebra to solve the following.
+A mechanic wishes to mix 6 gallons of a 22% antifreeze solution. In stock he has a 60% and an 80% antifreeze concentrate. Water is to be added in the amount that is equal to twice the amount of both concentrates combined. How much water is needed?
+[Solution given in the book: 4 gallons of water is needed.]
+
+=================== REQUEST r000349 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Find the GCF of 25 x^7 y^2 z and 15 x^3 y^4 z^2 .
+[Solution given in the book: Begin by finding the GCF of the coefficients. In this case, 25 = 5 ⋅ 5 and 15 = 3 ⋅ 5 . It should be clear that
+GCF ( 25 , 15 ) = 5
+Next determine the common variable factors with the smallest exponents.
+25 x^7 y^2 z and 15 x^3 y^4 z^2
+The common variable factors are x^3 , y^2 , and z . Therefore, given the two monomials,
+GCF = 5 x^3 y^2 z
+Answer: 5 x^3 y^2 z]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Determine the GCF of the following three expressions: 12 a^5 b^2 (( a + b ))^5 , 60 a^4 b^3 c (( a + b ))^3 , and 24 a^2 b^7 c^3 (( a + b ))^2 .
+[Solution given in the book: Begin by finding the GCF of the coefficients. To do this, determine the prime factorization of each and then multiply the common factors with the smallest exponents.
+[12, =, 2^2 ⋅ 3; 60, =, 2^2 ⋅ 3 ⋅ 5; 24, =, 2^3 ⋅ 3]
+Therefore, the GCF of the coefficients of the three monomials is
+GCF ( 12 , 60 , 24 ) = 2^2 ⋅ 3 = 12
+Next, determine the common factors of the variables.
+12 a^5 b^2 (( a + b ))^5 and 60 a^4 b^3 c (( a + b ))^3 and 24 a^2 b^7 c^3 (( a + b ))^2
+The variable factors in common are a^2 , b^2 , and (( a + b ))^2 . Therefore,
+GCF = 12 ⋅ a^2 ⋅ b^2 ⋅ (( a + b ))^2
+Note that the variable ]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Factor out the GCF: 18 x^7 − 30 x^5 + 6 x^3 .
+[Solution given in the book: In this case, the GCF(18, 30, 6) = 6, and the common variable factor with the smallest exponent is x^3 . The GCF of the polynomial is 6 x^3 .
+18 x^7 − 30 x^5 + 6 x^3 = 6 x^3 ( ? )
+The missing factor can be found by dividing each term of the original expression by the GCF.
+(18 x^7)/(6 x^3) = 3 x^4 (− 30 x^5)/(6 x^3) = − 5 x^2 (+ 6 x^3)/(6 x^3) = + 1
+Apply the distributive property (in reverse) using the terms found in the previous step.
+18 x^7 − 30 x^5 + 6 x^3 = 6 x^3 ( 3 x^4 − 5 x^2 + 1 )
+If the GCF is the same as one of the terms, then, after the GCF is factored out, a constant term 1 will re]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Factor out the GCF: 27 x^5 y^5 z + 54 x^5 y z − 63 x^3 y^4 .
+[Solution given in the book: The GCF of the terms is 9 x^3 y . The last term does not have a variable factor of z, and thus z cannot be a part of the greatest common factor. If we divide each term by 9 x^3 y , we obtain
+(27 x^5 y^5 z)/(9 x^3 y) = 3 x^2 y^4 z (54 x^5 y z)/(9 x^3 y) = 6 x^2 z (− 63 x^3 y^4)/(9 x^3 y) = − 7 y^3
+and can write
+[27 x^5 y^5 z + 54 x^5 y z − 63 x^3 y^4, =, 9 x^3 y ( ? ); , =, 9 x^3 y ( 3 x^2 y^4 z + 6 x^2 z − 7 y^3 )]
+Answer: 9 x^3 y ( 3 x^2 y^4 z + 6 x^2 z − 7 y^3 )]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Factor: 7 x ( 3 x − 2 ) − ( 3 x − 2 ) .
+[Solution given in the book: Begin by rewriting the second term − ( 3 x − 2 ) as − 1 ( 3 x − 2 ) . Next, consider ( 3 x − 2 ) as a common binomial factor and factor it out as follows:
+[7 x ( 3 x − 2 ) − ( 3 x − 2 ), =, 7 x ( 3 x − 2 ) − 1 ( 3 x − 2 ); , =, ( 3 x − 2 ) ( ? ); , =, ( 3 x − 2 ) ( 7 x − 1 )]
+Answer: ( 3 x − 2 ) ( 7 x − 1 )]
+--- Exercise 6 (placement: worked example; group: Example 6)
+Factor by grouping: 24 a^4 − 18 a^3 − 20 a + 15 .
+[Solution given in the book: The GCF for the first group is 6 a^3 . We have to choose 5 or −5 to factor out of the second group.
+[image]
+Factoring out +5 does not result in a common binomial factor. If we choose to factor out −5, then we obtain a common binomial factor and can proceed. Note that when factoring out a negative number, we change the signs of the factored terms.
+[image]
+Answer: ( 4 a − 3 ) ( 6 a^3 − 5 ) . Check by multiplying; this is left to the reader as an exercise.]
+--- Exercise 7 (placement: worked example; group: Example 7)
+Factor: a b − 2 a^2 b + a^3 − 2 b^2 .
+[Solution given in the book: Simply factoring the GCF out of the first group and last group does not yield a common binomial factor.
+[image]
+We must rearrange the terms, searching for a grouping that produces a common factor. In this example, we have a workable grouping if we switch the terms a^3 and a b .
+[image]
+Answer: ( a − 2 b ) ( a^2 + b )]
+--- Exercise 8 (placement: worked example; group: Example 8)
+Factor: x^2 − 9 y^2 .
+[Solution given in the book: Identify the binomial as difference of squares and determine the square factors of each term.
+[image]
+Here we can write
+x^2 − 9 y^2 = (( x ))^2 − (( 3 y ))^2
+Substitute into the difference of squares formula where a = x and b = 3 y .
+[a^2 − b^2, =, (, a, +, b, ), (, a, −, b, ); , , , ↓, , ↓, , , ↓, , ↓, ; x^2 − 9 y^2, =, (, x, +, 3 y, ), (, x, −, 3 y, )]
+Multiply to check.
+[( x + 3 y ) ( x − 3 y ), =, x^2 − 3 x y + 3 y x − 9 y^2; , =, x^2 − 3 x y + 3 x y − 9 y^2; , =, x^2 − 9 y^2 ✓]
+Answer: ( x + 3 y ) ( x − 3 y )]
+
+=================== REQUEST r000350 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+Factor: x^2 − (( 2 x − 1 ))^2 .
+[Solution given in the book: First, identify this expression as a difference of squares.
+x^2 − (( 2 x − 1 ))^2 = (( x ))^2 − (( 2 x − 1 ))^2
+Use a = x and b = 2 x − 1 in the formula for a difference of squares and then simplify.
+a^2 − b^2 = ( a + b ) ( a − b )
+[x^2 − (( 2 x − 1 ))^2, =, [ x + ( 2 x − 1 ) ] [ x − ( 2 x − 1 ) ]; , =, ( x + 2 x − 1 ) ( x − 2 x + 1 ); , =, ( 3 x − 1 ) ( − x + 1 )]
+Answer: ( 3 x − 1 ) ( − x + 1 )]
+--- Exercise 2 (placement: worked example; group: Example 10)
+Factor: x^3 − 8 y^3 .
+[Solution given in the book: First, identify this binomial as a difference of cubes.
+[image]
+Next, identify what is being cubed.
+x^3 − 8 y^3 = (( x ))^3 − (( 2 y ))^3
+In this case, a = x and b = 2 y . Substitute into the difference of cubes formula.
+[a^3 + b^3, =, (, a, −, b, ), (, a^2, +, a ⋅ b, +, b^2, ); , , , ↓, , ↓, , , ↓, , ↓ ↓, , ↓, ; x^3 − 8 y^3, =, (, x, −, 2 y, ), (, (( x ))^2, +, x ⋅ 2 y, +, (( 2 y ))^2, ); , =, (, x, −, 2 y, ), (, x^2, +, 2 x y, +, 4 y^2, )]
+We can check this factorization by multiplying.
+[( x − 2 y ) ( x^2 + 2 x y + 4 y^2 ), =, x^3 + 2 x^2 y + 4 x y^2 − 2 x^2 y − 4 x y^2 − 8 y^3; , =, x^3 + 2]
+--- Exercise 3 (placement: worked example; group: Example 11)
+Factor: 81 x^4 y + 3 x y^4 .
+[Solution given in the book: The terms are not perfect squares or perfect cubes. However, notice that they do have a common factor. First, factor out the GCF, 3 x y .
+81 x^4 y + 3 x y^4 = 3 x y ( 27 x^3 + y^3 )
+The resulting binomial factor is a sum of cubes with a = 3 x and b = y .
+[81 x^4 y + 3 x y^4, =, 3 x y ( 27 x^3 + y^3 ); , =, 3 x y ( 3 x + y ) ( 9 x^2 − 3 x y + y^2 )]
+Answer: 3 x y ( 3 x + y ) ( 9 x^2 − 3 x y + y^2 )]
+--- Exercise 4 (placement: worked example; group: Example 12)
+Factor completely: x^4 − 81 y^4 .
+[Solution given in the book: First, identify what is being squared.
+x^4 − 81 y^4 = (( ))^2 − (( ))^2
+To do this, recall the power rule for exponents, (( x^m ))^n = x^(m n) . When exponents are raised to a power, multiply them. With this in mind, we find
+x^4 − 81 y^4 = (( x^2 ))^2 − (( 9 y^2 ))^2
+Therefore, a = x^2 and b = 9 y^2 . Substitute into the formula for difference of squares.
+x^4 − 81 y^4 = ( x^2 + 9 y^2 ) ( x^2 − 9 y^2 )
+At this point, notice that the factor ( x^2 − 9 y^2 ) is itself a difference of two squares and thus can be further factored using a = x^2 and b = 3 y . The factor ( x^2 + 9 y^2 ) is prime and ca]
+--- Exercise 5 (placement: worked example; group: Example 13)
+Factor completely: 64 x^6 − y^6 .
+[Solution given in the book: This binomial is both a difference of squares and difference of cubes.
+[64 x^6 − y^6, =, (( 4 x^2 ))^3 − (( y^2 ))^3 D i f f e r e n c e o f c u b e s; 64 x^6 − y^6, =, (( 8 x^3 ))^2 − (( y^3 ))^2 D i f f e r e n c e o f s q u a r e s]
+When confronted with a binomial that is a difference of both squares and cubes, as this is, make it a rule to factor using difference of squares first. Therefore, a = 8 x^3 and b = y^3 . Substitute into the difference of squares formula.
+64 x^6 − y^6 = ( 8 x^3 + y^3 ) ( 8 x^3 − y^3 )
+The resulting two binomial factors are sum and difference of cubes. Each can be]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the GCF of the given expressions.
+9 x^5 , 27 x^2 , 15 x^7
+[Solution given in the book: 3 x^2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the GCF of the given expressions.
+20 y^4 , 12 y^7 , 16 y^3
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the GCF of the given expressions.
+50 x^2 y^3 , 35 x y^3 , 10 x^3 y^2
+[Solution given in the book: 5 x y^2]

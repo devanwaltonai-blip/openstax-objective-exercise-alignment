@@ -1,0 +1,248 @@
+{
+ "stage": 2,
+ "publisher": "Saylor Academy",
+ "seed": 20261210,
+ "rule": "sections shuffled within subject, then taken one subject at a time in turn until about 5,000 exercises; every exercise of a taken section is included",
+ "strata": {
+  "US history": {
+   "sections_in_core": 45,
+   "sections_sampled": 18,
+   "exercises_in_core": 224,
+   "exercises_sampled": 89,
+   "section_weight": 2.5
+  },
+  "accounting": {
+   "sections_in_core": 179,
+   "sections_sampled": 18,
+   "exercises_in_core": 1659,
+   "exercises_sampled": 123,
+   "section_weight": 9.9444
+  },
+  "algebra and precalculus": {
+   "sections_in_core": 67,
+   "sections_sampled": 18,
+   "exercises_in_core": 7583,
+   "exercises_sampled": 2237,
+   "section_weight": 3.7222
+  },
+  "business": {
+   "sections_in_core": 210,
+   "sections_sampled": 17,
+   "exercises_in_core": 690,
+   "exercises_sampled": 53,
+   "section_weight": 12.3529
+  },
+  "business communication": {
+   "sections_in_core": 124,
+   "sections_sampled": 17,
+   "exercises_in_core": 447,
+   "exercises_sampled": 57,
+   "section_weight": 7.2941
+  },
+  "business ethics": {
+   "sections_in_core": 78,
+   "sections_sampled": 17,
+   "exercises_in_core": 661,
+   "exercises_sampled": 160,
+   "section_weight": 4.5882
+  },
+  "business law": {
+   "sections_in_core": 374,
+   "sections_sampled": 17,
+   "exercises_in_core": 1994,
+   "exercises_sampled": 107,
+   "section_weight": 22.0
+  },
+  "career planning": {
+   "sections_in_core": 66,
+   "sections_sampled": 17,
+   "exercises_in_core": 215,
+   "exercises_sampled": 55,
+   "section_weight": 3.8824
+  },
+  "chemistry": {
+   "sections_in_core": 444,
+   "sections_sampled": 17,
+   "exercises_in_core": 6975,
+   "exercises_sampled": 263,
+   "section_weight": 26.1176
+  },
+  "college success": {
+   "sections_in_core": 65,
+   "sections_sampled": 17,
+   "exercises_in_core": 380,
+   "exercises_sampled": 72,
+   "section_weight": 3.8235
+  },
+  "communication": {
+   "sections_in_core": 151,
+   "sections_sampled": 17,
+   "exercises_in_core": 674,
+   "exercises_sampled": 76,
+   "section_weight": 8.8824
+  },
+  "criminal law": {
+   "sections_in_core": 65,
+   "sections_sampled": 17,
+   "exercises_in_core": 223,
+   "exercises_sampled": 55,
+   "section_weight": 3.8235
+  },
+  "economics": {
+   "sections_in_core": 688,
+   "sections_sampled": 17,
+   "exercises_in_core": 2277,
+   "exercises_sampled": 34,
+   "section_weight": 40.4706
+  },
+  "entrepreneurship": {
+   "sections_in_core": 95,
+   "sections_sampled": 17,
+   "exercises_in_core": 236,
+   "exercises_sampled": 38,
+   "section_weight": 5.5882
+  },
+  "finance": {
+   "sections_in_core": 147,
+   "sections_sampled": 17,
+   "exercises_in_core": 608,
+   "exercises_sampled": 62,
+   "section_weight": 8.6471
+  },
+  "geographic information systems": {
+   "sections_in_core": 30,
+   "sections_sampled": 17,
+   "exercises_in_core": 68,
+   "exercises_sampled": 34,
+   "section_weight": 1.7647
+  },
+  "geography": {
+   "sections_in_core": 56,
+   "sections_sampled": 17,
+   "exercises_in_core": 631,
+   "exercises_sampled": 191,
+   "section_weight": 3.2941
+  },
+  "information systems": {
+   "sections_in_core": 158,
+   "sections_sampled": 17,
+   "exercises_in_core": 797,
+   "exercises_sampled": 106,
+   "section_weight": 9.2941
+  },
+  "international business": {
+   "sections_in_core": 94,
+   "sections_sampled": 17,
+   "exercises_in_core": 343,
+   "exercises_sampled": 54,
+   "section_weight": 5.5294
+  },
+  "literature": {
+   "sections_in_core": 51,
+   "sections_sampled": 17,
+   "exercises_in_core": 255,
+   "exercises_sampled": 87,
+   "section_weight": 3.0
+  },
+  "management": {
+   "sections_in_core": 332,
+   "sections_sampled": 17,
+   "exercises_in_core": 1085,
+   "exercises_sampled": 48,
+   "section_weight": 19.5294
+  },
+  "marketing": {
+   "sections_in_core": 295,
+   "sections_sampled": 17,
+   "exercises_in_core": 1299,
+   "exercises_sampled": 66,
+   "section_weight": 17.3529
+  },
+  "music": {
+   "sections_in_core": 15,
+   "sections_sampled": 15,
+   "exercises_in_core": 47,
+   "exercises_sampled": 47,
+   "section_weight": 1.0
+  },
+  "nutrition": {
+   "sections_in_core": 107,
+   "sections_sampled": 17,
+   "exercises_in_core": 291,
+   "exercises_sampled": 51,
+   "section_weight": 6.2941
+  },
+  "political science": {
+   "sections_in_core": 77,
+   "sections_sampled": 17,
+   "exercises_in_core": 207,
+   "exercises_sampled": 45,
+   "section_weight": 4.5294
+  },
+  "project management": {
+   "sections_in_core": 59,
+   "sections_sampled": 17,
+   "exercises_in_core": 346,
+   "exercises_sampled": 103,
+   "section_weight": 3.4706
+  },
+  "psychology": {
+   "sections_in_core": 133,
+   "sections_sampled": 17,
+   "exercises_in_core": 319,
+   "exercises_sampled": 39,
+   "section_weight": 7.8235
+  },
+  "sociology": {
+   "sections_in_core": 253,
+   "sections_sampled": 17,
+   "exercises_in_core": 499,
+   "exercises_sampled": 31,
+   "section_weight": 14.8824
+  },
+  "statistics": {
+   "sections_in_core": 46,
+   "sections_sampled": 17,
+   "exercises_in_core": 1073,
+   "exercises_sampled": 437,
+   "section_weight": 2.7059
+  },
+  "workplace software": {
+   "sections_in_core": 18,
+   "sections_sampled": 17,
+   "exercises_in_core": 165,
+   "exercises_sampled": 137,
+   "section_weight": 1.0588
+  },
+  "writing": {
+   "sections_in_core": 205,
+   "sections_sampled": 17,
+   "exercises_in_core": 621,
+   "exercises_sampled": 50,
+   "section_weight": 12.0588
+  }
+ },
+ "sections_sampled": 528,
+ "exercises_sampled": 5007,
+ "note": "Equal numbers of sections per subject, not equal numbers of exercises: sections differ greatly in size, so algebra and precalculus holds 2,237 of the 5,007 exercises. Use section_weight (sections in the core set divided by sections sampled, per subject) to estimate figures for the whole Saylor Academy core set; unweighted percentages describe this sample only.",
+ "second_coding": {
+  "random_tenth": {
+   "seed": 20261211,
+   "rule": "sampled sections in random order, sections with more than 60 exercises skipped, until one tenth of the exercises",
+   "sections": 99,
+   "exercises": 502,
+   "subjects": 29,
+   "limit": "skipping sections with more than 60 exercises left out every algebra and precalculus section and every sampled political science section"
+  },
+  "algebra_addon": {
+   "seed": 20261212,
+   "rule": "requests (up to 8 exercises of one section) of the two missed subjects shuffled, taken until 224 algebra and precalculus and 5 political science exercises were reached",
+   "requests": 31,
+   "exercises": 230,
+   "of_which_algebra_and_precalculus": 225,
+   "of_which_political_science": 5,
+   "sections": 15,
+   "note": "drawn after the first agreement figures were seen, to cover the gap; report it separately from the random tenth"
+  }
+ }
+}

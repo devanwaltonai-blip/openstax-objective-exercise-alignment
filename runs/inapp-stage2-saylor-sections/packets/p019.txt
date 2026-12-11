@@ -1,0 +1,639 @@
+PACKET p019.txt: 15 requests, 119 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000411 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Write the complex number in standard form a + b i .
+(sqrt(− 63) − sqrt(5))/(− 12)
+[Solution given in the book: (sqrt(5))/12 − (sqrt(7))/4 i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Write the complex number in standard form a + b i .
+(− sqrt(− 72) + sqrt(8))/(− 24)
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Given that i^2 = − 1 compute the following powers of i .
+i^3
+[Solution given in the book: − i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Given that i^2 = − 1 compute the following powers of i .
+i^4
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Given that i^2 = − 1 compute the following powers of i .
+i^5
+[Solution given in the book: i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Given that i^2 = − 1 compute the following powers of i .
+i^6
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Given that i^2 = − 1 compute the following powers of i .
+i^15
+[Solution given in the book: − i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Given that i^2 = − 1 compute the following powers of i .
+i^24
+
+=================== REQUEST r000412 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 3 + 5 i ) + ( 7 − 4 i )
+[Solution given in the book: 10 + i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 6 − 7 i ) + ( − 5 − 2 i )
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( − 8 − 3 i ) + ( 5 + 2 i )
+[Solution given in the book: − 3 − i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( − 10 + 15 i ) + ( 15 − 20 i )
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 1/2 + 3/4 i ) + ( 1/6 − 1/8 i )
+[Solution given in the book: 2/3 + 5/8 i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 2/5 − 1/6 i ) + ( 1/10 − 3/2 i )
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 5 + 2 i ) − ( 8 − 3 i )
+[Solution given in the book: − 3 + 5 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 7 − i ) − ( − 6 − 9 i )
+
+=================== REQUEST r000413 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( − 9 − 5 i ) − ( 8 + 12 i )
+[Solution given in the book: − 17 − 17 i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( − 11 + 2 i ) − ( 13 − 7 i )
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 1/14 + 3/2 i ) − ( 4/7 − 3/4 i )
+[Solution given in the book: − 1/2 + 9/4 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 3/8 − 1/3 i ) − ( 1/2 − 1/2 i )
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 2 − i ) + ( 3 + 4 i ) − ( 6 − 5 i )
+[Solution given in the book: − 1 + 8 i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 7 + 2 i ) − ( 6 − i ) − ( 3 − 4 i )
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 1/3 − i ) − ( 1 − 1/2 i ) − ( 1/6 + 1/6 i )
+[Solution given in the book: − 5/6 − 2/3 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 1 − 3/4 i ) + ( 5/2 + i ) − ( 1/4 − 5/8 i )
+
+=================== REQUEST r000414 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 5 − 3 i ) − ( 2 + 7 i ) − ( 1 − 10 i )
+[Solution given in the book: 2]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 6 − 11 i ) + ( 2 + 3 i ) − ( 8 − 4 i )
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+sqrt(− 16) − ( 3 − sqrt(− 1) )
+[Solution given in the book: − 3 + 5 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+sqrt(− 100) + ( sqrt(− 9) + 7 )
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 3 − sqrt(− 81) ) − ( 5 − 3 sqrt(− 9) )
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( 5 − 2 sqrt(− 25) ) − ( − 3 + 4 sqrt(− 1) )
+[Solution given in the book: 8 − 14 i]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Adding and Subtracting Complex Numbers)
+Shared instruction: Perform the operations.
+( − 12 − sqrt(− 1) ) − ( 3 − sqrt(− 49) )
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+i ( 1 − i )
+[Solution given in the book: 1 + i]
+
+=================== REQUEST r000415 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+2 i ( 7 − 4 i )
+[Solution given in the book: 8 + 14 i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+6 i ( 1 − 2 i )
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+− 2 i ( 3 − 4 i )
+[Solution given in the book: − 8 − 6 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+− 5 i ( 2 − i )
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 2 + i ) ( 2 − 3 i )
+[Solution given in the book: 7 − 4 i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 3 − 5 i ) ( 1 − 2 i )
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 1 − i ) ( 8 − 9 i )
+[Solution given in the book: − 1 − 17 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 1 + 5 i ) ( 5 + 2 i )
+
+=================== REQUEST r000416 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(( 4 + 3 i ))^2
+[Solution given in the book: 7 + 24 i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(( − 1 + 2 i ))^2
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(( 2 − 5 i ))^2
+[Solution given in the book: − 21 − 20 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(( 5 − i ))^2
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 1 + i ) ( 1 − i )
+[Solution given in the book: 2]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 2 − i ) ( 2 + i )
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 4 − 2 i ) ( 4 + 2 i )
+[Solution given in the book: 20]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 6 + 5 i ) ( 6 − 5 i )
+
+=================== REQUEST r000417 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 1/2 + 2/3 i ) ( 1/3 − 1/2 i )
+[Solution given in the book: 1/2 − 1/36 i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 2/3 − 1/3 i ) ( 1/2 − 3/2 i )
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(( 2 − i ))^3
+[Solution given in the book: 2 − 11 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(( 1 − 3 i ))^3
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+sqrt(− 2) ( sqrt(− 2) − sqrt(6) )
+[Solution given in the book: − 2 − 2 i sqrt(3)]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+sqrt(− 1) ( sqrt(− 1) + sqrt(8) )
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+sqrt(− 6) ( sqrt(10) − sqrt(− 6) )
+[Solution given in the book: 6 + 2 i sqrt(15)]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+sqrt(− 15) ( sqrt(3) − sqrt(− 10) )
+
+=================== REQUEST r000418 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 2 − 3 sqrt(− 2) ) ( 2 + 3 sqrt(− 2) )
+[Solution given in the book: 22]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 1 + sqrt(− 5) ) ( 1 − sqrt(− 5) )
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 1 − 3 sqrt(− 4) ) ( 2 + sqrt(− 9) )
+[Solution given in the book: 20 − 9 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 2 − 3 sqrt(− 1) ) ( 1 + 2 sqrt(− 16) )
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( 2 − 3 i sqrt(2) ) ( 3 + i sqrt(2) )
+[Solution given in the book: 12 − 7 i sqrt(2)]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+( − 1 + i sqrt(3) ) ( 2 − 2 i sqrt(3) )
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(− 3)/i
+[Solution given in the book: 3 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+5/i
+
+=================== REQUEST r000419 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+1/(5 + 4 i)
+[Solution given in the book: 5/41 − 4/41 i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+1/(3 − 4 i)
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+15/(1 − 2 i)
+[Solution given in the book: 3 + 6 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+29/(5 + 2 i)
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(20 i)/(1 − 3 i)
+[Solution given in the book: − 6 + 2 i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(10 i)/(1 + 2 i)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(10 − 5 i)/(3 − i)
+[Solution given in the book: 7/2 − 1/2 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(5 − 2 i)/(1 − 2 i)
+
+=================== REQUEST r000420 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(5 + 10 i)/(3 + 4 i)
+[Solution given in the book: 11/5 − 2/5 i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(2 − 4 i)/(5 + 3 i)
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(26 + 13 i)/(2 − 3 i)
+[Solution given in the book: 1 + 8 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(4 + 2 i)/(1 + i)
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(3 − i)/(2 i)
+[Solution given in the book: − 1/2 − 3/2 i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(− 5 + 2 i)/(4 i)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+1/(a − b i)
+[Solution given in the book: a/(a^2 + b^2) + b/(a^2 + b^2) i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+i/(a + b i)
+
+=================== REQUEST r000421 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(1 − sqrt(− 1))/(1 + sqrt(− 1))
+[Solution given in the book: − i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(1 + sqrt(− 9))/(1 − sqrt(− 9))
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(− sqrt(− 6))/(sqrt(18) + sqrt(− 4))
+[Solution given in the book: − (sqrt(6))/11 − (3 sqrt(3))/11 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations.
+(sqrt(− 12))/(sqrt(2) − sqrt(− 27))
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Given that i^(− n) = 1/(i^n) compute the following powers of i .
+i^(− 1)
+[Solution given in the book: − i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Given that i^(− n) = 1/(i^n) compute the following powers of i .
+i^(− 2)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Given that i^(− n) = 1/(i^n) compute the following powers of i .
+i^(− 3)
+[Solution given in the book: i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Given that i^(− n) = 1/(i^n) compute the following powers of i .
+i^(− 4)
+
+=================== REQUEST r000422 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+2 i ( 2 − i ) − i ( 3 − 4 i )
+[Solution given in the book: − 2 + i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+i ( 5 − i ) − 3 i ( 1 − 6 i )
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+5 − 3 (( 1 − i ))^2
+[Solution given in the book: 5 + 6 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+2 (( 1 − 2 i ))^2 + 3 i
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+(( 1 − i ))^2 − 2 ( 1 − i ) + 2
+[Solution given in the book: 0]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+(( 2 i sqrt(2) ))^2 + 5
+[Solution given in the book: −3]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+(( 3 i sqrt(5) ))^2 − (( i sqrt(3) ))^2
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+(( sqrt(2) − i ))^2 − (( sqrt(2) + i ))^2
+[Solution given in the book: − 4 i sqrt(2)]
+
+=================== REQUEST r000423 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+(( i sqrt(3) + 1 ))^2 − (( 4 i sqrt(2) ))^2
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+(( 1/(1 + i) ))^2
+[Solution given in the book: − i/2]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+(( 1/(1 + i) ))^3
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+(( a − b i ))^2 − (( a + b i ))^2
+[Solution given in the book: − 4 a b i]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+( a^2 + a i + 1 ) ( a^2 − a i + 1 )
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+Show that both − 2 i and 2 i satisfy x^2 + 4 = 0 .
+[Solution given in the book: Proof]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+Show that both − i and i satisfy x^2 + 1 = 0 .
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+Show that both 3 − 2 i and 3 + 2 i satisfy x^2 − 6 x + 13 = 0 .
+[Solution given in the book: Proof]
+
+=================== REQUEST r000424 (7 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+Show that both 5 − i and 5 + i satisfy x^2 − 10 x + 26 = 0 .
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+Show that 3, − 2 i , and 2 i are all solutions to x^3 − 3 x^2 + 4 x − 12 = 0 .
+[Solution given in the book: Proof]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Multiplying and Dividing Complex Numbers)
+Shared instruction: Perform the operations and simplify.
+Show that −2, 1 − i , and 1 + i are all solutions to x^3 − 2 x + 4 = 0 .
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board.)
+Research and discuss the history of the imaginary unit and complex numbers.
+[Solution given in the book: Answer may vary]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board.)
+How would you define i^0 and why?
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board.)
+Research what it means to calculate the absolute value of a complex number | a + b i | . Illustrate your finding with an example.
+[Solution given in the book: Answer may vary]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board.)
+Explore the powers of i. Look for a pattern and share your findings.
+
+=================== REQUEST r000425 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Solve: 9 x^2 − 8 = 0 .
+[Solution given in the book: Notice that the quadratic expression on the left does not factor. However, it is in the form a x^2 + c = 0 and so we can solve it by extracting the roots. Begin by isolating x^2 .
+[9 x^2 − 8, =, 0; 9 x^2, =, 8; x^2, =, 8/9]
+Next, apply the square root property. Remember to include the ± and simplify.
+[x, =, ± sqrt(8/9); , =, ± (2 sqrt(2))/3]
+For completeness, check that these two real solutions solve the original quadratic equation.
+
+C h e c k x = − (2 sqrt(2))/3 | C h e c k x = (2 sqrt(2))/3
+
+[9 x^2 − 8, =, 0; ; 9 (( − (2 sqrt(2))/3 ))^2 − 8, =, 0; 9 ( (4 ⋅ 2)/9 ) − 8, =, 0; 8 − 8, =, 0; 0, =]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Solve: x^2 + 25 = 0 .
+[Solution given in the book: Begin by isolating x^2 and then apply the square root property.
+[x^2 + 25, =, 0; x^2, =, − 25; x, =, ± sqrt(− 25)]
+After applying the square root property, we are left with the square root of a negative number. Therefore, there is no real solution to this equation; the solutions are complex. We can write these solutions in terms of the imaginary unit i = sqrt(− 1) .
+[x, =, ± sqrt(− 25); , =, ± sqrt(− 1 ⋅ 25); , =, ± i ⋅ 5; , =, ± 5 i]
+
+C h e c k x = − 5 i | C h e c k x = 5 i
+
+[x^2 + 25, =, 0; ; (( − 5 i ))^2 + 25, =, 0; 25 i^2 + 25, =, 0; 25 ( − 1 ) + 25, =, 0; − 25 + 25, =, 0; 0, =, 0 ✓] | [x]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Solve by extracting roots: (( x + 5 ))^2 = 9 .
+[Solution given in the book: The term with the square factor is isolated so we begin by applying the square root property.
+[(( x + 5 ))^2, =, 9, , , A p p l y t h e s q u a r e r o o t p r o p e r t y .; x + 5, =, ± sqrt(9), , , S i m p l i f y .; x + 5, =, ± 3, , , ; x, =, − 5 ± 3, , , ]
+At this point, separate the “plus or minus” into two equations and solve each individually.
+[x, =, − 5 + 3, , , or, , , x, =, − 5 − 3; x, =, − 2, , , , , , x, =, − 8]
+Answer: The solutions are −2 and −8.]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Solve: 2 (( x − 2 ))^2 − 5 = 0 .
+[Solution given in the book: Begin by isolating the term with the square factor.
+[2 (( x − 2 ))^2 − 5, =, 0; 2 (( x − 2 ))^2, =, 5; (( x − 2 ))^2, =, 5/2]
+Next, extract the roots, solve for x, and then simplify.
+[x − 2, =, ± sqrt(5/2), , , R a t i o n a l i z e t h e d e n o m i n a t o r .; x, =, 2 ± (sqrt(5))/(sqrt(2)) ⋅ (sqrt(2))/(sqrt(2)), , , ; x, =, 2 ± (sqrt(10))/2, , , ; x, =, (4 ± sqrt(10))/2, , , ]
+Answer: The solutions are (4 − sqrt(10))/2 and (4 + sqrt(10))/2 .]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Complete the square: x^2 − 6 x + ? = (( x + ? ))^2 .
+[Solution given in the book: In this example, the coefficient b of the middle term is −6. Find the value that completes the square as follows:
+(( b/2 ))^2 = (( (− 6)/2 ))^2 = (( − 3 ))^2 = 9
+The value that completes the square is 9.
+[x^2 − 6 x + 9, =, ( x − 3 ) ( x − 3 ); , =, (( x − 3 ))^2]
+Answer: x^2 − 6 x + 9 = (( x − 3 ))^2]
+--- Exercise 6 (placement: worked example; group: Example 7)
+Solve by completing the square: x^2 − 8 x − 2 = 0 .
+[Solution given in the book: It is important to notice that the leading coefficient is 1.
+Step 1: Add or subtract the constant term to obtain an equation of the form x^2 + b x = c . Here we add 2 to both sides of the equation.
+[x^2 − 8 x − 2, =, 0; x^2 − 8 x, =, 2]
+Step 2: Use (( b/2 ))^2 to determine the value that completes the square. In this case, b = −8:
+(( b/2 ))^2 = (( (− 8)/2 ))^2 = (( − 4 ))^2 = 16
+Step 3: Add (( b/2 ))^2 to both sides of the equation and complete the square.
+[x^2 − 8 x, =, 2; x^2 − 8 x + 16, =, 2 + 16; ( x − 4 ) ( x − 4 ), =, 18; (( x − 4 ))^2, =, 18]
+Step 4: Solve by extracting roots.
+[(( x − 4]
+--- Exercise 7 (placement: worked example; group: Example 8)
+Solve by completing the square: x^2 + 2 x − 48 = 0 .
+[Solution given in the book: Begin by adding 48 to both sides.
+[x^2 + 2 x − 48, =, 0; x^2 + 2 x, =, 48]
+Next, find the value that completes the square using b = 2.
+(( b/2 ))^2 = (( 2/2 ))^2 = (( 1 ))^2 = 1
+To complete the square, add 1 to both sides, complete the square, and then solve by extracting the roots.
+[x^2 + 2 x, =, 48, , , C o m p l e t e t h e s q u a r e .; x^2 + 2 x + 1, =, 48 + 1, , , ; ( x + 1 ) ( x + 1 ), =, 49, , , ; (( x + 1 ))^2, =, 49, , , E x t r a c t t h e r o o t s .; x + 1, =, ± sqrt(49), , , ; x + 1, =, ± 7, , , ; x, =, − 1 ± 7, , , ]
+At this point, separate the “plus or minus” into two equations]
+--- Exercise 8 (placement: worked example; group: Example 9)
+Solve by completing the square: x^2 − 10 x + 26 = 0 .
+[Solution given in the book: Begin by subtracting 26 from both sides of the equation.
+[x^2 − 10 x + 26, =, 0; x^2 − 10 x, =, − 26]
+Here b = −10, and we determine the value that completes the square as follows:
+(( b/2 ))^2 = (( (− 10)/2 ))^2 = (( − 5 ))^2 = 25
+To complete the square, add 25 to both sides of the equation.
+[x^2 − 10 x, =, − 26; x^2 − 10 x + 25, =, − 26 + 25; x^2 − 10 x + 25, =, − 1]
+Factor and then solve by extracting roots.
+[x^2 − 10 x + 25, =, − 1; ( x − 5 ) ( x − 5 ), =, − 1; (( x − 5 ))^2, =, − 1; x − 5, =, ± sqrt(− 1); x − 5, =, ± i; x, =, 5 ± i]
+Answer: The solutions are 5 ± i .]

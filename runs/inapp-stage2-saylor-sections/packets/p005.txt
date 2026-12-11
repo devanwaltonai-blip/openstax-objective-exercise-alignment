@@ -1,0 +1,980 @@
+PACKET p005.txt: 38 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000135 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Achieving a Healthy Diet
+Section: Recommendations for Optimal Health
+
+Learning objectives of this section:
+1. Design a quality diet plan using MyPlate Daily Food Plan.
+2. State recommendation(s) for fruit and vegetable consumption and list the potential benefits of this eating program.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+As you analyze the new MyPlate, how do your regular dietary habits compare to this new format? What changes, if any, will you have to make to your breakfast? Lunch? Dinner?
+
+=================== REQUEST r000136 (8 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Achieving a Healthy Diet
+Section: End-of-Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Explain why nutrition is important to health.
+2. Define the components of a healthful diet.
+3. Describe the major themes of the 2010 Dietary Guidelines for Americans.
+4. State the Healthy People 2020 nutrition- and weight-status goals.
+5. List three related objectives for the Healthy People 2020 program.
+6. Design a quality diet plan using MyPlate Daily Food Plan.
+7. State recommendation(s) for fruit and vegetable consumption and list the potential benefits of this eating program.
+8. Use the Dietary Reference Intakes to determine daily nutrient recommendations.
+9. Use the Nutrition Facts panel to discover the nutritional information of food.
+10. Judge food portion sizes for adequacy.
+11. List at least four sources of reliable and accurate nutrition information.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: It’s Your Turn)
+Draw a diagram that shows the role that nutrition plays in human health.
+--- Exercise 2 (placement: end of chapter practice; group: It’s Your Turn)
+Write three ways in which cultural, religious, and social values affect dietary eating patterns.
+--- Exercise 3 (placement: end of chapter practice; group: It’s Your Turn)
+Compare and contrast the Nutrition Facts label on two of your favorite foods. Make a smart choice for eating the most nutrient-dense food option. Which food did you select and why?
+--- Exercise 4 (placement: end of chapter practice; group: Apply It)
+You have been hired to write a two-page article for a weekly magazine about why nutrition is important to health. Using simple terms and a good supply of photographs, create your article. Be prepared to share your project with the class.
+--- Exercise 5 (placement: end of chapter practice; group: Apply It)
+Record a food diary this week. At the end of the week, circle the foods that contain SoFAS. Next to each food, write a substitute food to replace it. Record a food diary next week. Be sure to eat the substitute foods you have selected to replace the foods that contained the SoFAS.
+--- Exercise 6 (placement: end of chapter practice; group: Apply It)
+Search the Internet for sites that claim to give you nutritional advice. Check to see who sponsors the sites and if the site is trying to sell you a product or service. Compare the information found on the sites to those recommended in this text. What similarities do you notice? What differences do you notice?
+--- Exercise 7 (placement: end of chapter practice; group: Expand Your Knowledge)
+You have just been hired at the local Boys and Girls club in an inner city neighborhood that happens to have a large high school drop-out rate. You have been put in charge of creating physical and nutritional opportunities for the community. Your goal for the first quarter is to enroll one hundred students in an exercise/nutrition program. You must develop two programs.
+
+- Define each program and state its objectives
+- Describe the ways in which the program will benefit participants
+- List ways in which you will encourage enrollment
+- Create a marketing flyer for each program
+--- Exercise 8 (placement: end of chapter practice; group: Expand Your Knowledge)
+You are planning a big meal for a surprise graduation party for your friend. You expect fifty guests to attend. Using the information you have learned regarding healthy eating and food portions, plan a healthful meal. Determine how much protein, vegetables, fruits, and starch you will need to purchase to feed everyone comfortably. Write down a detailed list so that you can shop and prepare your budget accordingly. Share your results with the class.
+
+=================== REQUEST r000137 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Achieving a Healthy Diet
+Section: End-of-Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Explain why nutrition is important to health.
+2. Define the components of a healthful diet.
+3. Describe the major themes of the 2010 Dietary Guidelines for Americans.
+4. State the Healthy People 2020 nutrition- and weight-status goals.
+5. List three related objectives for the Healthy People 2020 program.
+6. Design a quality diet plan using MyPlate Daily Food Plan.
+7. State recommendation(s) for fruit and vegetable consumption and list the potential benefits of this eating program.
+8. Use the Dietary Reference Intakes to determine daily nutrient recommendations.
+9. Use the Nutrition Facts panel to discover the nutritional information of food.
+10. Judge food portion sizes for adequacy.
+11. List at least four sources of reliable and accurate nutrition information.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Expand Your Knowledge)
+You are a Registered Dietitian who has been asked to help a vegan patient adjust their eating habits to get more nutrients from their diet and halt unwanted weight loss. Develop a week’s worth of meals to help this person have balance in their diet.
+
+=================== REQUEST r000138 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition and the Human Body
+Section: The Basic Structural and Functional Unit of Life: The Cell
+
+Learning objectives of this section:
+1. Diagram the components of a cell.
+2. Describe the organization of the human body.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+Discuss the importance of organization in the human body. If the body becomes disorganized by a disease or disorder what happens to its function? Can you think of a good example (what about leg fracture and movement)?
+
+=================== REQUEST r000139 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition and the Human Body
+Section: Nutrients Are Essential for Organ Function
+
+Learning objectives of this section:
+1. Generalize how the body distributes nutrients to the rest of the body.
+2. Summarize the importance of adequate nutrition on other organ systems.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+Find out how fat supports brain function and protects nerves by visiting the Franklin Institute Resources for Science Learning website.
+
+http://www.fi.edu/learn/brain/fats.html
+
+Now look at the websites below to see how too much of the wrong kind of fats may be bad for the brain, while other types of fat are good for the brain.
+
+http://archneur.ama-assn.org/cgi/content/full/60/2/194
+
+http://www.sciencedaily.com/releases/2007/12/071210163251.htm
+
+http://www.webmd.com/alzheimers/news/20070418/omeg-3-fatty-acid-slows-alzheimers
+
+After viewing all of the videos, discuss the importance of “good fats” in the diet for optimizing brain function and preventing diseases such as Alzheimer’s.
+
+=================== REQUEST r000140 (8 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition and the Human Body
+Section: End-of-Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Diagram the components of a cell.
+2. Describe the organization of the human body.
+3. Sketch and label the major organs of the digestive system and state their functions.
+4. Generalize how the body distributes nutrients to the rest of the body.
+5. Summarize the importance of adequate nutrition on other organ systems.
+6. Estimate your total daily caloric /energy needs based upon your physical activity level.
+7. Interpret why certain disorders and diseases, such as gastroesophageal reflux disease (GERD), celiac disease, and irritable bowel syndrome compromise overall health.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: It’s Your Turn)
+Summarize the organization of the human body in a flow chart.
+--- Exercise 2 (placement: end of chapter practice; group: It’s Your Turn)
+Determine how many calories you ate of a particular food yesterday and calculate the percent of calories that came from carbohydrates, protein, and fat.
+--- Exercise 3 (placement: end of chapter practice; group: It’s Your Turn)
+Watch the video on celiac disease at http://visibleproductions.com/index.php?page=asset_detail&asset_id=vpl_0458_001 and summarize how this ailment leads to decreased nutrient absorption.
+--- Exercise 4 (placement: end of chapter practice; group: Apply It)
+Draw a flow chart that summarizes the steps of digestion that take place in each organ of the digestive system.
+--- Exercise 5 (placement: end of chapter practice; group: Apply It)
+Calculate the calories derived from protein, fats, and carbohydrates from five different foods you often eat.
+--- Exercise 6 (placement: end of chapter practice; group: Apply It)
+After watching the video on GERD, list the potential consequences of GERD.
+
+Understanding GERD (GERD #1)
+
+(click to see video)
+--- Exercise 7 (placement: end of chapter practice; group: Expand Your Knowledge)
+Find out how fat supports brain function and protects nerves by visiting the following website: http://www.fi.edu/learn/brain/fats.html. Now look at these other websites to see how too much of the wrong kind of fats may be bad for the brain, while other types of fat are good for the brain.
+
+http://archneur.ama-assn.org/cgi/content/full/60/2/194
+
+http://www.sciencedaily.com/releases/2007/12/071210163251.htm
+
+http://www.webmd.com/alzheimers/news/20070418/omeg-3-fatty-acid-slows-alzheimers.
+
+Discuss how a balanced fat intake that contains “good fats” helps optimize brain function and prevent diseases such as Alzheimer’s.
+--- Exercise 8 (placement: end of chapter practice; group: Expand Your Knowledge)
+Estimate the total number of kilocalories that you have eaten so far today. What percentage of the kilocalories you consumed was obtained from carbohydrates, protein, and fat? Compare the percentage of calories from carbohydrates, protein, and fat that you consumed to their Acceptable Macronutrient Distribution Ranges.
+
+=================== REQUEST r000141 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition and the Human Body
+Section: End-of-Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Diagram the components of a cell.
+2. Describe the organization of the human body.
+3. Sketch and label the major organs of the digestive system and state their functions.
+4. Generalize how the body distributes nutrients to the rest of the body.
+5. Summarize the importance of adequate nutrition on other organ systems.
+6. Estimate your total daily caloric /energy needs based upon your physical activity level.
+7. Interpret why certain disorders and diseases, such as gastroesophageal reflux disease (GERD), celiac disease, and irritable bowel syndrome compromise overall health.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Expand Your Knowledge)
+On your next trip to the grocery store, pretend you have a child with a peanut allergy and determine which foods you need to avoid purchasing to prevent your child from having an allergic response.
+
+=================== REQUEST r000142 (2 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Carbohydrates
+Section: The Food Industry: Functional Attributes of Carbohydrates and the Use of Sugar Substitutes
+
+Learning objectives of this section:
+1. Discuss the usefulness (or lack thereof) of consuming foods containing sugar substitutes.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starters)
+Conduct a taste test of sugar and its substitutes. What do your taste buds tell you? Do you prefer foods with sugar substitutes or the real thing?
+--- Exercise 2 (placement: end of section practice; group: Discussion Starters)
+Have a class discussion on the safety of aspartame. To fuel the debate, read the FDA’s report and watch the reactionary video, “Aspartame, Brain Cancer, and the FDA Approval Process.”
+
+http://www.fda.gov/Food/FoodIngredientsPackaging/FoodAdditives/ucm208580.htm
+
+Aspartame, Brain Cancer, and the FDA Approval Process
+
+(click to see video)
+
+=================== REQUEST r000143 (3 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Lipids
+Section: What Are Lipids?
+
+Learning objectives of this section:
+1. Explain the role of lipids in overall health.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starters)
+Discuss the role of lipids in our diet and their critical functions in the body.
+--- Exercise 2 (placement: end of section practice; group: Discussion Starters)
+Explain the importance of fats to the bioavailability of other nutrients.
+--- Exercise 3 (placement: end of section practice; group: Discussion Starters)
+Discuss the role of fats as an energy source for the body.
+
+=================== REQUEST r000144 (4 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Lipids
+Section: Lipids and Disease
+
+Learning objectives of this section:
+1. Describe how saturated fat and cholesterol intake can impact health.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starters)
+Explain why saturated fats and trans fats contribute to unfavorable blood cholesterol levels.
+--- Exercise 2 (placement: end of section practice; group: Discussion Starters)
+Discuss some of the diseases that can result from an unhealthy lipid profile for an extended period of time.
+--- Exercise 3 (placement: end of section practice; group: Discussion Starters)
+List the types of fat that will help you achieve a healthy blood lipid profile. List the sources of these fats.
+--- Exercise 4 (placement: end of section practice; group: Discussion Starters)
+Evaluate your personal dietary and lifestyle habits. Identify key areas where you need to improve. Construct an overall plan of diet and lifestyle choices that you implement to help you reach healthy goals.
+
+=================== REQUEST r000145 (2 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Proteins
+Section: The Role of Proteins in Foods: Cooking and Denaturation
+
+Learning objectives of this section:
+1. Explain the process of denaturation and its consequences. Give an example.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starters)
+Gelatin is a mixture of collagen proteins. How does gelatin add texture and structure to foods? Conduct an experiment by making some Jell-O™ using different methods of denaturation and discuss what happens to the texture and structure.
+
+(a) Make the first batch of Jell-O™ following the directions. Does it set?
+(b) Next, make up the Jell-O™, but replace hot water with cold. Does it set?
+(c) Instead of adding hot water, add 2 teaspoons of salt and only cold water. Does it set?
+(d) Take the first batch (that is now set) and either whisk it by hand or use an electric mixer. What happens?
+--- Exercise 2 (placement: end of section practice; group: Discussion Starters)
+If pouring salt on a live slug produces a puddle of goo, how is it possible to cook snails with salt and get a delicious dish?
+
+=================== REQUEST r000146 (2 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrients Important to Fluid and Electrolyte Balance
+Section: Water Concerns
+
+Learning objectives of this section:
+1. List sources of fluid intake.
+2. Learn to examine beverage labels carefully and determine nutritional adequacy.
+3. Describe the major shifts in beverage consumption in the United States and identify the potential related health problems.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starters)
+Watch Note 7.46 "Video 7.6" and debate the pros and cons of drinking tap water versus bottled water.
+--- Exercise 2 (placement: end of section practice; group: Discussion Starters)
+What is your favorite bottled water? Look up its source and treatment and compare your information with others in your class.
+
+=================== REQUEST r000147 (2 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrients Important for Bone Health
+Section: Micronutrients Essential for Bone Health: Calcium and Vitamin D
+
+Learning objectives of this section:
+1. List the four primary functions of calcium in the human body.
+2. Identify the Dietary Reference Intake for calcium.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starters)
+Talk about some of the vital functions of calcium and vitamin D in the body. Why are these nutrients so important to health? What can you do to increase these vitamins in your diet?
+--- Exercise 2 (placement: end of section practice; group: Discussion Starters)
+Watch the video below. List the pros and cons of consuming both raw and pasteurized milk. Develop an informed opinion based upon the history of milk and the scientific evidence about both types of milk consumption.
+
+Raw Milk
+
+(click to see video)
+
+=================== REQUEST r000148 (2 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrients Important for Metabolism and Blood Function
+Section: Vitamins Important for Metabolism and for Blood Function and Renewal
+
+Learning objectives of this section:
+1. Summarize the role of the B vitamins in metabolism.
+2. Explain how Vitamin K supports a life-saving function of blood.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starters)
+Discuss how the actions of B vitamins are interdependent; meaning the level of one affects the function of another.
+--- Exercise 2 (placement: end of section practice; group: Discussion Starters)
+Have a classroom debate on whether it is prudent for the federal government to regulate claims on micronutrient supplements, such as those containing B vitamins.
+
+=================== REQUEST r000149 (8 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Energy Balance and Body Weight
+Section: End-of-Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Calculate body mass index given a particular weight and height.
+2. Name the factors that affect body fat composition and distribution.
+3. Estimate your daily energy requirement.
+4. Define basal metabolism and explain the factors that affect basal metabolic rate.
+5. Summarize why the amount of food we eat (appetite) is not completely under our conscious control.
+6. Discern the differences in health risks associated with being underweight and being overweight.
+7. Explain the complementary actions of dietary changes and increased physical activity level on health.
+8. Formulate an exercise plan that fits your lifestyle and that follows the 2008 Physical Activity Guidelines for Americans.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: It’s Your Turn)
+Record in a dietary assessment diary the calories you consumed in one week. This can be done on your cell phone.
+--- Exercise 2 (placement: end of chapter practice; group: It’s Your Turn)
+Calculate your EER by visiting http://www.health-calc.com/diet/energy-expenditure-advanced and determine whether your average daily intake of calories falls below, meets, or exceeds your EER.
+--- Exercise 3 (placement: end of chapter practice; group: It’s Your Turn)
+Make a list of five strategies your local schools and community could implement to effectively address the childhood obesity problem.
+--- Exercise 4 (placement: end of chapter practice; group: Apply It)
+Calculate your BMI and waist-to-hip ratio. Make a list of five behavioral changes you can make to meet your goal of maintaining weight, reducing weight, or increasing weight.
+--- Exercise 5 (placement: end of chapter practice; group: Apply It)
+Summarize in a paragraph or two why (with respect to reducing future chronic disease burden) it is of utmost importance to combat childhood obesity. Watch this video of First Lady Michelle Obama’s unveiling of the initiative to combat childhood obesity to assist you in this assignment.
+
+US First Lady Michelle Obama Unveils Initiative to Battle Childhood Obesity
+
+(click to see video)
+--- Exercise 6 (placement: end of chapter practice; group: Apply It)
+The CDC website provides a list of physical activities and categorizes them as moderate or vigorous (http://www.cdc.gov/nccdphp/dnpa/physical/pdf/PA_Intensity_table_2_1.pdf). Use this source to develop an exercise program that fits your lifestyle and follows the recommended amounts of physical activity.
+--- Exercise 7 (placement: end of chapter practice; group: Expand Your Knowledge)
+Make a daily log of your physical activities using the spreadsheet available at http://www.health-calc.com/Calculate_daily_energy_expenditure.pdf. Then calculate your EER by visiting http://www.health-calc.com/diet/energy-expenditure-advanced.
+--- Exercise 8 (placement: end of chapter practice; group: Expand Your Knowledge)
+Harvard Health Publications has a document that lists the calories burned for various physical activities. It is available at http://www.health.harvard.edu/newsweek/Calories-burned-in-30-minutes-of-leisure-and -routine-activities.htm. Use it to develop a physical activity program that is attractive to you and follows the recommended physical activity guidelines.
+
+=================== REQUEST r000150 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition through the Life Cycle: From Childhood to the Elderly Years
+Section: The Human Life Cycle Continues
+
+Learning objectives of this section:
+1. Identify and define the different stages of the human life cycle.
+2. Explain how the human body develops from childhood through the elderly years.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+In preparation for this chapter, predict how nutrient needs might change as a healthy young adult matures into old age. Then, after reading the text, discuss if your predictions were correct or incorrect.
+
+=================== REQUEST r000151 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Nutrition through the Life Cycle: From Childhood to the Elderly Years
+Section: Middle Age and Nutrition
+
+Learning objectives of this section:
+1. Summarize nutritional requirements and dietary recommendations for middle-aged adults.
+2. Discuss the most important nutrition-related concerns during middle age.
+3. Define “preventive nutrition” and give an applied example.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+Visit the following websites to learn more about nutrition during the years of perimenopause and menopause. Discuss with classmates what you believe to be the three most important nutritional concerns for women during this phase of life.
+
+http://www.medicinenet.com/script/main/art.asp?articlekey=59895
+
+http://www.webmd.com/menopause/guide/staying-healthy-through-good-nuitrition
+
+=================== REQUEST r000152 (1 exercises) ===================
+Book: Essentials of Nutrition: A Functional Approach, v. 1.0
+Chapter: Achieving Optimal Health: Wellness and Nutrition
+Section: Threats to Health
+
+Learning objectives of this section:
+1. Discuss the roles of nutrition and lifestyle choices in the prevention and management of chronic disease.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Starter)
+Assess your risk for developing one of the four chronic diseases discussed in this section. Which risk factors can be modified? Which risk factors can’t be modified? What can you do to lessen the chance that you will develop the disease?
+
+=================== REQUEST r000153 (2 exercises) ===================
+Book: Exploring Business, v. 2.0
+Chapter: Business in a Global Environment
+Section: Opportunities in International Business
+
+Learning objectives of this section:
+1. Define importing and exporting.
+2. Explain how companies enter the international market through licensing agreements or franchises.
+3. Describe how companies reduce costs through contract manufacturing and outsourcing.
+4. Explain the purpose of international strategic alliances and joint ventures.
+5. Understand how U.S. companies expand their businesses through foreign direct investments and international subsidiaries.
+6. Understand the arguments for and against multinational corporations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+There are four common ways for a firm to expand its operations into overseas markets: importing, exporting, licensing, and franchising. First, explain what each approach entails. Then, select the one that you’d use if you were the CEO of a large company. Why was this approach particularly appealing?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+(AACSB) Analysis
+
+You own a company that employs about two hundred people in Maine to produce hockey sticks. Why might you decide to outsource your production to Indonesia? Would closing your plant and moving your operations overseas help or hurt the U.S. economy? Who would be hurt? Who would be helped? Now, armed with answers to these questions, ask yourself whether you would indeed move your facilities or continue making hockey sticks in Maine. Explain your decision.
+
+=================== REQUEST r000154 (1 exercises) ===================
+Book: Exploring Business, v. 2.0
+Chapter: Selecting a Form of Business Ownership
+Section: Corporation
+
+Learning objectives of this section:
+1. Explain how corporations are formed and how they operate.
+2. Discuss the advantages and disadvantages of the corporate form of ownership.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+(AACSB) Analysis
+SolarBike Company was formed as a partnership ten years ago by three sisters-in-law: Peg McLaughlin, Terry McLaughlin, and Joanie McLaughlin. All three worked diligently to design and produce the SolarBike: an electric bicycle propelled by the sun’s rays. The good news is that the bike is a big hit with environmentalists and last year’s sales reached $2 million. The bad news is that to keep up with growing demand for the bike, the company must expand its capacity at a cost of $1 million. Even though the company is doing well, it’s unlikely that the partnership could get the needed $1 million in funds from a bank.
+The company’s predicament was discussed at a recent partnership meeting. Not only were the three partners unwilling to lend the company any more money, but also they voiced concern about being held responsible for their own actions as well as for all the partners’ actions. Peg asked the group to consider incorporating and raising funds through the sale of stock. Joanie supported this idea, but Terry was against it.
+The three partners hired you as a consultant to advise them on whether to remain as a partnership or to form a private corporation. In addition to your recommendation, you should discuss the advantages and disadvantages of both forms of organization and explain how they apply to SolarBike Company’s situation.
+
+=================== REQUEST r000155 (8 exercises) ===================
+Book: Exploring Business, v. 2.0
+Chapter: The Challenges of Starting a Business
+Section: Cases and Problems
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define entrepreneur.
+2. Describe the three characteristics of entrepreneurial activity.
+3. Identify five potential advantages to starting your own business.
+4. Explain the differences among three types of start-up firms.
+5. Define a small business.
+6. Explain the importance of small businesses to the U.S. economy.
+7. Explain why small businesses tend to foster innovation more effectively than large ones.
+8. Describe some of the ways in which small companies work with big ones.
+9. Describe the goods-producing and service-producing sectors of an economy.
+10. Identify the industries in which small businesses are concentrated.
+11. Summarize the advantages and disadvantages of business ownership.
+12. Explain what it takes to start a business.
+13. Evaluate the advantages and disadvantages of several small business ownership options—starting a business from scratch, buying an existing business, and obtaining a franchise.
+14. Discuss the importance of planning for your business, and identify the key sections of a business plan.
+15. Discuss ways to succeed in managing a business, and explain why some businesses fail.
+16. Identify sources of small business assistance from the Small Business Administration.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Learning on the Web (AACSB))
+Shared instruction: Would You Like to Own a Sub Shop?
+How would you like to own your own sandwich shop? You could start one on your own or buy one that’s already in business, but an easier way might be buying a franchise from SUBWAY, the largest fast-food franchise in the world (even bigger than McDonald’s). SUBWAY began in 1965 when seventeen-year-old Fred DeLuca opened a tiny sandwich shop in Bridgeport, Connecticut, hoping to put himself through college. As it turns out, his venture paid off in more ways than one. By 1974, DeLuca was franchising his business concept, and today, there are more than fifteen thou
+What do you have to do to get a SUBWAY franchise?
+--- Exercise 2 (placement: end of chapter practice; group: Learning on the Web (AACSB))
+Shared instruction: Would You Like to Own a Sub Shop?
+How would you like to own your own sandwich shop? You could start one on your own or buy one that’s already in business, but an easier way might be buying a franchise from SUBWAY, the largest fast-food franchise in the world (even bigger than McDonald’s). SUBWAY began in 1965 when seventeen-year-old Fred DeLuca opened a tiny sandwich shop in Bridgeport, Connecticut, hoping to put himself through college. As it turns out, his venture paid off in more ways than one. By 1974, DeLuca was franchising his business concept, and today, there are more than fifteen thou
+How much would it cost to open a SUBWAY shop?
+--- Exercise 3 (placement: end of chapter practice; group: Learning on the Web (AACSB))
+Shared instruction: Would You Like to Own a Sub Shop?
+How would you like to own your own sandwich shop? You could start one on your own or buy one that’s already in business, but an easier way might be buying a franchise from SUBWAY, the largest fast-food franchise in the world (even bigger than McDonald’s). SUBWAY began in 1965 when seventeen-year-old Fred DeLuca opened a tiny sandwich shop in Bridgeport, Connecticut, hoping to put himself through college. As it turns out, his venture paid off in more ways than one. By 1974, DeLuca was franchising his business concept, and today, there are more than fifteen thou
+What training and support would you receive from SUBWAY?
+--- Exercise 4 (placement: end of chapter practice; group: Learning on the Web (AACSB))
+Shared instruction: Would You Like to Own a Sub Shop?
+How would you like to own your own sandwich shop? You could start one on your own or buy one that’s already in business, but an easier way might be buying a franchise from SUBWAY, the largest fast-food franchise in the world (even bigger than McDonald’s). SUBWAY began in 1965 when seventeen-year-old Fred DeLuca opened a tiny sandwich shop in Bridgeport, Connecticut, hoping to put himself through college. As it turns out, his venture paid off in more ways than one. By 1974, DeLuca was franchising his business concept, and today, there are more than fifteen thou
+What advantages do you see in buying a SUBWAY franchise rather than starting a business from scratch? What disadvantages do you see?
+--- Exercise 5 (placement: end of chapter practice; group: Career Opportunities)
+Shared instruction: Do You Want to Be an Entrepreneur?
+Want to learn what it’s like to be an entrepreneur? To help you decide whether life as an entrepreneur might be for you, go to http://entrepreneurs.about.com/od/interviews/null.htm; then link to the “Interview with Entrepreneurs” section of the About.com Web site and review the entrepreneur interviews. Select two entrepreneurs who interest you, and for each, do the following:
+Describe the company that he or she founded.
+--- Exercise 6 (placement: end of chapter practice; group: Career Opportunities)
+Shared instruction: Do You Want to Be an Entrepreneur?
+Want to learn what it’s like to be an entrepreneur? To help you decide whether life as an entrepreneur might be for you, go to http://entrepreneurs.about.com/od/interviews/null.htm; then link to the “Interview with Entrepreneurs” section of the About.com Web site and review the entrepreneur interviews. Select two entrepreneurs who interest you, and for each, do the following:
+Explain the reasons why he or she became an entrepreneur.
+--- Exercise 7 (placement: end of chapter practice; group: Career Opportunities)
+Shared instruction: Do You Want to Be an Entrepreneur?
+Want to learn what it’s like to be an entrepreneur? To help you decide whether life as an entrepreneur might be for you, go to http://entrepreneurs.about.com/od/interviews/null.htm; then link to the “Interview with Entrepreneurs” section of the About.com Web site and review the entrepreneur interviews. Select two entrepreneurs who interest you, and for each, do the following:
+Explain what qualities, background, or both, prepared the individual to start a business.
+--- Exercise 8 (placement: end of chapter practice; group: Career Opportunities)
+Shared instruction: After reading the interviews with these two entrepreneurs, answer the following questions:
+What aspects of being an entrepreneur are particularly rewarding?
+
+=================== REQUEST r000156 (8 exercises) ===================
+Book: Exploring Business, v. 2.0
+Chapter: The Challenges of Starting a Business
+Section: Cases and Problems
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define entrepreneur.
+2. Describe the three characteristics of entrepreneurial activity.
+3. Identify five potential advantages to starting your own business.
+4. Explain the differences among three types of start-up firms.
+5. Define a small business.
+6. Explain the importance of small businesses to the U.S. economy.
+7. Explain why small businesses tend to foster innovation more effectively than large ones.
+8. Describe some of the ways in which small companies work with big ones.
+9. Describe the goods-producing and service-producing sectors of an economy.
+10. Identify the industries in which small businesses are concentrated.
+11. Summarize the advantages and disadvantages of business ownership.
+12. Explain what it takes to start a business.
+13. Evaluate the advantages and disadvantages of several small business ownership options—starting a business from scratch, buying an existing business, and obtaining a franchise.
+14. Discuss the importance of planning for your business, and identify the key sections of a business plan.
+15. Discuss ways to succeed in managing a business, and explain why some businesses fail.
+16. Identify sources of small business assistance from the Small Business Administration.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Career Opportunities)
+Shared instruction: After reading the interviews with these two entrepreneurs, answer the following questions:
+What’s the downside of being an entrepreneur?
+--- Exercise 2 (placement: end of chapter practice; group: Career Opportunities)
+Shared instruction: After reading the interviews with these two entrepreneurs, answer the following questions:
+What challenges do entrepreneurs face?
+--- Exercise 3 (placement: end of chapter practice; group: Career Opportunities)
+Shared instruction: After reading the interviews with these two entrepreneurs, answer the following questions:
+Is entrepreneurship for you? Why, or why not?
+--- Exercise 4 (placement: end of chapter practice; group: Ethics Angle (AACSB))
+Shared instruction: Term Papers for Sale
+You and some fellow classmates are sitting around over pizza one night when someone comes up with an idea for a business. All of you have old term papers and essays lying around, and a couple of you know how to set up a Web page. What if you combine these two assets and start a business selling term papers over the Internet? Over time, you could collect or buy additional inventory from other students, and since some of you are good at research and others are good writers, you could even offer “student clients” the option of customized papers researched and written just for
+Does selling term papers over the Internet make business sense? Is it a good business idea?
+--- Exercise 5 (placement: end of chapter practice; group: Ethics Angle (AACSB))
+Shared instruction: Term Papers for Sale
+You and some fellow classmates are sitting around over pizza one night when someone comes up with an idea for a business. All of you have old term papers and essays lying around, and a couple of you know how to set up a Web page. What if you combine these two assets and start a business selling term papers over the Internet? Over time, you could collect or buy additional inventory from other students, and since some of you are good at research and others are good writers, you could even offer “student clients” the option of customized papers researched and written just for
+Could the venture be profitable?
+--- Exercise 6 (placement: end of chapter practice; group: Ethics Angle (AACSB))
+Shared instruction: Let’s continue and find out how the business plan proceeds.
+Now you’re ready to write your section on industry analysis and the first question you need to answer is, who are the players in the industry? To get some answers, you go online, log on to Google, and enter the search term “term papers for sale.” Much to your surprise, up pop dozens of links to companies that have beaten you to market. The first company you investigate claims to have a quarter-million papers in stock, plus a team of graduate students on hand to write papers for anyone needing specialized work.
+There’s also a statement
+Is the sole purpose of running a business to make a profit, or do you need to be concerned about what your products will be used for? Explain your reasoning.
+--- Exercise 7 (placement: end of chapter practice; group: Ethics Angle (AACSB))
+Shared instruction: Let’s continue and find out how the business plan proceeds.
+Now you’re ready to write your section on industry analysis and the first question you need to answer is, who are the players in the industry? To get some answers, you go online, log on to Google, and enter the search term “term papers for sale.” Much to your surprise, up pop dozens of links to companies that have beaten you to market. The first company you investigate claims to have a quarter-million papers in stock, plus a team of graduate students on hand to write papers for anyone needing specialized work.
+There’s also a statement
+Do you need to consider the ethics of what other people do with your product? Explain your reasoning.
+--- Exercise 8 (placement: end of chapter practice; group: Team-Building Skills (AACSB))
+Shared instruction: Knowing how to be an effective team member is a vital lifetime skill. It will help you in your academic career, in the business world, and in nonwork activities as well. It takes time and effort to learn how to work in a team. Part of the challenge is learning how to adjust your behavior to the needs of the group. Another part is learning how to motivate members of a group. A well-functioning team allows members to combine knowledge and skills, and this reliance on diverse backgrounds and strengths often results in team decisions that are superior to those made by individuals working alone.
+Ar
+Five things that team members can do to increase the likelihood of group success
+
+=================== REQUEST r000157 (4 exercises) ===================
+Book: Exploring Business, v. 2.0
+Chapter: The Challenges of Starting a Business
+Section: Cases and Problems
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define entrepreneur.
+2. Describe the three characteristics of entrepreneurial activity.
+3. Identify five potential advantages to starting your own business.
+4. Explain the differences among three types of start-up firms.
+5. Define a small business.
+6. Explain the importance of small businesses to the U.S. economy.
+7. Explain why small businesses tend to foster innovation more effectively than large ones.
+8. Describe some of the ways in which small companies work with big ones.
+9. Describe the goods-producing and service-producing sectors of an economy.
+10. Identify the industries in which small businesses are concentrated.
+11. Summarize the advantages and disadvantages of business ownership.
+12. Explain what it takes to start a business.
+13. Evaluate the advantages and disadvantages of several small business ownership options—starting a business from scratch, buying an existing business, and obtaining a franchise.
+14. Discuss the importance of planning for your business, and identify the key sections of a business plan.
+15. Discuss ways to succeed in managing a business, and explain why some businesses fail.
+16. Identify sources of small business assistance from the Small Business Administration.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Team-Building Skills (AACSB))
+Shared instruction: Knowing how to be an effective team member is a vital lifetime skill. It will help you in your academic career, in the business world, and in nonwork activities as well. It takes time and effort to learn how to work in a team. Part of the challenge is learning how to adjust your behavior to the needs of the group. Another part is learning how to motivate members of a group. A well-functioning team allows members to combine knowledge and skills, and this reliance on diverse backgrounds and strengths often results in team decisions that are superior to those made by individuals working alone.
+Ar
+Five things that team members can do to jeopardize group success
+--- Exercise 2 (placement: end of chapter practice; group: The Global View (AACSB))
+Shared instruction: Global Versions of MySpace
+When Andrew Mason founded Groupon in November 2008, he had no idea that he was headed for an overnight success, but two years after he set out on his entrepreneurial adventure (which, admittedly, isn’t actually overnight), Groupon had more than fifty million registered users and nine million customers who had purchased at least one “daily deal” (http://www.digital-dd.com/wp-content/uploads/2011/06/groupon-ipo-s-1.pdf).
+What’s ahead for Groupon? Can its business model be exported to even more locations outside the United States? If you were in charge of global expansi
+Why do you think Groupon has been so successful in the United States? Cite some of the challenges that it still faces in this country.
+--- Exercise 3 (placement: end of chapter practice; group: The Global View (AACSB))
+Shared instruction: Global Versions of MySpace
+When Andrew Mason founded Groupon in November 2008, he had no idea that he was headed for an overnight success, but two years after he set out on his entrepreneurial adventure (which, admittedly, isn’t actually overnight), Groupon had more than fifty million registered users and nine million customers who had purchased at least one “daily deal” (http://www.digital-dd.com/wp-content/uploads/2011/06/groupon-ipo-s-1.pdf).
+What’s ahead for Groupon? Can its business model be exported to even more locations outside the United States? If you were in charge of global expansi
+If you were in charge of global expansion at Groupon, which country would you enter next? Why do you think the Groupon business concept will succeed in this country? What challenges will the company face there?
+--- Exercise 4 (placement: end of chapter practice; group: The Global View (AACSB))
+Shared instruction: Global Versions of MySpace
+When Andrew Mason founded Groupon in November 2008, he had no idea that he was headed for an overnight success, but two years after he set out on his entrepreneurial adventure (which, admittedly, isn’t actually overnight), Groupon had more than fifty million registered users and nine million customers who had purchased at least one “daily deal” (http://www.digital-dd.com/wp-content/uploads/2011/06/groupon-ipo-s-1.pdf).
+What’s ahead for Groupon? Can its business model be exported to even more locations outside the United States? If you were in charge of global expansi
+What country would you avoid? Why is it incompatible with the Groupon business concept?
+
+=================== REQUEST r000158 (1 exercises) ===================
+Book: Exploring Business, v. 2.0
+Chapter: Managing for Business Success
+Section: Controlling
+
+Learning objectives of this section:
+1. Describe the process by which a manager monitors operations and assesses performance.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+(AACSB) Analysis
+Have you ever gone to an ice cream stand and noticed that the “double dipper” ice cream cone the customer beside you bought has a lot more ice cream than does your “double dipper?” If you were the supervisor of the ice cream stand, how would you ensure that all cones received the same amount of ice cream? What if, instead of being the supervisor of the ice cream stand, you are the manager of a professional baseball team? How would you apply the five-step control process to your job as manager?
+
+=================== REQUEST r000159 (1 exercises) ===================
+Book: Exploring Business, v. 2.0
+Chapter: Marketing: Providing Value to Customers
+Section: The Product Life Cycle
+
+Learning objectives of this section:
+1. Explain how a product moves through its life cycle and how this brings about shifts in marketing-mix strategies.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+(AACSB) Analysis
+Did you ever have a Nintendo Game Boy? Is the product still popular? Like all products, Game Boy has a product life cycle. Your job is to describe that product life cycle. To learn something about the product, go to the Web, log on to your favorite search engine (Google, Yahoo!), and enter the phrase “Game Boy history.” Identify each of the product life stages that Game Boy has gone through, and speculate on the marketing actions that Nintendo would have taken during each stage. Where do you think Game Boy is now in its product life cycle? Where do you think it will be in five years? Justify your answers.
+
+=================== REQUEST r000160 (2 exercises) ===================
+Book: Exploring Business, v. 2.0
+Chapter: Operations Management in Manufacturing and Service Industries
+Section: Producing for Quality
+
+Learning objectives of this section:
+1. Explain how manufacturing and service companies alike use total quality management and outsourcing to provide value to customers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+(AACSB) Analysis
+
+You know that organizations adhering to the principles of TQM focus on three tasks: customer satisfaction, employee involvement, and continuous improvement. Think about the course-registration process at your school. Does the process appear to be managed according to TQM principles? Is it designed to satisfy the customer (you)? Do employees in the registrar’s office, as well as others involved in the process, focus on customer satisfaction? Does anyone seem to be on the lookout for ways to do things better?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+(AACSB) Analysis
+
+Ever wonder how Coca-Cola is made? Go to http://www.coca-colabottling.co.id/eng/ourbusiness/index.php?act=virtualplant to link to Coca-Cola’s Web site to learn how the soda drink is made (and get to play a few games on http://www.coca-colabottling.co.id/eng/funstuff/index.php?act=games). After gaining an understanding of the production process to make the soda, pretend that you’ve just been hired by Coca-Cola as operations manager for a new bottling plant. Your first assignment is to set up a plant somewhere in the United States. Next, identify the planning decisions you’d make and indicate what you would decide. Now, fast-forward two years to the point where the plant is up and running. What responsibilities do you have at this point? What technologies do you use to make your job easier? Finally, quality control is vital to Coca-Cola. What activities are you responsible for that ensure that the soda made at your plant meets Coca-Cola’s strict quality standards?
+
+=================== REQUEST r000161 (2 exercises) ===================
+Book: Exploring Business, v. 2.0
+Chapter: Managing Financial Resources
+Section: Financial Institutions
+
+Learning objectives of this section:
+1. Distinguish among different types of financial institutions.
+2. Discuss the services that financial institutions provide and explain their role in expanding the money supply.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+(AACSB) Analysis
+
+Does the phrase “The First National Bank of Wal-Mart” strike a positive or negative chord? Wal-Mart isn’t a bank, but it does provide some financial services: it offers a no-fee Wal-Mart Discovery credit card with a 1 percent cash-back feature, cashes checks and sells money orders through an alliance with MoneyGram International, and houses bank branches in more than a thousand of its superstores. Through a partnering arrangement with SunTrust Banks, the retailer has also set up in-store bank operations at a number of outlets under the cobranded name of “Wal-Mart Money Center by SunTrust.” A few years ago, Wal-Mart made a bold attempt to buy several banks but dropped the idea when it encountered stiff opposition. Even so, some experts say that it’s not a matter of whether Wal-Mart will become a bank, but a matter of when. What’s your opinion? Should Wal-Mart be allowed to enter the financial-services industry and offer checking and savings accounts, mortgages, and personal and business loans? Who would benefit if Wal-Mart became a key player in the financial-services arena? Who would be harmed?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+(AACSB) Analysis
+
+Congratulations! You just won $10 million in the lottery. But instead of squandering your newfound wealth on luxury goods and a life of ease, you’ve decided to stay in town and be a financial friend to your neighbors, who are hardworking but never seem to have enough money to fix up their homes or buy decent cars. The best way, you decide, is to start a bank that will make home and car loans at attractive rates. On the day that you open your doors, the reserve requirement set by the Federal Reserve System is 10 percent. What’s the maximum amount of money you can lend to residents of the town? What if the Fed raises the reserve requirement to 12 percent? Then how much could you lend? In changing the reserve requirement from 10 percent to 12 percent, what’s the Fed trying to do—curb inflation or lessen the likelihood of a recession? Explain how the Fed’s action will contribute to this goal.
+
+=================== REQUEST r000162 (1 exercises) ===================
+Book: Exploring Business, v. 2.0
+Chapter: The Legal and Regulatory Environment of Business
+Section: Product Liability
+
+Learning objectives of this section:
+1. Define product liability and discuss the three grounds, or “theories of recovery,” for a claim of product liability.
+2. Discuss the three forms of manufacturer’s negligence that may be claimed in a product-liability case.
+3. Define strict liability and explain the doctrine of strict liability in tort.
+4. Define a warranty and distinguish between express warranties and implied warranties.
+5. Identify the primary goal of tort law and distinguish between compensatory damages and punitive damages.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+(AACSB) Analysis
+Upbeat Pharmaceutical Company manufactures a flu vaccine. Several people who got the vaccine became ill. One of them required hospitalization for two weeks. Medical experts believe the vaccine was the cause of their illnesses. Do the people who got sick after taking the vaccine have a valid claim against Upbeat? On what basis?
+
+=================== REQUEST r000163 (1 exercises) ===================
+Book: Exploring Business, v. 1.0
+Chapter: Selecting a Form of Business Ownership
+Section: Factors to Consider
+
+Learning objectives of this section:
+1. Identify the questions to ask in choosing the appropriate form of ownership for a business.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+(AACSB) Analysis
+Review the eight questions identified in this section that you’d probably ask yourself in choosing the appropriate legal form. Rate each of the questions using this scale: [1] not at all important; [2] not very important; [3] somewhat important; [4] very important; [5] extremely important. Select the two questions that are most important to you and the two questions that are least important to you, and explain all four.
+
+=================== REQUEST r000164 (2 exercises) ===================
+Book: Exploring Business, v. 1.0
+Chapter: Managing for Business Success
+Section: Planning
+
+Learning objectives of this section:
+1. Understand the process by which a company develops and implements a strategic plan.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+(AACSB) Reflective Skills
+
+Without a plan, it’s hard to succeed. Successful managers set goals and determine the best ways to reach them. Successful students do the same thing. Develop a strategic plan for succeeding in this course that includes the following steps:
+
+(a) Assess your strengths, weaknesses, opportunities, and threats as they relate to this course.
+(b) Establish goals and objectives, or performance targets, to direct all the activities that you’ll perform to earn a high grade in this course.
+(c) Describe tactical and operational plans for achieving your stated goals and objectives.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+(AACSB) Analysis
+
+If you were the CEO of a large organization, what core values would you want to guide the behavior of your employees? First, assume that you oversee a large company that manufactures and sells medical devices, such as pacemakers, defibrillators, and insulin pumps. Your company was a pioneer in bringing these products to the market. Identify six core values that you would want to guide the behavior of your employees. For each core value, be sure to do the following:
+
+- Indicate why it’s important to the functioning of the organization.
+- Explain how you’ll communicate it to your employees and encourage them to embrace it.
+- Outline the approaches that you’ll take in holding employees accountable for embracing it.
+
+Now, repeat the process. This time, however, assume that you’re the CEO of a company that rents videos, DVDs, and video games at more than eight thousand outlets across the country.
+
+=================== REQUEST r000165 (1 exercises) ===================
+Book: Exploring Business, v. 1.0
+Chapter: The Legal and Regulatory Environment of Business
+Section: Law and the Legal System
+
+Learning objectives of this section:
+1. Define law and explain how it differs from a legal system.
+2. Explain the concept of the rule of law and discuss the role of flexibility and fairness in a legal system governed by the rule of law.
+3. Discuss the primary functions of law in the United States.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+(AACSB) Analysis
+Individuals in the U.S. are guaranteed equal treatment under the law. Do you believe that all individuals do in fact receive equal treatment? Support your answer with examples.
+
+=================== REQUEST r000166 (1 exercises) ===================
+Book: Exploring Business, v. 1.0
+Chapter: The Legal and Regulatory Environment of Business
+Section: Cases and Problems
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define law and explain how it differs from a legal system.
+2. Explain the concept of the rule of law and discuss the role of flexibility and fairness in a legal system governed by the rule of law.
+3. Discuss the primary functions of law in the United States.
+4. Distinguish between criminal law and civil law, and understand the roles of plaintiffs and defendants in both criminal and civil cases.
+5. Define a tort, explain tort law, and discuss an intentional tort.
+6. Define a negligence tort and discuss the elements of a negligence claim.
+7. Explain a contract and discuss the requirements of an enforceable contract.
+8. Explain the concepts of respondeat superior and scope of employment and discuss their roles in an employment contract.
+9. Define product liability and discuss the three grounds, or “theories of recovery,” for a claim of product liability.
+10. Discuss the three forms of manufacturer’s negligence that may be claimed in a product-liability case.
+11. Define strict liability and explain the doctrine of strict liability in tort.
+12. Define a warranty and distinguish between express warranties and implied warranties.
+13. Identify the primary goal of tort law and distinguish between compensatory damages and punitive damages.
+14. Explain the difference between private law and public law.
+15. Define statutory law and give examples of statutory laws at various governmental levels.
+16. Explain externalities and show why taxation is used as a means of addressing them.
+17. Discuss the idea of market failure and the principle of efficiency as a foundation of law.
+18. Define administrative law and discuss the role of federal administrative agencies in making and enforcing administrative laws.
+19. Define case law and explain the concepts of precedent and judicial review.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Career Opportunities)
+Would You Like to Be a Lawyer?
+Are you interested in a career in law? To learn what lawyers do, read the article on About.com, “Lawyer” by Sally Kane, http://legalcareers.about.com/od/careerprofiles/p/Lawyer.htm
+As a follow-up (and because getting a job is a good thing), read a second article on About.com, “What type of Jobs can you get with a Law Degree?” by Tara Kuther, http://legalcareers.about.com/od/careerprofiles/p/Lawyer.htm. Then, answer the following questions, being sure to provide an explanation for each of your answers:
+- What about being a lawyer interests you?
+- What might discourage you from pursuing a career in law?
+- Overall, does a career in law appeal to you? Why, or why not?
+
+=================== REQUEST r000167 (3 exercises) ===================
+Book: Exploring Perspectives: A Concise Guide to Analysis, v. 1.0
+Chapter: Developing Assertions: From a Close Reading of Examples
+Section: A Close Reading of the Details
+
+Learning objectives of this section:
+1. Understand how to provide a close reading of different types of details.
+2. Explain how to provide a close reading of creative works, non-fiction, and personal experiences.
+3. Discuss how to extend the implications of loaded words, metaphorical language, images, and sounds.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Exercise 1)
+Think of four concrete words, those which represent something we can see, touch, taste, or smell (for example, desk, willow, seaweed, or sidewalk), and four abstract words, those that represent concepts, feelings, or attitudes (for example, jealousy, freedom, fear, or arrogance), and then think of how each of your concrete words illustrate an aspect of your abstract ones. For instance, you might consider how fear is like a willow. Both may spread a lot of shade over our lives. At times fear may keep us in the dark, “rooted” like a willow from moving forward to places we need to go. However, at other times our fears may protect us from those dangers we are not yet ready to face.
+--- Exercise 2 (placement: in text check; group: Exercise 2)
+Write an issue dialogue on a policy that is important to you. First freewrite on your own position, considering all of the places where you got your information from in the first place; then freewrite on the opposite point of view, again, considering all the places where you have heard these perspectives articulated. Write a dialogue in which you take both sides seriously by fully considering the merits of each argument. How did your own position change as you considered other points of view? What possible compromises did you come to?
+--- Exercise 3 (placement: in text check; group: Exercise 3)
+Select something in your own life that is important to you at the moment. It could be the desire to recall a past experience, to reflect on an important relationship, or to analyze a decision that you must make. Now, take a moment to freewrite on all the significant details and factors that are involved. Reflect further on what you just wrote. To what extent do/did you have choices regarding the outcome? To what extent does/did it seem predetermined and by which people and what circumstances? What can you still learn or do about the situation to maximize its benefits? How can you better accept those aspects of it that are not likely to change?
+
+=================== REQUEST r000168 (1 exercises) ===================
+Book: Exploring Perspectives: A Concise Guide to Analysis, v. 1.0
+Chapter: Explanations and Significance: Developing Your Analysis
+Section: Considering the Broader Significance
+
+Learning objectives of this section:
+1. Discuss how to reveal the broader significance of the analysis—personal, cultural, and scholarly.
+2. Explain how to avoid clichés and broad declarative statements.
+3. Reveal heuristics that help us explore the significance.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Consider a cliché or aphorism that you often heard when you were a child. It could be something that your parents or teachers used to say to motivate you to work or to stop you from complaining. For example, I used to hear “life isn’t fair” to my frequent pointing out of familial injustices. Brainstorm or cluster on ways this cliché has been true in your life and on ways that it has been false or misleading. For example I might first make note of the inevitable injustices that come with living and then list ones that we have the ability to change. Try to fit your ideas into broader categories and then write a paragraph in which you more thoroughly examine the significance suggested by the cliché.
+
+=================== REQUEST r000169 (8 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: What Should Decision-makers Know So That Good Decisions Can Be Made about an Organization?
+Section: End-of-Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Explain the comparison of financial accounting to the painting of a portrait.
+2. Understand the reasons why financial accounting information does not need to be exact.
+3. Define the term “material” and describe its fundamental role in financial accounting.
+4. Define the term “misstatement” and differentiate between the two types of misstatements.
+5. Discuss the challenge created for financial accountants by the presence of uncertainty.
+6. List examples of uncertainty that a financial accountant might face in reporting financial information.
+7. Explain how financial accounting resembles a language.
+8. Describe the purpose of U.S. generally accepted accounting principles (U.S. GAAP) and the benefits that these rules provide.
+9. Explain the importance of U.S. GAAP to the development of a capitalistic economy.
+10. Understand the role played by the Financial Accounting Standards Board (FASB) in the ongoing evolution of U.S. GAAP.
+11. Discuss the advantages and the possibility of switching from U.S. GAAP to International Financial Reporting Standards (IFRS).
+12. Define “asset” and provide examples in financial reporting.
+13. Define “liability” and provide examples in financial reporting.
+14. Define “revenue” and provide examples in financial reporting.
+15. Define “expense” and provide examples in financial reporting.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+Why is it acceptable for financial accounting to be imprecise?
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+What is materiality?
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+How is materiality determined?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+What is a misstatement?
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+When is a misstatement considered fraud?
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+Give three examples of uncertainties faced by businesses.
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+Define “U.S. GAAP.”
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+Why is GAAP so important to the capital market system in the United States?
+
+=================== REQUEST r000170 (8 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: What Should Decision-makers Know So That Good Decisions Can Be Made about an Organization?
+Section: End-of-Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Explain the comparison of financial accounting to the painting of a portrait.
+2. Understand the reasons why financial accounting information does not need to be exact.
+3. Define the term “material” and describe its fundamental role in financial accounting.
+4. Define the term “misstatement” and differentiate between the two types of misstatements.
+5. Discuss the challenge created for financial accountants by the presence of uncertainty.
+6. List examples of uncertainty that a financial accountant might face in reporting financial information.
+7. Explain how financial accounting resembles a language.
+8. Describe the purpose of U.S. generally accepted accounting principles (U.S. GAAP) and the benefits that these rules provide.
+9. Explain the importance of U.S. GAAP to the development of a capitalistic economy.
+10. Understand the role played by the Financial Accounting Standards Board (FASB) in the ongoing evolution of U.S. GAAP.
+11. Discuss the advantages and the possibility of switching from U.S. GAAP to International Financial Reporting Standards (IFRS).
+12. Define “asset” and provide examples in financial reporting.
+13. Define “liability” and provide examples in financial reporting.
+14. Define “revenue” and provide examples in financial reporting.
+15. Define “expense” and provide examples in financial reporting.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+Who creates U.S. GAAP?
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+Define “asset” and give an example of one.
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+Define “liability” and give an example of one.
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+Define “revenue.”
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+Define “expense.”
+--- Exercise 6 (placement: end of chapter practice; group: True or False)
+____ Most countries require companies to follow U.S. GAAP in preparing their financial statements.
+--- Exercise 7 (placement: end of chapter practice; group: True or False)
+____ Companies face many uncertainties when preparing their financial statements.
+--- Exercise 8 (placement: end of chapter practice; group: True or False)
+____ A liability is defined as a future economic benefit that an organization owns or controls.
+
+=================== REQUEST r000171 (8 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: What Should Decision-makers Know So That Good Decisions Can Be Made about an Organization?
+Section: End-of-Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Explain the comparison of financial accounting to the painting of a portrait.
+2. Understand the reasons why financial accounting information does not need to be exact.
+3. Define the term “material” and describe its fundamental role in financial accounting.
+4. Define the term “misstatement” and differentiate between the two types of misstatements.
+5. Discuss the challenge created for financial accountants by the presence of uncertainty.
+6. List examples of uncertainty that a financial accountant might face in reporting financial information.
+7. Explain how financial accounting resembles a language.
+8. Describe the purpose of U.S. generally accepted accounting principles (U.S. GAAP) and the benefits that these rules provide.
+9. Explain the importance of U.S. GAAP to the development of a capitalistic economy.
+10. Understand the role played by the Financial Accounting Standards Board (FASB) in the ongoing evolution of U.S. GAAP.
+11. Discuss the advantages and the possibility of switching from U.S. GAAP to International Financial Reporting Standards (IFRS).
+12. Define “asset” and provide examples in financial reporting.
+13. Define “liability” and provide examples in financial reporting.
+14. Define “revenue” and provide examples in financial reporting.
+15. Define “expense” and provide examples in financial reporting.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: True or False)
+____ Creation of U.S. GAAP is primarily done by the U.S. government.
+--- Exercise 2 (placement: end of chapter practice; group: True or False)
+____ In order for investors to evaluate the financial information of a company, it is vital that the financial information be exact.
+--- Exercise 3 (placement: end of chapter practice; group: True or False)
+____ Materiality depends on the size of the organization.
+--- Exercise 4 (placement: end of chapter practice; group: True or False)
+____ Material misstatements made on financial statements are acceptable as long as there are only a few of them.
+--- Exercise 5 (placement: end of chapter practice; group: True or False)
+____ An example of an uncertainty faced by companies in financial statements is a pending lawsuit.
+--- Exercise 6 (placement: end of chapter practice; group: True or False)
+____ Only accountants need to understand the terminology of accounting.
+--- Exercise 7 (placement: end of chapter practice; group: True or False)
+____ An employee is an example of an asset.
+--- Exercise 8 (placement: end of chapter practice; group: True or False)
+____ A sale is usually considered revenue even if cash is not collected.
+
+=================== REQUEST r000172 (8 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: What Should Decision-makers Know So That Good Decisions Can Be Made about an Organization?
+Section: End-of-Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Explain the comparison of financial accounting to the painting of a portrait.
+2. Understand the reasons why financial accounting information does not need to be exact.
+3. Define the term “material” and describe its fundamental role in financial accounting.
+4. Define the term “misstatement” and differentiate between the two types of misstatements.
+5. Discuss the challenge created for financial accountants by the presence of uncertainty.
+6. List examples of uncertainty that a financial accountant might face in reporting financial information.
+7. Explain how financial accounting resembles a language.
+8. Describe the purpose of U.S. generally accepted accounting principles (U.S. GAAP) and the benefits that these rules provide.
+9. Explain the importance of U.S. GAAP to the development of a capitalistic economy.
+10. Understand the role played by the Financial Accounting Standards Board (FASB) in the ongoing evolution of U.S. GAAP.
+11. Discuss the advantages and the possibility of switching from U.S. GAAP to International Financial Reporting Standards (IFRS).
+12. Define “asset” and provide examples in financial reporting.
+13. Define “liability” and provide examples in financial reporting.
+14. Define “revenue” and provide examples in financial reporting.
+15. Define “expense” and provide examples in financial reporting.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: True or False)
+____ The purchase of a building is recorded as an expense.
+--- Exercise 2 (placement: end of chapter practice; group: True or False)
+____ A deliberate misstatement is known as fraud.
+--- Exercise 3 (placement: end of chapter practice; group: Multiple Choice)
+Which of the following is not an example of an uncertainty companies face in their financial reporting?
+
+(a) Sales that have not yet been collected in cash
+(b) Warranties
+(c) A loan due to a bank
+(d) A lawsuit that has been filed against the company
+--- Exercise 4 (placement: end of chapter practice; group: Multiple Choice)
+Which of the following is true about U.S. GAAP?
+
+(a) U.S. GAAP has been developed over the past ten years.
+(b) U.S. GAAP allows financial statement users to compare the financial information of companies around the world.
+(c) U.S. GAAP helps accountants achieve an exact presentation of a company’s financial results.
+(d) U.S. GAAP helps investors and creditors evaluate the financial health of a company.
+
+Questions 3, 4, and 5 are based on the following:
+
+Mike Gomez owns a music store called Mike’s Music and More. The store has inventory that includes pianos, guitars, and other musical instruments. Mike rents the building in which his store is located, but owns the equipment and fixtures inside it. Last week, Mike’s Music made sales of $3,000. Some of the sales were made in cash. Some were made to customers who have an account with Mike’s Music and are billed at the end of the month. Last month, Mike’s Music borrowed $10,000 from a local bank to expand.
+--- Exercise 5 (placement: end of chapter practice; group: Multiple Choice)
+Which of the following is not an asset owned by Mike’s Music?
+
+(a) The inventory of musical instruments
+(b) The building in which the store is located
+(c) The amount owed to Mike’s Music by its customers
+(d) The equipment and fixtures in the store
+--- Exercise 6 (placement: end of chapter practice; group: Multiple Choice)
+Which of the following is a liability to Mike’s Music?
+
+(a) The loan amount that must be repaid to the bank
+(b) The amount owed to Mike’s Music by its customers
+(c) The sales Mike’s Music made last week
+(d) The cash collected from customers on the sales made last week
+--- Exercise 7 (placement: end of chapter practice; group: Multiple Choice)
+Which of the following is a true statement?
+
+(a) Mike’s Music is too small for anyone to care about its financial information.
+(b) The sales Mike’s Music made last week are considered revenue.
+(c) The intent of Mike’s Music to expand is an asset.
+(d) The sales Mike’s Music made on credit last week cannot be considered revenue.
+--- Exercise 8 (placement: end of chapter practice; group: Problem)
+Mark each of the following with an (A) to indicate it is an asset, an (L) to indicate it is a liability, an (R) to indicate it is revenue, or an (E) to indicate it is an expense.
+(a) ____ Cash
+(b) ____ Building
+(c) ____ Loan due to the bank
+(d) ____ Inventory
+(e) ____ Salary expense
+(f) ____ Rent expense
+(g) ____ Amounts owed to employees for work done
+(h) ____ Equipment
+(i) ____ Amounts owed to suppliers
+(j) ____ Sales

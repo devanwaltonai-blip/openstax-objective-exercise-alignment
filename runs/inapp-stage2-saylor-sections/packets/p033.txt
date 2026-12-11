@@ -1,0 +1,1143 @@
+PACKET p033.txt: 16 requests, 115 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000646 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: Large Sample Tests for a Population Mean
+
+Learning objectives of this section:
+1. To learn how to apply the five-step test procedure for a test of hypotheses concerning a population mean when the sample size is large.
+2. To learn how to interpret the result of a test of hypotheses in the context of the original narrated situation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Perform the indicated test of hypotheses, based on the information given.
+
+(a) Test H_0 : μ = 212 vs. H_a : μ < 212 @ α = 0.10 , σ unknown, n = 36, bar(x) = 211.2 , s = 2.2
+(b) Test H_0 : μ = − 18 vs. H_a : μ > − 18 @ α = 0.05 , σ = 3.3, n = 44, bar(x) = − 17.2 , s = 3.1
+(c) Test H_0 : μ = 24 vs. H_a : μ ≠ 24 @ α = 0.02 , σ unknown, n = 50, bar(x) = 22.8 , s = 1.9
+[Solution given in the book: (a) Z = − 2.18 , − z_0.10 = − 1.28 , reject H_0.
+(b) Z = 1.61, z_0.05 = 1.645 , do not reject H_0.
+(c) Z = − 4.47 , − z_0.01 = − 2.33 , reject H_0.]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+Perform the indicated test of hypotheses, based on the information given.
+
+(a) Test H_0 : μ = 105 vs. H_a : μ > 105 @ α = 0.05 , σ unknown, n = 30, bar(x) = 108 , s = 7.2
+(b) Test H_0 : μ = 21.6 vs. H_a : μ < 21.6 @ α = 0.01 , σ unknown, n = 78, bar(x) = 20.5 , s = 3.9
+(c) Test H_0 : μ = − 375 vs. H_a : μ ≠ − 375 @ α = 0.01 , σ = 18.5, n = 31, bar(x) = − 388 , s = 18.0
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+In the past the average length of an outgoing telephone call from a business office has been 143 seconds. A manager wishes to check whether that average has decreased after the introduction of policy changes. A sample of 100 telephone calls produced a mean of 133 seconds, with a standard deviation of 35 seconds. Perform the relevant test at the 1% level of significance.
+[Solution given in the book: Z = − 2.86 , − z_0.01 = − 2.33 , reject H_0.]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+The government of an impoverished country reports the mean age at death among those who have survived to adulthood as 66.2 years. A relief agency examines 30 randomly selected deaths and obtains a mean of 62.3 years with standard deviation 8.1 years. Test whether the agency’s data support the alternative hypothesis, at the 1% level of significance, that the population mean is less than 66.2.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+The average household size in a certain region several years ago was 3.14 persons. A sociologist wishes to test, at the 5% level of significance, whether it is different now. Perform the test using the information collected by the sociologist: in a random sample of 75 households, the average size was 2.98 persons, with sample standard deviation 0.82 person.
+[Solution given in the book: Z = − 1.69 , − z_0.025 = − 1.96 , do not reject H_0.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+The recommended daily calorie intake for teenage girls is 2,200 calories/day. A nutritionist at a state university believes the average daily caloric intake of girls in that state to be lower. Test that hypothesis, at the 5% level of significance, against the null hypothesis that the population average is 2,200 calories/day using the following sample data: n = 36, bar(x) = 2,150 , s = 203.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+An automobile manufacturer recommends oil change intervals of 3,000 miles. To compare actual intervals to the recommendation, the company randomly samples records of 50 oil changes at service facilities and obtains sample mean 3,752 miles with sample standard deviation 638 miles. Determine whether the data provide sufficient evidence, at the 5% level of significance, that the population mean interval between oil changes exceeds 3,000 miles.
+[Solution given in the book: Z = 8.33, z_0.05 = 1.645 , reject H_0.]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+A medical laboratory claims that the mean turn-around time for performance of a battery of tests on blood samples is 1.88 business days. The manager of a large medical practice believes that the actual mean is larger. A random sample of 45 blood samples yielded mean 2.09 and sample standard deviation 0.13 day. Perform the relevant test at the 10% level of significance, using these data.
+
+=================== REQUEST r000647 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: Large Sample Tests for a Population Mean
+
+Learning objectives of this section:
+1. To learn how to apply the five-step test procedure for a test of hypotheses concerning a population mean when the sample size is large.
+2. To learn how to interpret the result of a test of hypotheses in the context of the original narrated situation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+A grocery store chain has as one standard of service that the mean time customers wait in line to begin checking out not exceed 2 minutes. To verify the performance of a store the company measures the waiting time in 30 instances, obtaining mean time 2.17 minutes with standard deviation 0.46 minute. Use these data to test the null hypothesis that the mean waiting time is 2 minutes versus the alternative that it exceeds 2 minutes, at the 10% level of significance.
+[Solution given in the book: Z =. 2.02, z_0.10 = 1.28 , reject H_0.]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+A magazine publisher tells potential advertisers that the mean household income of its regular readership is $61,500. An advertising agency wishes to test this claim against the alternative that the mean is smaller. A sample of 40 randomly selected regular readers yields mean income $59,800 with standard deviation $5,850. Perform the relevant test at the 1% level of significance.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+Authors of a computer algebra system wish to compare the speed of a new computational algorithm to the currently implemented algorithm. They apply the new algorithm to 50 standard problems; it averages 8.16 seconds with standard deviation 0.17 second. The current algorithm averages 8.21 seconds on such problems. Test, at the 1% level of significance, the alternative hypothesis that the new algorithm has a lower average time than the current algorithm.
+[Solution given in the book: Z = − 2.08 , − z_0.01 = − 2.33 , do not reject H_0.]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+A random sample of the starting salaries of 35 randomly selected graduates with bachelor’s degrees last year gave sample mean and standard deviation $41,202 and $7,621, respectively. Test whether the data provide sufficient evidence, at the 5% level of significance, to conclude that the mean starting salary of all graduates last year is less than the mean of all graduates two years before, $43,589.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Additional Exercises)
+The mean household income in a region served by a chain of clothing stores is $48,750. In a sample of 40 customers taken at various stores the mean income of the customers was $51,505 with standard deviation $6,852.
+
+(a) Test at the 10% level of significance the null hypothesis that the mean household income of customers of the chain is $48,750 against that alternative that it is different from $48,750.
+(b) The sample mean is greater than $48,750, suggesting that the actual mean of people who patronize this store is greater than $48,750. Perform this test, also at the 10% level of significance. (The computation of the test statistic done in part (a) still applies here.)
+[Solution given in the book: (a) Z = 2.54, z_0.05 = 1.645 , reject H_0;
+(b) Z = 2.54, z_0.10 = 1.28 , reject H_0.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Additional Exercises)
+The labor charge for repairs at an automobile service center are based on a standard time specified for each type of repair. The time specified for replacement of universal joint in a drive shaft is one hour. The manager reviews a sample of 30 such repairs. The average of the actual repair times is 0.86 hour with standard deviation 0.32 hour.
+
+(a) Test at the 1% level of significance the null hypothesis that the actual mean time for this repair differs from one hour.
+(b) The sample mean is less than one hour, suggesting that the mean actual time for this repair is less than one hour. Perform this test, also at the 1% level of significance. (The computation of the test statistic done in part (a) still applies here.)
+--- Exercise 7 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Shared instruction: Note: All of the data sets associated with these questions are missing, but the questions themselves are included here for reference.
+Large Data Set 1 records the SAT scores of 1,000 students. Regarding it as a random sample of all high school students, use it to test the hypothesis that the population mean exceeds 1,510, at the 1% level of significance. (The null hypothesis is that μ = 1510.)
+[Solution given in the book: H_0 : μ = 1510 vs. H_a : μ > 1510 . Test Statistic: Z = 2.7882. Rejection Region: [ 2.33 , ∞ ) . Decision: Reject H_0.]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Shared instruction: Note: All of the data sets associated with these questions are missing, but the questions themselves are included here for reference.
+Large Data Set 1 records the GPAs of 1,000 college students. Regarding it as a random sample of all college students, use it to test the hypothesis that the population mean is less than 2.50, at the 10% level of significance. (The null hypothesis is that μ = 2.50.)
+
+=================== REQUEST r000648 (2 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: Large Sample Tests for a Population Mean
+
+Learning objectives of this section:
+1. To learn how to apply the five-step test procedure for a test of hypotheses concerning a population mean when the sample size is large.
+2. To learn how to interpret the result of a test of hypotheses in the context of the original narrated situation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Shared instruction: Note: All of the data sets associated with these questions are missing, but the questions themselves are included here for reference.
+Large Data Set 1 lists the SAT scores of 1,000 students.
+
+(a) Regard the data as arising from a census of all students at a high school, in which the SAT score of every student was measured. Compute the population mean μ.
+(b) Regard the first 50 students in the data set as a random sample drawn from the population of part (a) and use it to test the hypothesis that the population mean exceeds 1,510, at the 10% level of significance. (The null hypothesis is that μ = 1510.)
+(c) Is your conclusion in part (b) in agreement with the true state of nature (which by part (a) you know), or is your decision in error? If your decision is in error, is it a Type I error or a Type II error?
+[Solution given in the book: (a) μ_0 = 1528.74
+(b) H_0 : μ = 1510 vs. H_a : μ > 1510 . Test Statistic: Z = − 1.41 . Rejection Region: [ 1.28 , ∞ ) . Decision: Fail to reject H_0.
+(c) No, it is a Type II error.]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Shared instruction: Note: All of the data sets associated with these questions are missing, but the questions themselves are included here for reference.
+Large Data Set 1 lists the GPAs of 1,000 students.
+
+(a) Regard the data as arising from a census of all freshman at a small college at the end of their first academic year of college study, in which the GPA of every such person was measured. Compute the population mean μ.
+(b) Regard the first 50 students in the data set as a random sample drawn from the population of part (a) and use it to test the hypothesis that the population mean is less than 2.50, at the 10% level of significance. (The null hypothesis is that μ = 2.50.)
+(c) Is your conclusion in part (b) in agreement with the true state of nature (which by part (a) you know), or is your decision in error? If your decision is in error, is it a Type I error or a Type II error?
+
+=================== REQUEST r000649 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: The Observed Significance of a Test
+
+Learning objectives of this section:
+1. To learn what the observed significance of a test is.
+2. To learn how to compute the observed significance of a test.
+3. To learn how to apply the p-value approach to hypothesis testing.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 6)
+Compute the observed significance of the test performed in Note 8.28 "Example 5" in Section 8.2 "Large Sample Tests for a Population Mean".
+[Solution given in the book: The value of the test statistic was z = 2.490, which by Figure 12.2 "Cumulative Normal Probability" cuts off a tail of area 0.0064, as shown in Figure 8.7 "Area of the Tail for ". Since the test was two-tailed, the observed significance is 2 × 0.0064 = 0.0128 .
+Figure 8.7 Area of the Tail for Note 8.34 "Example 6"
+
+[image]]
+--- Exercise 2 (placement: worked example; group: Example 7)
+The total score in a professional basketball game is the sum of the scores of the two teams. An expert commentator claims that the average total score for NBA games is 202.5. A fan suspects that this is an overstatement and that the actual average is less than 202.5. He selects a random sample of 85 games and obtains a mean total score of 199.2 with standard deviation 19.63. Determine, at the 5% level of significance, whether there is sufficient evidence in the sample to reject the expert commentator’s claim.
+[Solution given in the book: - Step 1. Let μ be the true average total game score of all NBA games. The relevant test is
+
+[H_0 : μ, =, 202.5; vs. H_a : μ, <, 202.5, @ α = 0.05]
+- Step 2. The sample is large and the population standard deviation is unknown. Thus the test statistic is
+
+Z = (bar(x) − μ_0)/(s ∕ sqrt(n))
+
+and has the standard normal distribution.
+- Step 3. Inserting the data into the formula for the test statistic gives
+
+Z = (bar(x) − μ_0)/(s ∕ sqrt(n)) = (199.2 − 202.5)/(19.63 ∕ sqrt(85)) = − 1.55
+- Step 4. The area of the left tail cut off by z = − 1.55 is, by Figure 12.2 "Cumulative Normal Probability", 0.0]
+--- Exercise 3 (placement: worked example; group: Example 8)
+Mr. Prospero has been teaching Algebra II from a particular textbook at Remote Isle High School for many years. Over the years students in his Algebra II classes have consistently scored an average of 67 on the end of course exam (EOC). This year Mr. Prospero used a new textbook in the hope that the average score on the EOC test would be higher. The average EOC test score of the 64 students who took Algebra II from Mr. Prospero this year had mean 69.4 and sample standard deviation 6.1. Determine whether these data provide sufficient evidence, at the 1% level of significance, to conclude that the average EOC test score is higher with the new textbook.
+[Solution given in the book: - Step 1. Let μ be the true average score on the EOC exam of all Mr. Prospero’s students who take the Algebra II course with the new textbook. The natural statement that would be assumed true unless there were strong evidence to the contrary is that the new book is about the same as the old one. The alternative, which it takes evidence to establish, is that the new book is better, which corresponds to a higher value of μ. Thus the relevant test is
+
+[H_0 : μ, =, 67; vs. H_a : μ, >, 67, @ α = 0.01]
+- Step 2. The sample is large and the population standard deviation is unknown. Thus the test stat]
+--- Exercise 4 (placement: worked example; group: Example 9)
+For the surface water in a particular lake, local environmental scientists would like to maintain an average pH level at 7.4. Water samples are routinely collected to monitor the average pH level. If there is evidence of a shift in pH value, in either direction, then remedial action will be taken. On a particular day 30 water samples are taken and yield average pH reading of 7.7 with sample standard deviation 0.5. Determine, at the 1% level of significance, whether there is sufficient evidence in the sample to indicate that remedial action should be taken.
+[Solution given in the book: - Step 1. Let μ be the true average pH level at the time the samples were taken. The relevant test is
+
+[H_0 : μ, =, 7.4; vs. H_a : μ, ≠, 7.4, @ α = 0.01]
+- Step 2. The sample is large and the population standard deviation is unknown. Thus the test statistic is
+
+Z = (bar(x) − μ_0)/(s ∕ sqrt(n))
+
+and has the standard normal distribution.
+- Step 3. Inserting the data into the formula for the test statistic gives
+
+Z = (bar(x) − μ_0)/(s ∕ sqrt(n)) = (7.7 − 7.4)/(0.5 ∕ sqrt(30)) = 3.29
+- Step 4. The area of the right tail cut off by z = 3.29 is, by Figure 12.2 "Cumulative Normal Probability", 1 − 0.]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Compute the observed significance of each test.
+
+(a) Testing H_0 : μ = 54.7 vs. H_a : μ < 54.7 , test statistic z = − 1.72 .
+(b) Testing H_0 : μ = 195 vs. H_a : μ ≠ 195 , test statistic z = − 2.07 .
+(c) Testing H_0 : μ = − 45 vs. H_a : μ > − 45 , test statistic z = 2.54.
+[Solution given in the book: (a) p -value = 0.0427
+(b) p -value = 0.0384
+(c) p -value = 0.0055]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Compute the observed significance of each test.
+
+(a) Testing H_0 : μ = 0 vs. H_a : μ ≠ 0 , test statistic z = 2.82.
+(b) Testing H_0 : μ = 18.4 vs. H_a : μ < 18.4 , test statistic z = − 1.74 .
+(c) Testing H_0 : μ = 63.85 vs. H_a : μ > 63.85 , test statistic z = 1.93.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+Compute the observed significance of each test. (Some of the information given might not be needed.)
+
+(a) Testing H_0 : μ = 27.5 vs. H_a : μ > 27.5 ; n = 49, bar(x) = 28.9 , s = 3.14, test statistic z = 3.12.
+(b) Testing H_0 : μ = 581 vs. H_a : μ < 581 ; n = 32, bar(x) = 560 , s = 47.8, test statistic z = − 2.49 .
+(c) Testing H_0 : μ = 138.5 vs. H_a : μ ≠ 138.5 ; n = 44, bar(x) = 137.6 , s = 2.45, test statistic z = − 2.44 .
+[Solution given in the book: (a) p -value = 0.0009
+(b) p -value = 0.0064
+(c) p -value = 0.0146]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+Compute the observed significance of each test. (Some of the information given might not be needed.)
+
+(a) Testing H_0 : μ = − 17.9 vs. H_a : μ < − 17.9 ; n = 34, bar(x) = − 18.2 , s = 0.87, test statistic z = − 2.01 .
+(b) Testing H_0 : μ = 5.5 vs. H_a : μ ≠ 5.5 ; n = 56, bar(x) = 7.4 , s = 4.82, test statistic z = 2.95.
+(c) Testing H_0 : μ = 1255 vs. H_a : μ > 1255 ; n = 152, bar(x) = 1257 , s = 7.5, test statistic z = 3.29.
+
+=================== REQUEST r000650 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: The Observed Significance of a Test
+
+Learning objectives of this section:
+1. To learn what the observed significance of a test is.
+2. To learn how to compute the observed significance of a test.
+3. To learn how to apply the p-value approach to hypothesis testing.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Make the decision in each test, based on the information provided.
+
+(a) Testing H_0 : μ = 82.9 vs. H_a : μ < 82.9 @ α = 0.05 , observed significance p = 0.038.
+(b) Testing H_0 : μ = 213.5 vs. H_a : μ ≠ 213.5 @ α = 0.01 , observed significance p = 0.038.
+[Solution given in the book: (a) reject H_0
+(b) do not reject H_0]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+Make the decision in each test, based on the information provided.
+
+(a) Testing H_0 : μ = 31.4 vs. H_a : μ > 31.4 @ α = 0.10 , observed significance p = 0.062.
+(b) Testing H_0 : μ = − 75.5 vs. H_a : μ < − 75.5 @ α = 0.05 , observed significance p = 0.062.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+A lawyer believes that a certain judge imposes prison sentences for property crimes that are longer than the state average 11.7 months. He randomly selects 36 of the judge’s sentences and obtains mean 13.8 and standard deviation 3.9 months.
+
+(a) Perform the test at the 1% level of significance using the critical value approach.
+(b) Compute the observed significance of the test.
+(c) Perform the test at the 1% level of significance using the p-value approach. You need not repeat the first three steps, already done in part (a).
+[Solution given in the book: (a) Z = 3.23, z_0.01 = 2.33 , reject H_0
+(b) p -value = 0.0006
+(c) reject H_0]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+In a recent year the fuel economy of all passenger vehicles was 19.8 mpg. A trade organization sampled 50 passenger vehicles for fuel economy and obtained a sample mean of 20.1 mpg with standard deviation 2.45 mpg. The sample mean 20.1 exceeds 19.8, but perhaps the increase is only a result of sampling error.
+
+(a) Perform the relevant test of hypotheses at the 20% level of significance using the critical value approach.
+(b) Compute the observed significance of the test.
+(c) Perform the test at the 20% level of significance using the p-value approach. You need not repeat the first three steps, already done in part (a).
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+The mean score on a 25-point placement exam in mathematics used for the past two years at a large state university is 14.3. The placement coordinator wishes to test whether the mean score on a revised version of the exam differs from 14.3. She gives the revised exam to 30 entering freshmen early in the summer; the mean score is 14.6 with standard deviation 2.4.
+
+(a) Perform the test at the 10% level of significance using the critical value approach.
+(b) Compute the observed significance of the test.
+(c) Perform the test at the 10% level of significance using the p-value approach. You need not repeat the first three steps, already done in part (a).
+[Solution given in the book: (a) Z = 0.68, z_0.05 = 1.645 , do not reject H_0
+(b) p -value = 0.4966
+(c) do not reject H_0]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+The mean increase in word family vocabulary among students in a one-year foreign language course is 576 word families. In order to estimate the effect of a new type of class scheduling, an instructor monitors the progress of 60 students; the sample mean increase in word family vocabulary of these students is 542 word families with sample standard deviation 18 word families.
+
+(a) Test at the 5% level of significance whether the mean increase with the new class scheduling is different from 576 word families, using the critical value approach.
+(b) Compute the observed significance of the test.
+(c) Perform the test at the 5% level of significance using the p-value approach. You need not repeat the first three steps, already done in part (a).
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+The mean yield for hard red winter wheat in a certain state is 44.8 bu/acre. In a pilot program a modified growing scheme was introduced on 35 independent plots. The result was a sample mean yield of 45.4 bu/acre with sample standard deviation 1.6 bu/acre, an apparent increase in yield.
+
+(a) Test at the 5% level of significance whether the mean yield under the new scheme is greater than 44.8 bu/acre, using the critical value approach.
+(b) Compute the observed significance of the test.
+(c) Perform the test at the 5% level of significance using the p-value approach. You need not repeat the first three steps, already done in part (a).
+[Solution given in the book: (a) Z = 2.22, z_0.05 = 1.645 , reject H_0
+(b) p -value = 0.0132
+(c) reject H_0]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+The average amount of time that visitors spent looking at a retail company’s old home page on the world wide web was 23.6 seconds. The company commissions a new home page. On its first day in place the mean time spent at the new page by 7,628 visitors was 23.5 seconds with standard deviation 5.1 seconds.
+
+(a) Test at the 5% level of significance whether the mean visit time for the new page is less than the former mean of 23.6 seconds, using the critical value approach.
+(b) Compute the observed significance of the test.
+(c) Perform the test at the 5% level of significance using the p-value approach. You need not repeat the first three steps, already done in part (a).
+
+=================== REQUEST r000651 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: Small Sample Tests for a Population Mean
+
+Learning objectives of this section:
+1. To learn how to apply the five-step test procedure for test of hypotheses concerning a population mean when the sample size is small.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 10)
+The price of a popular tennis racket at a national chain store is $179. Portia bought five of the same racket at an online auction site for the following prices:
+[155, 179, 175, 175, 161]
+Assuming that the auction prices of rackets are normally distributed, determine whether there is sufficient evidence in the sample, at the 5% level of significance, to conclude that the average price of the racket is less than $179 if purchased at an online auction.
+[Solution given in the book: - Step 1. The assertion for which evidence must be provided is that the average online price μ is less than the average price in retail stores, so the hypothesis test is
+
+[H_0 : μ, =, 179; vs. H_a : μ, <, 179, @ α = 0.05]
+- Step 2. The sample is small and the population standard deviation is unknown. Thus the test statistic is
+
+T = (bar(x) − μ_0)/(s ∕ sqrt(n))
+
+and has the Student t-distribution with n − 1 = 5 − 1 = 4 degrees of freedom.
+- Step 3. From the data we compute bar(x) = 169 and s = 10.39. Inserting these values into the formula for the test statistic gives
+
+T = (bar(x) − μ_0)/(s ∕ s]
+--- Exercise 2 (placement: worked example; group: Example 11)
+A small component in an electronic device has two small holes where another tiny part is fitted. In the manufacturing process the average distance between the two holes must be tightly controlled at 0.02 mm, else many units would be defective and wasted. Many times throughout the day quality control engineers take a small sample of the components from the production line, measure the distance between the two holes, and make adjustments if needed. Suppose at one time four units are taken and the distances are measured as
+[0.021, 0.019, 0.023, 0.020]
+Determine, at the 1% level of significance, if there is sufficient evidence in the sample to conclude that an adjustment is needed. Assume the distances of interest are normally distributed.
+[Solution given in the book: - Step 1. The assumption is that the process is under control unless there is strong evidence to the contrary. Since a deviation of the average distance to either side is undesirable, the relevant test is
+
+[H_0 : μ, =, 0.02; vs. H_a : μ, ≠, 0.02, @ α = 0.01]
+
+where μ denotes the mean distance between the holes.
+- Step 2. The sample is small and the population standard deviation is unknown. Thus the test statistic is
+
+T = (bar(x) − μ_0)/(s ∕ sqrt(n))
+
+and has the Student t-distribution with n − 1 = 4 − 1 = 3 degrees of freedom.
+- Step 3. From the data we compute bar(x) = 0.02075 and s = 0.00171]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+Find the rejection region (for the standardized test statistic) for each hypothesis test based on the information given. The population is normally distributed.
+
+(a) H_0 : μ = 27 vs. H_a : μ < 27 @ α = 0.05 , n = 12, σ = 2.2.
+(b) H_0 : μ = 52 vs. H_a : μ ≠ 52 @ α = 0.05 , n = 6, σ unknown.
+(c) H_0 : μ = − 105 vs. H_a : μ > − 105 @ α = 0.10 , n = 24, σ unknown.
+(d) H_0 : μ = 78.8 vs. H_a : μ ≠ 78.8 @ α = 0.10 , n = 8, σ = 1.7.
+[Solution given in the book: (a) Z ≤ − 1.645
+(b) T ≤ − 2.571 or T ≥ 2.571
+(c) T ≥ 1.319
+(d) Z ≤ − 1645 or Z ≥ 1.645]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+Find the rejection region (for the standardized test statistic) for each hypothesis test based on the information given. The population is normally distributed.
+
+(a) H_0 : μ = 17 vs. H_a : μ < 17 @ α = 0.01 , n = 26, σ = 0.94.
+(b) H_0 : μ = 880 vs. H_a : μ ≠ 880 @ α = 0.01 , n = 4, σ unknown.
+(c) H_0 : μ = − 12 vs. H_a : μ > − 12 @ α = 0.05 , n = 18, σ = 1.1.
+(d) H_0 : μ = 21.1 vs. H_a : μ ≠ 21.1 @ α = 0.05 , n = 23, σ unknown.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Find the rejection region (for the standardized test statistic) for each hypothesis test based on the information given. The population is normally distributed. Identify the test as left-tailed, right-tailed, or two-tailed.
+
+(a) H_0 : μ = 141 vs. H_a : μ < 141 @ α = 0.20 , n = 29, σ unknown.
+(b) H_0 : μ = − 54 vs. H_a : μ < − 54 @ α = 0.05 , n = 15, σ = 1.9.
+(c) H_0 : μ = 98.6 vs. H_a : μ ≠ 98.6 @ α = 0.05 , n = 12, σ unknown.
+(d) H_0 : μ = 3.8 vs. H_a : μ > 3.8 @ α = 0.001 , n = 27, σ unknown.
+[Solution given in the book: (a) T ≤ − 0.855
+(b) Z ≤ − 1.645
+(c) T ≤ − 2.201 or T ≥ 2.201
+(d) T ≥ 3.435]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Find the rejection region (for the standardized test statistic) for each hypothesis test based on the information given. The population is normally distributed. Identify the test as left-tailed, right-tailed, or two-tailed.
+
+(a) H_0 : μ = − 62 vs. H_a : μ ≠ − 62 @ α = 0.005 , n = 8, σ unknown.
+(b) H_0 : μ = 73 vs. H_a : μ > 73 @ α = 0.001 , n = 22, σ unknown.
+(c) H_0 : μ = 1124 vs. H_a : μ < 1124 @ α = 0.001 , n = 21, σ unknown.
+(d) H_0 : μ = 0.12 vs. H_a : μ ≠ 0.12 @ α = 0.001 , n = 14, σ = 0.026.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+A random sample of size 20 drawn from a normal population yielded the following results: bar(x) = 49.2 , s = 1.33.
+
+(a) Test H_0 : μ = 50 vs. H_a : μ ≠ 50 @ α = 0.01 .
+(b) Estimate the observed significance of the test in part (a) and state a decision based on the p-value approach to hypothesis testing.
+[Solution given in the book: (a) T = − 2.690 , d f = 19 , − t_0.005 = − 2.861 , do not reject H_0.
+(b) 0.01 < p -value < 0.02 , α = 0.01 , do not reject H_0.]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+A random sample of size 16 drawn from a normal population yielded the following results: bar(x) = − 0.96 , s = 1.07.
+
+(a) Test H_0 : μ = 0 vs. H_a : μ < 0 @ α = 0.001 .
+(b) Estimate the observed significance of the test in part (a) and state a decision based on the p-value approach to hypothesis testing.
+
+=================== REQUEST r000652 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: Small Sample Tests for a Population Mean
+
+Learning objectives of this section:
+1. To learn how to apply the five-step test procedure for test of hypotheses concerning a population mean when the sample size is small.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+A random sample of size 8 drawn from a normal population yielded the following results: bar(x) = 289 , s = 46.
+
+(a) Test H_0 : μ = 250 vs. H_a : μ > 250 @ α = 0.05 .
+(b) Estimate the observed significance of the test in part (a) and state a decision based on the p-value approach to hypothesis testing.
+[Solution given in the book: (a) T = 2.398, d f = 7 , t_0.05 = 1.895 , reject H_0.
+(b) 0.01 < p -value < 0.025 , α = 0.05 , reject H_0.]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+A random sample of size 12 drawn from a normal population yielded the following results: bar(x) = 86.2 , s = 0.63.
+
+(a) Test H_0 : μ = 85.5 vs. H_a : μ ≠ 85.5 @ α = 0.01 .
+(b) Estimate the observed significance of the test in part (a) and state a decision based on the p-value approach to hypothesis testing.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+Researchers wish to test the efficacy of a program intended to reduce the length of labor in childbirth. The accepted mean labor time in the birth of a first child is 15.3 hours. The mean length of the labors of 13 first-time mothers in a pilot program was 8.8 hours with standard deviation 3.1 hours. Assuming a normal distribution of times of labor, test at the 10% level of significance test whether the mean labor time for all women following this program is less than 15.3 hours.
+[Solution given in the book: T = − 7.560 , d f = 12 , − t_0.10 = − 1.356 , reject H_0.]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+A dairy farm uses the somatic cell count (SCC) report on the milk it provides to a processor as one way to monitor the health of its herd. The mean SCC from five samples of raw milk was 250,000 cells per milliliter with standard deviation 37,500 cell/ml. Test whether these data provide sufficient evidence, at the 10% level of significance, to conclude that the mean SCC of all milk produced at the dairy exceeds that in the previous report, 210,250 cell/ml. Assume a normal distribution of SCC.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+Six coins of the same type are discovered at an archaeological site. If their weights on average are significantly different from 5.25 grams then it can be assumed that their provenance is not the site itself. The coins are weighed and have mean 4.73 g with sample standard deviation 0.18 g. Perform the relevant test at the 0.1% (1/10th of 1%) level of significance, assuming a normal distribution of weights of all such coins.
+[Solution given in the book: T = − 7.076 , d f = 5 , − t_0.0005 = − 6.869 , reject H_0.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+An economist wishes to determine whether people are driving less than in the past. In one region of the country the number of miles driven per household per year in the past was 18.59 thousand miles. A sample of 15 households produced a sample mean of 16.23 thousand miles for the last year, with sample standard deviation 4.06 thousand miles. Assuming a normal distribution of household driving distances per year, perform the relevant test at the 5% level of significance.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+The recommended daily allowance of iron for females aged 19–50 is 18 mg/day. A careful measurement of the daily iron intake of 15 women yielded a mean daily intake of 16.2 mg with sample standard deviation 4.7 mg.
+
+(a) Assuming that daily iron intake in women is normally distributed, perform the test that the actual mean daily intake for all women is different from 18 mg/day, at the 10% level of significance.
+(b) The sample mean is less than 18, suggesting that the actual population mean is less than 18 mg/day. Perform this test, also at the 10% level of significance. (The computation of the test statistic done in part (a) still applies here.)
+[Solution given in the book: (a) T = − 1.483 , d f = 14 , − t_0.05 = − 1.761 , do not reject H_0;
+(b) T = − 1.483 , d f = 14 , − t_0.10 = − 1.345 , reject H_0;]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+The target temperature for a hot beverage the moment it is dispensed from a vending machine is 170°F. A sample of ten randomly selected servings from a new machine undergoing a pre-shipment inspection gave mean temperature 173°F with sample standard deviation 6.3°F.
+
+(a) Assuming that temperature is normally distributed, perform the test that the mean temperature of dispensed beverages is different from 170°F, at the 10% level of significance.
+(b) The sample mean is greater than 170, suggesting that the actual population mean is greater than 170°F. Perform this test, also at the 10% level of significance. (The computation of the test statistic done in part (a) still applies here.)
+
+=================== REQUEST r000653 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: Small Sample Tests for a Population Mean
+
+Learning objectives of this section:
+1. To learn how to apply the five-step test procedure for test of hypotheses concerning a population mean when the sample size is small.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+The average number of days to complete recovery from a particular type of knee operation is 123.7 days. From his experience a physician suspects that use of a topical pain medication might be lengthening the recovery time. He randomly selects the records of seven knee surgery patients who used the topical medication. The times to total recovery were:
+
+[128, 135, 121, 142, 126, 151, 123]
+
+(a) Assuming a normal distribution of recovery times, perform the relevant test of hypotheses at the 10% level of significance.
+(b) Would the decision be the same at the 5% level of significance? Answer either by constructing a new rejection region (critical value approach) or by estimating the p-value of the test in part (a) and comparing it to α .
+[Solution given in the book: (a) T = 2.069, d f = 6 , t_0.10 = 1.44 , reject H_0;
+(b) T = 2.069, d f = 6 , t_0.05 = 1.943 , reject H_0.]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+A 24-hour advance prediction of a day’s high temperature is “unbiased” if the long-term average of the error in prediction (true high temperature minus predicted high temperature) is zero. The errors in predictions made by one meteorological station for 20 randomly selected days were:
+
+[2, 0, − 3, 1, − 2; 1, 0, − 1, 1, − 1; − 4, 1, 1, − 4, 0; − 4, − 3, − 4, 2, 2]
+
+(a) Assuming a normal distribution of errors, test the null hypothesis that the predictions are unbiased (the mean of the population of all errors is 0) versus the alternative that it is biased (the population mean is not 0), at the 1% level of significance.
+(b) Would the decision be the same at the 5% level of significance? The 10% level of significance? Answer either by constructing new rejection regions (critical value approach) or by estimating the p-value of the test in part (a) and comparing it to α .
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+Pasteurized milk may not have a standardized plate count (SPC) above 20,000 colony-forming bacteria per milliliter (cfu/ml). The mean SPC for five samples was 21,500 cfu/ml with sample standard deviation 750 cfu/ml. Test the null hypothesis that the mean SPC for this milk is 20,000 versus the alternative that it is greater than 20,000, at the 10% level of significance. Assume that the SPC follows a normal distribution.
+[Solution given in the book: T = 4.472, d f = 4 , t_0.10 = 1.533 , reject H_0.]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+One water quality standard for water that is discharged into a particular type of stream or pond is that the average daily water temperature be at most 18°C. Six samples taken throughout the day gave the data:
+
+[16.8, 21.5, 19.1, 12.8, 18.0, 20.7]
+
+The sample mean bar(x) = 18.15 exceeds 18, but perhaps this is only sampling error. Determine whether the data provide sufficient evidence, at the 10% level of significance, to conclude that the mean temperature for the entire day exceeds 18°C.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Additional Exercises)
+A calculator has a built-in algorithm for generating a random number according to the standard normal distribution. Twenty-five numbers thus generated have mean 0.15 and sample standard deviation 0.94. Test the null hypothesis that the mean of all numbers so generated is 0 versus the alternative that it is different from 0, at the 20% level of significance. Assume that the numbers do follow a normal distribution.
+[Solution given in the book: T = 0.798, d f = 24 , t_0.10 = 1.318 , do not reject H_0.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Additional Exercises)
+At every setting a high-speed packing machine delivers a product in amounts that vary from container to container with a normal distribution of standard deviation 0.12 ounce. To compare the amount delivered at the current setting to the desired amount 64.1 ounce, a quality inspector randomly selects five containers and measures the contents of each, obtaining sample mean 63.9 ounces and sample standard deviation 0.10 ounce. Test whether the data provide sufficient evidence, at the 5% level of significance, to conclude that the mean of all containers at the current setting is less than 64.1 ounces.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Additional Exercises)
+A manufacturing company receives a shipment of 1,000 bolts of nominal shear strength 4,350 lb. A quality control inspector selects five bolts at random and measures the shear strength of each. The data are:
+
+[4,320, 4,290, 4,360, 4,350, 4,320]
+
+(a) Assuming a normal distribution of shear strengths, test the null hypothesis that the mean shear strength of all bolts in the shipment is 4,350 lb versus the alternative that it is less than 4,350 lb, at the 10% level of significance.
+(b) Estimate the p-value (observed significance) of the test of part (a).
+(c) Compare the p-value found in part (b) to α = 0.10 and make a decision based on the p-value approach. Explain fully.
+[Solution given in the book: (a) T = − 1.773 , d f = 4 , − t_0.05 = − 2.132 , do not reject H_0.
+(b) 0.05 < p -value < 0.10
+(c) α = 0.05 , do not reject H_0]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Additional Exercises)
+A literary historian examines a newly discovered document possibly written by Oberon Theseus. The mean average sentence length of the surviving undisputed works of Oberon Theseus is 48.72 words. The historian counts words in sentences between five successive 101 periods in the document in question to obtain a mean average sentence length of 39.46 words with standard deviation 7.45 words. (Thus the sample size is five.)
+
+(a) Determine if these data provide sufficient evidence, at the 1% level of significance, to conclude that the mean average sentence length in the document is less than 48.72.
+(b) Estimate the p-value of the test.
+(c) Based on the answers to parts (a) and (b), state whether or not it is likely that the document was written by Oberon Theseus.
+
+=================== REQUEST r000654 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Two-Sample Problems
+Section: Comparison of Two Population Means: Paired Samples
+
+Learning objectives of this section:
+1. To learn the distinction between independent samples and paired samples.
+2. To learn how to construct a confidence interval for the difference in the means of two distinct populations using paired samples.
+3. To learn how to perform a test of hypotheses concerning the difference in the means of two distinct populations using paired samples.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 7)
+Using the data in Table 9.1 "Fuel Economy of Pairs of Vehicles" construct a point estimate and a 95% confidence interval for the difference in average fuel economy between cars operated on Type 1 gasoline and cars operated on Type 2 gasoline.
+[Solution given in the book: We have referred to the data in Table 9.1 "Fuel Economy of Pairs of Vehicles" because that is the way that the data are typically presented, but we emphasize that with paired sampling one immediately computes the differences, as given in Table 9.2 "Fuel Economy of Pairs of Vehicles", and uses the differences as the data.
+The mean and standard deviation of the differences are
+[bar(d) = (Σ d)/n = 1.3/9 = 0.1 bar(4), and, s_d = sqrt((Σ d^2 − 1/n (( Σ d ))^2)/(n − 1)) = sqrt((0.41 − 1/9 (( 1.3 ))^2)/8) = 0.1 bar(6)]
+The point estimate of μ_1 − μ_2 = μ_d is
+bar(d) = 0.14
+In words, we estimate that ]
+--- Exercise 2 (placement: worked example; group: Example 8)
+Using the data of Table 9.2 "Fuel Economy of Pairs of Vehicles" test the hypothesis that mean fuel economy for Type 1 gasoline is greater than that for Type 2 gasoline against the null hypothesis that the two formulations of gasoline yield the same mean fuel economy. Test at the 5% level of significance using the critical value approach.
+[Solution given in the book: The only part of the table that we use is the third column, the differences.
+- Step 1. Since the differences were computed in the order Type 1 mpg − Type 2 mpg , better fuel economy with Type 1 fuel corresponds to μ_d = μ_1 − μ_2 > 0 . Thus the test is
+
+[H_0 : μ_d, =, 0; vs. H_a : μ_d, >, 0, @ α = 0.05]
+
+(If the differences had been computed in the opposite order then the alternative hypotheses would have been H_a : μ_d < 0 . )
+- Step 2. Since the sampling is in pairs the test statistic is
+
+T = (bar(d) − D_0)/(s_d ∕ sqrt(n))
+- Step 3. We have already computed bar(d) and s_d in the previous exa]
+--- Exercise 3 (placement: worked example; group: Example 9)
+Perform the test of Note 9.20 "Example 8" using the p-value approach.
+[Solution given in the book: The first three steps are identical to those in Note 9.20 "Example 8".
+- Step 4. Because the test is one-tailed the observed significance or p-value of the test is just the area of the right tail of Student’s t-distribution, with 8 degrees of freedom, that is cut off by the test statistic T = 2.600. We can only approximate this number. Looking in the row of Figure 12.3 "Critical Values of " headed d f = 8 , the number 2.600 is between the numbers 2.306 and 2.896, corresponding to t_0.025 and t_0.010.
+
+The area cut off by t = 2.306 is 0.025 and the area cut off by t = 2.896 is 0.010. Since 2.60]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: In all exercises for this section assume that the population of differences is normal.
+Use the following paired sample data for this exercise.
+
+[Population 1, 35, 32, 35, 35, 36, 35, 36; Population 2, 28, 26, 27, 26, 29, 27, 29]
+
+(a) Compute bar(d) and s_d.
+(b) Give a point estimate for μ_1 − μ_2 = μ_d .
+(c) Construct the 95% confidence interval for μ_1 − μ_2 = μ_d from these data.
+(d) Test, at the 10% level of significance, the hypothesis that μ_1 − μ_2 > 7 as an alternative to the null hypothesis that μ_1 − μ_2 = 7 .
+[Solution given in the book: (a) bar(d) = 7.4286 , s_d = 0.9759 ,
+(b) bar(d) = 7.4286 ,
+(c) ( 6 . 53,8 . 33 ) ,
+(d) T = 1.162, d f = 6 , t_0.10 = 1.44 , do not reject H_0]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: In all exercises for this section assume that the population of differences is normal.
+Use the following paired sample data for this exercise.
+
+[Population 1, 103, 127, 96, 110; Population 2, 81, 106, 73, 88]
+[Population 1, 90, 118, 130, 106; Population 2, 70, 95, 109, 83]
+
+(a) Compute bar(d) and s_d.
+(b) Give a point estimate for μ_1 − μ_2 = μ_d .
+(c) Construct the 90% confidence interval for μ_1 − μ_2 = μ_d from these data.
+(d) Test, at the 1% level of significance, the hypothesis that μ_1 − μ_2 < 24 as an alternative to the null hypothesis that μ_1 − μ_2 = 24 .
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: In all exercises for this section assume that the population of differences is normal.
+Use the following paired sample data for this exercise.
+
+[Population 1, 40, 27, 55, 34; Population 2, 53, 42, 68, 50]
+
+(a) Compute bar(d) and s_d.
+(b) Give a point estimate for μ_1 − μ_2 = μ_d .
+(c) Construct the 99% confidence interval for μ_1 − μ_2 = μ_d from these data.
+(d) Test, at the 10% level of significance, the hypothesis that μ_1 − μ_2 ≠ − 12 as an alternative to the null hypothesis that μ_1 − μ_2 = − 12 .
+[Solution given in the book: (a) bar(d) = − 14.25 , s_d = 1.5 ,
+(b) bar(d) = − 14.25 ,
+(c) ( − 18.63 , − 9.87 ) ,
+(d) T = − 3.000 , d f = 3 , ± t_0.05 = ± 2.353 , reject H_0]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: In all exercises for this section assume that the population of differences is normal.
+Use the following paired sample data for this exercise.
+
+[Population 1, 196, 165, 181, 201, 190; Population 2, 212, 182, 199, 210, 205]
+
+(a) Compute bar(d) and s_d.
+(b) Give a point estimate for μ_1 − μ_2 = μ_d .
+(c) Construct the 98% confidence interval for μ_1 − μ_2 = μ_d from these data.
+(d) Test, at the 2% level of significance, the hypothesis that μ_1 − μ_2 ≠ − 20 as an alternative to the null hypothesis that μ_1 − μ_2 = − 20 .
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+Each of five laboratory mice was released into a maze twice. The five pairs of times to escape were:
+
+Mouse | 1 | 2 | 3 | 4 | 5
+
+First release | 129 | 89 | 136 | 163 | 118
+
+Second release | 113 | 97 | 139 | 85 | 75
+
+(a) Compute bar(d) and s_d.
+(b) Give a point estimate for μ_1 − μ_2 = μ_d .
+(c) Construct the 90% confidence interval for μ_1 − μ_2 = μ_d from these data.
+(d) Test, at the 10% level of significance, the hypothesis that it takes mice less time to run the maze on the second trial, on average.
+[Solution given in the book: (a) bar(d) = 25.2 , s_d = 35.6609 ,
+(b) 25.2,
+(c) 25.2 ± 34.0
+(d) T = 1.580, d f = 4 , t_0.10 = 1.533 , reject H_0 (takes less time)]
+
+=================== REQUEST r000655 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Two-Sample Problems
+Section: Comparison of Two Population Means: Paired Samples
+
+Learning objectives of this section:
+1. To learn the distinction between independent samples and paired samples.
+2. To learn how to construct a confidence interval for the difference in the means of two distinct populations using paired samples.
+3. To learn how to perform a test of hypotheses concerning the difference in the means of two distinct populations using paired samples.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+Eight golfers were asked to submit their latest scores on their favorite golf courses. These golfers were each given a set of newly designed clubs. After playing with the new clubs for a few months, the golfers were again asked to submit their latest scores on the same golf courses. The results are summarized below.
+
+Golfer | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
+
+Own clubs | 77 | 80 | 69 | 73 | 73 | 72 | 75 | 77
+
+New clubs | 72 | 81 | 68 | 73 | 75 | 70 | 73 | 75
+
+(a) Compute bar(d) and s_d.
+(b) Give a point estimate for μ_1 − μ_2 = μ_d .
+(c) Construct the 99% confidence interval for μ_1 − μ_2 = μ_d from these data.
+(d) Test, at the 1% level of significance, the hypothesis that on average golf scores are lower with the new clubs.
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+A neighborhood home owners association suspects that the recent appraisal values of the houses in the neighborhood conducted by the county government for taxation purposes is too high. It hired a private company to appraise the values of ten houses in the neighborhood. The results, in thousands of dollars, are
+
+House | County Government | Private Company
+
+1 | 217 | 219
+
+2 | 350 | 338
+
+3 | 296 | 291
+
+4 | 237 | 237
+
+5 | 237 | 235
+
+6 | 272 | 269
+
+7 | 257 | 239
+
+8 | 277 | 275
+
+9 | 312 | 320
+
+10 | 335 | 335
+
+(a) Give a point estimate for the difference between the mean private appraisal of all such homes and the government appraisal of all such homes.
+(b) Construct the 99% confidence interval based on these data for the difference.
+(c) Test, at the 1% level of significance, the hypothesis that appraised values by the county government of all such houses is greater than the appraised values by the private appraisal company.
+[Solution given in the book: (a) 3.2,
+(b) 3.2 ± 7.5
+(c) T = 1.392, d f = 9 , t_0.10 = 2.821 , do not reject H_0 (government appraisals not higher)]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+In order to cut costs a wine producer is considering using duo or 1 + 1 corks in place of full natural wood corks, but is concerned that it could affect buyers’s perception of the quality of the wine. The wine producer shipped eight pairs of bottles of its best young wines to eight wine experts. Each pair includes one bottle with a natural wood cork and one with a duo cork. The experts are asked to rate the wines on a one to ten scale, higher numbers corresponding to higher quality. The results are:
+
+Wine Expert | Duo Cork | Wood Cork
+
+1 | 8.5 | 8.5
+
+2 | 8.0 | 8.5
+
+3 | 6.5 | 8.0
+
+4 | 7.5 | 8.5
+
+5 | 8.0 | 7.5
+
+6 | 8.0 | 8.0
+
+7 | 9.0 | 9.0
+
+8 | 7.0 | 7.5
+
+(a) Give a point estimate for the difference between the mean ratings of the wine when bottled are sealed with different kinds of corks.
+(b) Construct the 90% confidence interval based on these data for the difference.
+(c) Test, at the 10% level of significance, the hypothesis that on the average duo corks decrease the rating of the wine.
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+Engineers at a tire manufacturing corporation wish to test a new tire material for increased durability. To test the tires under realistic road conditions, new front tires are mounted on each of 11 company cars, one tire made with a production material and the other with the experimental material. After a fixed period the 11 pairs were measured for wear. The amount of wear for each tire (in mm) is shown in the table:
+
+Car | Production | Experimental
+
+1 | 5.1 | 5.0
+
+2 | 6.5 | 6.5
+
+3 | 3.6 | 3.1
+
+4 | 3.5 | 3.7
+
+5 | 5.7 | 4.5
+
+6 | 5.0 | 4.1
+
+7 | 6.4 | 5.3
+
+8 | 4.7 | 2.6
+
+9 | 3.2 | 3.0
+
+10 | 3.5 | 3.5
+
+11 | 6.4 | 5.1
+
+(a) Give a point estimate for the difference in mean wear.
+(b) Construct the 99% confidence interval for the difference based on these data.
+(c) Test, at the 1% level of significance, the hypothesis that the mean wear with the experimental material is less than that for the production material.
+[Solution given in the book: (a) 0.65,
+(b) 0.65 ± 0.69 ,
+(c) T = 3.014, d f = 10 , t_0.01 = 2.764 , reject H_0 (experimental material wears less)]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+A marriage counselor administered a test designed to measure overall contentment to 30 randomly selected married couples. The scores for each couple are given below. A higher number corresponds to greater contentment or happiness.
+
+Couple | Husband | Wife
+
+1 | 47 | 44
+
+2 | 44 | 46
+
+3 | 49 | 44
+
+4 | 53 | 44
+
+5 | 42 | 43
+
+6 | 45 | 45
+
+7 | 48 | 47
+
+8 | 45 | 44
+
+9 | 52 | 44
+
+10 | 47 | 42
+
+11 | 40 | 34
+
+12 | 45 | 42
+
+13 | 40 | 43
+
+14 | 46 | 41
+
+15 | 47 | 45
+
+16 | 46 | 45
+
+17 | 46 | 41
+
+18 | 46 | 41
+
+19 | 44 | 45
+
+20 | 45 | 43
+
+21 | 48 | 38
+
+22 | 42 | 46
+
+23 | 50 | 44
+
+24 | 46 | 51
+
+25 | 43 | 45
+
+26 | 50 | 40
+
+27 | 46 | 46
+
+28 | 42 | 41
+
+29 | 51 | 41
+
+30 | 46 | 47
+
+(a) Test, at the 1% level of significance, the hypothesis that on average men and women are not equally happy in marriage.
+(b) Test, at the 1% level of significance, the hypothesis that on average men are happier than women in marriage.
+--- Exercise 6 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 5 lists the scores for 25 randomly selected students on practice SAT reading tests before and after taking a two-week SAT preparation course. Denote the population of all students who have taken the course as Population 1 and the population of all students who have not taken the course as Population 2.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data5.xls
+
+(a) Compute the 25 differences in the order after − before , their mean bar(d) , and their sample standard deviation s_d.
+(b) Give a point estimate for μ_d = μ_1 − μ_2 , the difference in the mean score of all students who have taken the course and the mean score of all who have not.
+(c) Construct a 98% confidence interval for μ_d .
+(d) Test, at the 1% level of significance, the hypothesis that the mean SAT score increases by at least ten points by taking the two-week preparation course.
+[Solution given in the book: (a) bar(d) = 16.68 and s_d = 10.77
+(b) bar(d) = 16.68
+(c) ( 11 . 31,22 . 05 )
+(d) H_0 : μ_1 − μ_2 = 10 vs. H_a : μ_1 − μ_2 > 10 . Test Statistic: T = 3.1014. d . f . = 24 . Rejection Region: [ 2.492 , ∞ ) . Decision: Reject H_0.]
+--- Exercise 7 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 12 lists the scores on one round for 75 randomly selected members at a golf course, first using their own original clubs, then two months later after using new clubs with an experimental design. Denote the population of all golfers using their own original clubs as Population 1 and the population of all golfers using the new style clubs as Population 2.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data12.xls
+
+(a) Compute the 75 differences in the order original clubs − new clubs , their mean bar(d) , and their sample standard deviation s_d.
+(b) Give a point estimate for μ_d = μ_1 − μ_2 , the difference in the mean score of all golfers using their original clubs and the mean score of all golfers using the new kind of clubs.
+(c) Construct a 90% confidence interval for μ_d .
+(d) Test, at the 1% level of significance, the hypothesis that the mean golf score decreases by at least one stroke by using the new kind of clubs.
+--- Exercise 8 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Consider the previous problem again. Since the data set is so large, it is reasonable to use the standard normal distribution instead of Student’s t-distribution with 74 degrees of freedom.
+
+(a) Construct a 90% confidence interval for μ_d using the standard normal distribution, meaning that the formula is bar(d) ± z_(α ∕ 2) s_d/(sqrt(n)) . (The computations done in part (a) of the previous problem still apply and need not be redone.) How does the result obtained here compare to the result obtained in part (c) of the previous problem?
+(b) Test, at the 1% level of significance, the hypothesis that the mean golf score decreases by at least one stroke by using the new kind of clubs, using the standard normal distribution. (All the work done in part (d) of the previous problem applies, except the critical value is now z_α instead of t_α (or the p-value can be computed exactly instead of only approximated, if you used the p-value approach).) How does the result obtained here compare to the result obtained in part (c) of the previous problem?
+(c) Construct the 99% confidence intervals for μ_d using both the t - and z - distributions. How much difference is there in the results now?
+[Solution given in the book: (a) ( 1 . 6266,2 . 6401 ) . Endpoints change in the third deciaml place.
+(b) H_0 : μ_1 − μ_2 = 1 vs. H_a : μ_1 − μ_2 > 1 . Test Statistic: Z = 3.6791. Rejection Region: [ 2.33 , ∞ ) . Decision: Reject H_0. The decision is the same as in the previous problem.
+(c) Using the t − distribution, ( 1 . 3188,2 . 9478 ) . Using the z − distribution, ( 1 . 3401,2 . 9266 ) . There is a difference.]
+
+=================== REQUEST r000656 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: Linear Relationships Between Variables
+
+Learning objectives of this section:
+1. To learn what it means for two variables to exhibit a relationship that is close to linear but which contains an element of randomness.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+A line has equation y = 0.5 x + 2 .
+
+(a) Pick five distinct x-values, use the equation to compute the corresponding y-values, and plot the five points obtained.
+(b) Give the value of the slope of the line; give the value of the y-intercept.
+[Solution given in the book: (a) Answers vary.
+(b) Slope m = 0.5 ; y-intercept b = 2 .]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+A line has equation y = x − 0.5 .
+
+(a) Pick five distinct x-values, use the equation to compute the corresponding y-values, and plot the five points obtained.
+(b) Give the value of the slope of the line; give the value of the y-intercept.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+A line has equation y = − 2 x + 4 .
+
+(a) Pick five distinct x-values, use the equation to compute the corresponding y-values, and plot the five points obtained.
+(b) Give the value of the slope of the line; give the value of the y-intercept.
+[Solution given in the book: (a) Answers vary.
+(b) Slope m = − 2 ; y-intercept b = 4 .]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+A line has equation y = − 1.5 x + 1 .
+
+(a) Pick five distinct x-values, use the equation to compute the corresponding y-values, and plot the five points obtained.
+(b) Give the value of the slope of the line; give the value of the y-intercept.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Based on the information given about a line, determine how y will change (increase, decrease, or stay the same) when x is increased, and explain. In some cases it might be impossible to tell from the information given.
+
+(a) The slope is positive.
+(b) The y-intercept is positive.
+(c) The slope is zero.
+[Solution given in the book: (a) y increases.
+(b) Impossible to tell.
+(c) y does not change.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Based on the information given about a line, determine how y will change (increase, decrease, or stay the same) when x is increased, and explain. In some cases it might be impossible to tell from the information given.
+
+(a) The y-intercept is negative.
+(b) The y-intercept is zero.
+(c) The slope is negative.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+A data set consists of eight ( x , y ) pairs of numbers:
+
+[( 0,12 ), ( 4,16 ), ( 8,22 ), ( 15,28 ); ( 2,15 ), ( 5,14 ), ( 13,24 ), ( 20,30 )]
+
+(a) Plot the data in a scatter diagram.
+(b) Based on the plot, explain whether the relationship between x and y appears to be deterministic or to involve randomness.
+(c) Based on the plot, explain whether the relationship between x and y appears to be linear or not linear.
+[Solution given in the book: (a) Scatter diagram needed.
+(b) Involves randomness.
+(c) Linear.]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+A data set consists of ten ( x , y ) pairs of numbers:
+
+[( 3,20 ), ( 6,9 ), ( 11,0 ), ( 14,1 ), ( 18,9 ); ( 5,13 ), ( 8,4 ), ( 12,0 ), ( 17,6 ), ( 20,16 )]
+
+(a) Plot the data in a scatter diagram.
+(b) Based on the plot, explain whether the relationship between x and y appears to be deterministic or to involve randomness.
+(c) Based on the plot, explain whether the relationship between x and y appears to be linear or not linear.
+
+=================== REQUEST r000657 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: Linear Relationships Between Variables
+
+Learning objectives of this section:
+1. To learn what it means for two variables to exhibit a relationship that is close to linear but which contains an element of randomness.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+A data set consists of nine ( x , y ) pairs of numbers:
+
+[( 8,16 ), ( 10,4 ), ( 12,0 ), ( 14,4 ), ( 16,16 ); ( 9,9 ), ( 11,1 ), ( 13,1 ), ( 15,9 ), ]
+
+(a) Plot the data in a scatter diagram.
+(b) Based on the plot, explain whether the relationship between x and y appears to be deterministic or to involve randomness.
+(c) Based on the plot, explain whether the relationship between x and y appears to be linear or not linear.
+[Solution given in the book: (a) Scatter diagram needed.
+(b) Deterministic.
+(c) Not linear.]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+A data set consists of five ( x , y ) pairs of numbers:
+
+( 0,1 ) ( 2,5 ) ( 3,7 ) ( 5,11 ) ( 8,17 )
+
+(a) Plot the data in a scatter diagram.
+(b) Based on the plot, explain whether the relationship between x and y appears to be deterministic or to involve randomness.
+(c) Based on the plot, explain whether the relationship between x and y appears to be linear or not linear.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+At 60°F a particular blend of automotive gasoline weights 6.17 lb/gal. The weight y of gasoline on a tank truck that is loaded with x gallons of gasoline is given by the linear equation
+
+y = 6.17 x
+
+(a) Explain whether the relationship between the weight y and the amount x of gasoline is deterministic or contains an element of randomness.
+(b) Predict the weight of gasoline on a tank truck that has just been loaded with 6,750 gallons of gasoline.
+[Solution given in the book: (a) Deterministic.
+(b) 41,647.5 pounds.]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+The rate for renting a motor scooter for one day at a beach resort area is $25 plus 30 cents for each mile the scooter is driven. The total cost y in dollars for renting a scooter and driving it x miles is
+
+y = 0.30 x + 25
+
+(a) Explain whether the relationship between the cost y of renting the scooter for a day and the distance x that the scooter is driven that day is deterministic or contains an element of randomness.
+(b) A person intends to rent a scooter one day for a trip to an attraction 17 miles away. Assuming that the total distance the scooter is driven is 34 miles, predict the cost of the rental.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+The pricing schedule for labor on a service call by an elevator repair company is $150 plus $50 per hour on site.
+
+(a) Write down the linear equation that relates the labor cost y to the number of hours x that the repairman is on site.
+(b) Calculate the labor cost for a service call that lasts 2.5 hours.
+[Solution given in the book: (a) y = 50 x + 150 .
+(b) b. $275.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+The cost of a telephone call made through a leased line service is 2.5 cents per minute.
+
+(a) Write down the linear equation that relates the cost y (in cents) of a call to its length x.
+(b) Calculate the cost of a call that lasts 23 minutes.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 1 lists the SAT scores and GPAs of 1,000 students. Plot the scatter diagram with SAT score as the independent variable (x) and GPA as the dependent variable (y). Comment on the appearance and strength of any linear trend.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data1.xls
+[Solution given in the book: There appears to a hint of some positive correlation.]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 12 lists the golf scores on one round of golf for 75 golfers first using their own original clubs, then using clubs of a new, experimental design (after two months of familiarization with the new clubs). Plot the scatter diagram with golf score using the original clubs as the independent variable (x) and golf score using the new clubs as the dependent variable (y). Comment on the appearance and strength of any linear trend.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data12.xls
+
+=================== REQUEST r000658 (1 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: Linear Relationships Between Variables
+
+Learning objectives of this section:
+1. To learn what it means for two variables to exhibit a relationship that is close to linear but which contains an element of randomness.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Large Data Set Exercises)
+Large Data Set 13 records the number of bidders and sales price of a particular type of antique grandfather clock at 60 auctions. Plot the scatter diagram with the number of bidders at the auction as the independent variable (x) and the sales price as the dependent variable (y). Comment on the appearance and strength of any linear trend.
+
+http://www.gone.2012books.lardbucket.org/sites/all/files/data13.xls
+[Solution given in the book: There appears to be clear positive correlation.]
+
+=================== REQUEST r000659 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: The Least Squares Regression Line
+
+Learning objectives of this section:
+1. To learn how to measure how well a straight line fits a collection of data.
+2. To learn how to construct the least squares regression line, the straight line that best fits a collection of data.
+3. To learn the meaning of the slope of the least squares regression line.
+4. To learn how to use the least squares regression line to estimate the response variable y in terms of the predictor variable x.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 2)
+Find the least squares regression line for the five-point data set
+[x, 2, 2, 6, 8, 10; y, 0, 1, 2, 3, 3]
+and verify that it fits the data better than the line hat(y) = 1/2 x − 1 considered in Section 10.4.1 "Goodness of Fit of a Straight Line to Data".
+[Solution given in the book: In actual practice computation of the regression line is done using a statistical computation package. In order to clarify the meaning of the formulas we display the computations in tabular form.
+| x | y | x^2 | x y
+
+| 2 | 0 | 4 | 0
+
+| 2 | 1 | 4 | 2
+
+| 6 | 2 | 36 | 12
+
+| 8 | 3 | 64 | 24
+
+| 10 | 3 | 100 | 30
+
+Σ | 28 | 9 | 208 | 68
+In the last line of the table we have the sum of the numbers in each column. Using them we compute:
+[S S_(x x), = Σ^(​) x^2 − 1/n (( Σ^(​) x ))^2 = 208 − 1/5 (( 28 ))^2 = 51.2; S S_(x y), = Σ^(​) x y − 1/n ( Σ^(​) x ) ( Σ^(​) y ) = 68 − 1/5 ( 28 ) ( 9 ) = 17.6; bar(x)]
+--- Exercise 2 (placement: worked example; group: Example 3)
+Table 10.3 "Data on Age and Value of Used Automobiles of a Specific Make and Model" shows the age in years and the retail value in thousands of dollars of a random sample of ten automobiles of the same make and model.
+(a) Construct the scatter diagram.
+(b) Compute the linear correlation coefficient r. Interpret its value in the context of the problem.
+(c) Compute the least squares regression line. Plot it on the scatter diagram.
+(d) Interpret the meaning of the slope of the least squares regression line in the context of the problem.
+(e) Suppose a four-year-old automobile of this make and model is selected at random. Use the regression equation to predict its retail value.
+(f) Suppose a 20-year-old automobile of this make and model is selected at random. Use the regression equation to predict its retail value. Interpret the result.
+(g) Comment on the validity of using the regression equation to predict the price of a brand new automobile of this make and model.
+Table 10.3 Data on Age and Value of Used Automobiles of a Specific Make and Model
+
+x | 2 | 3 | 3 | 3 | 4 | 4 | 5 | 5 | 5 | 6
+
+y | 28.7 | 24.8 | 26.0 | 30.5 | 23.8 | 24.6 | 23.8 | 20.4 | 21.6 | 22.1
+[Solution given in the book: (a) The scatter diagram is shown in Figure 10.7 "Scatter Diagram for Age and Value of Used Automobiles".
+Figure 10.7 Scatter Diagram for Age and Value of Used Automobiles
+
+[image]
+(a) We must first compute S S_(x x) , S S_(x y) , S S_(y y) , which means computing Σ x , Σ y , Σ x^2 , Σ y^2 , and Σ x y . Using a computing device we obtain
+
+Σ^(​) x = 40 Σ^(​) y = 246.3 Σ^(​) x^2 = 174 Σ^(​) y^2 = 6154.15 Σ^(​) x y = 956.5
+
+Thus
+
+[S S_(x x), = Σ^(​) x^2 − 1/n (( Σ^(​) x ))^2 = 174 − 1/10 (( 40 ))^2 = 14; S S_(x y), = Σ^(​) x y − 1/n ( Σ^(​) x ) ( Σ^(​) y ) = 956.5 − 1/10 ( 40 ) ( 246.3 ) = − 28.7;]
+--- Exercise 3 (placement: worked example; group: Example 4)
+Find the sum of the squared errors S S E for the least squares regression line for the five-point data set
+[x, 2, 2, 6, 8, 10; y, 0, 1, 2, 3, 3]
+Do so in two ways:
+(a) using the definition Σ (( y − hat(y) ))^2 ;
+(b) using the formula S S E = S S_(y y) − (hat(β))_1 S S_(x y) .
+[Solution given in the book: (a) The least squares regression line was computed in Note 10.18 "Example 2" and is hat(y) = 0.34375 x − 0.125 . S S E was found at the end of that example using the definition Σ (( y − hat(y) ))^2 . The computations were tabulated in Table 10.2 "The Errors in Fitting Data with the Least Squares Regression Line". S S E is the sum of the numbers in the last column, which is 0.75.
+(b) The numbers S S_(x y) and (hat(β))_1 were already computed in Note 10.18 "Example 2" in the process of finding the least squares regression line. So was the number Σ y = 9 . We must compute S S_(y y) . To do so it ]
+--- Exercise 4 (placement: worked example; group: Example 5)
+Find the sum of the squared errors S S E for the least squares regression line for the data set, presented in Table 10.3 "Data on Age and Value of Used Automobiles of a Specific Make and Model", on age and values of used vehicles in Note 10.19 "Example 3".
+[Solution given in the book: From Note 10.19 "Example 3" we already know that
+S S_(x y) = − 28.7 , (hat(β))_1 = − 2.05 , and Σ y = 246.3
+To compute S S_(y y) we first compute
+Σ y^2 = 28.7^2 + 24.8^2 + 26.0^2 + 30.5^2 + 23.8^2 + 24.6^2 + 23.8^2 + 20.4^2 + 21.6^2 + 22.1^2 = 6154.15
+Then
+S S_(y y) = Σ y^2 − 1/n (( Σ y ))^2 = 6154.15 − 1/10 (( 246.3 ))^2 = 87.781
+Therefore
+S S E = S S_(y y) − (hat(β))_1 S S_(x y) = 87.781 − ( − 2.05 ) ( − 28.7 ) = 28.946]
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient".
+Compute the least squares regression line for the data in Exercise 1 of Section 10.2 "The Linear Correlation Coefficient".
+[Solution given in the book: hat(y) = 0.743 x + 2.675]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient".
+Compute the least squares regression line for the data in Exercise 2 of Section 10.2 "The Linear Correlation Coefficient".
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient".
+Compute the least squares regression line for the data in Exercise 3 of Section 10.2 "The Linear Correlation Coefficient".
+[Solution given in the book: hat(y) = − 0.610 x + 4.082]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient".
+Compute the least squares regression line for the data in Exercise 4 of Section 10.2 "The Linear Correlation Coefficient".
+
+=================== REQUEST r000660 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: The Least Squares Regression Line
+
+Learning objectives of this section:
+1. To learn how to measure how well a straight line fits a collection of data.
+2. To learn how to construct the least squares regression line, the straight line that best fits a collection of data.
+3. To learn the meaning of the slope of the least squares regression line.
+4. To learn how to use the least squares regression line to estimate the response variable y in terms of the predictor variable x.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient".
+For the data in Exercise 5 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) Compute the sum of the squared errors S S E using the definition Σ (( y − hat(y) ))^2 .
+(c) Compute the sum of the squared errors S S E using the formula S S E = S S_(y y) − (hat(β))_1 S S_(x y) .
+[Solution given in the book: hat(y) = 0.625 x + 1.25 , S S E = 5]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient".
+For the data in Exercise 6 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) Compute the sum of the squared errors S S E using the definition Σ (( y − hat(y) ))^2 .
+(c) Compute the sum of the squared errors S S E using the formula S S E = S S_(y y) − (hat(β))_1 S S_(x y) .
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient".
+Compute the least squares regression line for the data in Exercise 7 of Section 10.2 "The Linear Correlation Coefficient".
+[Solution given in the book: hat(y) = 0.6 x + 1.8]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient".
+Compute the least squares regression line for the data in Exercise 8 of Section 10.2 "The Linear Correlation Coefficient".
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient".
+For the data in Exercise 9 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) Can you compute the sum of the squared errors S S E using the definition Σ (( y − hat(y) ))^2 ? Explain.
+(c) Compute the sum of the squared errors S S E using the formula S S E = S S_(y y) − (hat(β))_1 S S_(x y) .
+[Solution given in the book: hat(y) = − 1.45 x + 2.4 , S S E = 50.25 (cannot use the definition to compute)]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Shared instruction: For the Basic and Application exercises in this section use the computations that were done for the exercises with the same number in Section 10.2 "The Linear Correlation Coefficient".
+For the data in Exercise 10 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) Can you compute the sum of the squared errors S S E using the definition Σ (( y − hat(y) ))^2 ? Explain.
+(c) Compute the sum of the squared errors S S E using the formula S S E = S S_(y y) − (hat(β))_1 S S_(x y) .
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 11 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) On average, how many new words does a child from 13 to 18 months old learn each month? Explain.
+(c) Estimate the average vocabulary of all 16-month-old children.
+[Solution given in the book: (a) hat(y) = 4.848 x − 56 ,
+(b) 4.8,
+(c) 21.6]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 12 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) On average, how many additional feet are added to the braking distance for each additional 100 pounds of weight? Explain.
+(c) Estimate the average braking distance of all cars weighing 3,000 pounds.
+
+=================== REQUEST r000661 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Correlation and Regression
+Section: The Least Squares Regression Line
+
+Learning objectives of this section:
+1. To learn how to measure how well a straight line fits a collection of data.
+2. To learn how to construct the least squares regression line, the straight line that best fits a collection of data.
+3. To learn the meaning of the slope of the least squares regression line.
+4. To learn how to use the least squares regression line to estimate the response variable y in terms of the predictor variable x.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 13 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) Estimate the average resting heart rate of all 40-year-old men.
+(c) Estimate the average resting heart rate of all newborn baby boys. Comment on the validity of the estimate.
+[Solution given in the book: (a) hat(y) = 0.114 x + 69.222 ,
+(b) 73.8,
+(c) 69.2, invalid extrapolation]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 14 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) Estimate the average wave height when the wind is blowing at 10 miles per hour.
+(c) Estimate the average wave height when there is no wind blowing. Comment on the validity of the estimate.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 15 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) On average, for each additional thousand dollars spent on advertising, how does revenue change? Explain.
+(c) Estimate the revenue if $2,500 is spent on advertising next year.
+[Solution given in the book: (a) hat(y) = 42.024 x + 119.502 ,
+(b) increases by $42,024,
+(c) $224,562]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 16 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) On average, for each additional inch of height of two-year-old girl, what is the change in the adult height? Explain.
+(c) Predict the adult height of a two-year-old girl who is 33 inches tall.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 17 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) Compute S S E using the formula S S E = S S_(y y) − (hat(β))_1 S S_(x y) .
+(c) Estimate the average final exam score of all students whose course average just before the exam is 85.
+[Solution given in the book: (a) hat(y) = 1.045 x − 8.527 ,
+(b) 2151.93367,
+(c) 80.3]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 18 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) Compute S S E using the formula S S E = S S_(y y) − (hat(β))_1 S S_(x y) .
+(c) Estimate the number of acres that would be harvested if 90 million acres of corn were planted.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 19 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) Interpret the value of the slope of the least squares regression line in the context of the problem.
+(c) Estimate the average concentration of the active ingredient in the blood in men after consuming 1 ounce of the medication.
+[Solution given in the book: (a) hat(y) = 0.043 x + 0.001 ,
+(b) For each additional ounce of medication consumed blood concentration of the active ingredient increases by 0.043 %,
+(c) 0.044%]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+For the data in Exercise 20 of Section 10.2 "The Linear Correlation Coefficient"
+
+(a) Compute the least squares regression line.
+(b) Interpret the value of the slope of the least squares regression line in the context of the problem.
+(c) Estimate the age of an oak tree whose girth five feet off the ground is 92 inches.

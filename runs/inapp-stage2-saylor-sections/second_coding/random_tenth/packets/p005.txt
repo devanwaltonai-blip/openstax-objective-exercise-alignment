@@ -1,0 +1,191 @@
+PACKET p005.txt: 6 requests, 27 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000116 (8 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Introduction: What Is Literary Theory and Why Should I Care?
+Section: Introducing an Academic Argument
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the kinds of questions that literary theories attempt to answer.
+2. Explore the relevance of literary theory to undergraduate studies.
+3. Review the steps of the writing process.
+4. Develop a plan for engaging with the writing process in a literature class.
+5. Summarize the elements of effective academic argument.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+As you work through this text, these process descriptions will make more sense if you’ve read the literary work under discussion. For this section, you should read Washington Irving’s short story “The Legend of Sleepy Hollow.” Our discussion of student research and writing will reveal important plot details that you may want to discover on your own first. You can read this as an e-text provided by the University of Virginia (http://etext.lib.virginia.edu/etcbin/toccer-new2?id=IrvLege.sgm&images=images/modeng&data=/texts/english/modeng/parsed&tag=public&part=1&division=div1).
+
+You can also listen to a free audiobook of “The Legend of Sleepy Hollow” at Librivox (http://librivox.org/the-legend-of-sleepy-hollow-by-washington-irving).
+--- Exercise 2 (placement: in text check; group: Your Process)
+Shared instruction: After you finish Monica’s introduction, jot down the answer to these questions:
+How does this introduction entice you to read on? What lines grab your attention? Can you articulate why they do?
+--- Exercise 3 (placement: in text check; group: Your Process)
+Shared instruction: After you finish Monica’s introduction, jot down the answer to these questions:
+Are any of the statements overly strong? “Must” we read the story in this particular way to understand it? Are there ways to tone down the language?
+--- Exercise 4 (placement: in text check; group: Your Process)
+Shared instruction: After you finish Monica’s introduction, jot down the answer to these questions:
+What do you think will come next in this paper? You have just read “The Legend of Sleepy Hollow”—are there details from the story that you think Monica will cite in the longer paper?
+--- Exercise 5 (placement: in text check; group: Your Process)
+Shared instruction: The University of Virginia provides a number of free modules to help college writers understand the parts of argument we discuss here. To better understand the parts of an effective introduction, you might work through the following modules:
+“Problem Frames Start Here”: http://redschoolhouse.org/drupal/?q=problem-frames/motivate/LRSintheWild.
+--- Exercise 6 (placement: in text check; group: Your Process)
+Shared instruction: The University of Virginia provides a number of free modules to help college writers understand the parts of argument we discuss here. To better understand the parts of an effective introduction, you might work through the following modules:
+“Problem Frame Elements”: http://redschoolhouse.org/drupal/?q=problem-frames/frame/LRSintheWild.
+--- Exercise 7 (placement: in text check; group: Your Process)
+Shared instruction: The University of Virginia provides a number of free modules to help college writers understand the parts of argument we discuss here. To better understand the parts of an effective introduction, you might work through the following modules:
+“State the Consequences of a Conceptual Problem by Answering ‘So What?’”: http://redschoolhouse.org/drupal/?q=problem-frames/consequences/LRSintheWild.
+--- Exercise 8 (placement: in text check; group: Your Process)
+You can practice developing an effective subclaim using the module “Build Your Argument around a Significant Claim” (http://redschoolhouse.org/drupal/?q=claims/significant/LRSintheWild).
+
+=================== REQUEST r000117 (3 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Introduction: What Is Literary Theory and Why Should I Care?
+Section: Introducing an Academic Argument
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the kinds of questions that literary theories attempt to answer.
+2. Explore the relevance of literary theory to undergraduate studies.
+3. Review the steps of the writing process.
+4. Develop a plan for engaging with the writing process in a literature class.
+5. Summarize the elements of effective academic argument.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+Choose a literary work to analyze, preferably a short story or short lyric poem.
+--- Exercise 2 (placement: in text check; group: Your Process)
+Develop a working thesis that makes a claim about the work, knowing that this thesis claim may be revised.
+--- Exercise 3 (placement: in text check; group: Your Process)
+Create an informal outline that highlights the major stages of your argument—the evidence that you will use to support your thesis claim.
+
+=================== REQUEST r000118 (2 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Form: Developing the Foundations of Close Reading
+Section: Close Reading Strategies: A Process Approach
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the theory of New Criticism as the foundation for close reading.
+2. Apply the New Critical methodology to works of literature.
+3. Engage in the writing process of a peer writer, including peer review.
+4. Review and evaluate a variety of New Critical papers by peer writers.
+5. Draft and revise a New Critical paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+Have you partaken in peer review before? Describe this experience.
+--- Exercise 2 (placement: in text check; group: Your Process)
+Do you regularly get feedback from others on your writing (no matter for which class)? Why or why not?
+
+=================== REQUEST r000119 (8 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Gender and Sexuality: Applying Feminist and Gender Criticism
+Section: End-of-Chapter Assessment
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the theory of feminism.
+2. Understand the theory of gender criticism, including queer theory and masculinity studies.
+3. Apply a feminist and/or gender methodology to works of literature.
+4. Engage in the writing process of a peer writer, including peer review.
+5. Review and evaluate a variety of feminist and gender papers by peer writers.
+6. Draft and revise a feminist or gender paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Writing Exercises)
+Freewriting exercise. Read “Sonnet 130” by William Shakespeare:
+
+My mistress’ eyes are nothing like the sun;
+
+Coral is far more red, than her lips red:
+
+If snow be white, why then her breasts are dun;
+
+If hairs be wires, black wires grow on her head.
+
+I have seen roses damasked, red and white,
+
+But no such roses see I in her cheeks;
+
+And in some perfumes is there more delight
+
+Than in the breath that from my mistress reeks.
+
+I love to hear her speak, yet well I know
+
+That music hath a far more pleasing sound:
+
+I grant I never saw a goddess go,
+
+My mistress, when she walks, treads on the ground:
+
+And yet by heaven, I think my love as rare,
+
+As any she belied with false compare.
+--- Exercise 2 (placement: end of chapter practice; group: Writing Exercises)
+Read through the poem several times. As you read the poem, jot down the stereotypes that Shakespeare uses to depict women, particularly woman as an object of beauty.
+--- Exercise 3 (placement: end of chapter practice; group: Writing Exercises)
+The poem is obviously ironic, painting a negative picture of his love to highlight her essential beauty. Even so, write down your attitudes toward Shakespeare’s depiction of the woman. Does he embrace the very objectification of women that he satirizes?
+--- Exercise 4 (placement: end of chapter practice; group: Writing Exercises)
+Does the poem reflect a particular notion of masculinity? Define the poem’s attitude toward masculinity. Does the very notion of a love poem force the poet to perform an accepted gender role?
+--- Exercise 5 (placement: end of chapter practice; group: Writing Exercises)
+How might a queer theorist approach this poem? Does this approach complement the feminist and masculinity interpretations? Or does a queer reading challenge conventional interpretations of the poem?
+--- Exercise 6 (placement: end of chapter practice; group: Writing Exercises)
+If you were to write a paper on the poem, what approach do you think would be most helpful to you—feminist, gender, or masculinity focus? Explain.
+--- Exercise 7 (placement: end of chapter practice; group: Instructor Supplement: Class Exercises)
+Have the students read Hemingway’s “Hills like White Elephants.” The story is a popular one, so you will find it reprinted in many literature anthologies.
+--- Exercise 8 (placement: end of chapter practice; group: Instructor Supplement: Class Exercises)
+Once the students have read the story, have a general discussion about their interpretation of the story. Many students will miss the point that the male is trying to convince the female to have an abortion, so part of the class discussion might examine how the text guides us to this interpretation (if you are using the reader-response chapter in this book, you can bring in the idea of gap filling).
+
+=================== REQUEST r000120 (5 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Writing about Gender and Sexuality: Applying Feminist and Gender Criticism
+Section: End-of-Chapter Assessment
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the theory of feminism.
+2. Understand the theory of gender criticism, including queer theory and masculinity studies.
+3. Apply a feminist and/or gender methodology to works of literature.
+4. Engage in the writing process of a peer writer, including peer review.
+5. Review and evaluate a variety of feminist and gender papers by peer writers.
+6. Draft and revise a feminist or gender paper on a literary work.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Instructor Supplement: Class Exercises)
+Ask the students to write down their opinions of each character: Do they like the characters? Do they sympathize with one character over the other?
+--- Exercise 2 (placement: end of chapter practice; group: Instructor Supplement: Class Exercises)
+Then ask the students to write down their opinion of Hemingway from reading this story.
+--- Exercise 3 (placement: end of chapter practice; group: Instructor Supplement: Class Exercises)
+Finally, ask the students to read Paige’s paper that follows. This feminist paper is a more nuanced reading of the story—she critiques Hemingway’s perceived negative attitudes toward the women, yet Paige finds in the story a redemptive quality. Do your students agree with Paige’s assessment?
+--- Exercise 4 (placement: chapter review; group: Instructor Supplement: Class Peer Review)
+Have students conduct peer review on one of the sample papers using the organizational peer-review guide found in Chapter 10 "Appendix A: Peer Review Sheets", Section 10.3 "Chapter 4: Feminist and Gender":
+
+(a) Place students in groups of three to four and have them reread the paper for peer review and fill out the guide sheet.
+(b) Have students discuss their feedback responses to the sample paper.
+(c) Have students list the major feedback they discussed.
+(d) Put the major issues on the blackboard or whiteboard.
+(e) Discuss these responses. Make certain that you let students know that any paper can be improved.
+--- Exercise 5 (placement: chapter review; group: Instructor Supplement: Class Peer Review)
+Plan to have your students conduct peer review on the drafts of their papers that they are writing in your class. Use the peer-review guide from Chapter 10 "Appendix A: Peer Review Sheets", Section 10.3 "Chapter 4: Feminist and Gender" and have them work in groups of three and do the following:
+
+(a) Bring two hard copies of their paper so that each member can read the paper, OR work in a computer lab where students can share their papers online. You may want to use the educational software that your campus supports—for example, Blackboard or Moodle—or you can have students use Google Drive to set up their peer-review groups.
+(b) Have two students focus on the first paper in the group. While these students are reading, have the other student read the other two student papers.
+(c) The two students should quickly fill out the peer-review sheet and then have a brief conversation about the strengths of the paper and ways the paper could be improved.
+(d) Move to the next student and follow the same process. Depending on the length of your class, you may have to reduce the peer-review groups to two students.
+(e) If time permits, ask the students to provide general comments—or ask questions—about the specific papers or the assignment overall.
+(f) You may want to use peer review for each paper in your class.
+
+=================== REQUEST r000121 (1 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Reading and Writing in the Digital Age
+Section: Digital Literary Studies: An Overview
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the ways literary scholars are using new technologies to investigate literary works.
+2. Contrast the conventions of writing for the web with the conventions of typical research-paper writing.
+3. Review the process of creating a thematic research collection.
+4. Explore the uses of geospatial technology in understanding literary works.
+5. Develop a plan for a digital research project focusing on a specific literary work.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+Have you used digital resources when doing research for a literary paper? Have you ever written about a particular technology? Jot down two or three examples from previous classes.

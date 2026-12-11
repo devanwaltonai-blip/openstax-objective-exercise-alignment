@@ -1,0 +1,41 @@
+{
+ "n_common_items": 230,
+ "bloom": {
+  "n": 230,
+  "raw_agreement": 0.996,
+  "cohen_kappa": 0.898,
+  "quadratic_weighted_kappa": 0.303,
+  "within_one_level": 0.996,
+  "confusion": {
+   "evaluate|understand": 1
+  },
+  "distribution_a": {
+   "understand": 4,
+   "evaluate": 1,
+   "apply": 225
+  },
+  "distribution_b": {
+   "understand": 5,
+   "apply": 225
+  }
+ },
+ "knowledge": {
+  "n": 230,
+  "raw_agreement": 1.0,
+  "cohen_kappa": 1.0
+ },
+ "format": {
+  "n": 230,
+  "raw_agreement": 0.957,
+  "cohen_kappa": 0.816
+ },
+ "alignment": {
+  "n": 230,
+  "raw_agreement": 0.987,
+  "cohen_kappa": 0.926
+ },
+ "objectives": {
+  "exact_set_match": 0.87,
+  "mean_jaccard": 0.93
+ }
+}

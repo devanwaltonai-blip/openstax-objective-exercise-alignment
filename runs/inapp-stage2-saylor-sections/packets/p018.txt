@@ -1,0 +1,603 @@
+PACKET p018.txt: 15 requests, 114 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000396 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+A jet flew 875 miles with a 30 mile per hour tailwind. On the return trip, against a 30 mile per hour headwind, it was able to cover only 725 miles in the same amount of time. How fast was the jet in calm air?
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+A helicopter averaged 90 miles per hour in calm air. Flying with the wind it was able to travel 250 miles in the same amount of time it took to travel 200 miles against it. What is the speed of the wind?
+[Solution given in the book: 10 miles per hour]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+Mary and Joe took a road-trip on separate motorcycles. Mary’s average speed was 12 miles per hour less than Joe’s average speed. If Mary drove 115 miles in the same time it took Joe to drive 145 miles, what was Mary’s average speed?
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+A boat averaged 12 miles per hour in still water. On a trip downstream, with the current, the boat was able to travel 26 miles. The boat then turned around and returned upstream 33 miles. How fast was the current if the total trip took 5 hours?
+[Solution given in the book: 1 mile per hour]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+If the river current flows at an average 3 miles per hour, a tour boat can make an 18-mile tour downstream with the current and back the 18 miles against the current in 4 1/2 hours. What is the average speed of the boat in still water?
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+Jose drove 10 miles to his grandmother’s house for dinner and back that same evening. Because of traffic, he averaged 20 miles per hour less on the return trip. If it took 1/4 hour longer to get home, what was his average speed driving to his grandmother’s house?
+[Solution given in the book: 40 miles per hour]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+Jerry paddled his kayak, upstream against a 1 mph current, for 12 miles. The return trip, downstream with the 1 mph current, took one hour less time. How fast did Jerry paddle the kayak in still water?
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+James and Mildred left the same location in separate cars and met in Los Angeles 300 miles away. James was able to average 10 miles an hour faster than Mildred on the trip. If James arrived 1 hour earlier than Mildred, what was Mildred’s average speed?
+[Solution given in the book: 50 miles per hour]
+
+=================== REQUEST r000397 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Solving Uniform Motion Problems)
+Shared instruction: Use algebra to solve the following applications.
+A bus is 20 miles per hour faster than a bicycle. If Bill boards a bus at the same time and place that Mary departs on her bicycle, Bill will arrive downtown 5 miles away 1/3 hour earlier than Mary. What is the average speed of the bus?
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Solving Work-Rate Problems)
+Shared instruction: Use algebra to solve the following applications.
+Mike can paint the office by himself in 4 1/2 hours. Jordan can paint the office in 6 hours. How long will it take them to paint the office working together?
+[Solution given in the book: 2 4/7 hours]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Solving Work-Rate Problems)
+Shared instruction: Use algebra to solve the following applications.
+Barry can lay a brick driveway by himself in 3 1/2 days. Robert does the same job in 5 days. How long will it take them to lay the brick driveway working together?
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Solving Work-Rate Problems)
+Shared instruction: Use algebra to solve the following applications.
+A larger pipe fills a water tank twice as fast as a smaller pipe. When both pipes are used, they fill the tank in 10 hours. If the larger pipe is left off, how long would it take the smaller pipe to fill the tank?
+[Solution given in the book: 30 hours]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Solving Work-Rate Problems)
+Shared instruction: Use algebra to solve the following applications.
+A newer printer can print twice as fast as an older printer. If both printers working together can print a batch of flyers in 45 minutes, then how long would it take the older printer to print the batch working alone?
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Solving Work-Rate Problems)
+Shared instruction: Use algebra to solve the following applications.
+Mary can assemble a bicycle for display in 2 hours. It takes Jane 3 hours to assemble a bicycle. How long will it take Mary and Jane, working together, to assemble 5 bicycles?
+[Solution given in the book: 6 hours]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Solving Work-Rate Problems)
+Shared instruction: Use algebra to solve the following applications.
+Working alone, James takes twice as long to assemble a computer as it takes Bill. In one 8-hour shift, working together, James and Bill can assemble 6 computers. How long would it take James to assemble a computer if he were working alone?
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Solving Work-Rate Problems)
+Shared instruction: Use algebra to solve the following applications.
+Working alone, it takes Harry one hour longer than Mike to install a fountain. Together they can install 10 fountains in 12 hours. How long would it take Mike to install 10 fountains by himself?
+[Solution given in the book: 20 hours]
+
+=================== REQUEST r000398 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Solving Work-Rate Problems)
+Shared instruction: Use algebra to solve the following applications.
+Working alone, it takes Henry 2 hours longer than Bill to paint a room. Working together they painted 2 1/2 rooms in 6 hours. How long would it have taken Henry to paint the same amount if he were working alone?
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Solving Work-Rate Problems)
+Shared instruction: Use algebra to solve the following applications.
+Manny, working alone, can install a custom cabinet in 3 hours less time than his assistant. Working together they can install the cabinet in 2 hours. How long would it take Manny to install the cabinet working alone?
+[Solution given in the book: 3 hours]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Solving Work-Rate Problems)
+Shared instruction: Use algebra to solve the following applications.
+Working alone, Garret can assemble a garden shed in 5 hours less time than his brother. Working together, they need 6 hours to build the garden shed. How long would it take Garret to build the shed working alone?
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Solving Work-Rate Problems)
+Shared instruction: Use algebra to solve the following applications.
+Working alone, the assistant-manager takes 2 more hours than the manager to record the inventory of the entire shop. After working together for 2 hours, it took the assistant-manager 1 additional hour to complete the inventory. How long would it have taken the manager to complete the inventory working alone?
+[Solution given in the book: 4 hours]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Solving Work-Rate Problems)
+Shared instruction: Use algebra to solve the following applications.
+An older printer can print a batch of sales brochures in 16 minutes. A newer printer can print the same batch in 10 minutes. After working together for some time, the newer printer was shut down and it took the older printer 3 more minutes to complete the job. How long was the newer printer operating?
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+The distance D an automobile can travel is directly proportional to the time t that it travels at a constant speed.
+[Solution given in the book: D = k t]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+The extension of a hanging spring d is directly proportional to the weight w attached to it.
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+An automobile’s braking distance d is directly proportional to the square of the automobile’s speed v.
+[Solution given in the book: d = k v^2]
+
+=================== REQUEST r000399 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+The volume V of a sphere varies directly as the cube of its radius r.
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+The volume V of a given mass of gas is inversely proportional to the pressure p exerted on it.
+[Solution given in the book: V = k/p]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+Every particle of matter in the universe attracts every other particle with a force F that is directly proportional to the product of the masses m_1 and m_2 of the particles, and it is inversely proportional to the square of the distance d between them.
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+Simple interest I is jointly proportional to the annual interest rate r and the time t in years a fixed amount of money is invested.
+[Solution given in the book: I = k r t]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Translate each of the following sentences into a mathematical formula.
+The time t it takes an object to fall is directly proportional to the square root of the distance d it falls.
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies directly as x, and y = 30 when x = 6.
+[Solution given in the book: y = 5 x]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies directly as x, and y = 52 when x = 4.
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y is directly proportional to x, and y = 12 when x = 3.
+[Solution given in the book: y = 4 x]
+
+=================== REQUEST r000400 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y is directly proportional to x, and y = 120 when x = 20.
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y is inversely proportional to x, and y = 3 when x = 9.
+[Solution given in the book: y = 27/x]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y is inversely proportional to x, and y = 21 when x = 3.
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies inversely as x, and y = 2 when x = 1/8 .
+[Solution given in the book: y = 1/(4 x)]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies inversely as x, and y = 3/2 when x = 1/9 .
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y is jointly proportional to x and z, where y = 2 when x = 1 and z = 3.
+[Solution given in the book: y = 2/3 x z]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y is jointly proportional to x and z, where y = 15 when x = 3 and z = 7.
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies jointly as x and z, where y = 2/3 when x = 1/2 and z = 12.
+[Solution given in the book: y = 1/9 x z]
+
+=================== REQUEST r000401 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies jointly as x and z, where y = 5 when x = 3/2 and z = 2/9 .
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies directly as the square of x, where y = 45 when x = 3.
+[Solution given in the book: y = 5 x^2]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies directly as the square of x, where y = 3 when x = 1/2 .
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y is inversely proportional to the square of x, where y = 27 when x = 1/3 .
+[Solution given in the book: y = 3/(x^2)]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y is inversely proportional to the square of x, where y = 9 when x = 2/3 .
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies jointly as x and the square of z, where y = 6 when x = 1/4 and z = 2/3 .
+[Solution given in the book: y = 54 x z^2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies jointly as x and z and inversely as the square of w, where y = 5 when x = 1, z = 3, and w = 1/2 .
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies directly as the square root of x and inversely as the square of z, where y = 15 when x = 25 and z = 2.
+[Solution given in the book: y = (12 sqrt(x))/(z^2)]
+
+=================== REQUEST r000402 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Construct a mathematical model given the following:
+y varies directly as the square of x and inversely as z and the square of w, where y = 14 when x = 4, w = 2, and z = 2.
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Solve applications involving variation.
+Revenue in dollars is directly proportional to the number of branded sweatshirts sold. The revenue earned from selling 25 sweatshirts is $318.75. Determine the revenue if 30 sweatshirts are sold.
+[Solution given in the book: $382.50]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Solve applications involving variation.
+The sales tax on the purchase of a new car varies directly as the price of the car. If an $18,000 new car is purchased, then the sales tax is $1,350. How much sales tax is charged if the new car is priced at $22,000?
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Solve applications involving variation.
+The price of a share of common stock in a company is directly proportional to the earnings per share (EPS) of the previous 12 months. If the price of a share of common stock in a company is $22.55, and the EPS is published to be $1.10, determine the value of the stock if the EPS increases by $0.20.
+[Solution given in the book: $26.65]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Solve applications involving variation.
+The distance traveled on a road trip varies directly with the time spent on the road. If a 126-mile trip can be made in 3 hours, then what distance can be traveled in 4 hours?
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Solve applications involving variation.
+The circumference of a circle is directly proportional to its radius. The circumference of a circle with radius 7 centimeters is measured as 14 π centimeters. What is the constant of proportionality?
+[Solution given in the book: 2 π]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Solve applications involving variation.
+The area of circle varies directly as the square of its radius. The area of a circle with radius 7 centimeters is determined to be 49 π square centimeters. What is the constant of proportionality?
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Solve applications involving variation.
+The surface area of a sphere varies directly as the square of its radius. When the radius of a sphere measures 2 meters, the surface area measures 16 π square meters. Find the surface area of a sphere with radius 3 meters.
+[Solution given in the book: 36 π square meters]
+
+=================== REQUEST r000403 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Solve applications involving variation.
+The volume of a sphere varies directly as the cube of its radius. When the radius of a sphere measures 3 meters, the volume is 36 π cubic meters. Find the volume of a sphere with radius 1 meter.
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Solve applications involving variation.
+With a fixed height, the volume of a cone is directly proportional to the square of the radius at the base. When the radius at the base measures 10 centimeters, the volume is 200 cubic centimeters. Determine the volume of the cone if the radius of the base is halved.
+[Solution given in the book: 50 cubic centimeters]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Solve applications involving variation.
+The distance d an object in free fall drops varies directly with the square of the time t that it has been falling. If an object in free fall drops 36 feet in 1.5 seconds, then how far will it have fallen in 3 seconds?
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Hooke’s law suggests that the extension of a hanging spring is directly proportional to the weight attached to it. The constant of variation is called the spring constant.
+A hanging spring is stretched 5 inches when a 20-pound weight is attached to it. Determine its spring constant.
+[Solution given in the book: 1/4]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Hooke’s law suggests that the extension of a hanging spring is directly proportional to the weight attached to it. The constant of variation is called the spring constant.
+A hanging spring is stretched 3 centimeters when a 2-kilogram weight is attached to it. Determine the spring constant.
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Hooke’s law suggests that the extension of a hanging spring is directly proportional to the weight attached to it. The constant of variation is called the spring constant.
+If a hanging spring is stretched 3 inches when a 2-pound weight is attached, how far will it stretch with a 5-pound weight attached?
+[Solution given in the book: 7.5 inches]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Hooke’s law suggests that the extension of a hanging spring is directly proportional to the weight attached to it. The constant of variation is called the spring constant.
+If a hanging spring is stretched 6 centimeters when a 4-kilogram weight is attached to it, how far will it stretch with a 2-kilogram weight attached?
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: The braking distance of an automobile is directly proportional to the square of its speed.
+It takes 36 feet to stop a particular automobile moving at a speed of 30 miles per hour. How much breaking distance is required if the speed is 35 miles per hour?
+[Solution given in the book: 49 feet]
+
+=================== REQUEST r000404 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: The braking distance of an automobile is directly proportional to the square of its speed.
+After an accident, it was determined that it took a driver 80 feet to stop his car. In an experiment under similar conditions, it takes 45 feet to stop the car moving at a speed of 30 miles per hour. Estimate how fast the driver was moving before the accident.
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Boyle’s law states that if the temperature remains constant, the volume V of a given mass of gas is inversely proportional to the pressure p exerted on it.
+A balloon is filled to a volume of 216 cubic inches on a diving boat under 1 atmosphere of pressure. If the balloon is taken underwater approximately 33 feet, where the pressure measures 2 atmospheres, then what is the volume of the balloon?
+[Solution given in the book: 108 cubic inches]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Boyle’s law states that if the temperature remains constant, the volume V of a given mass of gas is inversely proportional to the pressure p exerted on it.
+A balloon is filled to 216 cubic inches under a pressure of 3 atmospheres at a depth of 66 feet. What would the volume be at the surface, where the pressure is 1 atmosphere?
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Boyle’s law states that if the temperature remains constant, the volume V of a given mass of gas is inversely proportional to the pressure p exerted on it.
+To balance a seesaw, the distance from the fulcrum that a person must sit is inversely proportional to his weight. If a 72-pound boy is sitting 3 feet from the fulcrum, how far from the fulcrum must a 54-pound boy sit to balance the seesaw?
+[Solution given in the book: 4 feet]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Boyle’s law states that if the temperature remains constant, the volume V of a given mass of gas is inversely proportional to the pressure p exerted on it.
+The current I in an electrical conductor is inversely proportional to its resistance R. If the current is 1/4 ampere when the resistance is 100 ohms, what is the current when the resistance is 150 ohms?
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Boyle’s law states that if the temperature remains constant, the volume V of a given mass of gas is inversely proportional to the pressure p exerted on it.
+The amount of illumination I is inversely proportional to the square of the distance d from a light source. If 70 foot-candles of illumination is measured 2 feet away from a lamp, what level of illumination might we expect 1/2 foot away from the lamp?
+[Solution given in the book: 1,120 foot-candles]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Boyle’s law states that if the temperature remains constant, the volume V of a given mass of gas is inversely proportional to the pressure p exerted on it.
+The amount of illumination I is inversely proportional to the square of the distance d from a light source. If 40 foot-candles of illumination is measured 3 feet away from a lamp, at what distance can we expect 10 foot-candles of illumination?
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Boyle’s law states that if the temperature remains constant, the volume V of a given mass of gas is inversely proportional to the pressure p exerted on it.
+The number of men, represented by y, needed to lay a cobblestone driveway is directly proportional to the area A of the driveway and inversely proportional to the amount of time t allowed to complete the job. Typically, 3 men can lay 1,200 square feet of cobblestone in 4 hours. How many men will be required to lay 2,400 square feet of cobblestone in 6 hours?
+[Solution given in the book: 4 men]
+
+=================== REQUEST r000405 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Boyle’s law states that if the temperature remains constant, the volume V of a given mass of gas is inversely proportional to the pressure p exerted on it.
+The volume of a right circular cylinder varies jointly as the square of its radius and its height. A right circular cylinder with a 3-centimeter radius and a height of 4 centimeters has a volume of 36 π cubic centimeters. Find a formula for the volume of a right circular cylinder in terms of its radius and height.
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Boyle’s law states that if the temperature remains constant, the volume V of a given mass of gas is inversely proportional to the pressure p exerted on it.
+The period T of a pendulum is directly proportional to the square root of its length L. If the length of a pendulum is 1 meter, then the period is approximately 2 seconds. Approximate the period of a pendulum that is 0.5 meter in length.
+[Solution given in the book: 1.4 seconds]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Boyle’s law states that if the temperature remains constant, the volume V of a given mass of gas is inversely proportional to the pressure p exerted on it.
+The time t it takes an object to fall is directly proportional to the square root of the distance d it falls. An object dropped from 4 feet will take 1/2 second to hit the ground. How long will it take an object dropped from 16 feet to hit the ground?
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Newton’s universal law of gravitation states that every particle of matter in the universe attracts every other particle with a force F that is directly proportional to the product of the masses m_1 and m_2 of the particles and inversely proportional to the square of the distance d between them. The constant of proportionality is called the gravitational constant.
+If two objects with masses 50 kilograms and 100 kilograms are 1/2 meter apart, then they produce approximately 1.34 × 10^(− 6) newtons (N) of force. Calculate the gravitational constant.
+[Solution given in the book: 6.7 × 10^(− 11) N m^2 / kg^2]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Newton’s universal law of gravitation states that every particle of matter in the universe attracts every other particle with a force F that is directly proportional to the product of the masses m_1 and m_2 of the particles and inversely proportional to the square of the distance d between them. The constant of proportionality is called the gravitational constant.
+Use the gravitational constant from the previous exercise to write a formula that approximates the force F in newtons between two masses m_1 and m_2 , expressed in kilograms, given the distance d between them in meters.
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Newton’s universal law of gravitation states that every particle of matter in the universe attracts every other particle with a force F that is directly proportional to the product of the masses m_1 and m_2 of the particles and inversely proportional to the square of the distance d between them. The constant of proportionality is called the gravitational constant.
+Calculate the force in newtons between Earth and the Moon, given that the mass of the Moon is approximately 7.3 × 10^22 kilograms, the mass of Earth is approximately 6.0 × 10^24 kilograms, and the distance between them is on average 1.5 × 10^11 meters.
+[Solution given in the book: 1.98 × 10^20 N]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Newton’s universal law of gravitation states that every particle of matter in the universe attracts every other particle with a force F that is directly proportional to the product of the masses m_1 and m_2 of the particles and inversely proportional to the square of the distance d between them. The constant of proportionality is called the gravitational constant.
+Calculate the force in newtons between Earth and the Sun, given that the mass of the Sun is approximately 2.0 × 10^30 kilograms, the mass of Earth is approximately 6.0 × 10^24 kilograms, and the distance between them is on average 3.85 × 10^8 meters.
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Newton’s universal law of gravitation states that every particle of matter in the universe attracts every other particle with a force F that is directly proportional to the product of the masses m_1 and m_2 of the particles and inversely proportional to the square of the distance d between them. The constant of proportionality is called the gravitational constant.
+If y varies directly as the square of x, then how does y change if x is doubled?
+[Solution given in the book: y changes by a factor of 4]
+
+=================== REQUEST r000406 (2 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Applications and Variation
+
+Learning objectives of this section:
+1. Solve applications involving uniform motion (distance problems).
+2. Solve work-rate applications.
+3. Set up and solve applications involving direct, inverse, and joint variation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Newton’s universal law of gravitation states that every particle of matter in the universe attracts every other particle with a force F that is directly proportional to the product of the masses m_1 and m_2 of the particles and inversely proportional to the square of the distance d between them. The constant of proportionality is called the gravitational constant.
+If y varies inversely as square of t, then how does y change if t is doubled?
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Solving Variation Problems)
+Shared instruction: Newton’s universal law of gravitation states that every particle of matter in the universe attracts every other particle with a force F that is directly proportional to the product of the masses m_1 and m_2 of the particles and inversely proportional to the square of the distance d between them. The constant of proportionality is called the gravitational constant.
+If y varies directly as the square of x and inversely as the square of t, then how does y change if both x and t are doubled?
+[Solution given in the book: y remains unchanged]
+
+=================== REQUEST r000407 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Rewrite in terms of the imaginary unit i.
+(a) sqrt(− 7)
+(b) sqrt(− 25)
+(c) sqrt(− 72)
+[Solution given in the book: (a) sqrt(− 7) = sqrt(− 1 ⋅ 7) = sqrt(− 1) ⋅ sqrt(7) = i sqrt(7)
+(b) [sqrt(− 25) = sqrt(− 1 ⋅ 25) = sqrt(− 1) ⋅ sqrt(25) = i ⋅ 5 = 5 i]
+(c) sqrt(− 72) = sqrt(− 1 ⋅ 36 ⋅ 2) = sqrt(− 1) ⋅ sqrt(36) ⋅ sqrt(2) = i ⋅ 6 ⋅ sqrt(2) = 6 i sqrt(2)]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Add: ( 5 − 2 i ) + ( 7 + 3 i ) .
+[Solution given in the book: Add the real parts and then add the imaginary parts.
+[( 5 − 2 i ) + ( 7 + 3 i ), =, 5 − 2 i + 7 + 3 i; , =, 5 + 7 − 2 i + 3 i; , =, 12 + i]
+Answer: 12 + i]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Subtract: ( 10 − 7 i ) − ( 9 + 5 i ) .
+[Solution given in the book: Distribute the negative sign and then combine like terms.
+[( 10 − 7 i ) − ( 9 + 5 i ), =, 10 − 7 i − 9 − 5 i; , =, 10 − 9 − 7 i − 5 i; , =, 1 − 12 i]
+Answer: 1 − 12 i]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Simplify: ( 5 + i ) + ( 2 − 3 i ) − ( 4 − 7 i ) .
+[Solution given in the book: [( 5 + i ) + ( 2 − 3 i ) − ( 4 − 7 i ), =, 5 + i + 2 − 3 i − 4 + 7 i; , =, 3 + 5 i]
+Answer: 3 + 5 i]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Multiply: − 6 i ( 2 − 3 i ) .
+[Solution given in the book: We begin by applying the distributive property.
+[− 6 i ( 2 − 3 i ), =, ( − 6 i ) ⋅ 2 − ( − 6 i ) ⋅ 3 i, , D i s t r i b u t e .; , =, − 12 i + 18 i^2, , S u b s t i t u t e i^2 = − 1 .; , =, − 12 i + 18 ( − 1 ), , S i m p l i f y .; , =, − 12 i − 18, , ; , =, − 18 − 12 i, , ]
+Answer: − 18 − 12 i]
+--- Exercise 6 (placement: worked example; group: Example 6)
+Multiply: ( 3 − 4 i ) ( 4 + 5 i ) .
+[Solution given in the book: [( 3 − 4 i ) ( 4 + 5 i ), =, 3 ⋅ 4 + 3 ⋅ 5 i − 4 i ⋅ 4 − 4 i ⋅ 5 i, , D i s t r i b u t e .; , =, 12 + 15 i − 16 i − 20 i^2, , S u b s t i t u t e i^2 = − 1 .; , =, 12 + 15 i − 16 i − 20 ( − 1 ), , ; , =, 12 − i + 20, , ; , =, 32 − i, , ]
+Answer: 32 − i]
+--- Exercise 7 (placement: worked example; group: Example 7)
+Multiply: ( 5 + 2 i ) ( 5 − 2 i ) .
+[Solution given in the book: [( 5 + 2 i ) ( 5 − 2 i ), =, 5 ⋅ 5 − 5 ⋅ 2 i + 2 i ⋅ 5 − 2 i ⋅ 2 i; , =, 25 − 10 i + 10 i − 4 i^2; , =, 25 − 4 ( − 1 ); , =, 25 + 4; , =, 29]
+Answer: 29]
+--- Exercise 8 (placement: worked example; group: Example 8)
+Divide: 1/(2 − 3 i) .
+[Solution given in the book: In this example, the conjugate of the denominator is 2 + 3 i . Therefore, we will multiply by 1 in the form (( 2 + 3 i ))/(( 2 + 3 i )) .
+[1/(2 − 3 i), =, 1/(( 2 − 3 i )) ⋅ (( 2 + 3 i ))/(( 2 + 3 i )); , =, (( 2 + 3 i ))/(2^2 + 3^2); , =, (2 + 3 i)/(4 + 9); , =, (2 + 3 i)/13]
+To write this complex number in standard form, we make use of the fact that 13 is a common denominator.
+[(2 + 3 i)/13, =, 2/13 + (3 i)/13; , =, 2/13 + 3/13 i]
+Answer: 2/13 + 3/13 i]
+
+=================== REQUEST r000408 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+Divide: (1 − 5 i)/(4 + i) .
+[Solution given in the book: [(1 − 5 i)/(4 + i), =, (( 1 − 5 i ))/(( 4 + i )) ⋅ (( 4 − i ))/(( 4 − i )); , =, (4 − i − 20 i + 5 i^2)/(4^2 + 1^2); , =, (4 − 21 i + 5 ( − 1 ))/(16 + 1); , =, (4 − 21 i − 5)/17; , =, (− 1 − 21 i)/17; , =, − 1/17 − 21/17 i]
+Answer: − 1/17 − 21/17 i]
+--- Exercise 2 (placement: worked example; group: Example 10)
+Divide: (8 − 3 i)/(2 i) .
+[Solution given in the book: Here we can think of 2 i = 0 + 2 i and thus we can see that its conjugate is − 2 i = 0 − 2 i .
+[(8 − 3 i)/(2 i), =, (( 8 − 3 i ))/(( 2 i )) ⋅ (( − 2 i ))/(( − 2 i )); , =, (− 16 i + 6 i^2)/(− 4 i^2); , =, (− 16 i + 6 ( − 1 ))/(− 4 ( − 1 )); , =, (− 16 i − 6)/4; , =, (− 6 − 16 i)/4; , =, (− 6)/4 − (16 i)/4; , =, − 3/2 − 4 i]
+Because the denominator is a monomial, we could multiply numerator and denominator by 1 in the form of i/i and save some steps reducing in the end.
+[(8 − 3 i)/(2 i), =, (( 8 − 3 i ))/(( 2 i )) ⋅ i/i; , =, (8 i − 3 i^2)/(2 i^2); , =, (8 i − 3 ( − 1 ))/(2 ( − 1 )); , =, (8 i ]
+--- Exercise 3 (placement: worked example; group: Example 11)
+Multiply: sqrt(− 6) ⋅ sqrt(− 15) .
+[Solution given in the book: Begin by writing the radicals in terms of the imaginary unit i.
+sqrt(− 6) ⋅ sqrt(− 15) = i sqrt(6) ⋅ i sqrt(15)
+Now the radicands are both positive and the product rule for radicals applies.
+[sqrt(− 6) ⋅ sqrt(− 15), =, i sqrt(6) ⋅ i sqrt(15); , =, i^2 sqrt(6 ⋅ 15); , =, ( − 1 ) sqrt(90); , =, ( − 1 ) sqrt(9 ⋅ 10); , =, ( − 1 ) ⋅ 3 ⋅ sqrt(10); , =, − 3 sqrt(10)]
+Answer: − 3 sqrt(10)]
+--- Exercise 4 (placement: worked example; group: Example 12)
+Multiply: sqrt(− 10) ( sqrt(− 6) − sqrt(10) ) .
+[Solution given in the book: Begin by writing the radicals in terms of the imaginary unit i and then distribute.
+[sqrt(− 10) ( sqrt(− 6) − sqrt(10) ), =, i sqrt(10) ( i sqrt(6) − sqrt(10) ); , =, i^2 sqrt(60) − i sqrt(100); , =, ( − 1 ) sqrt(4 ⋅ 15) − i sqrt(100); , =, ( − 1 ) ⋅ 2 ⋅ sqrt(15) − i ⋅ 10; , =, − 2 sqrt(15) − 10 i]
+Answer: − 2 sqrt(15) − 10 i]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+sqrt(− 81)
+[Solution given in the book: 9 i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+sqrt(− 64)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+− sqrt(− 4)
+[Solution given in the book: − 2 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+− sqrt(− 36)
+
+=================== REQUEST r000409 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+sqrt(− 20)
+[Solution given in the book: 2 i sqrt(5)]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+sqrt(− 18)
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+sqrt(− 50)
+[Solution given in the book: 5 i sqrt(2)]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+sqrt(− 48)
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+− sqrt(− 45)
+[Solution given in the book: − 3 i sqrt(5)]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+− sqrt(− 8)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+sqrt(− 1/16)
+[Solution given in the book: i/4]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+sqrt(− 2/9)
+
+=================== REQUEST r000410 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Radical Functions and Equations
+Section: Complex Numbers and Their Operations
+
+Learning objectives of this section:
+1. Define the imaginary unit and complex numbers.
+2. Add and subtract complex numbers.
+3. Multiply and divide complex numbers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+sqrt(− 0.25)
+[Solution given in the book: 0.5 i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Rewrite in terms of imaginary unit i.
+sqrt(− 1.44)
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Write the complex number in standard form a + b i .
+5 − 2 sqrt(− 4)
+[Solution given in the book: 5 − 4 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Write the complex number in standard form a + b i .
+3 − 5 sqrt(− 9)
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Write the complex number in standard form a + b i .
+− 2 + 3 sqrt(− 8)
+[Solution given in the book: − 2 + 6 i sqrt(2)]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Write the complex number in standard form a + b i .
+4 − 2 sqrt(− 18)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Write the complex number in standard form a + b i .
+(3 − sqrt(− 24))/6
+[Solution given in the book: 1/2 − (sqrt(6))/3 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Introduction to Complex Numbers)
+Shared instruction: Write the complex number in standard form a + b i .
+(2 + sqrt(− 75))/10

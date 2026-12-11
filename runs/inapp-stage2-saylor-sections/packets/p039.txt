@@ -1,0 +1,651 @@
+PACKET p039.txt: 21 requests, 115 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000832 (7 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: What Is Business Ethics?
+Section: The Place of Business Ethics
+
+Learning objectives of this section:
+1. Distinguish the place of business ethics within the larger field of decision making.
+2. Sketch the historical development of business ethics as a coherent discipline.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+List two basic questions belonging to the field of morality.
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+List two basic questions belonging to the field of ethics.
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+What is one basic question belonging to the field of metaethics?
+--- Exercise 4 (placement: end of section practice; group: Review Questions)
+What is an example of normative ethics? And descriptive ethics?
+--- Exercise 5 (placement: end of section practice; group: Review Questions)
+Explain the difference between a decision based on ethics and one based on the law.
+--- Exercise 6 (placement: end of section practice; group: Review Questions)
+Explain the difference between a decision based on ethics and one based on religion.
+--- Exercise 7 (placement: end of section practice; group: Review Questions)
+List two factors explaining the recent development and growth of business ethics as a coherent discipline.
+
+=================== REQUEST r000833 (8 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: What Is Business Ethics?
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define the components of business ethics.
+2. Outline how business ethics works.
+3. Distinguish the place of business ethics within the larger field of decision making.
+4. Sketch the historical development of business ethics as a coherent discipline.
+5. Articulate two extreme views of business ethics.
+6. Describe the sense in which business ethics is inevitable.
+7. Show how business ethics stretches beyond working life.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+The three principle components of business ethics are facts, values, and arguments. What are the facts pertinent to an ethical evaluation of this case? Is there any information not contained in the question that you’d like to have before making a decision about what should be done?
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+From the facts and information provided, can you sketch a set of values and chain of reasoning justifying the answer that the quiz’s original authors sanctioned as the right one? (Leave the decision in the hands of the HR department and existing company policy.)
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+You get some points for C (firing her). What values and reasoning may lead to that determination?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+According to the quiz authors, the worst answer is A. Maybe they’re wrong, though. What values and reasoning may lead to the conclusion that doing “nothing because she’s doing her job just fine” is an excellent response?
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+One of the most important questions about a situation’s facts is “who’s involved?”
+
+- Would it be reasonable to say that, ethically, this is an issue just between you and the woman who you hired after she lied on her résumé?
+- If you expand the answer about who’s involved to include other workmates at the company, as well as the company’s clients and shareholders, does that change the ethical perspective you have on what should be done with the lying (but capable) coworker?
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+What’s the difference between morality and ethics?
+
+- Would you categorize response B (bring the issue to HR to determine exactly how company policy determines the situation should be handled) as leading to a decision more based on morality or more based on ethics? Explain.
+- Would you categorize response D (carefully weigh her work performance, her length of service, and her potential benefit to the company before informing anyone of what happened or making any recommendations) as leading to a decision more based on morality or ethics? Explain.
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+The ethical question is whether Apple ought to contract (through suppliers) fifteen-year-olds to work on factory floors. Is the fact that the stock price has been zooming up a pertinent fact, or does it not affect the ethics? Explain.
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+From the information given and reasonable assumptions about these factories and the living conditions of people working inside them, sketch an ethical argument against Apple enforcing the age workplace rule. What fundamental values underwrite the argument?
+
+=================== REQUEST r000834 (8 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: What Is Business Ethics?
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define the components of business ethics.
+2. Outline how business ethics works.
+3. Distinguish the place of business ethics within the larger field of decision making.
+4. Sketch the historical development of business ethics as a coherent discipline.
+5. Articulate two extreme views of business ethics.
+6. Describe the sense in which business ethics is inevitable.
+7. Show how business ethics stretches beyond working life.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+From the information given and reasonable assumptions about these factories and the living conditions of people working inside them, sketch an argument in favor of Apple enforcing the age workplace rule. What fundamental values underwrite the argument?
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+Within the context of the Apple situation, what’s the difference between making a decision in terms of the law and in terms of ethics?
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+Assume that in the countries where fifteen-year-olds were working, it’s customary for children even younger to earn an adult-type living.
+
+- What is an advantage of following the local customs when making economic decisions like the one confronting Apple?
+- Does the custom of employing young workers in some countries change your ethical consideration of the practice in those places? Why or why not?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+Attributing responsibility—blaming another for doing wrong—requires that the following conditions hold:
+
+- The person is able to understand right and wrong.
+- The person acts to cause (or fails to act to prevent) a wrong.
+- The person acts knowing what they’re doing.
+- The person acts from their own free will.
+
+Assuming it’s unethical for fifteen-year-olds to work factory shifts making iPhones, who bears responsibility for the wrong?
+
+- Do the fifteen-year-olds bear some responsibility? Explain.
+- Does Steve Jobs, the CEO of Apple? Explain.
+- Are shareholders guilty? Explain.
+- Do people who use iPhones bear responsibility? Explain.
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+The second introductory clause of the MBA Oath is “My decisions affect the well-being of individuals inside and outside my enterprise, today and tomorrow.” What’s the difference between seeing this as a positive ethical stand in favor of a broad social responsibility held by those in business, and seeing it as arrogance?
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+Looking at the MBA Oath, can you list a set of values that are probably shared by those responsible for its creation?
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+All this pledging and oathing suddenly popping up at business schools drew the attention of the New York Times, and soon after, an article appeared: “A Promise to Be Ethical in an Era of Immorality.” Many of the readers’ comments at the end are interesting. The commenter paulnyc writes that “most students go to MBA programs to advance their careers and to earn more money, pure and simple, and there is nothing wrong with it.”
+
+- What values underlie paulnyc’s perspective?
+- How is paulnyc’s vision different from the one espoused in the oath?
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+The commenter JerryNY wrote, “Greed IS good as long as it is paired with the spirit of fairness. Virtually all of the major advances in science and technology were made with greed as one of the motivating factors. Gugliemo [sic] Marconi, Alexander Graham Bell, Bill Gates, Henry Ford and Steve Jobs would not have given us the life changing technological advances of our time were it not for personal greed. Remove that element, and your class is destined for mediocrity.”
+
+Is it plausible to assert that JerryNY shares most of the values of those who wrote the MBA Oath, it’s just that he sees a different business attitude as the best way to serve those values? If so, explain. If not, why not?
+
+=================== REQUEST r000835 (8 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: What Is Business Ethics?
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define the components of business ethics.
+2. Outline how business ethics works.
+3. Distinguish the place of business ethics within the larger field of decision making.
+4. Sketch the historical development of business ethics as a coherent discipline.
+5. Articulate two extreme views of business ethics.
+6. Describe the sense in which business ethics is inevitable.
+7. Show how business ethics stretches beyond working life.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+Eric writes,
+
+I would refuse to take that oath…on principle. The idea that an individual’s proper motive should be to serve “the greater good” is highly questionable. This altruistic ethic is what supported the collectivist of communism and national socialism. If my life belongs first and foremost to “the greater good,” it follows that the greatest virtue is to live as a slave. A slave’s existence, after all, is devoted primarily for the benefit of his master. The master can be a plantation owner or a King or an oligarchy or a society that demands your servitude.
+
+The only oath I’d be willing to take is, “I swear, by my life and my love of it, that I will never live for the sake of another man, nor ask another man to live for mine.”
+
+In your own words, contrast the values the MBA Oath supporters espouse with the values the commenter Eric espouses.
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+The commenter Clyde Wynant is skeptical. He writes this about those who take the MBA Oath: “Call me hyper-cynical, but I can’t help wondering if a lot of these kids aren’t hoping that having this ‘pledge’ on their résumé might help them look good.”
+
+Is it unethical to take the pledge without expecting to adhere to it simply because you think it will help in your job search, or is that strategy just a different kind of ethics? Explain.
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+The commenter Mikhail is skeptical. He writes, “Give me a break…With the next upswing of the economy, these leeches will be sucking the lifeblood out of our collective economies like the champions they truly are!!! Yes, perhaps opportunistic parasites every last one of them—but really, it’s not their fault—they’re just programmed that way.”
+
+When he says business school students are programmed, what does he mean? If someone is programmed to be an opportunistic parasite in business, can we blame them for what they do? If so, how? If not, who should be blamed?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+The commenter as is skeptical. He writes, “Don’t make me laugh. If they are so concerned about the ‘greater good,’ go into teaching and nursing.”
+
+Assume the MBA Oath does stress the importance of the greater good, and you too are going into the economic world with that as a privileged value. How could you respond to the argument that you really should be doing nursing or something more obviously serving the general good?
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+According to the Times, B-schoolers aren’t lining up for the MBA Oath: only about 20 percent take the pledge. How could you convince the other 80 percent to sign on?
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+Hurwitz is brutally honest about the fact that he’ll only contract bands capable of turning a profit. When he was younger and a deejay, he insisted on playing the music he judged best no matter how many people turned off the radio when his show came on (an attitude that cost him the job).
+
+- What, if anything, is Hurwitz the older concert promoter compromising to get ahead? Is there an ethical objection that could be raised here? If so, what? If not, why not?
+- When Hurwitz was a deejay, he played records that led people to change the station. Then the station changed him. Is this an example of business regulating itself? Is there an ethical side to this, or is it just the way money works? Explain.
+- From the information given, would you judge that Hurwitz is successful in business? Why or why not?
+- Are all these questions part of institutional business ethics or personal business ethics? Explain.
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+Hurwitz says that he doesn’t book bands as favors. Presumably at least some of the favors he’s talking about would be to friends.
+
+- Do people who run their own company have an ethical responsibility to separate friends from business?
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+One nice thing about Hurwitz working upstairs in his own house is that he can show up for work in the morning in his pajamas. Should all places of business be like that—with people free to wear whatever they want for work? Explain your answer from an ethical perspective.
+
+=================== REQUEST r000836 (1 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: What Is Business Ethics?
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define the components of business ethics.
+2. Outline how business ethics works.
+3. Distinguish the place of business ethics within the larger field of decision making.
+4. Sketch the historical development of business ethics as a coherent discipline.
+5. Articulate two extreme views of business ethics.
+6. Describe the sense in which business ethics is inevitable.
+7. Show how business ethics stretches beyond working life.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+Most of Hurwitz’s shows are on weeknights. Some concertgoers may have such a good time that they can’t make it in to work the next day.
+
+- If you go to a concert on a Wednesday and are too hung over to make it to work on Thursday, what should you tell your boss on Friday? That you were hung over? That your car broke down? Something else? Justify.
+- Should Hurwitz accept some responsibility and blame for absent employees? Explain.
+
+=================== REQUEST r000837 (6 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Theories of Duties and Rights: Traditional Tools for Making Decisions in Business When the Means Justify the Ends
+Section: Rights
+
+Learning objectives of this section:
+1. Define an ethical right.
+2. Distinguish specific rights.
+3. Show how ethical rights work in business.
+4. Consider advantages and drawbacks of an ethics based on rights.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+How does the right to pursue happiness license Lepp’s Medicinal Gardens?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+What is a libertarian argument against imprisoning Lepp?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+One justification Lepp cited for his farm was the health benefits marijuana could provide. Assuming Lepp was right about those benefits, how could they be combined with a rights-based ethics to justify his activities?
+--- Exercise 4 (placement: end of section practice; group: Review Questions)
+How could the rights to freedom and the pursuit of happiness be set against Lepp’s business?
+--- Exercise 5 (placement: end of section practice; group: Review Questions)
+What are positive rights and how could they be mustered against Lepp’s farm?
+--- Exercise 6 (placement: end of section practice; group: Review Questions)
+If someone drives away from Lepp’s farm high as a kite and soon after drives off the road and into a tree, does Lepp bear any ethical responsibility for this within a rights ethics?
+
+=================== REQUEST r000838 (2 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Theories of Consequence Ethics: Traditional Tools for Making Decisions in Business when the Ends Justify the Means
+Section: What Is Consequentialism?
+
+Learning objectives of this section:
+1. Define consequentialism in ethics.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Under what scenario could a consequentialist defend the act of stealing?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+Could a consequentialist recommend that a toy company lie about the age level a toy is designed for? What would be an example?
+
+=================== REQUEST r000839 (2 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Theories Responding to the Challenge of Cultural Relativism
+Section: What Is Cultural Relativism?
+
+Learning objectives of this section:
+1. Define cultural relativism.
+2. Show how cultural relativism defies traditional ethics.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Why do you imagine the term cultural relativism was chosen to mean what it does?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+Do you believe cultures are irreconcilably different? Or is it that deep down people are people and we’re really all the same? How does this distinction relate to the difference between cultural relativism and traditional theories of ethics?
+
+=================== REQUEST r000840 (3 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Theories Responding to the Challenge of Cultural Relativism
+Section: Virtue Theory
+
+Learning objectives of this section:
+1. Define virtue ethics.
+2. Elaborate basic virtues and show how they work in business.
+3. Indicate how virtue is acquired.
+4. Note an advantage and drawback of the theory.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Would you call Souza’s colorful professional life a profile of the virtue of courage? Why or why not?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+How might the virtue of civility come forward in the case of international bribery, in the case that you’ve gone abroad in pursuit of a contract and the prospective client demands some cash under the table?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+What are some societal institutions you’ve come in contact with that could be understood as teaching virtue? What virtue(s) do they instill, and how?
+
+=================== REQUEST r000841 (7 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Employee’s Ethics: What’s the Right Job for Me?
+Section: Finding Jobs to Want
+
+Learning objectives of this section:
+1. Delineate ethical dilemmas and considerations in job seeking.
+2. Discuss how values guide the search for a job.
+3. Define job sequencing.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+What are some of the differences between a job that provides meaningful work, and one that provides prestige?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+Can leisure time—maximizing it—be pursued on its own as a value in the job search, or does it need to be combined with other values? If it needs to be combined, which values might work best?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+If money is selected as the prime value a job seeker decides to pursue, what other values may become easier to reach because of the money, and which values may be pushed further away?
+--- Exercise 4 (placement: end of section practice; group: Review Questions)
+What’s the difference between power and prestige? Can you think of a job that grants power but little prestige and one that grants prestige but little power?
+--- Exercise 5 (placement: end of section practice; group: Review Questions)
+For you, what are the components of comfort—do they include flexible hours, working in an office instead of outside, something else? Can you rank the components as more and less important?
+--- Exercise 6 (placement: end of section practice; group: Review Questions)
+What responsibilities to others may a job seeker consider when looking for a job?
+--- Exercise 7 (placement: end of section practice; group: Review Questions)
+What is career sequencing? What are some reasons a person may choose to sequence, and what are some reasons a person may choose not to be a sequencer?
+
+=================== REQUEST r000842 (4 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Employee’s Ethics: Getting a Job, Getting a Promotion, Leaving
+Section: Looking for a Better Job Outside the Company
+
+Learning objectives of this section:
+1. Consider ethical dilemmas confronting employees as they move from one organization to a competitor.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Ethically, is there a difference between a worker sitting at her desk during office hours and working on her Facebook page and one who’s trolling Monster, looking to find a new job somewhere else? If not, why not? If so, what’s the difference?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+If a company pays for your job training, is there a way to calculate how long you need to work there to satisfy the obligation to use the training for the company’s benefit?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+In business terms, what’s the difference between trying to steal clients from your old employer and trying to steal market share? In ethical terms, what’s the difference?
+--- Exercise 4 (placement: end of section practice; group: Review Questions)
+What’s the difference between a trade secret and a patented idea?
+
+=================== REQUEST r000843 (8 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Employee’s Ethics: Getting a Job, Getting a Promotion, Leaving
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define ways job seekers may misrepresent themselves on a résumé.
+2. Construct an ethical framework for managing the dilemmas of crafting a résumé.
+3. Distinguish the free market from other methods for determining a just salary.
+4. Consider the justification of wage demands.
+5. Distinguish two job promotion tracks.
+6. Define ethical responsibilities of those seeking a job promotion.
+7. Consider ethical dilemmas confronting employees as they move from one organization to a competitor.
+8. Define and consider ethical issues surrounding the decision to quit.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+When Irvine first applied for the job as TV show chef, he had to consider whether he should “embellish” his résumé, and if so, how far he should go. What ethical responsibilities should he have considered? To whom?
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+The five types of positive résumé misrepresentations are
+
+- false credentials,
+- false experience,
+- false chronology,
+- embellished experience,
+- false references.
+
+Negative résumé misrepresentations have also been discussed. Looking back at Irvine’s résumé adventure, can you label each of his transgressions?
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+Are some of the lies worse than others in the sense that they relate directly to his ability to be a successful TV chef? Are others less objectionable because they don’t relate to the job he was applying for? Why or why not?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+It’s better to seek forgiveness than ask permission. In a sense, that’s what Irvine did. He lied on his résumé, got the job, did well, got caught having lied on the résumé, got fired, sought forgiveness, got it, and got back a TV show job he might never have received had he not lied in the first place. Ethically, how could you go about justifying his course of action?
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+The Internet site Fakeresume.com includes the following advice for job seekers: “Hiring Managers Think You’re Lying Anyway!! Yep that’s right, the majority of human resources managers assume that EVERYONE embellishes, exaggerates, puffs up and basically lies to some extent on your résumé. So if you’re being totally honest you’re being penalized because they’re going to assume that you embellished your résumé to a certain extent!”
+
+Assume you believe this is true, can you make the ethical case for being honest on your résumé regardless of what hiring managers think?
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+Assume Fakeresume.com is right. Everyone “embellishes, exaggerates, puffs up and basically lies to some extent on their résumé.” On the basis of the obligations you hold to others (hiring managers, coworkers, other applicants) and to yourself, could you form the argument that you have an ethical responsibility to lie?
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+You have a friend you like and respect. You’ve spent a lot of time with him over the years in school and you know he’s very responsible, a hard worker, and smart. He’d be good at almost any entry-level type job; you’re sure of it. He comes to you and asks you to fake having been his boss for a pizza delivery business. “I just want,” he says, “someone out there who I can count on to say I’m the good, responsible type. You know, someone who’s always on time for work, that kind of thing.” Would you do it? Justify your answer.
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+Suppose you made a mistake and ended up in jail for a few months. While there, you participated in this program. Now you’re out and seeking an upholstering job.
+
+- You’re considering leaving the jail part of this episode off your résumé. Whose interests should you consider before going ahead? What ethical case could you make for leaving it off your résumé?
+- Given the kind of work you’d be doing—going into peoples’ homes and upholstering—does the nature of your “mistake” (drunk driving versus shoplifting, for example) influence the ethical consideration of whether you ought to acknowledge this part of your life on your résumé? How?
+- Maybe for the first several years you should leave your prison training on your résumé, but is there a kind of statute of limitations, a certain amount of time that, once passed, gives you an ethical license to leave something negative off your résumé? How would you calculate the amount of time, and based on what factors?
+
+=================== REQUEST r000844 (8 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Employee’s Ethics: Getting a Job, Getting a Promotion, Leaving
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define ways job seekers may misrepresent themselves on a résumé.
+2. Construct an ethical framework for managing the dilemmas of crafting a résumé.
+3. Distinguish the free market from other methods for determining a just salary.
+4. Consider the justification of wage demands.
+5. Distinguish two job promotion tracks.
+6. Define ethical responsibilities of those seeking a job promotion.
+7. Consider ethical dilemmas confronting employees as they move from one organization to a competitor.
+8. Define and consider ethical issues surrounding the decision to quit.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+Sometimes a split opens between a community-wage level (what people in general in a certain place are paid for certain labor) and an organizational-wage level (what people at a specific organization are paid for the same labor). The split clearly opens here; the prisoners are paid much less than other upholsterers in the larger community.
+
+- Fenny L believes this split is justified by the ethics of a market economy. She makes the point that most people really don’t want crooks wandering around their house, so in order to get business, the prison needs to make its offer attractive by cutting labor prices. She’s probably right in terms of economics, but in terms of ethics, do you find this reasoning convincing? Why or why not?
+- Can you form an ethical argument in favor of the prisoners demanding a pay raise to make their salary comparable with other upholsterers?
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+If you were an upholsterer and your company had a practice of hiring ex-convicts because they’d work for lower wages, could you make the ethical argument that you deserve a higher wage than those other workers with similar experience and skills because you’d never had trouble with the law? What would your argument look like?
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+If you were an upholsterer looking to wiggle a pay hike, would you ask a friend to pose as the boss from a competing outfit and offer you the same job at a higher salary? In considering the question, what are the specific ethical obligations tugging one way or the other, and to whom do you have the obligations?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+Fenny L. believes the workers are receiving a fair wage because they’re getting valuable training and experience that will improve their future job prospects. That’s probably true, but the fact remains that the workers are being paid much less money, for the same work, than others.
+
+- Is an internship—or any post where you receive less than the community-wage level for a certain kind of work—a humiliation? Why or why not?
+- Is there an ethical objection to allowing yourself to be humiliated? Explain.
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+Many jobs require company-sponsored training, and frequently employees enrolling in corporate training programs sign repayment clauses, promising to repay the training’s cost if they leave before a certain amount of time has passed, say, one year. Is there an ethical argument here for the idea that repayment clauses are a form of prison and therefore unethical? Why or why not?
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+Upholstering is not a job where experience counts very much. Yes you need some initial training and practice, but once you’ve got that, ten years more experience isn’t going to make you a significantly better upholsterer of common items. Accepting that reality, if you were the upholsterer who’d been with the company the longest, could you still translate your seniority into an ethical argument that you deserve a higher wage than others who’ve been around less time? Explain.
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+The exposure trick. Coercing a coworker by threatening to make public a professional or personal problem
+
+If you’re angling for a raise, and you know something damaging about your supervisor, you may be tempted by the tactic of exposure. Imagine you know that your supervisor has a prescription drug habit and it’s getting worse. Her performance at the office has been imbalanced but not so erratic as to raise suspicions. You plan to confront her and say you’ll spill the beans unless she gets you a raise. Whose interests are involved here? What responsibilities do you have to each of them? What ethical justification could you draw up to justify your threat?
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+The bystander trick. Knowing that someone is in trouble but standing on the sidelines and doing nothing even when intervention is clearly appropriate and would be helpful to the business
+
+At an upholstering company you’re in competition for a promotion with a guy who learned the craft in jail, through the Department of Corrections’ job-training course. He hadn’t revealed that fact to anyone, but now the truth has come to light. You’ve worked with him on a lot of assignments and seen that he’s had a chance to make off with some decent jewelry but hasn’t taken anything. You could speak up to defend him, but you’re tempted to use the bystander trick to increase the odds that you’ll win the duel. What ethical argument could you draw up to convince yourself that you shouldn’t stand there and watch, but instead you should help your adversary out of the jam?
+
+=================== REQUEST r000845 (8 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Employee’s Ethics: Getting a Job, Getting a Promotion, Leaving
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define ways job seekers may misrepresent themselves on a résumé.
+2. Construct an ethical framework for managing the dilemmas of crafting a résumé.
+3. Distinguish the free market from other methods for determining a just salary.
+4. Consider the justification of wage demands.
+5. Distinguish two job promotion tracks.
+6. Define ethical responsibilities of those seeking a job promotion.
+7. Consider ethical dilemmas confronting employees as they move from one organization to a competitor.
+8. Define and consider ethical issues surrounding the decision to quit.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+Destiny’s Child rolled money in, and it needed to be divided up. Assume the three singers always split money equally, going way back to 1990 when it wasn’t the profits they were dividing but the costs of gasoline and hotel rooms, which added up to more than they got paid for performing. About the money that finally started coming in faster than it was going out, here are two common theories for justifying the payment of salaries within an organization: Money is apportioned according to the worker’s value to the organization, and money is apportioned according to the experience and seniority relative to others in the organization.
+
+- How would these two distinct ways of divvying up the revenue change the salary assigned to the three singers?
+- When success came, how could Beyoncé ethically justify demanding a greater share of the pie?
+- How could you justify experience and seniority as the ethically preferable route to follow when paying the three singers making up Destiny’s Child?
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+There are a lot of rhythm and blues groups out there, singing as hard as they can most nights on grimy stages for almost no audience, which means the organizational-wage level of Destiny’s Child was way, way above the wage level of other organizations in the same line of work.
+
+- When the members of Destiny’s Child cash their paychecks, should they feel guilty about getting so much more than others in their profession who work just as hard as they do, but in different organizations where the pay is less? Why or why not?
+- Cashiers at Whole Foods Market get paid more than cashiers at Walmart. Should the Whole Foods cashiers feel guilty? Why or why not?
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+Beyoncé didn’t break clean from Destiny’s Child. She rejoined the organization because, according to Watson, “she didn’t want to appear disloyal to her former partners.” Beyoncé felt an ethical responsibility to mind the interests of Kelly Rowland and Michelle Williams. As she thought about leaving the group more definitively, what other people (if any) do you suppose she should have considered in order to feel ethically justified in finally and permanently taking off on her own? What are the obligations she holds to Rowland, Williams, and any others you have added to the list?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+Destiny’s Child was a pop group; their hits included “Say My Name,” which isn’t too different from Beyoncé’s smash “Single Ladies (Put a Ring on It).” The videos are pretty close, too: nearly identical mixes of rhythm, dancing, fun, and sexy provocation. After comparing the video of “Say My Name” with “Single Ladies,” it’s hard to deny that Beyoncé benefited from her time in Destiny’s Child. Very possibly, she feels as though she owes Rowland and Williams part of her success, and that’s why she did the reunion record and tour. Now, if you were Rowland or Williams, could you form an ethical argument that Beyoncé owes you more than that based on the following:
+
+- Client appropriation. When Beyoncé left, she benefited from a group of devoted listeners constructed by Destiny’s Child. Do you suppose these would be clients, a market, or some mix? How do you imagine Beyoncé benefited from them and what should she do to repay the obligation?
+- Skill theft. When Beyoncé left, Destiny’s Child still had gas in its engine: the group was selling CDs and touring successfully. It could do that because of the skills the three members learned years earlier through tireless rehearsals and small-time concerts. During all those years they were training for musical success, but when they got it, Beyoncé quickly left the organization. She went out on her own and kept doing what she’d learned to do with Rowland and Williams. Given that, use an ethical theory to make the case that Beyoncé is significantly obligated to the other two. What is her obligation? Is there some point—either after a certain amount of time has passed or an amount of money has been paid or something else—where the obligation will have been satisfied? Explain.
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+Can the fact that Pani got the information so easily be used to build an ethical case that what he did wasn’t wrong? If not, why not? If so, what does the case look like?
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+Ethically, does it matter whether Pani was a key author of the taken documents? Why or why not?
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+According to the article, a lot of people do what Pani did. Is that a justification for his action? Explain.
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+Did Pani have a responsibility to formally end his employment status with Intel before joining AMD, or is it OK for him to be vacationing from Intel while working at AMD? Whose interests need to be considered to answer this question thoroughly?
+
+=================== REQUEST r000846 (2 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Employee’s Ethics: Getting a Job, Getting a Promotion, Leaving
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define ways job seekers may misrepresent themselves on a résumé.
+2. Construct an ethical framework for managing the dilemmas of crafting a résumé.
+3. Distinguish the free market from other methods for determining a just salary.
+4. Consider the justification of wage demands.
+5. Distinguish two job promotion tracks.
+6. Define ethical responsibilities of those seeking a job promotion.
+7. Consider ethical dilemmas confronting employees as they move from one organization to a competitor.
+8. Define and consider ethical issues surrounding the decision to quit.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+As James Carlini, a professor at Northwestern University, points out in an essay, it is accepted wisdom in the world of business ethics that employees leaving a company ought to provide two-weeks’ notice to employers. Use the Pani case to make the argument that employees should notify employers that they’re leaving only at the last moment.
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+Pani left Intel after receiving a poor job review. Probably he was mad about that. From a utilitarian perspective—one that defines the ethical good as the greatest good for the greatest number over the long haul—would Pani have acted more ethically had he stormed into his boss’s office and screamed at the guy and quit instead of biting his tongue, getting a job elsewhere, and doing what he did? Explain.
+
+=================== REQUEST r000847 (6 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Employee’s Ethics: Making the Best of the Job You Have as You Get from 9 to 5
+Section: Third-Party Obligations: Tattling, Reporting, and Whistle-Blowing
+
+Learning objectives of this section:
+1. Define third-party obligations.
+2. Elaborate three standard responses to third-party obligations.
+3. Define whistle-blowing.
+4. Consider justifications and requirements for whistle-blowing.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Create a hypothetical third-party obligation involving an employee of a major company.
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+What does it mean to deploy weaponized ethics?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+What questions can be asked to help determine whether whistle-blowing is justified?
+--- Exercise 4 (placement: end of section practice; group: Review Questions)
+What questions can be asked to help determine whether whistle-blowing is ethically required?
+--- Exercise 5 (placement: end of section practice; group: Review Questions)
+Why might an employee hesitate before whistle-blowing?
+--- Exercise 6 (placement: end of section practice; group: Review Questions)
+The Sarbanes-Oxley Act tries to protect whistle-blowers. Why is it not very effective?
+
+=================== REQUEST r000848 (4 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Employee’s Ethics: Making the Best of the Job You Have as You Get from 9 to 5
+Section: Company Loyalty
+
+Learning objectives of this section:
+1. Define company loyalty.
+2. Elaborate three degrees of company loyalty.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Name an organization that might inspire obedience loyalty. Why is obedience inspired? What does the loyalty look like?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+Name an organization that might inspire balanced loyalty. Why is it inspired? What does the loyalty look like?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+Name an organization that might inspire an attitude of free agency. Why is it inspired? What does the free agency look like?
+--- Exercise 4 (placement: end of section practice; group: Review Questions)
+Take a career you’re (considering) pursuing. On the scale from obedience loyalty to free agency, where do you imagine most employees in that line of work are located? Why?
+
+=================== REQUEST r000849 (4 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Employee’s Ethics: Making the Best of the Job You Have as You Get from 9 to 5
+Section: Stress, Sex, Status, and Slacking: What Are the Ethics of Making It through the Typical Workday?
+
+Learning objectives of this section:
+1. Consider ethical questions attached to several issues commonly arising during the workday.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+What are some of the ways stress at work can cause unhappiness in life?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+Why is the office an important scene of romance in today’s world?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+What do you imagine the rewards of status to be?
+--- Exercise 4 (placement: end of section practice; group: Review Questions)
+What kind of work contract would encourage slackerism?
+
+=================== REQUEST r000850 (3 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: Manager’s Ethics: Deciding on a Corporate Culture and Making It Work
+Section: Two Ethically Knotted Scenes of Corporate Culture: Clothes and Grooming
+
+Learning objectives of this section:
+1. Consider how the organization’s values are reflected in dress codes and grooming codes.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+What might a dress code tell you about an organization’s larger culture?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+Why might a business install a grooming code?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+Why might a utilitarian vision of the workplace and its values lead to an only partially enforced grooming code?
+
+=================== REQUEST r000851 (8 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: The Tense Office: Discrimination, Victimization, and Affirmative Action
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define racial discrimination.
+2. Distinguish different ways that racial discrimination occurs in the workplace.
+3. Consider legal aspects of racial discrimination in a business environment.
+4. Discuss ethical aspects of racial discrimination in a business environment.
+5. Define gender discrimination.
+6. Consider the ethics of occupational segregation.
+7. Discuss the doctrine of comparable worth.
+8. Define the glass ceiling.
+9. Examine the case of motherhood.
+10. Indicate characteristics beyond race and gender that may be targeted for discrimination.
+11. Form a general definition of discrimination in the workplace.
+12. Define minority status.
+13. Analyze victimization.
+14. Define affirmative action.
+15. Elaborate arguments for and against affirmative action.
+16. Discuss the ethics of affirmative action.
+17. Indicate why some organizations implement affirmative action policies.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Question)
+From an ethical viewpoint, and within a discussion of discrimination, why does the brain transplant zinger get a green light while the wop slur seems objectionable?
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+Looking at this list of characteristics that Columbia doesn’t discriminate against, can you quickly put in your own words what each of them means?
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+What’s the difference between unintentional and intentional discrimination?
+
+- Are some of these characteristics more vulnerable than others to unintentional discrimination? Which ones? Why?
+- Are some of these characteristics more vulnerable than others to intentional discrimination? Which ones? Why?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+Which of the protected characteristics are concealable, meaning that in most cases a job applicant could fairly easily hide or not reveal whether he or she has the trait? Which aren’t so concealable?
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+Which characteristics are universal (we’re all afflicted and therefore vulnerable to discrimination) and which ones are individual (some of us have the trait and some don’t)? In your opinion is one group more vulnerable to discrimination? Why?
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+If you wanted to stop discrimination at Columbia University, could you rank the protected characteristics in terms of their importance? Which forms of discrimination would be most important to combat and which wouldn’t matter so much? Or are they all equally important? Justify your answer.
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+Are there any characteristics you would add to the list? In terms of doing ethics, is there any problem with a list this long?
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+Are there any characteristics that really shouldn’t be on the list? Which ones? Why?
+
+=================== REQUEST r000852 (8 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: The Tense Office: Discrimination, Victimization, and Affirmative Action
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define racial discrimination.
+2. Distinguish different ways that racial discrimination occurs in the workplace.
+3. Consider legal aspects of racial discrimination in a business environment.
+4. Discuss ethical aspects of racial discrimination in a business environment.
+5. Define gender discrimination.
+6. Consider the ethics of occupational segregation.
+7. Discuss the doctrine of comparable worth.
+8. Define the glass ceiling.
+9. Examine the case of motherhood.
+10. Indicate characteristics beyond race and gender that may be targeted for discrimination.
+11. Form a general definition of discrimination in the workplace.
+12. Define minority status.
+13. Analyze victimization.
+14. Define affirmative action.
+15. Elaborate arguments for and against affirmative action.
+16. Discuss the ethics of affirmative action.
+17. Indicate why some organizations implement affirmative action policies.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+Hypothetically, John Smith has applied for a maintenance post at Columbia. The job entails routine and emergency plumbing and fixing of general problems, everything from burned-out lightbulbs to graffiti. More or less, the job is to walk around and make sure things are in working order. He’d be working the night shift from 11 p.m. to 7 a.m. His assigned buildings would be a classroom and three coed dorms. He has been arrested three times for attempted rape of young women, but there was never enough evidence to convict.
+
+- Susan Rieger heads the Columbia University employment office. It’s part of her job to defend the school’s policies. In ethical terms, how do you suppose she might defend Columbia’s refusal to discriminate on the basis of arrest record?
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+Columbia won’t discriminate on the basis of religious belief. Historically, some creeds have been singled out more than others for abuse, but one that’s not often found on the list of mistreatment is Haitian Voodoo. Houngan Hector of New Jersey identifies himself as an asogwe priest of Haitian voodoo. His story is interesting. He claims to have been “mounted” by an ancestor at the age of seven, and so began his spiritual journey. Eventually, it led Houngan Hector to perform spiritual cleansings for money. They haven’t always gone well. According to this newspaper story in the Philadelphia Daily News: “Lucille Hamilton paid $621 to have her ‘spiritual grime’ removed by voodoo high priest Houngan Hector in an ordinary townhouse in Camden County. Hamilton, 21, a male living as a woman, flew in on Friday from her home in Little Rock, Arkansas to take part in the three-day spiritual cleansing. By Saturday night Hamilton was dead, and authorities are awaiting results of an autopsy and toxicology tests to determine exactly what happened.”
+
+Here’s Houngan Hector’s advertisement for his services on his MySpace page, as it was reported in OddCulture: “I have over 15 years of experience helping individuals resolve their issues, and well over 9 years of helping people through the means of the Haitian Voodoo tradition. Having gotten individuals out of jail, brought lovers back, and improved people’s financial situation, I keep myself humble remembering it is not I who does it. It is God and Ginen who resolves.”
+
+The three basic ethical arguments against discrimination (and, in this case, discrimination based on personal religious belief) are fairness, rights, and utilitarianism.
+
+- Choose one and make the case that Houngan Hector—who was never charged with any crime—should be treated like any other applicant for a job at Columbia University.
+- Can any of the three arguments be used to show that discriminating against Haitian voodoo believers is ethically acceptable, even recommendable?
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+Shared instruction: The case’s specifics go back and forth:
+Raghavendra points out that when he interviewed for the promotion, it had already been given to the white woman. His interview, therefore, was a “joke,” as he put it, “a fake interview.” The university answered that the hiring for that post had been handled by an outside headhunting company, which was a common practice at Columbia.
+
+Assume the outside company did engage in discriminatory practices. Does the fact that it’s an independent enterprise cleanse Columbia University of responsibility? Or is the university equally responsible? Or is it actually worse that they’re hiding behind an outside firm? Justify your answer.
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+Shared instruction: The case’s specifics go back and forth:
+An administrator at the university once asked Raghavendra, “Do you often get hassled at airport security?” The suggestion, according to Raghavendra, was that he looked like a potential terrorist. The administrator didn’t deny the comment but affirmed that the idea that it was racist was “bizarre” and “silly beyond belief.”
+
+- How could you make the case that this is an example, of individual, isolated, unintentional discrimination?
+- Who gets to decide whether a comment is racist? How is the decision made? Does or doesn’t this conflict resemble the one you see on MTV videos where blacks openly refer to each other with a specific term that would earn a white person who used the word a lifetime ban from the channel?
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+Shared instruction: The case’s specifics go back and forth:
+Raghavendra argues that he didn’t get his own office while several white workers in lower posts did have their own office as well as a separate mailbox. The university responded that office and mailbox space is distributed by seniority: the lower-level white workers who had their own office had worked there longer.
+
+Seniority is viewed by most as a generally fair way of distributing offices. It’s also fair, according to common opinion, to divide them up in terms of rank. Would it be right or wrong, however, for Columbia to simply say that either of the two systems will be used interchangeably, but the choice will be made in terms of minorities: whichever system allots the best offices to minorities will be implemented? Justify your answer.
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+Shared instruction: The case’s specifics go back and forth:
+Raghavendra originally took his case to Susan Rieger, head of the Office of Equal Opportunity and Affirmative Action. After three months he withdrew it, however, claiming that they played games with him and never really investigated the charges. The university responded that he “failed to utilize internal administrative remedies provided by Columbia.”
+
+Raghavendra is claiming that Columbia discriminates against him. As an employee of Columbia, does he have any ethical responsibility to try to work out the issue inside that organization? If so, what is the responsibility? As a member of society, does he have an obligation to take his claim outside the university? If so, what is the responsibility?
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+Shared instruction: The case’s specifics go back and forth:
+Raghavendra sued for punitive damages. That’s money as punishment for discrimination, and it’s an amount beyond that which may have been lost in wages and benefits because of mistreatment. More, as part of any settlement, Raghavendra wanted to be awarded a job assignment as manager of finance and accounting at Columbia. He says he’d like to stay at the university after the suit is settled. Does this decision affect the way you see his case against Columbia? Why or why not? Should it? Why or why not?
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+Shared instruction: The case’s specifics go back and forth:
+Raghavendra notes that there are no African Americans in higher-level positions in his office. There is a Pakistani who has a higher title, but Raghavendra points out “he’s not really that dark-skinned.”
+
+Within the context of the ethics of discrimination, what does it mean to be a victim? What types of victimhood are there? Is there any reason to ask here whether Raghavendra might be one of these kinds of victims? If so, what is it? If not, why not?

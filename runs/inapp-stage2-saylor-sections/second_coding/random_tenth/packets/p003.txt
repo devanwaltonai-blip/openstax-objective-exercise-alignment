@@ -1,0 +1,835 @@
+PACKET p003.txt: 25 requests, 118 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000060 (3 exercises) ===================
+Book: Introduction to Psychology, v. 1.0
+Chapter: Remembering and Judging
+Section: Accuracy and Inaccuracy in Memory and Cognition
+
+Learning objectives of this section:
+1. Outline the variables that can influence the accuracy of our memory for events.
+2. Explain how schemas can distort our memories.
+3. Describe the representativeness heuristic and the availability heuristic and explain how they may lead to errors in judgment.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Consider a time when you were uncertain if you really experienced an event or only imagined it. What impact did this have on you, and how did you resolve it?
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Consider again some of the cognitive schemas that you hold in your memory. How do these knowledge structures bias your information processing and behavior, and how might you prevent them from doing so?
+--- Exercise 3 (placement: end of section practice; group: Exercises and Critical Thinking)
+Imagine that you were involved in a legal case in which an eyewitness claimed that he had seen a person commit a crime. Based on your knowledge about memory and cognition, what techniques would you use to reduce the possibility that the eyewitness was making a mistaken identification?
+
+=================== REQUEST r000061 (2 exercises) ===================
+Book: Introduction to Psychology, v. 1.0
+Chapter: Emotions and Motivations
+Section: Positive Emotions: The Power of Happiness
+
+Learning objectives of this section:
+1. Understand the important role of positive emotions and happiness in responding to stress.
+2. Understand the factors that increase, and do not increase, happiness.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Are you a happy person? Can you think of ways to increase your positive emotions?
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Do you know what will make you happy? Do you believe that material wealth is not as important as you might have thought it would be?
+
+=================== REQUEST r000062 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Chemical Reactions and Equations
+Section: Types of Chemical Reactions: Single- and Double-Displacement Reactions
+
+Learning objectives of this section:
+1. Recognize chemical reactions as single-replacement reactions and double-replacement reactions.
+2. Use the periodic table, an activity series, or solubility rules to predict whether single-replacement reactions or double-replacement reactions will occur.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 2)
+Will a single-replacement reaction occur? If so, identify the products.
+(1) MgCl_2 + I_2 → ?
+(2) CaBr_2 + F_2 → ?
+[Solution given in the book: (1) Because iodine is below chlorine on the periodic table, a single-replacement reaction will not occur.
+(2) Because fluorine is above bromine on the periodic table, a single-replacement reaction will occur, and the products of the reaction will be CaF_2 and Br_2.]
+--- Exercise 2 (placement: in text check; group: Example 2 > Test Yourself)
+Will a single-replacement reaction occur? If so, identify the products.
+FeI_2 + Cl_2 → ?
+[Solution given in the book: Yes; FeCl_2 and I_2]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Use the activity series to predict the products, if any, of each equation.
+(1) FeCl_2 + Zn → ?
+(2) HNO_3 + Au → ?
+[Solution given in the book: (1) Because zinc is above iron in the activity series, it will replace iron in the compound. The products of this single-replacement reaction are ZnCl_2 and Fe.
+(2) Gold is below hydrogen in the activity series. As such, it will not replace hydrogen in a compound with the nitrate ion. No reaction is predicted.]
+--- Exercise 4 (placement: in text check; group: Example 3 > Test Yourself)
+Use the activity series to predict the products, if any, of this equation.
+AlPO_4 + Mg → ?
+[Solution given in the book: Mg_3(PO_4)_2 and Al]
+--- Exercise 5 (placement: worked example; group: Example 4)
+Predict the products of this double-replacement equation: BaCl_2 + Na_2SO_4 → ?
+[Solution given in the book: Thinking about the reaction as either switching the cations or switching the anions, we would expect the products to be BaSO_4 and NaCl.]
+--- Exercise 6 (placement: in text check; group: Example 4 > Test Yourself)
+Predict the products of this double-replacement equation: KBr + AgNO_3 → ?
+[Solution given in the book: KNO_3 and AgBr]
+--- Exercise 7 (placement: worked example; group: Example 5)
+Will a double-replacement reaction occur? If so, identify the products.
+(1) Ca(NO_3)_2 + KBr → ?
+(2) NaOH + FeCl_2 → ?
+[Solution given in the book: (1) According to the solubility rules, both Ca(NO_3)_2 and KBr are soluble. Now we consider what the double-replacement products would be by switching the cations (or the anions)—namely, CaBr_2 and KNO_3. However, the solubility rules predict that these two substances would also be soluble, so no precipitate would form. Thus, we predict no reaction in this case.
+(2) According to the solubility rules, both NaOH and FeCl_2 are expected to be soluble. If we assume that a double-replacement reaction may occur, we need to consider the possible products, which would be NaCl and Fe(OH)_2. NaCl is sol]
+--- Exercise 8 (placement: in text check; group: Example 5 > Test Yourself)
+Will a double-replacement equation occur? If so, identify the products.
+Sr(NO_3)_2 + KCl → ?
+[Solution given in the book: No reaction; all possible products are soluble.]
+
+=================== REQUEST r000063 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Chemical Reactions and Equations
+Section: Types of Chemical Reactions: Single- and Double-Displacement Reactions
+
+Learning objectives of this section:
+1. Recognize chemical reactions as single-replacement reactions and double-replacement reactions.
+2. Use the periodic table, an activity series, or solubility rules to predict whether single-replacement reactions or double-replacement reactions will occur.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What are the general characteristics that help you recognize single-replacement reactions?
+[Solution given in the book: One element replaces another element in a compound.]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What are the general characteristics that help you recognize double-replacement reactions?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Assuming that each single-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Zn + Fe(NO_3)_2 → ?
+(b) F_2 + FeI_3 → ?
+[Solution given in the book: (a) Zn + Fe(NO_3)_2 → Zn(NO_3)_2 + Fe
+(b) 3F_2 + 2FeI_3 → 3I_2 + 2FeF_3]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Assuming that each single-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Li + MgSO_4 → ?
+(b) NaBr + Cl_2 → ?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Assuming that each single-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Sn + H_2SO_4 → ?
+(b) Al + NiBr_2 → ?
+[Solution given in the book: (a) Sn + H_2SO_4 → SnSO_4 + H_2
+(b) 2Al + 3NiBr_2 → 2AlBr_3 + 3Ni]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Assuming that each single-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Mg + HCl → ?
+(b) HI + Br_2 → ?
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Use the periodic table or the activity series to predict if each single-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) FeCl_2 + Br_2 → ?
+(b) Fe(NO_3)_3 + Al → ?
+[Solution given in the book: (a) No reaction occurs.
+(b) Fe(NO_3)_3 + Al → Al(NO_3)_3 + Fe]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Use the periodic table or the activity series to predict if each single-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) Zn + Fe_3(PO_4)_2 → ?
+(b) Ag + HNO_3 → ?
+
+=================== REQUEST r000064 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Chemical Reactions and Equations
+Section: Types of Chemical Reactions: Single- and Double-Displacement Reactions
+
+Learning objectives of this section:
+1. Recognize chemical reactions as single-replacement reactions and double-replacement reactions.
+2. Use the periodic table, an activity series, or solubility rules to predict whether single-replacement reactions or double-replacement reactions will occur.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Use the periodic table or the activity series to predict if each single-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) NaI + Cl_2 → ?
+(b) AgCl + Au → ?
+[Solution given in the book: (a) 2NaI + Cl_2 → 2NaCl + I_2
+(b) No reaction occurs.]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Use the periodic table or the activity series to predict if each single-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) Pt + H_3PO_4 → ?
+(b) Li + H_2O → ? (Hint: treat H_2O as if it were composed of H^+ and OH^− ions.)
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Assuming that each double-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Zn(NO_3)_2 + NaOH → ?
+(b) HCl + Na_2S → ?
+[Solution given in the book: (a) Zn(NO_3)_2 + 2NaOH → Zn(OH)_2 + 2NaNO_3
+(b) 2HCl + Na_2S → 2NaCl + H_2S]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Assuming that each double-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Ca(C_2H_3O_2)_2 + HNO_3 → ?
+(b) Na_2CO_3 + Sr(NO_2)_2 → ?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Assuming that each double-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Pb(NO_3)_2 + KBr → ?
+(b) K_2O + MgCO_3 → ?
+[Solution given in the book: (a) Pb(NO_3)_2 + 2KBr → PbBr_2 + 2KNO_3
+(b) K_2O + MgCO_3 → K_2CO_3 + MgO]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Assuming that each double-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Sn(OH)_2 + FeBr_3 → ?
+(b) CsNO_3 + KCl → ?
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Use the solubility rules to predict if each double-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) Pb(NO_3)_2 + KBr → ?
+(b) K_2O + Na_2CO_3 → ?
+[Solution given in the book: (a) Pb(NO_3)_2 + 2KBr → PbBr_2(s) + 2KNO_3
+(b) No reaction occurs.]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Use the solubility rules to predict if each double-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) Na_2CO_3 + Sr(NO_2)_2 → ?
+(b) (NH_4)_2SO_4 + Ba(NO_3)_2 → ?
+
+=================== REQUEST r000065 (2 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Chemical Reactions and Equations
+Section: Types of Chemical Reactions: Single- and Double-Displacement Reactions
+
+Learning objectives of this section:
+1. Recognize chemical reactions as single-replacement reactions and double-replacement reactions.
+2. Use the periodic table, an activity series, or solubility rules to predict whether single-replacement reactions or double-replacement reactions will occur.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Use the solubility rules to predict if each double-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) K_3PO_4 + SrCl_2 → ?
+(b) NaOH + MgCl_2 → ?
+[Solution given in the book: (a) 2K_3PO_4 + 3SrCl_2 → Sr_3(PO_4)_2(s) + 6KCl
+(b) 2NaOH + MgCl_2 → 2NaCl + Mg(OH)_2(s)]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Use the solubility rules to predict if each double-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) KC_2H_3O_2 + Li_2CO_3 → ?
+(b) KOH + AgNO_3 → ?
+
+=================== REQUEST r000066 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Gases
+Section: Other Gas Laws
+
+Learning objectives of this section:
+1. Review other simple gas laws.
+2. Learn and apply the combined gas law.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 7)
+A 2.45 L volume of gas contains 4.5 × 10^21 gas particles. How many gas particles are there in 3.87 L if the gas is at constant pressure and temperature?
+[Solution given in the book: We can set up Avogadro’s law as follows:
+(2 .45 L)/(4.5 × 10^21 particles) = (3 .87 L)/n_2
+We algebraically rearrange to solve for n_2:
+n_2 = (( 3 .87 L )(4 .5 × 10^21 particles))/(2.45 L)
+The L units cancel, so we solve for n_2:
+n_2 = 7.1 × 10^21 particles]
+--- Exercise 2 (placement: in text check; group: Example 7 > Test Yourself)
+A 12.8 L volume of gas contains 3.00 × 10^20 gas particles. At constant temperature and pressure, what volume does 8.22 × 10^18 gas particles fill?
+[Solution given in the book: 0.351 L]
+--- Exercise 3 (placement: worked example; group: Example 8)
+A sample of gas at an initial volume of 8.33 L, an initial pressure of 1.82 atm, and an initial temperature of 286 K simultaneously changes its temperature to 355 K and its volume to 5.72 L. What is the final pressure of the gas?
+[Solution given in the book: We can use the combined gas law directly; all the units are consistent with each other, and the temperatures are given in Kelvin. Substituting,
+((1 .82 atm)(8 .33 L))/(286 K) = (P_2 (5 .72 L))/(355 K)
+We rearrange this to isolate the P_2 variable all by itself. When we do so, certain units cancel:
+((1 .82 atm)(8 .33 L) (355 K))/((286 K) (5 .72 L)) = P_2
+Multiplying and dividing all the numbers, we get
+P_2 = 3.29 atm
+Ultimately, the pressure increased, which would have been difficult to predict because two properties of the gas were changing.]
+--- Exercise 4 (placement: in text check; group: Example 8 > Test Yourself)
+If P_1 = 662 torr, V_1 = 46.7 mL, T_1 = 266 K, P_2 = 409 torr, and T_2 = 371 K, what is V_2?
+[Solution given in the book: 105 mL]
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+State Gay-Lussac’s law.
+[Solution given in the book: The pressure of a gas is proportional to its absolute temperature.]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+State Avogadro’s law.
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Use Gay-Lussac’s law to determine the final pressure of a gas whose initial pressure is 602 torr, initial temperature is 356 K, and final temperature is 277 K. Assume volume and amount are held constant.
+[Solution given in the book: 468 torr]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Use Gay-Lussac’s law to determine the final temperature of a gas whose initial pressure is 1.88 atm, initial temperature is 76.3 K, and final pressure is 6.29 atm. Assume volume and amount are held constant.
+
+=================== REQUEST r000067 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Gases
+Section: Other Gas Laws
+
+Learning objectives of this section:
+1. Review other simple gas laws.
+2. Learn and apply the combined gas law.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+If 3.45 × 10^22 atoms of Ar have a volume of 1.55 L at a certain temperature and pressure, what volume do 6.00 × 10^23 atoms of Ar have at the same temperature and pressure?
+[Solution given in the book: 27.0 L]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+If 5.55 × 10^22 atoms of He occupy a volume of 2.06 L at 0°C at 1.00 atm pressure, what volume do 2.08 × 10^23 atoms of He occupy under the same conditions?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Use Avogadro’s law to determine the final volume of a gas whose initial volume is 6.72 L, initial amount is 3.88 mol, and final amount is 6.10 mol. Assume pressure and temperature are held constant.
+[Solution given in the book: 10.6 L]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Use Avogadro’s law to determine the final amount of a gas whose initial volume is 885 mL, initial amount is 0.552 mol, and final volume is 1,477 mL. Assume pressure and temperature are held constant.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Use the combined gas law to complete this table. Assume that the amount remains constant in all cases.
+
+V_1 = | P_1 = | T_1 = | V_2 = | P_2 = | T_2 =
+
+56.9 mL | 334 torr | 266 K | | 722 torr | 334 K
+
+0.976 L | 2.33 atm | 443 K | 1.223 L | | 355 K
+
+3.66 L | 889 torr | 23°C | 2.19 L | 739 torr |
+[Solution given in the book: V_1 = | P_1 = | T_1 = | V_2 = | P_2 = | T_2 =
+
+56.9 mL | 334 torr | 266 K | 33.1 mL | 722 torr | 334 K
+
+0.976 L | 2.33 atm | 443 K | 1.223 L | 1.49 atm | 355 K
+
+3.66 L | 889 torr | 23°C | 2.19 L | 739 torr | 147 K, or −126°C]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Use the combined gas law to complete this table. Assume that the amount remains constant in all cases.
+
+V_1 = | P_1 = | T_1 = | V_2 = | P_2 = | T_2 =
+
+56.7 mL | 1.07 atm | −34°C | | 998 torr | 375 K
+
+3.49 L | 338 torr | 45°C | 1,236 mL | | 392 K
+
+2.09 mL | 776 torr | 45°C | 0.461 mL | 0.668 atm |
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+A gas starts at the conditions 78.9 mL, 3.008 atm, and 56°C. Its conditions change to 35.6 mL and 2.55 atm. What is its final temperature?
+[Solution given in the book: 126 K, or −147°C]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+The initial conditions of a sample of gas are 319 K, 3.087 L, and 591 torr. What is its final pressure if volume is changed to 2.222 L and temperature is changed to 299 K?
+
+=================== REQUEST r000068 (2 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Gases
+Section: Other Gas Laws
+
+Learning objectives of this section:
+1. Review other simple gas laws.
+2. Learn and apply the combined gas law.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+A gas starts with initial pressure of 7.11 atm, initial temperature of 66°C, and initial volume of 90.7 mL. If its conditions change to 33°C and 14.33 atm, what is its final volume?
+[Solution given in the book: 40.6 mL]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+A sample of gas doubles its pressure and doubles its absolute temperature. By what amount does the volume change?
+
+=================== REQUEST r000069 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: Small Sample Tests for a Population Mean
+
+Learning objectives of this section:
+1. To learn how to apply the five-step test procedure for test of hypotheses concerning a population mean when the sample size is small.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 10)
+The price of a popular tennis racket at a national chain store is $179. Portia bought five of the same racket at an online auction site for the following prices:
+[155, 179, 175, 175, 161]
+Assuming that the auction prices of rackets are normally distributed, determine whether there is sufficient evidence in the sample, at the 5% level of significance, to conclude that the average price of the racket is less than $179 if purchased at an online auction.
+[Solution given in the book: - Step 1. The assertion for which evidence must be provided is that the average online price μ is less than the average price in retail stores, so the hypothesis test is
+
+[H_0 : μ, =, 179; vs. H_a : μ, <, 179, @ α = 0.05]
+- Step 2. The sample is small and the population standard deviation is unknown. Thus the test statistic is
+
+T = (bar(x) − μ_0)/(s ∕ sqrt(n))
+
+and has the Student t-distribution with n − 1 = 5 − 1 = 4 degrees of freedom.
+- Step 3. From the data we compute bar(x) = 169 and s = 10.39. Inserting these values into the formula for the test statistic gives
+
+T = (bar(x) − μ_0)/(s ∕ s]
+--- Exercise 2 (placement: worked example; group: Example 11)
+A small component in an electronic device has two small holes where another tiny part is fitted. In the manufacturing process the average distance between the two holes must be tightly controlled at 0.02 mm, else many units would be defective and wasted. Many times throughout the day quality control engineers take a small sample of the components from the production line, measure the distance between the two holes, and make adjustments if needed. Suppose at one time four units are taken and the distances are measured as
+[0.021, 0.019, 0.023, 0.020]
+Determine, at the 1% level of significance, if there is sufficient evidence in the sample to conclude that an adjustment is needed. Assume the distances of interest are normally distributed.
+[Solution given in the book: - Step 1. The assumption is that the process is under control unless there is strong evidence to the contrary. Since a deviation of the average distance to either side is undesirable, the relevant test is
+
+[H_0 : μ, =, 0.02; vs. H_a : μ, ≠, 0.02, @ α = 0.01]
+
+where μ denotes the mean distance between the holes.
+- Step 2. The sample is small and the population standard deviation is unknown. Thus the test statistic is
+
+T = (bar(x) − μ_0)/(s ∕ sqrt(n))
+
+and has the Student t-distribution with n − 1 = 4 − 1 = 3 degrees of freedom.
+- Step 3. From the data we compute bar(x) = 0.02075 and s = 0.00171]
+--- Exercise 3 (placement: end of section practice; group: Exercises > Basic)
+Find the rejection region (for the standardized test statistic) for each hypothesis test based on the information given. The population is normally distributed.
+
+(a) H_0 : μ = 27 vs. H_a : μ < 27 @ α = 0.05 , n = 12, σ = 2.2.
+(b) H_0 : μ = 52 vs. H_a : μ ≠ 52 @ α = 0.05 , n = 6, σ unknown.
+(c) H_0 : μ = − 105 vs. H_a : μ > − 105 @ α = 0.10 , n = 24, σ unknown.
+(d) H_0 : μ = 78.8 vs. H_a : μ ≠ 78.8 @ α = 0.10 , n = 8, σ = 1.7.
+[Solution given in the book: (a) Z ≤ − 1.645
+(b) T ≤ − 2.571 or T ≥ 2.571
+(c) T ≥ 1.319
+(d) Z ≤ − 1645 or Z ≥ 1.645]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Basic)
+Find the rejection region (for the standardized test statistic) for each hypothesis test based on the information given. The population is normally distributed.
+
+(a) H_0 : μ = 17 vs. H_a : μ < 17 @ α = 0.01 , n = 26, σ = 0.94.
+(b) H_0 : μ = 880 vs. H_a : μ ≠ 880 @ α = 0.01 , n = 4, σ unknown.
+(c) H_0 : μ = − 12 vs. H_a : μ > − 12 @ α = 0.05 , n = 18, σ = 1.1.
+(d) H_0 : μ = 21.1 vs. H_a : μ ≠ 21.1 @ α = 0.05 , n = 23, σ unknown.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Basic)
+Find the rejection region (for the standardized test statistic) for each hypothesis test based on the information given. The population is normally distributed. Identify the test as left-tailed, right-tailed, or two-tailed.
+
+(a) H_0 : μ = 141 vs. H_a : μ < 141 @ α = 0.20 , n = 29, σ unknown.
+(b) H_0 : μ = − 54 vs. H_a : μ < − 54 @ α = 0.05 , n = 15, σ = 1.9.
+(c) H_0 : μ = 98.6 vs. H_a : μ ≠ 98.6 @ α = 0.05 , n = 12, σ unknown.
+(d) H_0 : μ = 3.8 vs. H_a : μ > 3.8 @ α = 0.001 , n = 27, σ unknown.
+[Solution given in the book: (a) T ≤ − 0.855
+(b) Z ≤ − 1.645
+(c) T ≤ − 2.201 or T ≥ 2.201
+(d) T ≥ 3.435]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Basic)
+Find the rejection region (for the standardized test statistic) for each hypothesis test based on the information given. The population is normally distributed. Identify the test as left-tailed, right-tailed, or two-tailed.
+
+(a) H_0 : μ = − 62 vs. H_a : μ ≠ − 62 @ α = 0.005 , n = 8, σ unknown.
+(b) H_0 : μ = 73 vs. H_a : μ > 73 @ α = 0.001 , n = 22, σ unknown.
+(c) H_0 : μ = 1124 vs. H_a : μ < 1124 @ α = 0.001 , n = 21, σ unknown.
+(d) H_0 : μ = 0.12 vs. H_a : μ ≠ 0.12 @ α = 0.001 , n = 14, σ = 0.026.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Basic)
+A random sample of size 20 drawn from a normal population yielded the following results: bar(x) = 49.2 , s = 1.33.
+
+(a) Test H_0 : μ = 50 vs. H_a : μ ≠ 50 @ α = 0.01 .
+(b) Estimate the observed significance of the test in part (a) and state a decision based on the p-value approach to hypothesis testing.
+[Solution given in the book: (a) T = − 2.690 , d f = 19 , − t_0.005 = − 2.861 , do not reject H_0.
+(b) 0.01 < p -value < 0.02 , α = 0.01 , do not reject H_0.]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Basic)
+A random sample of size 16 drawn from a normal population yielded the following results: bar(x) = − 0.96 , s = 1.07.
+
+(a) Test H_0 : μ = 0 vs. H_a : μ < 0 @ α = 0.001 .
+(b) Estimate the observed significance of the test in part (a) and state a decision based on the p-value approach to hypothesis testing.
+
+=================== REQUEST r000070 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: Small Sample Tests for a Population Mean
+
+Learning objectives of this section:
+1. To learn how to apply the five-step test procedure for test of hypotheses concerning a population mean when the sample size is small.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Basic)
+A random sample of size 8 drawn from a normal population yielded the following results: bar(x) = 289 , s = 46.
+
+(a) Test H_0 : μ = 250 vs. H_a : μ > 250 @ α = 0.05 .
+(b) Estimate the observed significance of the test in part (a) and state a decision based on the p-value approach to hypothesis testing.
+[Solution given in the book: (a) T = 2.398, d f = 7 , t_0.05 = 1.895 , reject H_0.
+(b) 0.01 < p -value < 0.025 , α = 0.05 , reject H_0.]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Basic)
+A random sample of size 12 drawn from a normal population yielded the following results: bar(x) = 86.2 , s = 0.63.
+
+(a) Test H_0 : μ = 85.5 vs. H_a : μ ≠ 85.5 @ α = 0.01 .
+(b) Estimate the observed significance of the test in part (a) and state a decision based on the p-value approach to hypothesis testing.
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+Researchers wish to test the efficacy of a program intended to reduce the length of labor in childbirth. The accepted mean labor time in the birth of a first child is 15.3 hours. The mean length of the labors of 13 first-time mothers in a pilot program was 8.8 hours with standard deviation 3.1 hours. Assuming a normal distribution of times of labor, test at the 10% level of significance test whether the mean labor time for all women following this program is less than 15.3 hours.
+[Solution given in the book: T = − 7.560 , d f = 12 , − t_0.10 = − 1.356 , reject H_0.]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+A dairy farm uses the somatic cell count (SCC) report on the milk it provides to a processor as one way to monitor the health of its herd. The mean SCC from five samples of raw milk was 250,000 cells per milliliter with standard deviation 37,500 cell/ml. Test whether these data provide sufficient evidence, at the 10% level of significance, to conclude that the mean SCC of all milk produced at the dairy exceeds that in the previous report, 210,250 cell/ml. Assume a normal distribution of SCC.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Applications)
+Six coins of the same type are discovered at an archaeological site. If their weights on average are significantly different from 5.25 grams then it can be assumed that their provenance is not the site itself. The coins are weighed and have mean 4.73 g with sample standard deviation 0.18 g. Perform the relevant test at the 0.1% (1/10th of 1%) level of significance, assuming a normal distribution of weights of all such coins.
+[Solution given in the book: T = − 7.076 , d f = 5 , − t_0.0005 = − 6.869 , reject H_0.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Applications)
+An economist wishes to determine whether people are driving less than in the past. In one region of the country the number of miles driven per household per year in the past was 18.59 thousand miles. A sample of 15 households produced a sample mean of 16.23 thousand miles for the last year, with sample standard deviation 4.06 thousand miles. Assuming a normal distribution of household driving distances per year, perform the relevant test at the 5% level of significance.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Applications)
+The recommended daily allowance of iron for females aged 19–50 is 18 mg/day. A careful measurement of the daily iron intake of 15 women yielded a mean daily intake of 16.2 mg with sample standard deviation 4.7 mg.
+
+(a) Assuming that daily iron intake in women is normally distributed, perform the test that the actual mean daily intake for all women is different from 18 mg/day, at the 10% level of significance.
+(b) The sample mean is less than 18, suggesting that the actual population mean is less than 18 mg/day. Perform this test, also at the 10% level of significance. (The computation of the test statistic done in part (a) still applies here.)
+[Solution given in the book: (a) T = − 1.483 , d f = 14 , − t_0.05 = − 1.761 , do not reject H_0;
+(b) T = − 1.483 , d f = 14 , − t_0.10 = − 1.345 , reject H_0;]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Applications)
+The target temperature for a hot beverage the moment it is dispensed from a vending machine is 170°F. A sample of ten randomly selected servings from a new machine undergoing a pre-shipment inspection gave mean temperature 173°F with sample standard deviation 6.3°F.
+
+(a) Assuming that temperature is normally distributed, perform the test that the mean temperature of dispensed beverages is different from 170°F, at the 10% level of significance.
+(b) The sample mean is greater than 170, suggesting that the actual population mean is greater than 170°F. Perform this test, also at the 10% level of significance. (The computation of the test statistic done in part (a) still applies here.)
+
+=================== REQUEST r000071 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Testing Hypotheses
+Section: Small Sample Tests for a Population Mean
+
+Learning objectives of this section:
+1. To learn how to apply the five-step test procedure for test of hypotheses concerning a population mean when the sample size is small.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > Applications)
+The average number of days to complete recovery from a particular type of knee operation is 123.7 days. From his experience a physician suspects that use of a topical pain medication might be lengthening the recovery time. He randomly selects the records of seven knee surgery patients who used the topical medication. The times to total recovery were:
+
+[128, 135, 121, 142, 126, 151, 123]
+
+(a) Assuming a normal distribution of recovery times, perform the relevant test of hypotheses at the 10% level of significance.
+(b) Would the decision be the same at the 5% level of significance? Answer either by constructing a new rejection region (critical value approach) or by estimating the p-value of the test in part (a) and comparing it to α .
+[Solution given in the book: (a) T = 2.069, d f = 6 , t_0.10 = 1.44 , reject H_0;
+(b) T = 2.069, d f = 6 , t_0.05 = 1.943 , reject H_0.]
+--- Exercise 2 (placement: end of section practice; group: Exercises > Applications)
+A 24-hour advance prediction of a day’s high temperature is “unbiased” if the long-term average of the error in prediction (true high temperature minus predicted high temperature) is zero. The errors in predictions made by one meteorological station for 20 randomly selected days were:
+
+[2, 0, − 3, 1, − 2; 1, 0, − 1, 1, − 1; − 4, 1, 1, − 4, 0; − 4, − 3, − 4, 2, 2]
+
+(a) Assuming a normal distribution of errors, test the null hypothesis that the predictions are unbiased (the mean of the population of all errors is 0) versus the alternative that it is biased (the population mean is not 0), at the 1% level of significance.
+(b) Would the decision be the same at the 5% level of significance? The 10% level of significance? Answer either by constructing new rejection regions (critical value approach) or by estimating the p-value of the test in part (a) and comparing it to α .
+--- Exercise 3 (placement: end of section practice; group: Exercises > Applications)
+Pasteurized milk may not have a standardized plate count (SPC) above 20,000 colony-forming bacteria per milliliter (cfu/ml). The mean SPC for five samples was 21,500 cfu/ml with sample standard deviation 750 cfu/ml. Test the null hypothesis that the mean SPC for this milk is 20,000 versus the alternative that it is greater than 20,000, at the 10% level of significance. Assume that the SPC follows a normal distribution.
+[Solution given in the book: T = 4.472, d f = 4 , t_0.10 = 1.533 , reject H_0.]
+--- Exercise 4 (placement: end of section practice; group: Exercises > Applications)
+One water quality standard for water that is discharged into a particular type of stream or pond is that the average daily water temperature be at most 18°C. Six samples taken throughout the day gave the data:
+
+[16.8, 21.5, 19.1, 12.8, 18.0, 20.7]
+
+The sample mean bar(x) = 18.15 exceeds 18, but perhaps this is only sampling error. Determine whether the data provide sufficient evidence, at the 10% level of significance, to conclude that the mean temperature for the entire day exceeds 18°C.
+--- Exercise 5 (placement: end of section practice; group: Exercises > Additional Exercises)
+A calculator has a built-in algorithm for generating a random number according to the standard normal distribution. Twenty-five numbers thus generated have mean 0.15 and sample standard deviation 0.94. Test the null hypothesis that the mean of all numbers so generated is 0 versus the alternative that it is different from 0, at the 20% level of significance. Assume that the numbers do follow a normal distribution.
+[Solution given in the book: T = 0.798, d f = 24 , t_0.10 = 1.318 , do not reject H_0.]
+--- Exercise 6 (placement: end of section practice; group: Exercises > Additional Exercises)
+At every setting a high-speed packing machine delivers a product in amounts that vary from container to container with a normal distribution of standard deviation 0.12 ounce. To compare the amount delivered at the current setting to the desired amount 64.1 ounce, a quality inspector randomly selects five containers and measures the contents of each, obtaining sample mean 63.9 ounces and sample standard deviation 0.10 ounce. Test whether the data provide sufficient evidence, at the 5% level of significance, to conclude that the mean of all containers at the current setting is less than 64.1 ounces.
+--- Exercise 7 (placement: end of section practice; group: Exercises > Additional Exercises)
+A manufacturing company receives a shipment of 1,000 bolts of nominal shear strength 4,350 lb. A quality control inspector selects five bolts at random and measures the shear strength of each. The data are:
+
+[4,320, 4,290, 4,360, 4,350, 4,320]
+
+(a) Assuming a normal distribution of shear strengths, test the null hypothesis that the mean shear strength of all bolts in the shipment is 4,350 lb versus the alternative that it is less than 4,350 lb, at the 10% level of significance.
+(b) Estimate the p-value (observed significance) of the test of part (a).
+(c) Compare the p-value found in part (b) to α = 0.10 and make a decision based on the p-value approach. Explain fully.
+[Solution given in the book: (a) T = − 1.773 , d f = 4 , − t_0.05 = − 2.132 , do not reject H_0.
+(b) 0.05 < p -value < 0.10
+(c) α = 0.05 , do not reject H_0]
+--- Exercise 8 (placement: end of section practice; group: Exercises > Additional Exercises)
+A literary historian examines a newly discovered document possibly written by Oberon Theseus. The mean average sentence length of the surviving undisputed works of Oberon Theseus is 48.72 words. The historian counts words in sentences between five successive 101 periods in the document in question to obtain a mean average sentence length of 39.46 words with standard deviation 7.45 words. (Thus the sample size is five.)
+
+(a) Determine if these data provide sufficient evidence, at the 1% level of significance, to conclude that the mean average sentence length in the document is less than 48.72.
+(b) Estimate the p-value of the test.
+(c) Based on the answers to parts (a) and (b), state whether or not it is likely that the document was written by Oberon Theseus.
+
+=================== REQUEST r000072 (4 exercises) ===================
+Book: Launch! Advertising and Promotion in Real Time, v. 1.0
+Chapter: A User’s Manual: Advertising, Promotion, and Marketing Essentials
+Section: Advertising Is Old—and Brand New
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section, students should be able to do the following:")
+1. Understand how the background and history of U.S. advertising impacts modern advertising and its clients.
+2. Define the various types of advertising and promotion agencies employ in today’s marketplace.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Describe the differences between advertising and other forms of marketing communication.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Explain how guerrilla marketing can be used to bring advertising to the “street.”
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+It is said that the true rise of advertising coincided with the Industrial Revolution for three reasons. Briefly list and comment on those reasons.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Characterize print advertising, broadcast television (TV), radio, and online advertising. Be sure to cite characteristics that distinguish the four terms.
+
+=================== REQUEST r000073 (1 exercises) ===================
+Book: Macroeconomics: Theory Through Applications, v. 1.0
+Chapter: The Global Financial Crisis
+Section: From Financial Crisis to Recession
+
+Learning objectives of this section:
+(The book introduces them with: "After you have read this section, you should be able to answer the following questions:")
+1. How did the financial crisis spread to the aggregate economy?
+2. What was the fiscal policy response?
+3. What was the monetary policy response?
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Checking Your Understanding)
+In Table 15.2 "State of the Economy: Growth Rates from 2006 to 2010", what items are counted as investment?
+
+=================== REQUEST r000074 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: What Is Managerial Accounting?
+Section: Planning and Control Functions Performed by Managers
+
+Learning objectives of this section:
+1. Describe the planning and control functions performed by managers.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 1.2)
+Assume you are preparing a personal budget of all income and expenses for next month.
+(1) Describe the planning and control functions of this process.
+(2) What benefits might be derived from performing the planning and control functions for a personal budget?
+[Solution given in the book: (1) The planning function would involve establishing income and expense goals for next month. Possible sources of income include wages, scholarships, or student loans. Expenses might include rent, textbooks, tuition, food, entertainment, and transportation.
+
+The control function occurs after the end of the month and involves comparing actual income and expenses with budgeted income and expenses. This allows for the evaluation of whether income and expense goals were achieved.
+(2) There are several benefits to using a planning and control process. The planning function establishes income and ex]
+
+=================== REQUEST r000075 (5 exercises) ===================
+Book: Organizational Behavior, v. 1.1
+Chapter: Individual Attitudes and Behaviors
+Section: Work Behaviors
+
+Learning objectives of this section:
+1. Define job performance, organizational citizenship, absenteeism, and turnover.
+2. Explain factors associated with each type of work behavior.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What is the difference between performance and organizational citizenship behaviors? How would you increase someone’s performance? How would you increase citizenship behaviors?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Are citizenship behaviors always beneficial to the company? If not, why not? Can you think of any citizenship behaviors that employees may perform with the intention of helping a company but that may have negative consequences overall?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Given the factors correlated with job performance, how would you identify future high performers?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What are the major causes of absenteeism at work? How can companies minimize the level of absenteeism that takes place?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+In some companies, managers are rewarded for minimizing the turnover within their department or branch. A part of their bonus is tied directly to keeping the level of turnover below a minimum. What do you think about the potential effectiveness of these programs? Do you see any downsides to such programs?
+
+=================== REQUEST r000076 (5 exercises) ===================
+Book: Personal Finance, v. 1.0
+Chapter: Personal Risk Management: Insurance
+Section: Insuring Your Property
+
+Learning objectives of this section:
+1. Describe the purpose of property insurance.
+2. Identify the causes of property damage.
+3. Compare the kinds of homeowner’s insurance coverage and benefits.
+4. Analyze the costs of homeowner’s insurance.
+5. Compare the kinds of auto insurance to cover bodily injury and property damage.
+6. Explain the factors that determine auto insurance costs.
+7. Analyze the factors used in determining the risks of the driver, the car, and the driving region.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+In your personal finance journal or My Notes, record or chart all the insurances you own privately or through a financial institution and/or are entitled to through your employer. In each case, what is insured, who is the insurer, what is the term, what are the benefits, and what is your premium or deduction? Research online to find the details. Then analyze your insurance in relation to your financial situation. How does each type of insurance shift or reduce your risk or otherwise help protect you and your assets or wealth?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Conduct and record a complete inventory of all your personal property. State the current market value or replacement cost of each item. Then identify the specific items that would cause you the greatest difficulty and expense if they were lost, damaged, or stolen.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+How would a renter’s insurance policy help protect your property? What do such policies cover? See http://www.insure.com/articles/homeinsurance/renters.html, for example, and http://personalinsure.about.com/library/weekly/aaMMDDYYa.htm. How much would it cost you to insure against the lost of just your laptop or desktop computer (see, for example, http://www.nssi.com)?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+How do auto insurance rates in your state compare with rates in other states? Rates are based partly on the rates of accidents, injuries, and deaths in your state. Look at your state statistics concerning highway fatalities from the National Highway Traffic Safety Administration at http://www-nrd.nhtsa.dot.gov/departments/nrd-30/ncsa/STSI/USA%20WEB%20REPORT.HTM. What minimum auto insurance must you carry by law in your state? You will find state-by-state minimum car insurance data at http://personalinsure.about.com/cs/vehicleratings/a/blautominimum.htm. What optional insurance do you carry over the minimum, and why? What do you pay for car insurance, and how can you reduce your premium?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+What does the National Association of Insurance Commissioners (http://www.naic.org/index_about.htm) do to protect consumers of insurance products? How would you contact your state’s insurance department office, and what could you learn there (see http://www.usa.gov/directory/stateconsumer/index.shtml)?
+
+=================== REQUEST r000077 (3 exercises) ===================
+Book: Personal Finance, v. 1.0
+Chapter: Career Planning
+Section: Leaving a Job
+
+Learning objectives of this section:
+1. Describe the processes of voluntary job loss.
+2. Describe the processes of involuntary job loss.
+3. Identify the financial impacts of an involuntary job loss.
+4. Identify major federal legislation that addresses employment issues and describe its importance in labor markets.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What do you look for in a job? Record in My Notes or your personal finance journal the characteristics of a job that you value most when seeking a job and the characteristics that bother you the most or would cause you to consider leaving a job voluntarily. Take an online job satisfaction survey or collaborate with classmates to develop questions for a job satisfaction survey that you can administer to other students. What do you find are the top ten characteristics of a great job offering a lot of job satisfaction?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+View the list of “Red Light” reasons for leaving a job—reasons you should not use in a job interview in which you are asked why you left your last job—at http://www.career-advantage.net/Training/reasons_for_leaving_a_job.html. Have you ever cited one of those reasons as the reason you left your job? For each item on the list, brainstorm with classmates why it would be better not use it in a job interview. What does the item say about you as a worker or as an employee? What could you possibly do differently to prevent each “Red Light” item from being the reason you leave a job?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Record in My Notes or your personal finance journal the outcome of every job you have held. For each job, have a column for listing your reason(s) for taking it and another column listing your reason(s) for leaving it. Also, note what you liked most and least about each job. Do you notice any patterns emerging in the data about your job history? Is there anything about those patterns that you would like to change?
+
+=================== REQUEST r000078 (3 exercises) ===================
+Book: Principles of Economics, v. 2.0
+Chapter: The Nature and Creation of Money
+Section: The Banking System and Money Creation
+
+Learning objectives of this section:
+1. Explain what banks are, what their balance sheets look like, and what is meant by a fractional reserve banking system.
+2. Describe the process of money creation (destruction), using the concept of the deposit multiplier.
+3. Describe how and why banks are regulated and insured.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Try It!)
+Suppose Acme Bank initially has $10,000 in deposits, reserves of $2,000, and loans of $8,000. At a required reserve ratio of 0.2, is Acme loaned up? Show the balance sheet of Acme Bank at present.
+[Solution given in the book: Acme Bank is loaned up, since $2,000/$10,000 = 0.2, which is the required reserve ratio. Acme’s balance sheet is:
+
+[image]]
+--- Exercise 2 (placement: in text check; group: Try It!)
+Now suppose that an Acme Bank customer, planning to take cash on an extended college graduation trip to India, withdraws $1,000 from her account. Show the changes to Acme Bank’s balance sheet and Acme’s balance sheet after the withdrawal. By how much are its reserves now deficient?
+[Solution given in the book: Acme Bank’s balance sheet after losing $1,000 in deposits:
+
+[image]
+
+Required reserves are deficient by $800. Acme must hold 20% of its deposits, in this case $ 1,800 ( 0.2 × $ 9,000 = $ 1,800 ) , as reserves, but it has only $1,000 in reserves at the moment.]
+--- Exercise 3 (placement: in text check; group: Try It!)
+Acme would probably replenish its reserves by reducing loans. This action would cause a multiplied contraction of checkable deposits as other banks lose deposits because their customers would be paying off loans to Acme. How large would the contraction be?
+[Solution given in the book: The contraction in checkable deposits would be
+
+∆D = (1/0.2) × (−$1,000) = −$5,000]
+
+=================== REQUEST r000079 (2 exercises) ===================
+Book: Principles of Social Psychology, v. 1.0
+Chapter: Influencing and Conforming
+Section: The Many Varieties of Conformity
+
+Learning objectives of this section:
+1. Describe some of the active and passive ways that conformity occurs in our everyday lives.
+2. Compare and contrast informational conformity and normative conformity.
+3. Summarize the variables that create majority and minority social influence.
+4. Outline the situational variables that influence the extent to which we conform.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Describe a time when you conformed to the opinions or behaviors of others. Interpret the conformity in terms of the concepts discussed in this section.
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Imagine you were serving on a jury trial in which you found yourself the only person who believed that the defendant was innocent. What strategies might you use to convince the majority?
+
+=================== REQUEST r000080 (4 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Project Time Management
+Section: Managing the Schedule
+
+Learning objectives of this section:
+1. Describe methods of tracking and reporting progress.
+2. Define resource leveling.
+3. Describe methods of accelerating the schedule.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Accelerating the project schedule is also known as ________ the project.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Extra amounts of time and money that are built into the schedule to buffer against delays and extra costs are called ___________ time or funds.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What might be a drawback to a reporting method that stated project progress as a fraction of activities completed?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+How does a manager accelerate a project by using free float?
+
+=================== REQUEST r000081 (5 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Project Time Management
+Section: Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define the types of project schedules.
+2. Describe a work breakdown structure and how it relates to activities.
+3. Describe the use of graphic representations for time management.
+4. Calculate critical path, project float, early start dates, and late start dates.
+5. Describe methods of tracking and reporting progress.
+6. Define resource leveling.
+7. Describe methods of accelerating the schedule.
+8. Describe the relationship between the choice of software and project complexity.
+9. Identify the features that should be considered when selecting software for project management.
+10. Use dedicated project management software to manage changes to the work breakdown structure (WBS).
+11. Use the outline and subtotal features in a spreadsheet to create a low-complexity WBS.
+12. Use the outline feature in a word processor to create a low-complexity WBS.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Compare the Gantt and Network charts. Describe the uses of each type of chart.
+--- Exercise 2 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Choose a project with which you are familiar (it could be a simple project like John’s move) and describe how the project could be crashed using each of the methods described in the text.
+--- Exercise 3 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Describe what size project could be done using general purpose word processing and spreadsheet software and how you could structure the data in those documents to make it easier to transfer that data into a project management software, if necessary.
+--- Exercise 4 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Describe a personal experience where the average amount of work required of you was appropriate but the scheduling of that work was so uneven that there were periods when you could not get the work done on time and other periods when you did not have enough to do. Describe how you would have used resource leveling and free float to distribute your workload if you had been the manager. Consider the situations and solutions offered by classmates and suggest other ways they could have distributed their workloads more evenly.
+--- Exercise 5 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Describe your experience working with a spreadsheet to manage data such as expenses or activities. How would the ability to treat them like data by sorting and filtering help you to prepare reports?
+
+=================== REQUEST r000082 (5 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Managing Project Risk
+Section: Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define project risk.
+2. Define the difference between known and unknown risks.
+3. Describe the difference between the business risk of the organization and project risk.
+4. Identify the major elements in managing project risk.
+5. Describe the processes for identifying project risk.
+6. Describe the processes for evaluating risk.
+7. Describe the processes for mitigating risk.
+8. Describe the elements of risk management during the initiation phase.
+9. Describe the elements of risk management during the planning phase.
+10. Describe the elements of risk management during the execution phase.
+11. Describe the elements of risk management during the closeout phase.
+12. Identify the relationship between project risk and external, internal, technical, and environmental complexity.
+13. Describe the benefits of estimating risk using a Monte Carlo simulation.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Choose a simple project with which you are familiar and describe a risk that is typical of each phase of the project and a mitigation plan for those four risks.
+--- Exercise 2 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Assume that you are considering the purchase of a house. What are examples of each of the four types of risk mitigation that are associated with buying a house? Explain your choice of each example and relate it to the definition of each type of risk mitigation.
+--- Exercise 3 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Assume that you are working on a complex project to add a wing to a hospital that is next to a natural wetland. Using the four categories of the Darnall-Preston Complexity Index, identify a high-impact risk and explain your choice.
+--- Exercise 4 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Choose a situation with which you are familiar where a risk event occurred that had a high impact on a project causing it to exceed the contingency allowances in the schedule or budget. Do you think this event was an unknown or known risk? What additional mitigation efforts (if any) should be used on a similar project in the future? Consider situations described by your classmates and contribute ideas for mitigation of events in their projects.
+--- Exercise 5 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Consider your personal health. What are two examples of known risks and a mitigation plan for those two risks? Describe your mitigation plan for unknown risks. Consider the risks and plans described by your classmates and make suggestions for other mitigation options.
+
+=================== REQUEST r000083 (5 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Project Procurement and Closure
+Section: Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Identify the factors that are considered when deciding whether to buy goods from within the organization or to obtain them from outsiders.
+2. Identify what factors are considered when deciding to outsource or perform the work within the organization.
+3. Describe the role of suppliers.
+4. Describe the role of vendors.
+5. Describe the role of partners.
+6. Identify factors that determine which type of contract to select.
+7. Describe the types of fixed cost contracts.
+8. Describe the types of cost reimbursable contracts.
+9. Describe the components of the procurement plan.
+10. Identify the decisions made when selecting the type of contract.
+11. Describe how bidders are qualified, solicited, and chosen.
+12. Identify the methods used to manage the contracts.
+13. Describe the procedures for closing out contracts.
+14. Describe the elements and purpose of the postproject review process.
+15. Identify the types of documents that should be archived.
+16. Identify the objectives of the project closeout celebration.
+17. Locate commodities in online catalogs.
+18. Use an RFQ template obtained online.
+19. Use an RFP template obtained online.
+20. Describe and interpret D&B financial reports using definitions from the D&B website.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Describe an activity that would require an RFP and why it should be handled with an RFP instead of a RFQ or a partnership.
+--- Exercise 2 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Describe a procurement task. Rate it for the amount of uncertainty of the scope, cost, schedule, and risk. Choose a contract type and explain why that contract type would be an appropriate choice for that set of uncertainties.
+--- Exercise 3 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Describe requirements of a particular quality method, and describe how a postproject review would meet that standard.
+--- Exercise 4 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Research the document retention standards at an organization of your choice that apply to normal business records. Describe how those standards would or would not meet the needs of project document archival. Be prepared to compare the standards of the organization you described with those described by your classmates.
+--- Exercise 5 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Describe a situation with which you are familiar where conflicts arose over completion of punch list items or fixing items to complete a project.
+
+=================== REQUEST r000084 (2 exercises) ===================
+Book: Research Methods in Psychology, v. 1.0
+Chapter: Research Ethics
+Section: From Moral Principles to Ethics Codes
+
+Learning objectives of this section:
+1. Describe the history of ethics codes for scientific research with human participants.
+2. Summarize the American Psychological Association Ethics Code—especially as it relates to informed consent, deception, debriefing, research with nonhuman animals, and scholarly integrity.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Practice: Read the Nuremberg Code, the Belmont Report, and Standard 8 of the APA Ethics Code. List five specific similarities and five specific differences among them.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Discussion: In a study on the effects of disgust on moral judgment, participants were asked to judge the morality of disgusting acts, including people eating a dead pet and passionate kissing between a brother and sister (Haidt, Koller, & Dias, 1993). If you were on the IRB that reviewed this protocol, what concerns would you have with it? Refer to the appropriate sections of the APA Ethics Code.

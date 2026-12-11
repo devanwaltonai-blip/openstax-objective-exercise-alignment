@@ -1,0 +1,897 @@
+PACKET p013.txt: 15 requests, 114 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000321 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Basic Functions)
+Shared instruction: Graph the piecewise defined functions.
+h ( x ) = { [x if x < − 3; x^2 if − 3 ≤ x < 3; − 6 if x ≥ 3]
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Basic Functions)
+Shared instruction: Graph the piecewise defined functions.
+f ( x ) = { [1 if x < − 1; x^2 if − 1 ≤ x ≤ 0; 1/x if x > 0]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Basic Functions)
+Shared instruction: Graph the piecewise defined functions.
+g ( x ) = { [1 if x ≤ − 1; 0 if − 1 < x ≤ 1; − 1 if x > 1]
+[Solution given in the book: [image]]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Basic Functions)
+Shared instruction: Graph the piecewise defined functions.
+g ( x ) = [ [ x ] ] + 2
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Basic Functions)
+Shared instruction: Evaluate.
+f ( x ) = { [5 x − 2 if x < − 6; x^2 if x ≥ − 6]
+
+Find f ( − 10 ) , f ( − 6 ) , and f ( 0 ) .
+[Solution given in the book: f ( − 10 ) = − 52 , f ( − 6 ) = 36 , f ( 0 ) = 0]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Basic Functions)
+Shared instruction: Evaluate.
+h ( x ) = { [2 − 5 x if x ≤ 0; x^3 if x > 0]
+
+Find h ( − 1 ) , h ( 0 ) , and h ( 1/2 ) .
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Basic Functions)
+Shared instruction: Evaluate.
+g ( x ) = { [− 5 if x < − 4; x − 9 if − 4 ≤ x < 0; sqrt(x) if x ≥ 0]
+
+Find g ( − 10 ) , g ( 0 ) and g ( 8 ) .
+[Solution given in the book: g ( − 10 ) = − 5 , g ( − 4 ) = − 13 , g ( 8 ) = 2 sqrt(2)]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Basic Functions)
+Shared instruction: Evaluate.
+q ( x ) = { [1/x if x < − 1; 0 if − 1 ≤ x ≤ 1; x if x > 1]
+
+Find q ( − 5/3 ) , q ( 1 ) and q ( 16 ) .
+
+=================== REQUEST r000322 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+f ( x ) = (( x + 5 ))^2 − 10
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+g ( x ) = sqrt(x − 6) + 9
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+p ( x ) = x − 9
+[Solution given in the book: [image]]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+h ( x ) = x^3 + 5
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+f ( x ) = | x − 20 | − 40
+[Solution given in the book: [image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+f ( x ) = 1/(x − 3)
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+h ( x ) = 1/(x + 3) − 6
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+g ( x ) = root[3](x − 4) + 2
+
+=================== REQUEST r000323 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+f ( x ) = { [(( x + 4 ))^2 if x < − 2; x + 2 if x ≥ − 2]
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+g ( x ) = { [− 2 if x < 6; | x − 8 | − 4 if x ≥ 6]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+g ( x ) = − | x + 4 | − 8
+[Solution given in the book: [image]]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+h ( x ) = − x^2 + 16
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+f ( x ) = sqrt(− x) − 2
+[Solution given in the book: [image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+r ( x ) = − 1/x + 2
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+g ( x ) = − 2 | x + 10 | + 8
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+f ( x ) = − 5 sqrt(x + 1)
+
+=================== REQUEST r000324 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+f ( x ) = − 1/4 x^2 + 1
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Transformations)
+Shared instruction: Sketch the graph of the given function.
+h ( x ) = 1/3 (( x − 1 ))^3 + 2
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+| 5 x − 4 | = 14
+[Solution given in the book: −2, 18/5]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+| 4 − 3 x | = 4
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+9 − 5 | x − 4 | = 4
+[Solution given in the book: 3, 5]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+6 + 2 | x + 10 | = 12
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+| 3 x − 6 | + 5 = 5
+[Solution given in the book: 2]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+0.2 | x − 1.8 | = 4.6
+
+=================== REQUEST r000325 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+2/3 | 2 x − 1/2 | + 1/3 = 2
+[Solution given in the book: −1, 3/2]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+1/4 | x + 5/2 | − 2 = 1/8
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+| 3 x − 9 | = | 4 x + 3 |
+[Solution given in the book: −12, 6/7]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve.
+| 9 x − 7 | = | 3 + 8 x |
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+| 2 x + 3 | < 1
+[Solution given in the book: ( − 2 , − 1 ) ;
+
+[image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+| 10 x − 15 | ≤ 25
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+| 6 x − 1 | ≤ 11
+[Solution given in the book: [ − 5/3 , 2 ] ;
+
+[image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+| x − 12 | > 7
+
+=================== REQUEST r000326 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+6 − 4 | x − 1/2 | ≤ 2
+[Solution given in the book: ( − ∞ , − 1/2 ] ∪ [ 3/2 , ∞ ) ;
+
+[image]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+5 − | x + 6 | ≥ 4
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+| 3 x + 1 | + 7 ≤ 4
+[Solution given in the book: Ø;
+
+[image]]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+2 | x − 3 | + 6 > 4
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+5 | 1/3 x − 1/2 | > 5/6
+[Solution given in the book: ( − ∞ , 1 ) ∪ ( 2 , ∞ ) ;
+
+[image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Absolute Value Equations and Inequalities)
+Shared instruction: Solve. Graph the solutions on a number line and give the corresponding interval notation.
+6.4 − 3.2 | x + 1.6 | > 0
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Is the ordered pair a solution to the given inequality?
+9 x − 2 y < − 1 ; ( − 1 , − 3 )
+[Solution given in the book: Yes]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Is the ordered pair a solution to the given inequality?
+4 x + 1/3 y > 0 ; ( 1 , − 12 )
+
+=================== REQUEST r000327 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Is the ordered pair a solution to the given inequality?
+3/4 x − y ≥ 1/2 ; ( 1/2 , − 1/4 )
+[Solution given in the book: Yes]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Is the ordered pair a solution to the given inequality?
+x − y ≤ − 6 ; ( − 1 , 7 )
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Is the ordered pair a solution to the given inequality?
+y ≤ x^2 − 3 ; ( − 3 , 5 )
+[Solution given in the book: Yes]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Is the ordered pair a solution to the given inequality?
+y > | x − 6 | + 10 ; ( − 4 , 12 )
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Is the ordered pair a solution to the given inequality?
+y < (( x − 1 ))^3 + 7 ; ( − 1 , 0 )
+[Solution given in the book: No]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Is the ordered pair a solution to the given inequality?
+y ≥ sqrt(x + 4) ; ( − 3 , 4 )
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+x + y < 6
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+2 x − 3 y ≥ 9
+
+=================== REQUEST r000328 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+3 x − y ≤ 6
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+y + 4 > 0
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+x − 6 ≥ 0
+[Solution given in the book: [image]]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+− 1/3 x + 1/6 y > 1/2
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+y > (( x − 2 ))^2 − 3
+[Solution given in the book: [image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+y ≤ (( x + 6 ))^2 + 3
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+y < − | x | + 9
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+y > | x − 12 | + 3
+
+=================== REQUEST r000329 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Inequalities with Two Variables)
+Shared instruction: Graph the solution set.
+y ≥ x^3 + 8
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Determine whether or not the following graph represents a function or not. Explain.
+
+[image]
+[Solution given in the book: The graph is not a function; it fails the vertical line test.]
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Determine the domain and range of the following function.
+
+[image]
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Given g ( x ) = x^2 − 5 x + 1 , find g ( − 1 ) , g ( 0 ) , and g ( x + h ) .
+[Solution given in the book: g ( − 1 ) = 7 , g ( 0 ) = 1 , and g ( x + h ) = x^2 + 2 x h + h^2 − 5 x − 5 h + 1]
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Given the graph of a function f :
+
+[image]
+
+(a) Find f ( − 6 ) , f ( 0 ) , and f ( 2 ) .
+(b) Find x where f ( x ) = 2 .
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Graph f ( x ) = − 5/2 x + 7 and label the x-intercept.
+[Solution given in the book: [image]]
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Find a linear function passing through ( − 1/2 , − 1 ) and ( 2 , − 2 ) .
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Find the equation of the line parallel to 2 x − 6 y = 3 and passing through ( − 1 , − 2 ) .
+[Solution given in the book: y = 1/3 x − 5/3]
+
+=================== REQUEST r000330 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Find the equation of the line perpendicular to 3 x − 4 y = 12 and passing through ( 6 , 1 ) .
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+The annual revenue of a new web-services company in dollars is given by R ( n ) = 125 n , where n represents the number of users the company has registered. The annual maintenance cost of the company’s registered user base in dollars is given by the formula C ( n ) = 85 n + 22 , 480 where n represents the users.
+
+(a) Write a function that models the annual profit based on the number of registered users.
+(b) Determine the number of registered users needed to break even.
+[Solution given in the book: (a) P ( n ) = 40 n − 22,480 ;
+(b) 562 users]
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+A particular search engine assigns a ranking to a webpage based on the number of links that direct users to the webpage. If no links are found, the webpage is assigned a ranking of 1. If 40 links are found directing users to the webpage, the search engine assigns a page ranking of 5.
+
+(a) Find a linear function that gives the webpage ranking based on the number of links that direct users to it.
+(b) How many links will be needed to obtain a page ranking of 7?
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use the transformations to sketch the graph of the following functions and state the domain and range.
+g ( x ) = | x + 4 | − 5
+[Solution given in the book: [image]
+
+Domain: ( − ∞ , ∞ ) ; range: [ − 5 , ∞ )]
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use the transformations to sketch the graph of the following functions and state the domain and range.
+h ( x ) = sqrt(x − 4) + 1
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use the transformations to sketch the graph of the following functions and state the domain and range.
+r ( x ) = − (( x + 3 ))^3
+[Solution given in the book: [image]
+
+Domain: ( − ∞ , ∞ ) ; range: ( − ∞ , ∞ )]
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use the transformations to sketch the graph of the following functions and state the domain and range.
+Given the graph, determine the function definition and its domain and range:
+
+[image]
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use the transformations to sketch the graph of the following functions and state the domain and range.
+Sketch the graph: h ( x ) = { [− x i f x < 1; 1/x i f x ≥ 1] .
+[Solution given in the book: [image]]
+
+=================== REQUEST r000331 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Use the transformations to sketch the graph of the following functions and state the domain and range.
+Sketch the graph: g ( x ) = − 1/3 x^2 + 9 .
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+| 2 x − 1 | + 2 = 7
+[Solution given in the book: −2, 3]
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+10 − 5 | 2 x − 3 | = 0
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve.
+| 7 x + 4 | = | 9 x − 1 |
+[Solution given in the book: − 3/16 , 5/2]
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve and graph the solution set.
+| 2 x − 4 | − 5 < 7
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve and graph the solution set.
+6 + | 3 x − 5 | ≥ 13
+[Solution given in the book: ( − ∞ , − 2/3 ] ∪ [ 4 , ∞ ) ;
+
+[image]]
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve and graph the solution set.
+5 − 3 | x − 4 | ≥ − 10
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve and graph the solution set.
+3 | 7 x − 1 | + 5 ≤ 2
+[Solution given in the book: Ø;
+
+[image]]
+
+=================== REQUEST r000332 (2 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. State the domain and range of a relation.
+2. Identify a function.
+3. Use function notation.
+4. Graph a line by plotting points.
+5. Determine the slope of a line.
+6. Identify and graph a linear function using the slope and y-intercept.
+7. Interpret solutions to linear equations and inequalities graphically.
+8. Determine the equation of a line given two points.
+9. Determine the equation of a line given the slope and y-intercept.
+10. Find linear functions that model common applications.
+11. Define and graph seven basic functions.
+12. Define and graph piecewise functions.
+13. Evaluate piecewise defined functions.
+14. Define the greatest integer function.
+15. Define the rigid transformations and use them to sketch graphs.
+16. Define the non-rigid transformations and use them to sketch graphs.
+17. Review the definition of absolute value.
+18. Solve absolute value equations.
+19. Solve absolute value inequalities.
+20. Identify and check solutions to inequalities with two variables.
+21. Graph solution sets of linear inequalities with two variables.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Graph the solution set.
+1/2 x − 2/3 y ≥ 4
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Shared instruction: Graph the solution set.
+y > − (( x − 2 ))^2 + 4
+[Solution given in the book: [image]]
+
+=================== REQUEST r000333 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Linear Systems and Their Solutions)
+Shared instruction: Determine whether or not the given ordered pair is a solution to the given system.
+( 2/3 , − 4 ) ;
+
+{ [9 x − y = 10; 3 x + 4 y = − 14]
+[Solution given in the book: Yes]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Linear Systems and Their Solutions)
+Shared instruction: Determine whether or not the given ordered pair is a solution to the given system.
+( − 1/2 , 3/4 ) ;
+
+{ [6 x − 8 y = − 9; x + 2 y = 1]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Linear Systems and Their Solutions)
+Shared instruction: Determine whether or not the given ordered pair is a solution to the given system.
+( − 5 , − 7/8 ) ;
+
+{ [x − 16 y = 9; 2 x − 8 y = − 17]
+[Solution given in the book: No]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Linear Systems and Their Solutions)
+Shared instruction: Determine whether or not the given ordered pair is a solution to the given system.
+( − 1 , 4/5 ) ;
+
+{ [2 x + 5 y = 2; 3 x − 10 y = − 5]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Linear Systems and Their Solutions)
+Shared instruction: Solve by graphing.
+{ [2 x + y = 6; x − 2 y = 8]
+[Solution given in the book: (4, −2)]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Linear Systems and Their Solutions)
+Shared instruction: Solve by graphing.
+{ [5 x − 2 y = 0; x − y = 3]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Linear Systems and Their Solutions)
+Shared instruction: Solve by graphing.
+{ [4 x + 3 y = − 12; − 8 x − 6 y = 24]
+[Solution given in the book: ( x , − 4/3 x − 4 )]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Linear Systems and Their Solutions)
+Shared instruction: Solve by graphing.
+{ [1/2 x + 2 y = 6; x + 4 y = − 1]
+
+=================== REQUEST r000334 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Linear Systems and Their Solutions)
+Shared instruction: Solve by graphing.
+{ [5 x + 2 y = 30; y − 5 = 0]
+[Solution given in the book: (4, 5)]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Linear Systems and Their Solutions)
+Shared instruction: Solve by graphing.
+{ [5 x + 3 y = − 15; x + 3 = 0]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Linear Systems and Their Solutions)
+Shared instruction: Solve by graphing.
+{ [1/3 x − 1/2 y = 2; 1/2 x + 3/5 y = 3]
+[Solution given in the book: (6, 0)]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Linear Systems and Their Solutions)
+Shared instruction: Solve by graphing.
+{ [2/5 x + 1/2 y = 1; 1/15 x + 1/6 y = − 1/3]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve by substitution.
+{ [4 x − y = 12; x + 3 y = − 10]
+[Solution given in the book: (2, −4)]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve by substitution.
+{ [9 x − 2 y = 3; x − 3 y = 17]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve by substitution.
+{ [12 x + y = 7; 3 x − 4 y = 6]
+[Solution given in the book: ( 2/3 , − 1 )]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve by substitution.
+{ [3 x − 2 y = 1; 2 x + 3 y = − 1]
+
+=================== REQUEST r000335 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Linear Systems
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Check solutions to systems of linear equations.
+2. Solve linear systems using the graphing method.
+3. Identify dependent and inconsistent systems.
+4. Solve linear systems using the substitution method.
+5. Solve linear systems using the elimination method.
+6. Identify the strengths and weaknesses of each method.
+7. Set up and solve applications involving relationships between two variables.
+8. Set up and solve mixture problems.
+9. Set up and solve uniform motion problems (distance problems).
+10. Check solutions to linear systems with three variables.
+11. Solve linear systems with three variables by elimination.
+12. Identify dependent and inconsistent systems.
+13. Solve applications involving three unknowns.
+14. Use back substitution to solve linear systems in upper triangular form.
+15. Convert linear systems to equivalent augmented matrices.
+16. Use matrices and Gaussian elimination to solve linear systems.
+17. Calculate the determinant of a 2×2 matrix.
+18. Use Cramer’s rule to solve systems of linear equations with two variables.
+19. Calculate the determinant of a 3×3 matrix.
+20. Use Cramer’s rule to solve systems of linear equations with three variables.
+21. Check solutions to systems of inequalities with two variables.
+22. Graph solution sets of systems of inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve by elimination.
+{ [5 x − 2 y = − 12; 4 x + 6 y = − 21]
+[Solution given in the book: ( − 3 , − 3/2 )]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve by elimination.
+{ [4 x − 5 y = 12; 8 x + 3 y = − 2]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve by elimination.
+{ [5 x − 3 y = 11; 2 x − 4 y = − 4]
+[Solution given in the book: (4, 3)]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve by elimination.
+{ [7 x + 2 y = 3; 3 x + 5 y = − 7]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve using any method.
+{ [4 x − 8 y = 4; x + 2 y = 9]
+[Solution given in the book: (5, 2)]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve using any method.
+{ [6 x − 9 y = 8; x − y = 1]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve using any method.
+{ [2 x − 6 y = − 1; 6 x + 10 y = − 3]
+[Solution given in the book: ( − 1/2 , 0 )]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Linear Systems with Two Variables)
+Shared instruction: Solve using any method.
+{ [2 x − 3 y = 36; x − 3 y = 9]

@@ -1,0 +1,710 @@
+PACKET p040.txt: 25 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000853 (8 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: The Tense Office: Discrimination, Victimization, and Affirmative Action
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define racial discrimination.
+2. Distinguish different ways that racial discrimination occurs in the workplace.
+3. Consider legal aspects of racial discrimination in a business environment.
+4. Discuss ethical aspects of racial discrimination in a business environment.
+5. Define gender discrimination.
+6. Consider the ethics of occupational segregation.
+7. Discuss the doctrine of comparable worth.
+8. Define the glass ceiling.
+9. Examine the case of motherhood.
+10. Indicate characteristics beyond race and gender that may be targeted for discrimination.
+11. Form a general definition of discrimination in the workplace.
+12. Define minority status.
+13. Analyze victimization.
+14. Define affirmative action.
+15. Elaborate arguments for and against affirmative action.
+16. Discuss the ethics of affirmative action.
+17. Indicate why some organizations implement affirmative action policies.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+Shared instruction: The case’s specifics go back and forth:
+What makes the case especially difficult for Rieger, the Columbia point person on all this, is that she’s trying to balance discrimination claims while fending off a lawsuit herself. Her post had been occupied—on a provisional basis—by Zenobia White-Farrell, a black woman. Columbia offered to make the job permanent with a salary of $80,000. White-Farrell responded that she’d accept but only on the condition that the salary was upped to $100,000. Columbia offered only $83,000. White-Farrell resigned. Soon after, Columbia hired Rieger at a salary of $107,000. White-Farrell sued, alleging discrimination.
+
+- What factors could possibly have justified offering Rieger so much more than White-Farrell?
+- How could you describe this case as an example of a glass ceiling for minority women?
+- The Columbia nondiscrimination code protects both gender minorities (women) and racial minorities. Is White-Farrell more protected than Rieger because she fits two categories and Rieger only one? Does the answer affect the ethical strength of White-Farrell’s case? Justify your answer.
+- Assume that, strictly in terms of merit, Rieger deserved a higher salary than White-Farrell for the same job. Rieger had, say, more years of experience and a higher degree. Could you make a utilitarian argument that because the ethically right thing to do is just that which serves the general society’s welfare, White-Farrell should have been offered $100,000, even though, again, strictly in terms of merit, she didn’t deserve that much?
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+Shared instruction: The case’s specifics go back and forth:
+Columbia University is an Affirmative Action institution. They aren’t satisfied with gender and racial neutrality; it’s the institution’s policy to promote and to some extent favor minority candidates for jobs.
+
+- Can you make the case that, with respect to the particular job of overseeing all hiring at the university, there’s a good practical reason—which is also ethically acceptable—to seek a white male to direct the office? What is the case?
+- Can you make the case that with respect to this particular job, there’s a good practical reason—which is also ethically acceptable—to seek a multiple minority (a gender plus racial minority or some similar combination) to direct and oversee hiring? What is the case?
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+Shared instruction: The case’s specifics go back and forth:
+The name of the office Susan Rieger leads is the Office of Equal Opportunity and Affirmative Action. What is “Equal Opportunity?” What is “Affirmative Action?” Does the title of this office make sense? If so, how? If not, why not?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+In a nutshell, the commonly cited arguments in favor of affirmative action include the following:
+
+- It creates fairness and equal opportunity within organizations.
+- It benefits third parties: society as a whole will be more harmonious as discrimination recedes.
+- It reduces tensions in an organization.
+- It benefits organizations by helping them reach their goals.
+- It is compensation for past wrongs.
+
+Which of these arguments appear to stand behind affirmative action at Google? Explain. Are any of the other justifications applicable even though they may not be the reason Google seeks diverse talent?
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+In sweeping terms there are two types of arguments in favor of affirmative action. First, it serves a broad social good by integrating society. Second, companies employing affirmative action do better in the marketplace than those that don’t. If you had to choose one of these as a better and more persuasive argument for affirmative action, which would you choose? Why?
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+At some publicly funded universities, scholarships are, in essence, set aside for minorities. Google privately funds scholarships that are, in essence, set aside for minorities. Taxpayers, in other words, fund one affirmative action endeavor and private investors the other. Now, is one endeavor ethically superior to the other? Why or why not?
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+In a nutshell, the basic arguments against affirmative action include the following:
+
+- It is essentially discrimination, and therefore it reinforces what it combats.
+- The best way to eliminate discrimination is to let equal opportunity law, markets, and time do their work.
+- It is unfair to minorities who are treated as tokens.
+- Forcing organizations to evaluate talent in ways outside of merit diminishes their competitiveness.
+- It creates resentment and tensions in an organization.
+- It doesn’t compensate past wrongs (because those benefitting and suffering today aren’t those who suffered and benefitted in the past).
+
+Looking at this list, how do you suppose Google CEO Eric Schmidt might argue against each item?
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+With an eye on these arguments against affirmative action, can you make the case that Google’s efforts are ethically reproachable?
+
+=================== REQUEST r000854 (5 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: The Tense Office: Discrimination, Victimization, and Affirmative Action
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define racial discrimination.
+2. Distinguish different ways that racial discrimination occurs in the workplace.
+3. Consider legal aspects of racial discrimination in a business environment.
+4. Discuss ethical aspects of racial discrimination in a business environment.
+5. Define gender discrimination.
+6. Consider the ethics of occupational segregation.
+7. Discuss the doctrine of comparable worth.
+8. Define the glass ceiling.
+9. Examine the case of motherhood.
+10. Indicate characteristics beyond race and gender that may be targeted for discrimination.
+11. Form a general definition of discrimination in the workplace.
+12. Define minority status.
+13. Analyze victimization.
+14. Define affirmative action.
+15. Elaborate arguments for and against affirmative action.
+16. Discuss the ethics of affirmative action.
+17. Indicate why some organizations implement affirmative action policies.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+What does the veil of ignorance test for discrimination? Put yourself under the veil of ignorance. Now, do you believe Google’s hiring policies are ethically good or bad? Why?
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+In your own words, and in general terms since there isn’t space here to provide every detail of every case, what would it mean to accuse these people of being victims? What’s the difference between strong and weak victimhood?
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+With the facts provided, create a picture of Madonna Constantine as a victim. What kind of victim would she be? How could that conclusion be supported?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+Sketch an argument that society as a whole is better off with occasional cases of discrimination than it is with occasional cases of victimhood.
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+Use a utilitarian argument to make the case that even if Columbia’s affirmative action policies are fostering cases of victimization, they should maintain those policies.
+
+=================== REQUEST r000855 (8 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: The Responsible Office: Corporations and Social Responsibility
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Distinguish and define the principal ways of organizing a business.
+2. Consider liability and ethical responsibility as they relate to different forms of businesses.
+3. Sketch the organizational structure of a corporation.
+4. Define and discuss the three main theories of corporate social responsibility.
+5. Define and elaborate the major arguments in favor of corporations having social and environmental responsibilities.
+6. Define and elaborate the major arguments in favor of the corporate purpose as limited to increasing profits.
+7. Define and elaborate major arguments against corporations accepting broad social and environmental responsibilities.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+Sole proprietorship
+
+- What is a sole proprietorship?
+- What are the basic legal steps to take on the way to making a sole proprietorship?
+- How are taxes paid in this kind of organization?
+- In most casino states and counties, laws protect owners from liability claims arising from problems caused by gambling. In ethical terms, however, if you’re the sole proprietor of the casino, do you feel any responsibility for this episode? Why or why not? If you feel responsibility, to whom would it be? What could you do to set things right?
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+Partnership
+
+- In business, what is a partnership?
+- You own only 5 percent of a partner-owned casino, and don’t pay too much attention to what goes on inside. In fact, you don’t like gambling and only invested in the enterprise as a favor to a friend. Do you feel any ethical responsibility for this episode? Why or why not?
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+Nonprofit organization
+
+- What is a nonprofit organization?
+- You’re an equal partner in a nonprofit organization that runs the casino to support the cause of building schools for children in impoverished sections of Peru. You spend a few months every year down there building schools and giving free English-language classes. In ethical terms (and regardless of what the law allows), do you believe anyone involved in this episode should be able to sue you personally for their suffering? Why or why not?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+Large, public corporation
+
+- Large public corporations protect their owners from the ethical implications of what the corporation does through the business’s organizational structure. What is that structure, and how does it protect shareholders?
+- Say that the casino under discussion in this set of questions is the MGM Grand Hotel and Casino in Las Vegas, which is owned by a large, public corporation. You have five shares of stock inherited a few years ago when a relative died. You are legally protected from liability claims. In ethical terms, however, do you believe that anyone involved in this episode should be able to sue you personally—or just plain blame you—for their suffering? Why or why not?
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+The woman in the story is your eighteen-year-old daughter. Does that change any of your answers?
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+What is an externality? What externalities probably belong to casinos? Are there any positive externalities that probably belong to casinos?
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+Pigouvian taxes (named after economist Arthur Pigou, a pioneer in the theory of externalities) attempts to correct externalities—and so formalize a corporate social responsibility—by levying a tax equal to the costs of the externality to society. The casino, in other words, that causes crime and other problems costing society, say, $1 million should pay a $1 million tax.
+
+- In terms of casinos, would such a tax more or less satisfy any ethical claim that could be made against them for the social problems they cause? Why or why not?
+- The way these social scientists measured the cost of each crime was, more or less, by totaling the quantifiable costs—that is, those things that could receive a price tag fairly readily. If, for example, your car gets stolen and sold for parts by a desperate gambler, you can put a price on the crime’s cost by checking the car’s Kelly Blue Book value. Added to that there are administrative costs—at the police station, the insurance company—and those too may be figured in terms of time and wages. Still, quite a bit of the cost of crime escapes (as the authors readily admit) their measure. Their calculations don’t include lost productivity, social service, and welfare costs. They also don’t include emotional costs, the tears, and distress of the victim. Is there any way for those costs—especially the emotional suffering—to be put into dollars and cents? If so, how? If not, is there some other kind of requirement that could be strapped onto casinos to help make them socially responsible for their activities?
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+The specific theory of corporate social responsibility encompasses four kinds of obligations: economic, legal, ethical, and philanthropic.
+
+- How are business leaders meant to organize these four responsibilities? Which ones take precedence over the others and why?
+- Judging the man named W. R. Grace through the lens of CSR, how well did he respond to his obligations? Explain.
+- Judging the company’s more recent activities in the 1980s through the lens of CSR, how well did it respond to its obligations? Explain.
+
+=================== REQUEST r000856 (8 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: The Responsible Office: Corporations and Social Responsibility
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Distinguish and define the principal ways of organizing a business.
+2. Consider liability and ethical responsibility as they relate to different forms of businesses.
+3. Sketch the organizational structure of a corporation.
+4. Define and discuss the three main theories of corporate social responsibility.
+5. Define and elaborate the major arguments in favor of corporations having social and environmental responsibilities.
+6. Define and elaborate the major arguments in favor of the corporate purpose as limited to increasing profits.
+7. Define and elaborate major arguments against corporations accepting broad social and environmental responsibilities.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+The triple-bottom-line theory of corporate responsibility promotes three kinds of sustainability: economic, social, and environmental.
+
+- What does the term sustainability mean within this theory and within each of the three categories?
+- The W. R. Grace company has a long history. From the information provided, what are some of the steps the company has taken to become economically sustainable? Explain.
+- What are some of the steps the W. R. Grace company has taken to promote social sustainability? Explain.
+- What is environmental sustainability? How can the dumping of toxic waste in Woburn be categorized as unethical within the area of environmental sustainability concerns? Explain.
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+Stakeholder theory affirms that for companies to perform ethically, management decisions must take account of and respond to stakeholder concerns.
+
+- What is a stakeholder?
+- Looking back at the early company in New York in the 1800s, who would have been some of the stakeholders surrounding the Grace shipping company?
+- Looking to more recent history, to the corporation as a producer of industrial chemicals in Woburn, Massachusetts, who were some of the major stakeholders surrounding Grace?
+- Explain why the Grace Institute, which receives generous support from the W. R. Grace industrial chemical corporation—and the women receiving training there—are stakeholders in the W. R. Grace corporation.
+- The Grace Institute—the people employed there and the women receiving free training—depend to some extent on the chemical company being profitable. Could you construct an argument in favor of the chemical company being environmentally irresponsible if that allows profits, and therefore necessary support for the Institute?
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+As this question is being written, the share price of W. R. Grace is $26.17, and there are a total of 72,780,100 shares out there in the world. You’ve saved some money from a summer job and invested in Grace, 100 shares to be exact. That costs you $2,617, and means you own a not-overwhelming 0.000137 percent of the company. Next, you e-mail this to the CEO: “I worked hard for my $2,617, I bought stock to see that amount rise, and I want you to pour a little bit more of the profits into research and development of new products, and a little less into the Grace Institute.” Assuming the CEO is a proponent of stakeholder ethics, what do you suppose the response would be?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+There are a number of arguments supporting the proposal that corporations are autonomous entities (apart from owners and directors and employees) with ethical obligations in the world. The moral requirement argument contains four elements:
+
+- Corporations are already involved in the broad social world and the ethical dilemmas defining it, and therefore they are obligated to participate and help solve problems.
+- Well-established, successful, and powerful corporations can be involved in the effective resolution of broad social problems, and that ability implies an obligation to do so.
+- Corporations rely on much more than their owners and shareholders. They need suppliers, employees, a town in which to locate, consumers, air to breathe, and water to drink. That reliance implies an obligation to care for the welfare and protection of those things.
+- Because businesses cause problems in the larger world, they’re obligated to participate in the problems’ resolution.
+
+How can each of these general arguments be specified in the case of W. R. Grace?
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+Summarize the externality argument in favor of corporations having ethical obligations in the world. How can it be specified in the case of W. R. Grace?
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+What is the enlightened self-interest argument in favor of corporate social responsibility? How does the case of The Body Shop illustrate and make that argument?
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+From the perspective of the enlightened self-interest argument in favor of corporate social responsibility, what can be made of the accusation that The Body Shop is a greenwasher? Explain.
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+With reference to Milton Friedman’s marketplace ethics—essentially the idea that corporations have only one ethical responsibility, to make money—what can be made of the greenwashing accusation? Is it possible that it’s not so much an accusation as a compliment?
+
+=================== REQUEST r000857 (8 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: The Responsible Office: Corporations and Social Responsibility
+Section: Case Studies
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Distinguish and define the principal ways of organizing a business.
+2. Consider liability and ethical responsibility as they relate to different forms of businesses.
+3. Sketch the organizational structure of a corporation.
+4. Define and discuss the three main theories of corporate social responsibility.
+5. Define and elaborate the major arguments in favor of corporations having social and environmental responsibilities.
+6. Define and elaborate the major arguments in favor of the corporate purpose as limited to increasing profits.
+7. Define and elaborate major arguments against corporations accepting broad social and environmental responsibilities.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Questions)
+If a corporation acts in a way that does good in the world, does motive matter, does it matter why the corporation does what it does? Justify your answer.
+--- Exercise 2 (placement: end of chapter practice; group: Questions)
+Douglas says, “In my book you either do it right or you get eliminated.”
+
+- In economic terms, what does “do it right” mean?
+- In ethical terms, and with reference to a marketplace morality resembling the one Milton Friedman proposes, what does “do it right” mean?
+--- Exercise 3 (placement: end of chapter practice; group: Questions)
+The structure of most large, publicly held corporations separates owners from actual managers who are hired to run the company. They’re employed agents of the owners. What does that mean as far as their ethical obligations go with respect to the purpose of the company they are leading?
+--- Exercise 4 (placement: end of chapter practice; group: Questions)
+In the real world, the paper company Weyerhaeuser promotes itself as socially and environmentally responsible. On their web page, they note that they log the wood for their paper from certified forests at a percentage well above that required by law. Carefully defining a “certified forest” would require pages, but basically the publicly held corporation is saying that they don’t just buy land, clear-cut everything, and then move on. Instead, and at a cost to themselves, they leave some trees uncut and plant others to ensure that the forest they’re cutting retains its character.
+
+- How could Douglas’s speech at Teldar be rewritten as a criticism of the management at Weyerhaeuser?
+- What specific criticism would Douglas launch at Weyerhaeuser managers who spend corporate money planting trees?
+- If it turned out that the sustainable forest initiative cost Weyerhaeuser some money up front, but ultimately won them positive publicity and consequently more consumers, would Douglas approve of the practice? Explain.
+--- Exercise 5 (placement: end of chapter practice; group: Questions)
+One broad argument against the various ideas of corporate social and environmental responsibility is that corporations can’t have moral responsibilities at all. How could that argument be specified in the case of Weyerhaeuser?
+--- Exercise 6 (placement: end of chapter practice; group: Questions)
+According to the Weyerhaeuser web page, the US government sets certain rules for sustainability with respect to forests. Weyerhaeuser complies and then goes well beyond those requirements. According to Milton Friedman and the ideals of marketplace responsibility, broad questions about social and environmental corporate responsibilities should be answered by democratically elected governments because that’s the institution we’ve developed to manage our ethical life. Governments should try to succeed in the ethical realm by making good laws; companies should try to succeed in the economic realm by making good profits.
+
+- Weyerhaeuser notes on its web page that in China and Uruguay it obeys local regulations with respect to logging. Apparently, however, the company isn’t doing quite as much in those places to avoid the environmental problem of deforestation. Land is very inexpensive in vast, poor nations like these two, and it looks like Weyerhaeuser more or less does what’s required and that’s it. Maybe the company simply buys acres, cuts them, and moves on. Make the case that in ethical terms, the corporate actions in Uruguay and China are more respectable than the actions here in the States.
+--- Exercise 7 (placement: end of chapter practice; group: Questions)
+The first part of Douglas’s speech concerned problems with the corporate organization’s structure, and with out-of-control managers: people employed to run a company who promptly forget who their bosses are. The speech’s second part is about what drives life in the business world:
+
+The point is, ladies and gentleman, that greed—for lack of a better word—is good.
+
+Greed is right.
+
+Greed works.
+
+Greed clarifies, cuts through, and captures the essence of the evolutionary spirit.
+
+Greed, in all of its forms—greed for life, for money, for love, knowledge—has marked the upward surge of mankind.
+
+Greed, Douglas says, is an imperfect word for what he’s describing. What words might have been better? What words might advocates of marketplace ethics propose?
+--- Exercise 8 (placement: end of chapter practice; group: Questions)
+One word that might have worked better than greed is ambition. Whether the word is greed or ambition, it has, according to the Douglas character, marked the upward surge of mankind. Assume that’s true. Can you speculate about how the upward surge would play out in a developing nation like Uruguay when a multinational comes to town, brings money, creates jobs, and wrecks the forests?
+
+=================== REQUEST r000858 (3 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: The Domination Office: The Star System and Labor Unions
+Section: What Is the Star System?
+
+Learning objectives of this section:
+1. Define and characterize the star system in contemporary business life.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Name a field of economic activity characterized by the star system. Explain.
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+Name a field of economic activity that resists the star system. Why does it resist?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+With an example, explain the difference between vertical and horizontal wealth imbalances in a society.
+
+=================== REQUEST r000859 (5 exercises) ===================
+Book: The Business Ethics Workshop, v. 1.0
+Chapter: The Domination Office: The Star System and Labor Unions
+Section: Unions
+
+Learning objectives of this section:
+1. Define a labor union.
+2. Discuss the ethics of union membership.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Why might the notion of fairness convince a worker to join a labor union?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+In your own words, and with respect to labor unions, what does solidarity mean?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+How does joining a union harm one’s sense of individuality? Why might that harm be an ethical argument against union membership?
+--- Exercise 4 (placement: end of section practice; group: Review Questions)
+What is card check legislation, and how might it advance the interests of labor unions?
+--- Exercise 5 (placement: end of section practice; group: Review Questions)
+How can a union represent the interests of members beyond negotiating with a specific employer?
+
+=================== REQUEST r000860 (4 exercises) ===================
+Book: The Legal and Ethical Environment of Business, v. 1.0
+Chapter: Business in the Global Legal Environment
+Section: Trade Regulations, Contracts, and Prohibited Activities in International Business
+
+Learning objectives of this section:
+1. Examine U.S. trade regulations.
+2. Explore considerations for contracts in the international environment.
+3. Examine prohibitions of certain business activities in the international context.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Look at the clothing labels of the clothes you are wearing. Was anything that you are wearing produced in the United States? Besides garment appeal, what types of considerations might consumers weigh when deciding to buy apparel?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What are the benefits and drawbacks of import controls for domestic industries? Do you favor stronger controls? More lax controls? Why?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Several U.S. sanctions programs are limited to U.S. companies only. The decades-old sanctions program against Cuba, for example, has meant that Asian and European companies can do as much business as they wish in Cuba. How effective do you think a sanctions program like this can be? Who are the winners, and who are the losers?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Wal-Mart, as a U.S. company, does not do any business in Cuba and does not purchase from any Cuban suppliers. Wal-Mart Canada, a Canadian company, found out several years ago that a supplier outsourced the manufacture of pajamas to Cuba, and that these Cuban-made pajamas were being sold in Wal-Mart’s Canadian stores. The U.S. parent company ordered the Canadian subsidiary to pull the product, but the Canadian subsidiary reported that doing so would violate Canadian law, which prohibits Canadian companies from complying with the U.S. boycott of Cuba. What should Wal-Mart U.S. do? What should Wal-Mart Canada do?
+
+=================== REQUEST r000861 (3 exercises) ===================
+Book: The Power of Selling, v. 1.0
+Chapter: The Power to Get What You Want in Life
+Section: Selling U: The Power of Your Personal Brand
+
+Learning objectives of this section:
+1. Understand how the selling process can help you get the job you want.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Visit at least two of the Web sites listed in Table 1.1 "Resources for Your Job Search" for a career assessment, skills inventory, or personality test. Complete at least one of the free tests or surveys. Discuss one thing you learned (or the test confirmed) about yourself.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Write your personal mission statement. Discuss what you learned about yourself by creating it.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Discuss how the characteristics of a brand can relate to a person (e.g., unique, consistent, and relevant and has an emotional connection with its customers).
+
+=================== REQUEST r000862 (8 exercises) ===================
+Book: The Power of Selling, v. 1.0
+Chapter: The Power of Effective Communication
+Section: Ready, Set, Communicate
+
+Learning objectives of this section:
+1. Understand the elements of effective business communication.
+2. Recognize the implications of different types of verbal and nonverbal communication.
+3. Learn how your dress communicates in an interview and the workplace.
+4. Discuss how technology tools can help a salesperson manage customer relationships.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Choose an advertisement online or in a magazine. Apply the communication model by answering the following questions: Who is the source? What is the message? How is the message encoded? What is the channel with which it is communicated? How is the message decoded? Who is the receiver? What might be an example of potential noise that would interfere with the communication of the message? How can the sender receive feedback from the receiver?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Are you a good listener? Complete this online listening activity to see how well you listen. http://www.bbc.co.uk/skillswise/words/listening/listeningforspecificinformation/activity.shtml
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Can you listen to directions accurately? Take this online listening exercise to see how well you listen. http://www.bbc.co.uk/skillswise/words/listening/typesoflistening/game.shtml
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Test your listening skills. Do this exercise with a partner, one is the speaker and one is the listener. The speaker has three minutes to describe what he is looking for in a vacation destination. The listener has to use active listening skills. Then, the listener has three minutes to “sell” a destination to the speaker, based on what the speaker said he wanted. The speaker has one minute to review how close the listener was to his destination. Reverse roles and repeat.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Name the three types of communication and give an example for each one. How might the communication be misinterpreted in each example? How might the communication be made more effective in each example?
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Visit a local retailer that uses personal selling and ask a salesperson questions about purchasing a product or service. Identify three types of communication the salesperson uses. Were they effective? Why or why not?
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Identify four examples of nonverbal communication you observe in class. What does each example communicate?
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Visit your campus student services or learning center and learn about the resources that are available to help you develop your writing skills. What information, classes, or workshops are available? Which ones sound like they might be helpful? Why?
+
+=================== REQUEST r000863 (2 exercises) ===================
+Book: The Power of Selling, v. 1.0
+Chapter: The Power of Effective Communication
+Section: Ready, Set, Communicate
+
+Learning objectives of this section:
+1. Understand the elements of effective business communication.
+2. Recognize the implications of different types of verbal and nonverbal communication.
+3. Learn how your dress communicates in an interview and the workplace.
+4. Discuss how technology tools can help a salesperson manage customer relationships.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Consider this situation: You are a salesperson who has to tell your customers that the original shipping date will not be met and the new date is one week later. What are the four things that your customers would want to know?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Visit http://www.pbworks.com to set up a wiki for the class. Discuss a situation in which you could use a wiki for class projects, campus activities, or other personal projects. Discuss a situation in which a salesperson might use a wiki with a customer.
+
+=================== REQUEST r000864 (5 exercises) ===================
+Book: The Power of Selling, v. 1.0
+Chapter: The Power of Effective Communication
+Section: Selling U: The Power of Informational Interviews
+
+Learning objectives of this section:
+1. Learn about informational interviews and how they can help your career search.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Identify three people with whom you would like to have an informational interview. Write down each person’s name, company, title, and phone number. Write a phone script that you would use when you call to ask for the interivew. Discuss your approach.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Write down a list of six to eight questions that you would like to ask on each informational interview. Which questions would you ask on all informational interviews? Which questions would be specific to a particular interview? Why?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+How would you answer the following question on an informational interview: “Why do you want to pursue a career in (name of industry)?”
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Identify at least four samples of your work that you would include in a binder when you go on informational interviews. Why would each one be included? What would you tell an interviewee about each sample? How would each sample demonstrate one of your brand positioning points?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Write a thank-you e-mail and a handwritten thank-you note that you would send after an informational interview. Would you send both? Why or why not?
+
+=================== REQUEST r000865 (6 exercises) ===================
+Book: The Power of Selling, v. 1.0
+Chapter: Prospecting and Qualifying: The Power to Identify Your Customers
+Section: Go Fish: Resources to Help You Find Your Prospects
+
+Learning objectives of this section:
+1. Identify resources to use when prospecting.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Assume you are selling staffing services to banks and financial institutions. Identify three sources you would use to identify prospects.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Imagine that you sell real estate in your area. Discuss three ways referrals can find you.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Assume you are selling advertising. Identify three trade organizations that you might use as sources for leads.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Assume you are responsible for donations at a local nonprofit organization that provides services for battered women. You are looking for possible corporate sponsors for your shelter. Visit your campus library and review at least two of the databases or directories listed in this section and identify two leads from each one.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Assume you sell lumber to construction companies. How would you use a trade show to identify leads?
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Identify the industry for each of the following NAICS codes. How would this information be helpful in prospecting?
+
+- 44
+- 62
+- 71
+- 54
+
+=================== REQUEST r000866 (4 exercises) ===================
+Book: The Power of Selling, v. 1.0
+Chapter: The Preapproach: The Power of Preparation
+Section: Selling U: Six Power-Packed Tools to Let the Right People Know about Your Brand
+
+Learning objectives of this section:
+1. Learn about six different ways to get your cover letter and résumé to the right people.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Visit the Web sites of five of the companies on your target twenty-five list. Sign up for a job agent and complete a profile, if those are options on each Web site.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Visit three online job boards. Sign up for a job agent and complete a profile, if those are options offered on the sites.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Identify at least one person with whom you can meet for an informational interview. Contact the person and meet with him to learn about how he got into the business and ask him for additional contacts with whom you can network.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Identify at least two professional organizations that may be of interest to you. Visit the Web sites to see their upcoming events and plan to attend a meeting or event for each one. Explore membership information and learn about the benefits and cost of membership. Join each organization’s group on LinkedIn, Twitter, and Facebook to keep up-to-date on events and discussions.
+
+=================== REQUEST r000867 (2 exercises) ===================
+Book: The Sustainable Business Case Book, v. 1.0
+Chapter: Sustainable Business Marketing
+Section: Market Barriers to Sustainability Products
+
+Learning objectives of this section:
+1. Understand the market barriers to sustainable products and how they can be addressed with marketing.
+2. Identify and discuss the three primary barriers to sustainable product sales growth.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Consider a “conventional product,” such as toothpaste. Develop a marketing mix plan (the four Ps) for making this product “sustainable” while considering the three market barriers discussed. Discuss how your marketing mix addresses each of these three potential barriers.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Find examples of sustainable goods or services that encountered the market barriers discussed in this section. Try to find one unique example per barrier.
+
+=================== REQUEST r000868 (8 exercises) ===================
+Book: The Sustainable Business Case Book, v. 1.0
+Chapter: Case: Sustainable Business Entrepreneurship: Simply Green Biofuels
+Section: Conclusion
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Understand the motivations of the entrepreneur Andrew Kellar in starting the sustainable business Simply Green Biofuels.
+2. Explain the key challenges faced by the entrepreneur and the start-up company and how they were addressed.
+3. Understand how the entrepreneur used personal relations and social networks to inform and support his efforts.
+4. Discuss the ecological and social values of the entrepreneur and how the business he started reflected those values.
+5. Understand the performance of the entrepreneur and the start-up venture from a triple bottom line perspective.
+6. Discuss the role of the entrepreneur’s public relations efforts in informing and educating potential customers about sustainable business products and services.
+7. Explain what an entrepreneur has to do well to have a successful business venture through the start-up phase and into the growth phase.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Exercises)
+What factors contributed to Andrew Kellar starting the biodiesel business? Were you surprised at the reasons that he gave for starting this business? Do you think his decision to start the business was wise? Why or why not?
+--- Exercise 2 (placement: other; group: Exercises)
+Discuss how Andrew Kellar is a social entrepreneur. What do you think were his strengths in running the company? What do you see as his main weaknesses? Discuss how an action that Andrew undertook was good for both sustainability and the business. Discuss how an action that Andrew undertook may have been good for sustainability but not good for the business.
+--- Exercise 3 (placement: other; group: Exercises)
+Do you think that Andrew Kellar is well suited to be a successful entrepreneur? Why or why not?
+--- Exercise 4 (placement: other; group: Exercises)
+What similarities do you think a sustainable business start-up shares with a “normal business” start-up? What differences do you think there are? Give an example of a business challenge that both Simply Green and a conventional fuel dealer share. Give an example of a business challenge that was unique to Simply Green and would not have affected a conventional fuel dealer from the chapter.
+--- Exercise 5 (placement: other; group: Exercises)
+Discuss the charitable actions that Simply Green took in regards to customer accounts from failed fuel businesses in a triple bottom line context. Was this a smart business move? Why or why not?
+--- Exercise 6 (placement: other; group: Exercises)
+Explain how Andrew Kellar used low-cost public relations to educate potential customers and promote Simply Green.
+--- Exercise 7 (placement: other; group: Exercises)
+Describe how you might use personal contacts to start a business venture. What would that involve? How would you start? What type of people would be most useful to draw on for information and resources when starting a sustainable business?
+--- Exercise 8 (placement: other; group: Exercises)
+Assess your skills and ability to manage a business start-up effectively. Do you have course work, training, or experience in financial and operations management? How are you at leading and motivating others, communicating and getting a message out, and organizing efforts and people at a workplace? Are you task oriented? Are you good with details?
+
+=================== REQUEST r000869 (4 exercises) ===================
+Book: The Sustainable Business Case Book, v. 1.0
+Chapter: Case: Oakhurst Dairy: Operations Management and Sustainability
+Section: Going Forward: Opportunities and Challenges
+
+Learning objectives of this section:
+1. Show how to set up a successful carbon reduction strategy in a capital intense, mature industry.
+2. Show how one company created business value through a carbon reduction strategy.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What challenges face Oakhurst in 2011 and beyond? How do Oakhurst’s efforts to reduce carbon emissions through operation changes help address the challenges?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How can your college or university lower its operating costs through sustainability efforts? If your school or college does not know their carbon footprint, suggest the Clean Air–Cool Planet (CA–CP) webpage (http://www.cleanair-coolplanet.org/toolkit/inv-calculator.php) to an administrator and consider downloading their carbon footprint calculator.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+The Natural Resources Defense Council’s November 2007 Report (see http://www.nrdc.org/policy) stated, “Although there are some exceptions, in most cases, locally produced food proves the best choice for minimizing global warming and other pollutants. In fact, another study showed that when you combined all locally grown food, it still produced less carbon dioxide emissions in transport than any one imported product. The effects all this pollution can have on our health may be reflected in high rates of asthma and other respiratory symptoms, as well as increased school absence days for children.” How does Oakhurst’s sustainable business model help to support the Natural Resources Defense Council’s findings that buying local not only helps Maine farmers but also helps the environment?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What can you do to reduce your own carbon emissions? Could this reduce your costs and help you save money?
+
+=================== REQUEST r000870 (2 exercises) ===================
+Book: The Sustainable Business Case Book, v. 1.0
+Chapter: Case: Accounting for Sustainability: How Does Timberland Do It and Why?
+Section: Business Value of Sustainability Reporting
+
+Learning objectives of this section:
+1. Understand the key benefits of sustainability reporting.
+2. Explain the difficulty of quantifying the benefits of sustainability reporting.
+3. Discuss the key challenges in sustainability reporting and how they might be overcome.
+4. Describe the different dimensions or perspectives of sustainability materiality and why they are important.
+5. Explain the importance of materiality in determining what to report on in sustainability efforts.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Discuss some of the challenges faced by Timberland in relation to its sustainability reporting. What are some of the benefits they have experienced?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Do you think sustainability can generate “brand heat”? Why or why not? Go on Facebook and look for an example of a “green” product that is generating positive discussion. Do you see any ways that the company is commercially capturing the value of that discussion (such as a link or app that would lead to a sale of the product)?
+
+=================== REQUEST r000871 (2 exercises) ===================
+Book: The Sustainable Business Case Book, v. 1.0
+Chapter: Case: Sustainable Investing: Pax World Helping Investors Change the World
+Section: Introduction to Socially Responsible Investing (SRI)
+
+Learning objectives of this section:
+1. Describe what is meant by socially responsible investing (SRI).
+2. Explain what a mutual fund is and what can be of interest to individual investors.
+3. Understand why many investors were reluctant to invest in SRI funds.
+4. Describe how Pax World helped to convince individuals to invest in SRI funds.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Discuss the spectrum of investing that is classified as socially responsible investing (SRI). Go to a company’s website and see what actions they take related to sustainability, such as environmental practices or water usage. After reviewing, does that change your view of the company? Are you more or less likely to invest in the company now?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+In 2006, Parnassus Investments (http://www.parnassus.com) added an exclusionary screen to exclude investing in businesses involved with Sudan when the international community recognized the Darfur region conflict as genocide. Do you agree or disagree with these criteria for a SRI investment? What might be unintended consequences of a screen like this?
+
+=================== REQUEST r000872 (2 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: Media and Culture
+Section: Cultural Values Shape Media; Media Shape Cultural Values
+
+Learning objectives of this section:
+1. Name and discuss two limitations on free speech that are based on cultural values.
+2. Identify examples of propaganda in mass media.
+3. Define gatekeeper, and explain the role of the gatekeeper in mass media.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Find an advertisement—either in print, broadcast, or online—that you have recently found to be memorable. Now find a non-advertisement media message. Compare and contrast the ways that the ad and the non-ad express cultural values. Are the cultural values the same for each of them? Is the influence overt or covert? Why did the message’s creators choose to present their message in this way?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Go to a popular website that uses user-uploaded content (YouTube, Flickr, Twitter, Metafilter, etc.). Look at the content on the site’s homepage. Can you tell how this particular content was selected to be featured? Does the website list a policy for featured content? What factors do you think go into the selection process?
+
+=================== REQUEST r000873 (8 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: Media and Culture
+Section: Media Literacy
+
+Learning objectives of this section:
+1. Define media literacy, and explain why it is relevant to today’s world.
+2. Discuss the role of individual responsibility and accountability when responding to pop culture.
+3. List the five key questions that can be asked about any media message.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Find a media message of any kind and apply NAMLE’s five questions to it. Did your impression change? How does this piece of mass communication attempt to get its message across? Do you think it’s successful? Why or why not?
+--- Exercise 2 (placement: end of chapter practice; group: End-of-Chapter Assessment > Review Questions)
+Questions for Section 1.1 "Intersection of American Media and Culture"
+
+(a) What is the difference between mass communication and mass media?
+(b) What are some ways that culture affects media?
+(c) What are some ways that media affect culture?
+--- Exercise 3 (placement: end of chapter practice; group: End-of-Chapter Assessment > Review Questions)
+Questions for Section 1.2 "How Did We Get Here? The Evolution of Media"
+
+(a) List four roles that media plays in society.
+(b) Identify historical events that shaped the adoption of various mass communication platforms.
+(c) How have technological shifts impacted the media industry over time?
+--- Exercise 4 (placement: end of chapter practice; group: End-of-Chapter Assessment > Review Questions)
+Questions for Section 1.3 "How Did We Get Here? The Evolution of Culture"
+
+(a) What is a cultural period?
+(b) How did events, technological advances, political changes, and philosophies help shape the modern era?
+(c) What are some of the major differences between the modern and postmodern eras?
+--- Exercise 5 (placement: end of chapter practice; group: End-of-Chapter Assessment > Review Questions)
+Questions for Section 1.4 "Media Mix: Convergence"
+
+(a) What is convergence, and what are some examples of it in daily life?
+(b) What were the five types of convergence identified by Jenkins?
+(c) How are different kinds of convergence shaping the digital age, on both an individual and a social level?
+--- Exercise 6 (placement: end of chapter practice; group: End-of-Chapter Assessment > Review Questions)
+Questions for Section 1.5 "Cultural Values Shape Media; Media Shape Cultural Values"
+
+(a) How does the value of free speech influence American culture and media?
+(b) What are some of the limits placed on free speech, and how do they reflect social values?
+(c) What is propaganda, and how does it reflect or influence social values?
+(d) Who are gatekeepers, and how do they influence the media landscape?
+--- Exercise 7 (placement: end of chapter practice; group: End-of-Chapter Assessment > Review Questions)
+Questions for Section 1.6 "Mass Media and Popular Culture"
+
+(a) What is popular culture and how does it differ from traditional notions of culture?
+(b) Who are tastemakers and what are some key examples?
+(c) How have tastemakers changed with changes in technology?
+--- Exercise 8 (placement: end of chapter practice; group: End-of-Chapter Assessment > Review Questions)
+Questions for Section 1.7 "Media Literacy"
+
+(a) What is media literacy, and why is it relevant in today’s world?
+(b) What is the role of the individual in interpreting media messages?
+(c) What are the five questions that NAMLE suggests should be asked of any media message?
+
+=================== REQUEST r000874 (8 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: Media and Culture
+Section: Media Literacy
+
+Learning objectives of this section:
+1. Define media literacy, and explain why it is relevant to today’s world.
+2. Discuss the role of individual responsibility and accountability when responding to pop culture.
+3. List the five key questions that can be asked about any media message.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Critical Thinking Questions)
+What does the history of media technologies have to teach us about present-day America? How might current and emerging technologies change our cultural landscape in the near future?
+--- Exercise 2 (placement: end of section practice; group: Critical Thinking Questions)
+Are gatekeepers and tastemakers necessary for mass media? How is the Internet helping us to re-imagine these roles?
+--- Exercise 3 (placement: end of section practice; group: Critical Thinking Questions)
+The idea of cultural periods presumes that changes in society and technology lead to dramatic shifts in the way people see the world. How has the Internet and digital technology changed how people interact with their environment, and with each other? Are we changing to a new cultural period, or is contemporary life still a continuation of the postmodern era?
+--- Exercise 4 (placement: end of section practice; group: Critical Thinking Questions)
+U.S. law regulates free speech through laws on obscenity, copyright infringement, and other things. Why are some forms of expression protected and others aren’t? How do you think cultural values will change U.S. media law in the near future?
+--- Exercise 5 (placement: end of section practice; group: Critical Thinking Questions)
+Does media literacy education belong in American schools? Why or why not? What might a media literacy curriculum look like?
+--- Exercise 6 (placement: end of section practice; group: Career Connection)
+Shared instruction: In a heavily mediated world, almost every organization, from a university to a multinational corporation, employs media specialists. Many organizations also use consultants to help analyze and manage the interaction between their organizations and the media. Independent consultants develop projects, keep abreast of media trends, and provide advice based on industry reports. Or, as writer, speaker, and media consultant Merlin Mann puts it, the “primary job is to stay curious about everything, identify the points where two forces might clash, then enthusiastically share what that might mean, as 
+Merlin Mann provides some work for free and charges a significant amount for other projects. What are some of the indications he gives in his biography about what he values? How do you think his values influence his fees?
+--- Exercise 7 (placement: end of section practice; group: Career Connection)
+Shared instruction: In a heavily mediated world, almost every organization, from a university to a multinational corporation, employs media specialists. Many organizations also use consultants to help analyze and manage the interaction between their organizations and the media. Independent consultants develop projects, keep abreast of media trends, and provide advice based on industry reports. Or, as writer, speaker, and media consultant Merlin Mann puts it, the “primary job is to stay curious about everything, identify the points where two forces might clash, then enthusiastically share what that might mean, as 
+Check out Merlin’s “Projects.” What are some of the projects that Merlin is or has been involved with? Now look at the “Speaking” page. Can you see a link between his projects and his role as a prominent writer, speaker, and consultant?
+--- Exercise 8 (placement: end of section practice; group: Career Connection)
+Shared instruction: In a heavily mediated world, almost every organization, from a university to a multinational corporation, employs media specialists. Many organizations also use consultants to help analyze and manage the interaction between their organizations and the media. Independent consultants develop projects, keep abreast of media trends, and provide advice based on industry reports. Or, as writer, speaker, and media consultant Merlin Mann puts it, the “primary job is to stay curious about everything, identify the points where two forces might clash, then enthusiastically share what that might mean, as 
+Check out Merlin’s FAQ section. What is his attitude about social networking sites? What about public relations? Why do you think he holds these opinions?
+
+=================== REQUEST r000875 (1 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: Media and Culture
+Section: Media Literacy
+
+Learning objectives of this section:
+1. Define media literacy, and explain why it is relevant to today’s world.
+2. Discuss the role of individual responsibility and accountability when responding to pop culture.
+3. List the five key questions that can be asked about any media message.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Career Connection)
+Shared instruction: In a heavily mediated world, almost every organization, from a university to a multinational corporation, employs media specialists. Many organizations also use consultants to help analyze and manage the interaction between their organizations and the media. Independent consultants develop projects, keep abreast of media trends, and provide advice based on industry reports. Or, as writer, speaker, and media consultant Merlin Mann puts it, the “primary job is to stay curious about everything, identify the points where two forces might clash, then enthusiastically share what that might mean, as 
+Think about niches in the Internet industry where a consultant might be helpful. Do you have expertise, theories, or reasonable advice that might make you a useful asset for a business or organization? Find an example of an organization or group with some media presence. If you were this group’s consultant, how would you recommend that they better reach their goals?
+
+=================== REQUEST r000876 (3 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: Newspapers
+Section: History of Newspapers
+
+Learning objectives of this section:
+1. Describe the historical roots of the modern newspaper industry.
+2. Explain the effect of the penny press on modern journalism.
+3. Define sensationalism and yellow journalism as they relate to the newspaper industry.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Please respond to the following writing prompts. Each response should be a minimum of one paragraph.
+Examine one copy of a major daily newspaper and one copy of a popular tabloid. Carefully examine each publication’s writing style. In what ways do the journals employ similar techniques, and in what ways do they differ?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Please respond to the following writing prompts. Each response should be a minimum of one paragraph.
+Do you see any links back to the early newspaper trends that were discussed in this section? Describe them.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Please respond to the following writing prompts. Each response should be a minimum of one paragraph.
+How do the publications use their styles to reach out to their respective audiences?
+
+=================== REQUEST r000877 (3 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: Newspapers
+Section: Different Styles and Models of Journalism
+
+Learning objectives of this section:
+1. Explain how objective journalism differs from story-driven journalism.
+2. Describe the effect of objectivity on modern journalism.
+3. Describe the unique nature of literary journalism.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Please respond to the following writing prompts. Each response should be a minimum of one paragraph.
+Find an objective newspaper article that includes several factual details. Rewrite the story in a literary journalistic style. How does the story differ from one genre to the other?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Please respond to the following writing prompts. Each response should be a minimum of one paragraph.
+Was it difficult to transform an objective story into a piece of literary journalism? Explain.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Please respond to the following writing prompts. Each response should be a minimum of one paragraph.
+Do you prefer reading an objective journalism piece or a literary journalism piece? Explain.

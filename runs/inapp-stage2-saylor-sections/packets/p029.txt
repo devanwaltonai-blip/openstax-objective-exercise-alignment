@@ -1,0 +1,838 @@
+PACKET p029.txt: 34 requests, 117 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000563 (4 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Culture and Business
+Section: End-of-Chapter Questions and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+1. What is culture? What kinds of culture are there?
+2. What are the key methods used to describe cultures? What are the additional determinants of cultures?
+3. How does culture impact local business practices and how does cultural understanding apply to business negotiating?
+4. What is global business ethics and how is it impacted by culture?
+5. How do ethics impact global businesses?
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Experiential Exercises)
+Shared instruction: (AACSB: Communication, Use of Information Technology, Analytical Skills)
+As people look at their own habits and perceptions, they need to think about the experiences that have blended together to impact our cultural frame of reference. Many of you in this course come from around the United States, and some of you are from overseas. Furthermore, many of us have immigrant heritages adding to the number of influences that have affected our values. All of this just begins to illustrate how intricate the cultural web can be. Make a list of the most important factors that you think have contributed to how you see your own culture and other cultures.
+--- Exercise 2 (placement: end of chapter practice; group: Experiential Exercises)
+Shared instruction: (AACSB: Communication, Use of Information Technology, Analytical Skills)
+Identify two national cultures among your classmates. Visit http://www.geert-hofstede.com and research Hofstede’s five value dimensions for each country. If you were working for a company from one of the two countries selected, how would you advise the senior management on the compatibility of the two cultures? Are the cultures individualistic or collectivist? Do they have a high or low tolerance for risk? Do they have similar or opposite approaches to long-term orientation?
+--- Exercise 3 (placement: end of chapter practice; group: Experiential Exercises)
+Shared instruction: (AACSB: Communication, Use of Information Technology, Analytical Skills)
+Identify someone in your class or a colleague who has recently come from another country. Ask this person what their first impressions were when they came to the new country. Use Hofstede’s and Hall’s methodologies and determinants to analyze your classmate’s or colleague’s impressions and experiences. How might you feel if you were to relocate to their country?
+--- Exercise 4 (placement: end of chapter practice; group: Experiential Exercises)
+Shared instruction: (AACSB: Communication, Use of Information Technology, Analytical Skills)
+Pick a country that Dunkin’ Brands is not currently operating in. Outline key cultural issues that management should consider before entering that market. Use the cultural methodologies and determinants that this chapter discusses.
+
+=================== REQUEST r000564 (2 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: World Economies
+Section: Emerging Markets
+
+Learning objectives of this section:
+1. Understand what the emerging markets and BRIC countries are.
+2. Identify key emerging markets.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Describe the main characteristics of emerging-market economies.
+--- Exercise 2 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Select one emerging-market country. Utilize a combination of the World Factbook at https://www.cia.gov/library/publications/the-world-factbook/geos/xx.html and the HDI at http://hdr.undp.org/en/statistics, and formulate an opinion of why you think the country is an emerging country. Identify its per capita GDP and HDI ranking to assess its level of development.
+
+=================== REQUEST r000565 (2 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: World Economies
+Section: End-of-Chapter Questions and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+1. How are economies classified?
+2. What is the developed world?
+3. What is the developing world?
+4. Which are the emerging markets?
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Experiential Exercises)
+Shared instruction: (AACSB: Communication, Use of Information Technology, Analytical Skills)
+Compare and contrast the impact of the regulatory strength of national ministries of trade in Japan or Germany versus India. How did the developed country successfully lead the country to long-term growth? Discuss the role of the bureaucracy in India and if you think it can successfully lead the country to long-term economic growth.
+--- Exercise 2 (placement: end of chapter practice; group: Experiential Exercises)
+Shared instruction: (AACSB: Communication, Use of Information Technology, Analytical Skills)
+Select one developing country that you think may become an emerging market in the next ten years. Discuss which statistics and criteria led to your selection.
+
+=================== REQUEST r000566 (2 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Global and Regional Economic Cooperation and Integration
+Section: Global and Regional Economic Cooperation and Integration
+
+Learning objectives of this chapter (the section lists none of its own):
+1. What is international economic cooperation among nations?
+2. What is regional economic integration?
+3. What is the United Nations (UN), and how do the UN and peace impact global trade?
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Opening Case Exercises)
+Shared instruction: (AACSB: Ethical Reasoning, Multiculturalism, Reflective Thinking, Analytical Skills)
+What are two reasons for the creation of the European Union (EU)?
+--- Exercise 2 (placement: in text check; group: Opening Case Exercises)
+Shared instruction: (AACSB: Ethical Reasoning, Multiculturalism, Reflective Thinking, Analytical Skills)
+What are four reasons a country might have for borrowing money?
+
+=================== REQUEST r000567 (2 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Global and Regional Economic Cooperation and Integration
+Section: The United Nations and the Impact on Trade
+
+Learning objectives of this section:
+1. Understand how and why peace impacts business.
+2. Describe the role of the United Nations.
+3. Identify how global businesses benefit from political and economic stability
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+GE makes both military equipment and consumer products. Research GE and its product range on its website (http://www.ge.com/products_services/directory/by_product.html). Do you think a company like GE prefers conflict zones or peaceful countries? What issues do you think senior management has to consider when reviewing the company’s operations in Angola? Use what you learned in the Ethics in Action sidebar on Angola and research the country’s civil war. Visit GE’s Angola website at http://www.ge.com/ao/ to obtain more information on the company’s in-country operations.
+--- Exercise 2 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+The Did You Know? sidebar on the UN Global Compact reviewed how the UN is partnering with global businesses. Visit http://www.unglobalcompact.org. List the ten principles to which businesses must agree. Select one global company and evaluate if you think the ten principles are reasonable and worthwhile for the company to follow.
+
+=================== REQUEST r000568 (2 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: International Monetary System
+Section: Understanding How International Monetary Policy, the IMF, and the World Bank Impact Business Practices
+
+Learning objectives of this section:
+1. Understand how the current monetary environment, the IMF, and the World Bank impact business.
+2. Explore how you can work in the international development arena with a business background.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Why are the World Bank and the IMF relevant for global businesses?
+--- Exercise 2 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What types of entities carry out the projects funded by the World Bank?
+
+=================== REQUEST r000569 (5 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: International Expansion and Global Market Opportunity Assessment
+Section: PESTEL, Globalization, and Importing
+
+Learning objectives of this section:
+1. Know the components of PESTEL analysis.
+2. Recognize how PESTEL is related to the dimensions of globalization.
+3. Understand why importing might be a stealth form of international entry.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What are the components of PESTEL analysis?
+--- Exercise 2 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What are the four dimensions of pressures favoring globalization?
+--- Exercise 3 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+How are the PESTEL and globalization dimensions related to the flatteners (in the context that Thomas Friedman talks about them in his book The World Is Flat)?
+--- Exercise 4 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Why might importing be considered a stealth form of internationalization or an internationalization entry mode?
+--- Exercise 5 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What is the difference between outsourcing and offshoring?
+
+=================== REQUEST r000570 (2 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Exporting, Importing, and Global Sourcing
+Section: Exporting, Importing, and Global Sourcing
+
+Learning objectives of this chapter (the section lists none of its own):
+1. What are importing and exporting?
+2. What is countertrade?
+3. What is global sourcing?
+4. How do companies manage importing and exporting?
+5. What options do companies have to finance their importing and exporting?
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Opening Case Exercises)
+Shared instruction: (AACSB: Ethical Reasoning, Multiculturalism, Reflective Thinking, Analytical Skills)
+Do you think Q-Cells could have avoided its current financial troubles? What could they have done differently?
+--- Exercise 2 (placement: in text check; group: Opening Case Exercises)
+Shared instruction: (AACSB: Ethical Reasoning, Multiculturalism, Reflective Thinking, Analytical Skills)
+Do you see import or export opportunities for entrepreneurs or small businesses in the solar industry? What advice would you give them?
+
+=================== REQUEST r000571 (3 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Strategy and International Business
+Section: International Strategy
+
+Learning objectives of this section:
+1. Know the trade-offs being made in terms of local responsiveness and global efficiency in regard to international strategies.
+2. Distinguish among multidomestic, global, and transnational strategies.
+3. Understand how the local environment can impact a firm’s international strategy.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+When should a firm choose the global strategy rather than a multidomestic strategy?
+--- Exercise 2 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+How might a given country’s regulatory environment impact a firm’s international strategy?
+--- Exercise 3 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+How do the international strategies affect the trade-offs managers must make between local responsiveness and global efficiency?
+
+=================== REQUEST r000572 (3 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Strategy and International Business
+Section: End-of-Chapter Questions and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+1. What are the basics of business and corporate strategy?
+2. What is the range of generic strategies?
+3. How do generic strategies become international strategies?
+4. What are the five facets of good strategies?
+5. What is the significance of the P-O-L-C (planning-organizing-leading-controlling) framework?
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Experiential Exercises)
+Shared instruction: (AACSB: Communication, Use of Information Technology, Analytical Skills)
+One of the reasons that firms expand across borders is to expand the impact and value created by their strong brands. Pick a local company and develop a vision for how it can expand its brand globally. What seem to be the opportunities and barriers to doing this? Review the short YouTube video on global branding by Sanjay Sood, a UCLA professor, and see how you might qualify your recommendations. The video is at http://www.youtube.com/watch?v=X26WHNRhqPk.
+--- Exercise 2 (placement: end of chapter practice; group: Experiential Exercises)
+Shared instruction: (AACSB: Communication, Use of Information Technology, Analytical Skills)
+Visit the corporate websites of Splash Corporation, CEMEX, Procter & Gamble, and 3M. How does it appear that these firms have organized their global business operations? What are their similarities and differences, and what might explain those similarities and differences? How might you characterize their business, corporate, and international strategies?
+--- Exercise 3 (placement: end of chapter practice; group: Experiential Exercises)
+Shared instruction: (AACSB: Communication, Use of Information Technology, Analytical Skills)
+Outsourcing and offshoring are important parts of international strategy, yet they also have a clear ethical dimension. View the trailer for Outsourced: The Movie at http://www.youtube.com/watch?v=LImhTTFu4b8 and the opening sample video clips (starting with “Todd’s First Training”) at http://www.outsourcedthemovie.com/Clips/ms_educlips.html. What stereotypes do the videos highlight? What does it appear Todd is learning from this experience?
+
+=================== REQUEST r000573 (5 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Global Entrepreneurship and Intrapreneurship
+Section: From Entrepreneurship to Born-Global Firms
+
+Learning objectives of this section:
+1. Understand the nature of born-global firms (or global start-ups).
+2. See why global start-ups are challenging to manage and yet increasing in prevalence.
+3. Know the two phases of global start-up assessment.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What are the characteristics of a global start-up?
+--- Exercise 2 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What might explain the increasing number of global start-ups?
+--- Exercise 3 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Why might a global start-up be harder to manage than a purely domestic company?
+--- Exercise 4 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What key pieces of information would you need to assess whether you should launch a global start-up?
+--- Exercise 5 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Once you have decided to launch a global start-up, what key resources and capabilities must you begin putting into place?
+
+=================== REQUEST r000574 (5 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Harnessing the Engine of Global Innovation
+Section: Innovation for the Bottom of the Pyramid
+
+Learning objectives of this section:
+1. Understand the nature and size of BOP markets.
+2. Know examples of firms pursuing BOP strategies.
+3. Be conversant with the twelve principles of BOP innovation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Why are businesses interested in BOP markets?
+--- Exercise 2 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What are some examples of products developed to profitably serve BOP markets?
+--- Exercise 3 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What are some of the challenges of serving BOP markets?
+--- Exercise 4 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+In what ways might BOP markets be a source of innovation?
+--- Exercise 5 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What are some examples of innovations derived from the BOP?
+
+=================== REQUEST r000575 (3 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Competing Effectively through Global Marketing, Distribution, and Supply-Chain Management
+Section: Competing Effectively through Global Marketing, Distribution, and Supply-Chain Management
+
+Learning objectives of this chapter (the section lists none of its own):
+1. What are the fundamentals of global marketing?
+2. What are the trade-offs between standardized and customized products and promotions?
+3. What are the fundamentals of distribution?
+4. How does international distribution differ from purely domestic distribution?
+5. What are the international aspects of supply-chain management?
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Opening Case Exercises)
+Shared instruction: (AACSB: Ethical Reasoning, Multiculturalism, Reflective Thinking, Analytical Skills)
+Do you think that Yum’s other restaurants—Pizza Hut and Taco Bell—would be successful in China? Why or why not? What would help them be more successful?
+--- Exercise 2 (placement: in text check; group: Opening Case Exercises)
+Shared instruction: (AACSB: Ethical Reasoning, Multiculturalism, Reflective Thinking, Analytical Skills)
+What advice would you give KFC about how to continue its growth in China?
+--- Exercise 3 (placement: in text check; group: Opening Case Exercises)
+Shared instruction: (AACSB: Ethical Reasoning, Multiculturalism, Reflective Thinking, Analytical Skills)
+How might KFC’s presence in China help the restaurant in other markets?
+
+=================== REQUEST r000576 (5 exercises) ===================
+Book: International Business, v. 1.0
+Chapter: Understanding the Roles of Finance and Accounting in Global Competitive Advantage
+Section: International Accounting Standards
+
+Learning objectives of this section:
+1. Learn the value of accounting in international business.
+2. Describe the role of accounting standards.
+3. Recognize the difficulties caused by countries using different accounting standards.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What is the purpose of accounting?
+--- Exercise 2 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Why do countries have different accounting standards?
+--- Exercise 3 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+What are the advantages of a single set of international accounting standards?
+--- Exercise 4 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Which set of accounting standards does the United States follow?
+--- Exercise 5 (placement: end of section practice; group: Exercises > (AACSB: Reflective Thinking, Analytical Skills))
+Why are some governments reluctant to follow IFRS?
+
+=================== REQUEST r000577 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: The Pure Exchange Model of Trade
+Section: Example of a Trade Pattern
+
+Learning objectives of this section:
+1. Learn how to describe a mutually voluntary exchange pattern and specify both the terms of trade and the final consumption bundles for two traders.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Suppose Kendra has ten pints of milk and five cookies and Thomas has fifty cookies and one pint of milk.
+
+(a) Specify a plausible mutually advantageous trading pattern.
+(b) Identify the terms of trade in your example (use units of pints per cookie).
+(c) Identify the final consumption bundles for Kendra and Thomas.
+(d) Which assumption or assumptions guarantee that the final consumption bundles provide greater utility than the initial endowments for both Kendra and Thomas?
+
+=================== REQUEST r000578 (3 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: The Heckscher-Ohlin (Factor Proportions) Model
+Section: The Magnification Effect for Quantities
+
+Learning objectives of this section:
+1. Learn how the magnification effect for quantities represents a generalization of the Rybczynski theorem by incorporating the relative magnitudes of the changes.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Consider a two-factor (capital and labor), two-good (beer and peanuts) H-O economy. Suppose beer is capital intensive. Let Q_B and Q_P represent the outputs of beer and peanuts, respectively.
+
+(a) Write the magnification effect for quantities if the labor endowment increases and the capital endowment decreases
+(b) Write the magnification effect for quantities if the capital endowment increases by 10 percent and the labor endowment increases by 5 percent.
+(c) Write the magnification effect for quantities if the labor endowment decreases by 10 percent and the capital endowment decreases by 15 percent.
+(d) Write the magnification effect for quantities if the capital endowment decreases while the labor endowment does not change.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Consider a country producing milk and cookies using labor and capital as inputs and described by a Heckscher-Ohlin model. The following table provides outputs for goods and factor endowments before and after a change in the endowments.
+
+Table 5.5 Outputs and Endowments
+
+| Initial | After Endowment Change
+
+Milk Output (QM) | 100 gallons | 110 gallons
+
+Cookie Output (QC) | 100 pounds | 80 pounds
+
+Labor Endowment (L) | 4,000 hours | 4,200 hours
+
+Capital Endowment (K) | 1,000 hours | 1,000 hours
+
+(a) Calculate and display the magnification effect for quantities in response to the endowment change.
+(b) Which product is capital intensive?
+(c) Which product is labor intensive?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Consider the following data in a Heckscher-Ohlin model with two goods (wine and cheese) and two factors (capital and labor).
+
+a_KC = 5 hours per pound (unit capital requirement in cheese)
+
+a_KW = 10 hours per gallon (unit capital requirement in wine)
+
+a_LC = 15 hours per pound (unit labor requirement in cheese)
+
+a_LW = 20 hours per gallon (unit labor requirement in wine)
+
+L = 5,500 hours (labor endowment)
+
+K = 2,500 hours (capital endowment)
+
+(a) Solve for the equilibrium output levels of wine and cheese.
+(b) Suppose the labor endowment falls by 100 hours to 5,400 hours. Solve for the new equilibrium output levels of wine and cheese.
+(c) Calculate the percentage changes in the outputs and endowments and write the magnification effect for quantities.
+(d) Identify which good is labor intensive and which is capital intensive.
+
+=================== REQUEST r000579 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: National Income and the Balance of Payments Accounts
+Section: U.S. National Income Statistics (2007–2008)
+
+Learning objectives of this section:
+1. Learn the recent values for U.S. GDP and the relative shares of its major components.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Jeopardy Questions. As in the popular television game show, you are given an answer to a question and you must respond with the question. For example, if the answer is “a tax on imports,” then the correct question is “What is a tariff?”
+
+(a) The approximate share of U.S. consumption as a share of U.S. GDP in 2008.
+(b) The approximate share of U.S. investment as a share of U.S. GDP in 2008.
+(c) The approximate share of U.S. government spending as a share of U.S. GDP in 2008.
+(d) The approximate share of U.S. exports of goods and services as a share of U.S. GDP in 2008.
+(e) The approximate share of U.S. imports of goods and services as a share of U.S. GDP in 2008.
+(f) This main category represents the largest share of GDP spending in the U.S. economy.
+
+=================== REQUEST r000580 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: Policy Effects with Floating Exchange Rates
+Section: Overview of Policy with Floating Exchange Rates
+
+Learning objectives of this section:
+1. Preview the comparative statics results from the AA-DD model with floating exchange rates.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Jeopardy Questions. As in the popular television game show, you are given an answer to a question and you must respond with the question. For example, if the answer is “a tax on imports,” then the correct question is “What is a tariff?”
+
+(a) Of increase, decrease, or stay the same, this is the effect on equilibrium GNP in the short run if government spending decreases in the AA-DD model with floating exchange rates.
+(b) Of increase, decrease, or stay the same, this is the effect on the domestic currency value in the short run if government spending decreases in the AA-DD model with floating exchange rates.
+(c) Of increase, decrease, or stay the same, this is the effect on the foreign currency value (vis-à-vis the domestic) in the short run if domestic government spending decreases in the AA-DD model with floating exchange rates.
+(d) Of increase, decrease, or stay the same, this is the effect on equilibrium GNP in the short run if the nominal money supply decreases in the AA-DD model with floating exchange rates.
+(e) Of increase, decrease, or stay the same, this is the effect on the domestic currency value in the short run if the nominal money supply decreases in the AA-DD model with floating exchange rates.
+(f) Of increase, decrease, or stay the same, this is the effect on equilibrium GNP in the long run if the nominal money supply increases in the AA-DD model with floating exchange rates.
+(g) Of increase, decrease, or stay the same, this is the effect on the domestic currency value in the long run if the nominal money supply increases in the AA-DD model with floating exchange rates.
+
+=================== REQUEST r000581 (1 exercises) ===================
+Book: International Economics: Theory and Policy, v. 1.0
+Chapter: Policy Effects with Fixed Exchange Rates
+Section: Case Study: The Breakup of the Bretton Woods System, 1973
+
+Learning objectives of this section:
+1. Learn how the Bretton Woods system of fixed exchange rates set up after World War II was supposed to work.
+2. Learn how and why the system collapsed in 1973.
+3. Recognize some of the problems inherent in one type of fixed exchange rate system.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Jeopardy Questions. As in the popular television game show, you are given an answer to a question and you must respond with the question. For example, if the answer is “a tax on imports,” then the correct question is “What is a tariff?”
+
+(a) The Bretton Woods exchange system was this type of exchange rate standard.
+(b) The price of gold in terms of dollars when the Bretton Woods system began.
+(c) This international organization was created to help countries with balance of payments problems in the Bretton Woods system.
+(d) The percentage of world monetary gold held by the United States in 1948.
+(e) The percentage of world monetary gold held by the United States in 1970.
+(f) The name given to the problem of excessive U.S. dollar holdings by foreign central banks.
+(g) This country’s suspension of dollar convertibility to gold eliminated an important constraint that allowed the system to function properly.
+(h) The name of the agreement meant to salvage the Bretton Woods system in the early 1970s.
+(i) The month and year in which the Bretton Woods system finally collapsed.
+
+=================== REQUEST r000582 (2 exercises) ===================
+Book: Introduction to Economic Analysis, v. 1.0
+Chapter: Investment
+Section: A Time to Harvest
+
+Learning objectives of this section:
+1. How are the prices of renewable resources determined?
+2. When should trees be harvested?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Show that maximum sustainable yield results in cutting down a tree when it is T years old, where T satisfies
+(b^(′) ( T ))/(b ( T )) = 1/T .
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Suppose that the growth rate of trees satisfies (b^(′) ( T ))/(b ( T )) = t e^(− t) .
+Numerically approximate the efficient time to cut down a tree if ρ = 0.1. How does this compare to the solution of maximum sustainable yield?
+
+=================== REQUEST r000583 (1 exercises) ===================
+Book: Introduction to Economic Analysis, v. 1.0
+Chapter: Agency Theory
+Section: Cost of Providing Incentives
+
+Learning objectives of this section:
+1. How much does it cost to motivate agents?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Describe how a principal would go about hiring agents who are willing to take risks.
+
+=================== REQUEST r000584 (3 exercises) ===================
+Book: Introduction to Psychology, v. 1.0
+Chapter: Introducing Psychology
+Section: The Evolution of Psychology: History, Approaches, and Questions
+
+Learning objectives of this section:
+1. Explain how psychology changed from a philosophical to a scientific discipline.
+2. List some of the most important questions that concern psychologists.
+3. Outline the basic schools of psychology and how each school has contributed to psychology.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+What type of questions can psychologists answer that philosophers might not be able to answer as completely or as accurately? Explain why you think psychologists can answer these questions better than philosophers can.
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Choose one of the major questions of psychology and provide some evidence from your own experience that supports one side or the other.
+--- Exercise 3 (placement: end of section practice; group: Exercises and Critical Thinking)
+Choose two of the fields of psychology discussed in this section and explain how they differ in their approaches to understanding behavior and the level of explanation at which they are focused.
+
+=================== REQUEST r000585 (2 exercises) ===================
+Book: Introduction to Psychology, v. 1.0
+Chapter: Brains, Bodies, and Behavior
+Section: The Neuron Is the Building Block of the Nervous System
+
+Learning objectives of this section:
+1. Describe the structure and functions of the neuron.
+2. Draw a diagram of the pathways of communication within and between neurons.
+3. List three of the major neurotransmitters and describe their functions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Draw a picture of a neuron and label its main parts.
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Imagine an action that you engage in every day and explain how neurons and neurotransmitters might work together to help you engage in that action.
+
+=================== REQUEST r000586 (3 exercises) ===================
+Book: Introduction to Psychology, v. 1.0
+Chapter: Learning
+Section: Using the Principles of Learning to Understand Everyday Behavior
+
+Learning objectives of this section:
+1. Review the ways that learning theories can be applied to understanding and modifying everyday behavior.
+2. Describe the situations under which reinforcement may make people less likely to enjoy engaging in a behavior.
+3. Explain how principles of reinforcement are used to understand social dilemmas such as the prisoner’s dilemma and why people are likely to make competitive choices in them.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Find and share with your class some examples of advertisements that make use of classical conditioning to create positive attitudes toward products.
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Should parents use both punishment as well as reinforcement to discipline their children? On what principles of learning do you base your opinion?
+--- Exercise 3 (placement: end of section practice; group: Exercises and Critical Thinking)
+Think of a social dilemma other than one that has been discussed in this chapter, and explain people’s behavior in it in terms of principles of learning.
+
+=================== REQUEST r000587 (2 exercises) ===================
+Book: Introduction to Psychology, v. 1.0
+Chapter: Remembering and Judging
+Section: Memories as Types and Stages
+
+Learning objectives of this section:
+1. Compare and contrast explicit and implicit memory, identifying the features that define each.
+2. Explain the function and duration of eidetic and echoic memories.
+3. Summarize the capacities of short-term memory and explain how working memory is used to process information in it.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+List some situations in which sensory memory is useful for you. What do you think your experience of the stimuli would be like if you had no sensory memory?
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Describe a situation in which you need to use working memory to perform a task or solve a problem. How do your working memory skills help you?
+
+=================== REQUEST r000588 (3 exercises) ===================
+Book: Introduction to Psychology, v. 1.0
+Chapter: Remembering and Judging
+Section: Accuracy and Inaccuracy in Memory and Cognition
+
+Learning objectives of this section:
+1. Outline the variables that can influence the accuracy of our memory for events.
+2. Explain how schemas can distort our memories.
+3. Describe the representativeness heuristic and the availability heuristic and explain how they may lead to errors in judgment.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Consider a time when you were uncertain if you really experienced an event or only imagined it. What impact did this have on you, and how did you resolve it?
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Consider again some of the cognitive schemas that you hold in your memory. How do these knowledge structures bias your information processing and behavior, and how might you prevent them from doing so?
+--- Exercise 3 (placement: end of section practice; group: Exercises and Critical Thinking)
+Imagine that you were involved in a legal case in which an eyewitness claimed that he had seen a person commit a crime. Based on your knowledge about memory and cognition, what techniques would you use to reduce the possibility that the eyewitness was making a mistaken identification?
+
+=================== REQUEST r000589 (4 exercises) ===================
+Book: Introduction to Psychology, v. 1.0
+Chapter: Intelligence and Language
+Section: Defining and Measuring Intelligence
+
+Learning objectives of this section:
+1. Define intelligence and list the different types of intelligences psychologists study.
+2. Summarize the characteristics of a scientifically valid intelligence test.
+3. Outline the biological and environmental determinants of intelligence.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Consider your own IQ. Are you smarter than the average person? What specific intelligences do you think you excel in?
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Did your parents try to improve your intelligence? Do you think their efforts were successful?
+--- Exercise 3 (placement: end of section practice; group: Exercises and Critical Thinking)
+Consider the meaning of the Flynn effect. Do you think people are really getting smarter?
+--- Exercise 4 (placement: end of section practice; group: Exercises and Critical Thinking)
+Give some examples of how emotional intelligence (or the lack of it) influences your everyday life and the lives of other people you know.
+
+=================== REQUEST r000590 (2 exercises) ===================
+Book: Introduction to Psychology, v. 1.0
+Chapter: Emotions and Motivations
+Section: Positive Emotions: The Power of Happiness
+
+Learning objectives of this section:
+1. Understand the important role of positive emotions and happiness in responding to stress.
+2. Understand the factors that increase, and do not increase, happiness.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Are you a happy person? Can you think of ways to increase your positive emotions?
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Do you know what will make you happy? Do you believe that material wealth is not as important as you might have thought it would be?
+
+=================== REQUEST r000591 (3 exercises) ===================
+Book: Introduction to Psychology, v. 1.0
+Chapter: Treating Psychological Disorders
+Section: Reducing Disorder by Confronting It: Psychotherapy
+
+Learning objectives of this section:
+1. Outline and differentiate the psychodynamic, humanistic, behavioral, and cognitive approaches to psychotherapy.
+2. Explain the behavioral and cognitive aspects of cognitive-behavioral therapy and how CBT is used to reduce psychological disorders.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Imagine that your friend has been feeling depressed for several months but refuses to consider therapy as an option. What might you tell her that might help her feel more comfortable about seeking treatment?
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Imagine that you have developed a debilitating fear of bees after recently being attacked by a swarm of them. What type of therapy do you think would be best for your disorder?
+--- Exercise 3 (placement: end of section practice; group: Exercises and Critical Thinking)
+Imagine that your friend has a serious drug abuse problem. Based on what you’ve learned in this section, what treatment options would you explore in your attempt to provide him with the best help available? Which combination of therapies might work best?
+
+=================== REQUEST r000592 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: What Is Chemistry?
+Section: Some Basic Definitions
+
+Learning objectives of this section:
+1. Learn the basic terms used to describe matter.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Which of the following is matter and not matter?
+(1) a hot dog
+(2) love
+(3) a tree
+[Solution given in the book: (1) A hot dog has mass and takes up space, so it is matter.
+(2) Love is an emotion, and emotions are not matter.
+(3) A tree has mass and takes up space, so it is matter.]
+--- Exercise 2 (placement: in text check; group: Example 1 > Test Yourself)
+Which of the following is matter and not matter?
+(1) the moon
+(2) an idea for a new invention
+[Solution given in the book: (1) The moon is matter.
+(2) The invention itself may be matter, but the idea for it is not.]
+--- Exercise 3 (placement: worked example; group: Example 2)
+Describe each process as a physical change or a chemical change.
+(1) Water in the air turns into snow.
+(2) A person’s hair is cut.
+(3) Bread dough becomes fresh bread in an oven.
+[Solution given in the book: (1) Because the water is going from a gas phase to a solid phase, this is a physical change.
+(2) Your long hair is being shortened. This is a physical change.
+(3) Because of the oven’s temperature, chemical changes are occurring in the bread dough to make fresh bread. These are chemical changes. (In fact, a lot of cooking involves chemical changes.)]
+--- Exercise 4 (placement: in text check; group: Example 2 > Test Yourself)
+Identify each process as a physical change or a chemical change.
+(1) A fire is raging in a fireplace.
+(2) Water is warmed to make a cup of coffee.
+[Solution given in the book: (1) chemical change
+(2) physical change]
+--- Exercise 5 (placement: worked example; group: Example 3)
+Identify the following combinations as heterogeneous mixtures or homogenous mixtures.
+(1) soda water (Carbon dioxide is dissolved in water.)
+(2) a mixture of iron metal filings and sulfur powder (Both iron and sulfur are elements.)
+[Solution given in the book: (1) Because carbon dioxide is dissolved in water, we can infer from the behavior of salt crystals dissolved in water that carbon dioxide dissolved in water is (also) a homogeneous mixture.
+(2) Assuming that the iron and sulfur are simply mixed together, it should be easy to see what is iron and what is sulfur, so this is a heterogeneous mixture.]
+--- Exercise 6 (placement: in text check; group: Example 3 > Test Yourself)
+Are the following combinations homogeneous mixtures or heterogeneous mixtures?
+(1) the human body
+(2) an amalgam, a combination of some other metals dissolved in a small amount of mercury
+[Solution given in the book: (1) heterogeneous mixture
+(2) homogeneous mixture]
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Identify each as either matter or not matter.
+
+(a) a book
+(b) hate
+(c) light
+(d) a car
+(e) a fried egg
+[Solution given in the book: (a) matter
+(b) not matter
+(c) not matter
+(d) matter
+(e) matter]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Give an example of matter in each phase: solid, liquid, or gas.
+
+=================== REQUEST r000593 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: What Is Chemistry?
+Section: Some Basic Definitions
+
+Learning objectives of this section:
+1. Learn the basic terms used to describe matter.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Does each statement represent a physical property or a chemical property?
+
+(a) Sulfur is yellow.
+(b) Steel wool burns when ignited by a flame.
+(c) A gallon of milk weighs over eight pounds.
+[Solution given in the book: (a) physical property
+(b) chemical property
+(c) physical property]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Does each statement represent a physical property or a chemical property?
+
+(a) A pile of leaves slowly rots in the backyard.
+(b) In the presence of oxygen, hydrogen can interact to make water.
+(c) Gold can be stretched into very thin wires.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Does each statement represent a physical change or a chemical change?
+
+(a) Water boils and becomes steam.
+(b) Food is converted into usable form by the digestive system.
+(c) The alcohol in many thermometers freezes at about −40 degrees Fahrenheit.
+[Solution given in the book: (a) physical change
+(b) chemical change
+(c) physical change]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Does each statement represent a physical change or a chemical change?
+
+(a) Graphite, a form of elemental carbon, can be turned into diamond, another form of carbon, at very high temperatures and pressures.
+(b) The house across the street has been painted a new color.
+(c) The elements sodium and chlorine come together to make a new substance called sodium chloride.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Distinguish between an element and a compound. About how many of each are known?
+[Solution given in the book: An element is a fundamental chemical part of a substance; there are about 115 known elements. A compound is a combination of elements that acts as a different substance; there are over 50 million known substances.]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+What is the difference between a homogeneous mixture and a heterogeneous mixture?
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Identify each as a heterogeneous mixture or a homogeneous mixture.
+
+(a) Salt is mixed with pepper.
+(b) Sugar is dissolved in water.
+(c) Pasta is cooked in boiling water.
+[Solution given in the book: (a) heterogeneous
+(b) homogeneous
+(c) heterogeneous]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Identify each as a heterogeneous mixture or a homogeneous mixture.
+
+(a) air
+(b) dirt
+(c) a television set
+
+=================== REQUEST r000594 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: What Is Chemistry?
+Section: Some Basic Definitions
+
+Learning objectives of this section:
+1. Learn the basic terms used to describe matter.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+In Exercise 9, which choices are also solutions?
+[Solution given in the book: Choice b is a solution.]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+In Exercise 10, which choices are also solutions?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Why is iron considered a metal?
+[Solution given in the book: Iron is a metal because it is solid, is shiny, and conducts electricity and heat well.]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Why is oxygen considered a nonmetal?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Distinguish between a metal and a nonmetal.
+[Solution given in the book: Metals are typically shiny, conduct electricity and heat well, and are malleable and ductile; nonmetals are a variety of colors and phases, are brittle in the solid phase, and do not conduct heat or electricity well.]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+What properties do semimetals have?
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Elemental carbon is a black, dull-looking solid that conducts heat and electricity well. It is very brittle and cannot be made into thin sheets or long wires. Of these properties, how does carbon behave as a metal? How does carbon behave as a nonmetal?
+[Solution given in the book: Carbon behaves as a metal because it conducts heat and electricity well. It is a nonmetal because it is black and brittle and cannot be made into sheets or wires.]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Pure silicon is shiny and silvery but does not conduct electricity or heat well. Of these properties, how does silicon behave as a metal? How does silicon behave as a nonmetal?
+
+=================== REQUEST r000595 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Chemical Reactions and Equations
+Section: Types of Chemical Reactions: Single- and Double-Displacement Reactions
+
+Learning objectives of this section:
+1. Recognize chemical reactions as single-replacement reactions and double-replacement reactions.
+2. Use the periodic table, an activity series, or solubility rules to predict whether single-replacement reactions or double-replacement reactions will occur.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 2)
+Will a single-replacement reaction occur? If so, identify the products.
+(1) MgCl_2 + I_2 → ?
+(2) CaBr_2 + F_2 → ?
+[Solution given in the book: (1) Because iodine is below chlorine on the periodic table, a single-replacement reaction will not occur.
+(2) Because fluorine is above bromine on the periodic table, a single-replacement reaction will occur, and the products of the reaction will be CaF_2 and Br_2.]
+--- Exercise 2 (placement: in text check; group: Example 2 > Test Yourself)
+Will a single-replacement reaction occur? If so, identify the products.
+FeI_2 + Cl_2 → ?
+[Solution given in the book: Yes; FeCl_2 and I_2]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Use the activity series to predict the products, if any, of each equation.
+(1) FeCl_2 + Zn → ?
+(2) HNO_3 + Au → ?
+[Solution given in the book: (1) Because zinc is above iron in the activity series, it will replace iron in the compound. The products of this single-replacement reaction are ZnCl_2 and Fe.
+(2) Gold is below hydrogen in the activity series. As such, it will not replace hydrogen in a compound with the nitrate ion. No reaction is predicted.]
+--- Exercise 4 (placement: in text check; group: Example 3 > Test Yourself)
+Use the activity series to predict the products, if any, of this equation.
+AlPO_4 + Mg → ?
+[Solution given in the book: Mg_3(PO_4)_2 and Al]
+--- Exercise 5 (placement: worked example; group: Example 4)
+Predict the products of this double-replacement equation: BaCl_2 + Na_2SO_4 → ?
+[Solution given in the book: Thinking about the reaction as either switching the cations or switching the anions, we would expect the products to be BaSO_4 and NaCl.]
+--- Exercise 6 (placement: in text check; group: Example 4 > Test Yourself)
+Predict the products of this double-replacement equation: KBr + AgNO_3 → ?
+[Solution given in the book: KNO_3 and AgBr]
+--- Exercise 7 (placement: worked example; group: Example 5)
+Will a double-replacement reaction occur? If so, identify the products.
+(1) Ca(NO_3)_2 + KBr → ?
+(2) NaOH + FeCl_2 → ?
+[Solution given in the book: (1) According to the solubility rules, both Ca(NO_3)_2 and KBr are soluble. Now we consider what the double-replacement products would be by switching the cations (or the anions)—namely, CaBr_2 and KNO_3. However, the solubility rules predict that these two substances would also be soluble, so no precipitate would form. Thus, we predict no reaction in this case.
+(2) According to the solubility rules, both NaOH and FeCl_2 are expected to be soluble. If we assume that a double-replacement reaction may occur, we need to consider the possible products, which would be NaCl and Fe(OH)_2. NaCl is sol]
+--- Exercise 8 (placement: in text check; group: Example 5 > Test Yourself)
+Will a double-replacement equation occur? If so, identify the products.
+Sr(NO_3)_2 + KCl → ?
+[Solution given in the book: No reaction; all possible products are soluble.]
+
+=================== REQUEST r000596 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Chemical Reactions and Equations
+Section: Types of Chemical Reactions: Single- and Double-Displacement Reactions
+
+Learning objectives of this section:
+1. Recognize chemical reactions as single-replacement reactions and double-replacement reactions.
+2. Use the periodic table, an activity series, or solubility rules to predict whether single-replacement reactions or double-replacement reactions will occur.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What are the general characteristics that help you recognize single-replacement reactions?
+[Solution given in the book: One element replaces another element in a compound.]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What are the general characteristics that help you recognize double-replacement reactions?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Assuming that each single-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Zn + Fe(NO_3)_2 → ?
+(b) F_2 + FeI_3 → ?
+[Solution given in the book: (a) Zn + Fe(NO_3)_2 → Zn(NO_3)_2 + Fe
+(b) 3F_2 + 2FeI_3 → 3I_2 + 2FeF_3]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Assuming that each single-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Li + MgSO_4 → ?
+(b) NaBr + Cl_2 → ?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Assuming that each single-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Sn + H_2SO_4 → ?
+(b) Al + NiBr_2 → ?
+[Solution given in the book: (a) Sn + H_2SO_4 → SnSO_4 + H_2
+(b) 2Al + 3NiBr_2 → 2AlBr_3 + 3Ni]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Assuming that each single-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Mg + HCl → ?
+(b) HI + Br_2 → ?
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Use the periodic table or the activity series to predict if each single-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) FeCl_2 + Br_2 → ?
+(b) Fe(NO_3)_3 + Al → ?
+[Solution given in the book: (a) No reaction occurs.
+(b) Fe(NO_3)_3 + Al → Al(NO_3)_3 + Fe]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Use the periodic table or the activity series to predict if each single-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) Zn + Fe_3(PO_4)_2 → ?
+(b) Ag + HNO_3 → ?

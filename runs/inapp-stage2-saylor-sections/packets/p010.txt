@@ -1,0 +1,598 @@
+PACKET p010.txt: 15 requests, 114 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000276 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+12 ( 1/3 a^2 − 5/6 a + 7/12 )
+[Solution given in the book: 4 a^2 − 10 a + 7]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+− 9 ( 1/9 a^2 − 5/3 a + 1 )
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+9 ( a^2 − 2 b^2 )
+[Solution given in the book: 9 a^2 − 18 b^2]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+− 5 ( 3 x^2 − y^2 )
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+( 5 a^2 − 3 a b + b^2 ) ⋅ 6
+[Solution given in the book: 30 a^2 − 18 a b + 6 b^2]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+( a^2 b^2 − 9 a b − 3 ) ⋅ 7
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+− ( 5 x^2 − x y + y^2 )
+[Solution given in the book: − 5 x^2 + x y − y^2]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+− ( x^2 y^2 − 6 x y − 1 )
+
+=================== REQUEST r000277 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+18 x − 5 x + 3 x
+[Solution given in the book: 16 x]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+30 x − 50 x + 10 x
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+3 y − 4 + 2 y − 12
+[Solution given in the book: 5 y − 16]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+12 y + 7 − 15 y − 6
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+2 x^2 − 3 x + 2 + 5 x^2 − 6 x + 1
+[Solution given in the book: 7 x^2 − 9 x + 3]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+9 x^2 + 7 x − 5 − 10 x^2 − 8 x + 6
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+3/5 a^2 − 1/2 + 1/3 a^2 + 4/5
+[Solution given in the book: 14/15 a^2 + 3/10]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+1/6 a^2 + 2/3 − 4/3 a^2 − 1/9
+
+=================== REQUEST r000278 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+1/2 y^2 + 2/3 y − 3 + 3/5 y^2 + 1/3 y − 7/3
+[Solution given in the book: 11/10 y^2 + y − 16/3]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+5/6 x^2 + 1/8 x − 1 − 1/2 x^2 + 3/4 x − 4/5
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+a^2 b^2 + 5 a b − 2 + 7 a^2 b^2 − 6 a b + 12
+[Solution given in the book: 8 a^2 b^2 − a b + 10]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+a^2 − 12 a b + 4 b^2 − 6 a^2 + 10 a b − 5 b^2
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+3 x^2 y + 12 x y − 5 x y^2 + 5 x y − 8 x^2 y + 2 x y^2
+[Solution given in the book: − 5 x^2 y + 17 x y − 3 x y^2]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+10 x^2 y + 2 x y − 4 x y^2 + 2 x^2 y − 8 x y + 5 x y^2
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+7 m^2 n − 9 m n + m n^2 − 6 m^2 n + m n − 2 m n^2
+[Solution given in the book: m^2 n − 8 m n − m n^2]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+m^2 n − 5 m n + 5 m n^2 − 3 m^2 n + 5 m n + 2 m n^2
+
+=================== REQUEST r000279 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+x^(2 n) − 3 x^n + 5 + 2 x^(2 n) − 4 x^n − 3
+[Solution given in the book: 3 x^(2 n) − 7 x^n + 2]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Combine like terms.
+5 y^(2 n) − 3 y^n + 1 − 3 y^(2 n) − 2 y^n − 1
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+5 − 2 ( 4 x + 8 )
+[Solution given in the book: − 8 x − 11]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+8 − 6 ( 2 x − 1 )
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+2 ( x^2 − 7 x + 1 ) + 3 x − 7
+[Solution given in the book: 2 x^2 − 11 x − 5]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+− 5 ( x^2 + 4 x − 1 ) + 8 x^2 − 5
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+5 a b − 4 ( a b + 5 )
+[Solution given in the book: a b − 20]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+5 ( 7 − a b ) + 2 a b
+
+=================== REQUEST r000280 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+2 − a^2 + 3 ( a^2 + 4 )
+[Solution given in the book: 2 a^2 + 14]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+7 − 3 y + 2 ( y^2 − 3 y − 2 )
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+8 x^2 − 3 x − 5 ( x^2 + 4 x − 1 )
+[Solution given in the book: 3 x^2 − 23 x + 5]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+2 − 5 y − 6 ( y^2 − y + 2 )
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+a^2 b^2 − 5 + 3 ( a^2 b^2 − 3 a b + 2 )
+[Solution given in the book: 4 a^2 b^2 − 9 a b + 1]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+a^2 − 3 a b − 2 ( a^2 − a b + 1 )
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+10 y^2 + 6 − ( 3 y^2 + 2 y + 4 )
+[Solution given in the book: 7 y^2 − 2 y + 2]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+4 m^2 − 3 m n − ( m^2 − 3 m n + n^2 )
+
+=================== REQUEST r000281 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+x^(2 n) − 3 x^n + 5 ( x^(2 n) − x^n + 1 )
+[Solution given in the book: 6 x^(2 n) − 8 x^n + 5]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Simplify.
+− 3 ( y^(2 n) − 2 y^n + 1 ) + 4 y^(2 n) − 5
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+− 2 x + 3 where x = − 2
+[Solution given in the book: 7]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+8 x − 5 where x = − 1
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+x^2 − x + 5 where x = − 5
+[Solution given in the book: 35]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+2 x^2 − 8 x + 1 where x = 3
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+(x^2 − x + 2)/(2 x − 1) where x = − 1/2
+[Solution given in the book: − 11/8]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+(9 x^2 + x − 2)/(3 x − 4) where x = − 2/3
+
+=================== REQUEST r000282 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+( 3 y − 2 ) ( y + 5 ) where y = 2/3
+[Solution given in the book: 0]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+( 3 x + 2 ) ( 5 x + 1 ) where x = − 1/5
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+( 3 x − 1 ) ( x − 8 ) where x = − 1
+[Solution given in the book: 36]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+( 7 y + 5 ) ( y + 1 ) where y = − 2
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+y^6 − y^3 + 2 where y = − 1
+[Solution given in the book: 4]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+y^5 + y^3 − 3 where y = − 2
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+a^2 − 5 b^2 where a = − 2 and b = − 1
+[Solution given in the book: −1]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+a^3 − 2 b^3 where a = − 3 and b = 2
+
+=================== REQUEST r000283 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+( x − 2 y ) ( x + 2 y ) where x = 2 and y = − 5
+[Solution given in the book: −96]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+( 4 x − 3 y ) ( x − y ) where x = − 4 and y = − 3
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+a^2 − a b + b^2 where a = − 1 and b = − 2
+[Solution given in the book: 3]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+x^2 y^2 − x y + 2 where x = − 3 and y = − 2
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+a^4 − b^4 where a = − 2 and b = − 3
+[Solution given in the book: −65]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate.
+a^6 − 2 a^3 b^3 − b^6 where a = 2 and b = − 1
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate sqrt(b^2 − 4 a c) given the following values.
+a = 6 , b = 1 and c = − 1
+[Solution given in the book: 5]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate sqrt(b^2 − 4 a c) given the following values.
+a = 15 , b = 4 and c = − 4
+
+=================== REQUEST r000284 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate sqrt(b^2 − 4 a c) given the following values.
+a = 3/4 , b = − 2 and c = − 4
+[Solution given in the book: 4]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate sqrt(b^2 − 4 a c) given the following values.
+a = 1/2 , b = − 2 and c = − 30
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate sqrt(b^2 − 4 a c) given the following values.
+a = 1 , b = 2 and c = − 1
+[Solution given in the book: 2 sqrt(2)]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate sqrt(b^2 − 4 a c) given the following values.
+a = 1 , b = − 4 and c = − 50
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate sqrt(b^2 − 4 a c) given the following values.
+a = 1 , b = − 1 and c = − 1/16
+[Solution given in the book: (sqrt(5))/2]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Evaluating Algebraic Expressions)
+Shared instruction: Evaluate sqrt(b^2 − 4 a c) given the following values.
+a = − 2 , b = − 1/3 and c = 1
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+95°F
+[Solution given in the book: 35°C]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+86°F
+
+=================== REQUEST r000285 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+32°F
+[Solution given in the book: 0°C]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+−40°F
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+Calculate the perimeter and area of a rectangle with dimensions 12 feet by 5 feet.
+[Solution given in the book: P = 34 feet; A = 60 square feet]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+Calculate the perimeter and area of a rectangle with dimensions 5 meters by 1 meter.
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+Calculate the surface area and volume of a sphere with radius 6 centimeters.
+[Solution given in the book: SA = 144π square centimeters; V = 288π cubic centimeters]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+The radius of the base of a right circular cylinder measures 4 inches and the height measures 10 inches. Calculate the surface area and volume.
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+Calculate the volume of a sphere with a diameter of 18 centimeters.
+[Solution given in the book: 972 π cubic centimeters]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+The diameter of the base of a right circular cone measures 6 inches. If the height is 1 1/2 feet, then calculate its volume.
+
+=================== REQUEST r000286 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+Given that the height of a right circular cylinder is equal to the radius of the base, derive a formula for the surface area in terms of the radius of the base.
+[Solution given in the book: S A = 4 π r^2]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+Given that the area of the base of a right circular cylinder is 25 π square inches, find the volume if the height is 1 foot.
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+Jose was able to drive from Tucson to Phoenix in 2 hours at an average speed of 58 mph. How far is Phoenix from Tucson?
+[Solution given in the book: 116 miles]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+If a bullet train can average 152 mph, then how far can it travel in 3/4 of an hour?
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+Margaret traveled for 1 3/4 hour at an average speed of 68 miles per hour. How far did she travel?
+[Solution given in the book: 119 miles]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+The trip from Flagstaff, AZ to the Grand Canyon national park took 1 1/2 hours at an average speed of 54 mph. How far is the Grand Canyon national park from Flagstaff?
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+Calculate the simple interest earned on a 3-year investment of $2,500 at an annual interest rate of 5 1/4 % .
+[Solution given in the book: $393.75]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+Calculate the simple interest earned on a 1-year investment of $5,750 at an annual interest rate of 2 5/8 % .
+
+=================== REQUEST r000287 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+What is the simple interest earned on a 5-year investment of $20,000 at an annual interest rate of 6%?
+[Solution given in the book: $6,000]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+What is the simple interest earned on a 1-year investment of $50,000 at an annual interest rate of 4.5%?
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+The time t in seconds an object is in free fall is given by the formula t = (sqrt(s))/4 , where s represents the distance in feet the object has fallen. How long does it take an object to fall 32 feet? (Give the exact answer and the approximate answer to the nearest hundredth.)
+[Solution given in the book: sqrt(2) ≈ 1.41 seconds]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Using Formulas)
+Shared instruction: Convert the following temperatures to degrees Celsius given C = 5/9 ( F − 32 ) , where F represents degrees Fahrenheit.
+The current I measured in amperes, is given by the formula I = sqrt(P/R) , where P is the power usage measured in watts, and R is the resistance measured in ohms. If a light bulb uses 60 watts of power and has 240 ohms of resistance, then how many amperes of current are required?
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board)
+Find and post a useful mathematical model. Demonstrate its use with some values.
+[Solution given in the book: Answer may vary]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board)
+Research and discuss the history of the variable. What can we use if we run out of letters?
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board)
+Find and post a link to a useful resource describing the Greek alphabet.
+[Solution given in the book: Answer may vary]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board)
+Given the algebraic expression 5 − 3 ( 9 x − 1 ) , explain why we do not subtract 5 and 3 first.
+
+=================== REQUEST r000288 (2 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board)
+Do we need a separate distributive property for more than two terms? For example, a ( b + c + d ) = a b + a c + a d . Explain.
+[Solution given in the book: Answer may vary]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board)
+How can we check to see if we have simplified an expression correctly?
+
+=================== REQUEST r000289 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Using Transformations to Graph Functions
+
+Learning objectives of this section:
+1. Define the rigid transformations and use them to sketch graphs.
+2. Define the non-rigid transformations and use them to sketch graphs.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Sketch the graph of g ( x ) = sqrt(x) + 4 .
+[Solution given in the book: Begin with the basic function defined by f ( x ) = sqrt(x) and shift the graph up 4 units.
+[image]]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Sketch the graph of g ( x ) = (( x − 4 ))^3 .
+[Solution given in the book: Begin with a basic cubing function defined by f ( x ) = x^3 and shift the graph 4 units to the right.
+[image]]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Sketch the graph of g ( x ) = | x + 3 | − 5 .
+[Solution given in the book: Start with the absolute value function and apply the following transformations.
+[y, =, | x |, B a s i c f u n c t i o n; y, =, | x + 3 |, H o r i z o n t a l s h i f t l e f t 3 u n i t s; y, =, | x + 3 | − 5, V e r t i c a l s h i f t d o w n 5 u n i t s]
+[image]]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Sketch the graph of g ( x ) = 1/(x − 5) + 3 .
+[Solution given in the book: Begin with the reciprocal function and identify the translations.
+[y, =, 1/x, B a s i c f u n c t i o n; y, =, 1/(x − 5), H o r i z o n t a l s h i f t r i g h t 5 u n i t s; y, =, 1/(x − 5) + 3, V e r t i c a l s h i f t u p 3 u n i t s]
+Take care to shift the vertical asymptote from the y-axis 5 units to the right and shift the horizontal asymptote from the x-axis up 3 units.
+[image]]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Sketch the graph of g ( x ) = − (( x + 5 ))^2 + 3 .
+[Solution given in the book: Begin with the squaring function and then identify the transformations starting with any reflections.
+[y, =, x^2, B a s i c f u n c t i o n .; y, =, − x^2, R e f l e c t i o n a b o u t t h e x - a x i s .; y, =, − (( x + 5 ))^2, H o r i z o n t a l s h i f t l e f t 5 u n i t s .; y, =, − (( x + 5 ))^2 + 3, V e r t i c a l s h i f t u p 3 u n i t s .]
+Use these translations to sketch the graph.
+[image]]
+--- Exercise 6 (placement: worked example; group: Example 6)
+Sketch the graph of g ( x ) = − 2 | x − 5 | − 3 .
+[Solution given in the book: Here we begin with the product of −2 and the basic absolute value function: y = − 2 | x | . This results in a reflection and a dilation.
+[x, y, y = − 2 | x | ← D i l a t i o n a n d r e f l e c t i o n; − 1, − 2, y = − 2 | − 1 | = − 2 ⋅ 1 = − 2; 0, 0, y = − 2 | 0 | = − 2 ⋅ 0 = 0; 1, − 2, y = − 2 | 1 | = − 2 ⋅ 1 = − 2]
+Use the points {(−1, −2), (0, 0), (1, −2)} to graph the reflected and dilated function y = − 2 | x | . Then translate this graph 5 units to the right and 3 units down.
+[y, =, − 2 | x |, B a s i c g r a p h w i t h d i l a t i o n a n d; , , , r e f l e c t i o n a b o u t t h e x]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+f ( x ) = sqrt(x + 4)
+[Solution given in the book: e]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+f ( x ) = | x − 2 | − 2
+
+=================== REQUEST r000290 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Using Transformations to Graph Functions
+
+Learning objectives of this section:
+1. Define the rigid transformations and use them to sketch graphs.
+2. Define the non-rigid transformations and use them to sketch graphs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+f ( x ) = sqrt(x + 1) − 1
+[Solution given in the book: d]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+f ( x ) = | x − 2 | + 1
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+f ( x ) = sqrt(x + 4) + 1
+[Solution given in the book: f]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+f ( x ) = x + 3
+[Solution given in the book: [image]
+
+y = x ; Shift up 3 units; domain: ℝ ; range: ℝ]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+f ( x ) = x − 2
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+g ( x ) = x^2 + 1
+[Solution given in the book: [image]
+
+y = x^2 ; Shift up 1 unit; domain: ℝ ; range: [ 1 , ∞ )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+g ( x ) = x^2 − 4
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+g ( x ) = (( x − 5 ))^2
+[Solution given in the book: [image]
+
+y = x^2 ; Shift right 5 units; domain: ℝ ; range: [ 0 , ∞ )]

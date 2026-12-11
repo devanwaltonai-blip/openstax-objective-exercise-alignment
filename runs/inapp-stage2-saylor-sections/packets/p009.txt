@@ -1,0 +1,584 @@
+PACKET p009.txt: 21 requests, 114 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000255 (8 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Netflix: David Becomes Goliath
+Section: Tech and Timing: Creating Killer Assets
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Understand how many firms have confused brand and advertising, why branding is particularly important for online firms, and the factors behind Netflix’s exceptional brand strength.
+2. Understand the “long tail” concept, and how it relates to Netflix’s ability to offer the customer a huge (the industry’s largest) selection of movies.
+3. Know what collaborative filtering is, how Netflix uses collaborative filtering software to match movie titles with the customer’s taste, and in what ways this software helps Netflix garner sustainable competitive advantage.
+4. List and discuss the several technologies Netflix uses in its operations to reduce costs and deliver customer satisfaction and enhance brand value.
+5. Understand the role that scale economies play in Netflix’s strategies, and how these scale economies pose an entry barrier to potential competitors.
+6. Understand the role that market entry timing has played in the firm’s success.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+What are Netflix’s sources of competitive advantage?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Does Netflix have a strong brand? Offer evidence demonstrating why the firm’s brand is or isn’t strong. How is a strong brand built?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+Scale advantages are advantages related to size. In what key ways is Netflix “bigger” than the two major competitors who tried to enter the DVD-by-mail market?
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+What is the long tail? How “long” is the Netflix tail compared to traditional video stores?
+--- Exercise 5 (placement: end of section practice; group: Questions and Exercises)
+What “class” of software does Netflix use to make movie recommendations? Think about Chapter 2 "Strategy and Technology": Which key competitive resource does this software “create”? What kinds of benefits does this provide to the firm? What benefits does it provide to Netflix’s suppliers?
+--- Exercise 6 (placement: end of section practice; group: Questions and Exercises)
+Could a new competitor match Netflix’s recommendation software? If it did, would this create a threat to Netflix? Why or why not?
+--- Exercise 7 (placement: end of section practice; group: Questions and Exercises)
+What is the Netflix churn rate and what are the reasons behind this rate?
+--- Exercise 8 (placement: end of section practice; group: Questions and Exercises)
+Netflix uses technology to coordinate the process of sorting and dropping off DVDs for the U.S. Postal service. This application of technology speeds delivery. What other advantage does it give the firm?
+
+=================== REQUEST r000256 (1 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Netflix: David Becomes Goliath
+Section: Tech and Timing: Creating Killer Assets
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Understand how many firms have confused brand and advertising, why branding is particularly important for online firms, and the factors behind Netflix’s exceptional brand strength.
+2. Understand the “long tail” concept, and how it relates to Netflix’s ability to offer the customer a huge (the industry’s largest) selection of movies.
+3. Know what collaborative filtering is, how Netflix uses collaborative filtering software to match movie titles with the customer’s taste, and in what ways this software helps Netflix garner sustainable competitive advantage.
+4. List and discuss the several technologies Netflix uses in its operations to reduce costs and deliver customer satisfaction and enhance brand value.
+5. Understand the role that scale economies play in Netflix’s strategies, and how these scale economies pose an entry barrier to potential competitors.
+6. Understand the role that market entry timing has played in the firm’s success.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+How has Netflix improved its customer service operation? What results reflect this improvement?
+
+=================== REQUEST r000257 (6 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Netflix: David Becomes Goliath
+Section: From Atoms to Bits: Opportunity or Threat?
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Understand the shift from atoms to bits, and how this is impacting a wide range of industries.
+2. Recognize the various key issues holding back streaming video models.
+3. Know the methods that Netflix is using to attempt to counteract these challenges.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+What do you believe are the most significant long-term threats to Netflix? How is Netflix trying to address these threats? What obstacles does the firm face in dealing with these threats?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Who are the rivals to Netflix’s “Watch Now” effort? Do any of these firms have advantages that Netflix lacks? What are these advantages?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+Why would a manufacturer of DVD players be motivated to offer the Netflix “Watch Now” feature in its products?
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+Describe various revenue models available as video content shifts from atoms to bits. What are the advantages and disadvantages to each—for consumers, for studios, for middlemen like television networks and Netflix?
+--- Exercise 5 (placement: end of section practice; group: Questions and Exercises)
+Wal-Mart backed out of the DVD-by-mail industry. Why does the firm continue to have so much influence with the major film studios? What strategic asset is Wal-Mart leveraging?
+--- Exercise 6 (placement: end of section practice; group: Questions and Exercises)
+Investigate the firm Red Box. Do you think they are a legitimate threat to Netflix? Why or why not?
+
+=================== REQUEST r000258 (4 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Peer Production, Social Media, and Web 2.0
+Section: Introduction
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Recognize the unexpected rise and impact of social media and peer production systems, and understand how these services differ from prior generation tools.
+2. List the major classifications of social media services.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+What distinguishes Web 2.0 technologies and services from the prior generation of Internet sites?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Several examples of rapidly rising Web 2.0 efforts are listed in this section. Can you think of other dramatic examples? Are there cautionary tales of efforts that may not have lived up to their initial hype or promise? Why do you suppose they failed?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+Make your own list of Web 1.0 and Web 2.0 services and technologies. Would you invest in them? Why or why not?
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+In what ways do Web 2.0 efforts challenge the assumptions that Michael Porter made regarding Strategy and the Internet?
+
+=================== REQUEST r000259 (8 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Google: Search, Online Advertising, and Beyond…
+Section: Profiling and Privacy
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Understand the privacy concerns that arise as a result of using tracking cookies to build user profiles.
+2. Be aware of the negative consequences that could result from the misuse of tracking cookies.
+3. Know the steps Google has taken to demonstrate its sensitivity to privacy issues.
+4. Know the kinds of user information that Google stores, and the steps Google takes to protect the privacy of that information.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Gmail uses contextual advertising. The service will scan the contents of e-mail messages and display ads off to the side. Test the “creep out” factor in Gmail—create an account (if you don’t already have one), and send messages to yourself with controversial terms in them. Which ones showed ads? Which ones didn’t?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Google adamantly about not building user profiles based on Gmail messages. Ads are served based on a real-time scanning of keywords. Is this enough to make you comfortable with Google’s protection of your own privacy? Why or why not?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+List the negative consequences that could result from the misuse of tracking cookies.
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+What steps has Google taken to give users control over the ads they wish to see?
+--- Exercise 5 (placement: end of section practice; group: Questions and Exercises)
+Which topics does “Ads Preferences Manager” not target?
+--- Exercise 6 (placement: end of section practice; group: Questions and Exercises)
+Visit Google’s Ad Preferences page. Is Google tracking your interests? Do you think the list of interests is accurate? Browse the categories under the “Ad Interest” button. Would you add any of these categories to your profile? Why or why not? What do you gain or lose by taking advantage of Google’s “Opt Out” option? Visit rival ad networks. Do you have a similar degree of control? More or less?
+--- Exercise 7 (placement: end of section practice; group: Questions and Exercises)
+List the types of information that Google might store for an individual. Do you feel that Google is a fair and reliable steward for this information? Are there Google services or other online efforts that you won’t use due to privacy concerns? Why?
+--- Exercise 8 (placement: end of section practice; group: Questions and Exercises)
+What steps does Google take to protect the privacy of user information?
+
+=================== REQUEST r000260 (5 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Google: Search, Online Advertising, and Beyond…
+Section: Profiling and Privacy
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Understand the privacy concerns that arise as a result of using tracking cookies to build user profiles.
+2. Be aware of the negative consequences that could result from the misuse of tracking cookies.
+3. Know the steps Google has taken to demonstrate its sensitivity to privacy issues.
+4. Know the kinds of user information that Google stores, and the steps Google takes to protect the privacy of that information.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Google’s “interest-based advertising” was launched as an opt-out effort. What are the pros and cons for Google, users, advertisers, and AdSense partner sites if Google were to switch to an opt-in system? How would these various constituencies be impacted if the government mandated that users explicitly opt in to third-party cookies and other behavior-tracking techniques?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+What is Google’s unofficial motto?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+What is “Street View”? Where and on what grounds is it being challenged?
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+Cite two court cases where Google has mounted a vigorous defense of data privacy.
+--- Exercise 5 (placement: end of section practice; group: Questions and Exercises)
+Wired News quoted a representative of privacy watchdog group, The Center for Digital Democracy, who offered a criticism of online advertising. The representative suggested that online firms were trying to learn “everything about individuals and manipulate their weaknesses” and that the federal government should “investigate the role [that online ads] played in convincing people to take out mortgages they should not have.” Do you think online advertising played a significant role in the mortgage crisis? What role do advertisers, ad networks, and content providers have in online advertising oversight? Should this responsibility be any different from oversight in traditional media (television, print, radio)? What guidelines would you suggest?
+
+=================== REQUEST r000261 (6 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Google: Search, Online Advertising, and Beyond…
+Section: Search Engines, Ad Networks, and Fraud
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Be able to identify various types of online fraud, as well as the techniques and technologies used to perpetrate these crimes.
+2. Understand how firms can detect, prevent, and prosecute fraudsters.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Why is it difficult for an unscrupulous individual to pull off enriching click fraud simply by setting up a Web site, running ad network ads, and clicking?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Why did hackers develop zombie networks? What advantage do they offer the criminals? How are they detected? Why do larger ad networks have an advantage in click fraud detection?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+How can you prevent zombies from inhabiting your computers? Are you reasonably confident you are “zombie-free?” Why or why not?
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+What are spamdexing and keyword stuffing? What risks does a legitimate business run if it engages in these practices, and are they discovered by search engines?
+--- Exercise 5 (placement: end of section practice; group: Questions and Exercises)
+Which types of fraud can be attempted against search advertising? Which are perpetrated over its ad network?
+--- Exercise 6 (placement: end of section practice; group: Questions and Exercises)
+What are the consequences if click fraud were allowed to continue? Does this ultimately help or hurt firms that run ad networks? Why?
+
+=================== REQUEST r000262 (5 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Understanding Software: A Primer for Managers
+Section: Introduction
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Recognize the importance of software and its implications for the firm and strategic decision making.
+2. Understand that software is everywhere; not just in computers, but also cell phones, cars, cameras, and many other technologies.
+3. Know what software is and be able to differentiate it from hardware.
+4. List the major classifications of software and give examples of each.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Explain the difference between hardware and software.
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Why should a manager care about software and how software works? What critical organizational and competitive factors can software influence?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+What role has software played in your decision to select certain products? Has this influenced why you favored one product or service over another?
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+Find the Fortune 500 list online. Which firm is the highest ranked software firm? While the Fortune 500 ranks firms according to revenue, what’s this firm’s profitability rank? What does this discrepancy tell you about the economics of software development? Why is the software business so attractive to entrepreneurs?
+--- Exercise 5 (placement: end of section practice; group: Questions and Exercises)
+Refer to earlier chapters (and particularly to Chapter 2 "Strategy and Technology"): Which resources for competitive advantage might top software firms be able to leverage to ensure their continued dominance? Give examples of firms that have leveraged these assets, and why they are so strong.
+
+=================== REQUEST r000263 (8 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Understanding Software: A Primer for Managers
+Section: Application Software
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Appreciate the difference between desktop and enterprise software.
+2. List the categories of enterprise software.
+3. Understand what an ERP (enterprise resource planning) software package is.
+4. Recognize the relationship of the DBMS (database system) to the other enterprise software systems.
+5. Recognize both the risks and rewards of installing packaged enterprise systems.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+What is the difference between desktop and enterprise software?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Who are the two leading ERP vendors?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+List the functions of a business that might be impacted by an ERP.
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+What do the acronyms ERP, CRM, SCM, and BI stand for? Briefly describe what each of these enterprise systems does.
+--- Exercise 5 (placement: end of section practice; group: Questions and Exercises)
+Where in the “layer cake” analogy does the DBMS lie.
+--- Exercise 6 (placement: end of section practice; group: Questions and Exercises)
+Name two companies that have realized multimillion-dollar benefits as result of installing enterprise systems.
+--- Exercise 7 (placement: end of section practice; group: Questions and Exercises)
+Name two companies that have suffered multimillion-dollar disasters as result of failed enterprise system installations.
+--- Exercise 8 (placement: end of section practice; group: Questions and Exercises)
+How much does the average large company spend annually on ERP software?
+
+=================== REQUEST r000264 (5 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: Software in Flux: Partly Cloudy and Sometimes Free
+Section: Virtualization: Software That Makes One Computer Act Like Many
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Know what virtualization software is and its impact on cloud computing.
+2. Be able to list the benefits to a firm from using virtualization.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+List the benefits to a firm from using virtualization.
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+What is the average utilization rate for conventional data centers?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+List companies that have virtualization-enabled private clouds.
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+Give an example of desktop virtualization.
+--- Exercise 5 (placement: end of section practice; group: Questions and Exercises)
+Name three companies that are players in the virtualization software industry.
+
+=================== REQUEST r000265 (8 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: The Data Asset: Databases, Business Intelligence, and Competitive Advantage
+Section: Data Asset in Action: Harrah’s Solid Gold CRM for the Service Sector
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Understand how Harrah’s has used IT to move from an also-ran chain of casinos to become the largest gaming company based on revenue.
+2. Name some of the technology innovations that Harrah’s is using to help it gather more data, and help push service quality and marketing program success.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+What types of customer data does Harrah’s gather?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+How is the data that Harrah’s collects used?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+Describe Harrah’s most valuable customers? Approximately what percentage of profits does this broad group deliver to the firm?
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+List the services a Rewards Card cardholder might expect.
+--- Exercise 5 (placement: end of section practice; group: Questions and Exercises)
+What happens when a good, regular customer stops showing up?
+--- Exercise 6 (placement: end of section practice; group: Questions and Exercises)
+Describe how Harrah’s treats customer data.
+--- Exercise 7 (placement: end of section practice; group: Questions and Exercises)
+List some of the technology innovations that Harrah’s is using to help it gather more data, and help push service quality and marketing program success.
+--- Exercise 8 (placement: end of section practice; group: Questions and Exercises)
+How does Harrah’s Total Rewards loyalty card system represent a switching cost?
+
+=================== REQUEST r000266 (4 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 1.0
+Chapter: The Data Asset: Databases, Business Intelligence, and Competitive Advantage
+Section: Data Asset in Action: Harrah’s Solid Gold CRM for the Service Sector
+
+Learning objectives of this section:
+(The book introduces them with: "After studying this section you should be able to do the following:")
+1. Understand how Harrah’s has used IT to move from an also-ran chain of casinos to become the largest gaming company based on revenue.
+2. Name some of the technology innovations that Harrah’s is using to help it gather more data, and help push service quality and marketing program success.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+What is customer lifetime value? Do you think this is an easier metric to calculate at Harrah’s or Wal-Mart? Why?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+How did intellectual property protection benefit Harrah’s?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+Discuss the challenges Harrah’s may have to confront in the near future.
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+Describe the role that testing plays in initiatives? What advantage does testing provide the firm? What’s the CEO’s attitude to testing? Do you agree with this level of commitment? Why or why not?
+
+=================== REQUEST r000267 (2 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 2.0
+Chapter: Strategy and Technology: Concepts and Frameworks for Understanding What Separates Winners from Losers
+Section: Introduction
+
+Learning objectives of this section:
+1. Define operational effectiveness and understand the limitations of technology-based competition leveraging this principle.
+2. Define strategic positioning and the importance of grounding competitive advantage in this concept.
+3. Understand the resource-based view of competitive advantage.
+4. List the four characteristics of a resource that might possibly yield sustainable competitive advantage.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+TiVo has a great brand. Why hasn’t it profitably dominated the market for digital video recorders?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Consider the examples of Barnes and Noble competing with Amazon, and Apple offering iTunes. Are either (or both) of these efforts straddling? Why or why not?
+
+=================== REQUEST r000268 (1 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 2.0
+Chapter: Zara: Fast Fashion from Savvy Systems
+Section: Don’t Guess, Gather Data
+
+Learning objectives of this section:
+1. Contrast Zara’s approach with the conventional wisdom in fashion retail, examining how the firm’s strategic use of information technology influences design and product offerings, manufacturing, inventory, logistics, marketing, and ultimately profitability.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Consider the Prada case mentioned in the sidebar “Technology ≠ Systems.” What did Prada fail to consider when it rolled out the technology in its flagship location? Could this effort have been improved for better results? If you were put in charge of this kind of effort, what would determine whether you’d go forward with the effort or not? If you did go forward, what factors would you consider and how might you avoid some of the mistakes made by Prada?
+
+=================== REQUEST r000269 (5 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 2.0
+Chapter: Social Media, Peer Production, and Web 2.0
+Section: Blogs
+
+Learning objectives of this section:
+1. Know what blogs are and how corporations, executives, individuals, and the media use them.
+2. Understand the benefits and risks of blogging.
+3. Appreciate the growth in the number of blogs, their influence, and their capacity to generate revenue.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Search online to find out which blogs are currently the most popular. Why do you suppose the leaders are so popular?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+How do bloggers make money? Do all bloggers have to make money? Do you think the profit motive influences their content?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+Investigate current U.S. Federal Trade Commission laws (or the laws in your home country) that govern bloggers and other social media use. How do these restrictions impact how firms interact with bloggers? What are the penalties and implications if such rules aren’t followed? Are there unwritten rules of good practice that firms and bloggers should consider as well? What might those be?
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+Investigate blogs online and share your list of favorites with your professor. Why do you like the blogs on your list? Are there blogs that are particularly useful for students of this course? Which ones?
+--- Exercise 5 (placement: end of section practice; group: Questions and Exercises)
+Start a blog using Tumblr, Blogger.com, WordPress.com, or some other blogging service. Post a comment to another blog. Look for the trackback field when making a post—if it’s available, be sure to enter the trackback for any content you cite in your blog.
+
+=================== REQUEST r000270 (8 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 2.0
+Chapter: Social Media, Peer Production, and Web 2.0
+Section: Get SMART: The Social Media Awareness and Response Team
+
+Learning objectives of this section:
+1. Illustrate several examples of effective and poor social media use.
+2. Recognize the skills and issues involved in creating and staffing an effective social media awareness and response team (SMART).
+3. List and describe key components that should be included in any firm’s social media policy.
+4. Understand the implications of ethical issues in social media such as “sock puppetry” and “astroturfing” and provide examples and outcomes of firms and managers who used social media as a vehicle for dishonesty.
+5. List and describe tools for monitoring social media activity relating to a firm, its brands, and staff.
+6. Understand issues involved in establishing a social media presence, including the embassy approach, openness, and staffing.
+7. Discuss how firms can engage and respond through social media, and how companies should plan for potential issues and crises.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+The “United Breaks Guitars” and “Domino’s Gross Out” incidents are powerful reminders of how customers and employees can embarrass a firm. Find other examples of customer-and-employee social media incidents that reflected negatively on an organization. What happened? What was the result? How might these incidents have been prevented or better dealt with?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Hunt for examples of social media excellence. List an example of an organization that got it right. What happened, and what benefits were received?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+Social media critics often lament a lack of ROI (return on investment) for these sorts of efforts. What kind of return should firms expect from social media? Does the return justify the investment? Why or why not?
+--- Exercise 4 (placement: end of section practice; group: Questions and Exercises)
+What kinds of firms should aggressively pursue social media? Which ones might consider avoiding these practices? If a firm is concerned about online conversations, what might this also tell management?
+--- Exercise 5 (placement: end of section practice; group: Questions and Exercises)
+List the skills that are needed by today’s social media professionals. What topics should you study to prepare you for a career in this space?
+--- Exercise 6 (placement: end of section practice; group: Questions and Exercises)
+Search online to find examples of corporate social media policies. Share your findings with your instructor. What points do these policies have in common? Are there aspects of any of these policies that you think are especially strong that other firms might adopt? Are there things in these policies that concern you?
+--- Exercise 7 (placement: end of section practice; group: Questions and Exercises)
+Should firms monitor employee social media use? Should they block external social media sites at work? Why or why not? Why might the answer differ by industry?
+--- Exercise 8 (placement: end of section practice; group: Questions and Exercises)
+Use the monitoring tools mentioned in the reading to search your own name. How would a prospective employer evaluate what they’ve found? How should you curate your online profiles and social media presence to be the most “corporate friendly”?
+
+=================== REQUEST r000271 (3 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 2.0
+Chapter: Social Media, Peer Production, and Web 2.0
+Section: Get SMART: The Social Media Awareness and Response Team
+
+Learning objectives of this section:
+1. Illustrate several examples of effective and poor social media use.
+2. Recognize the skills and issues involved in creating and staffing an effective social media awareness and response team (SMART).
+3. List and describe key components that should be included in any firm’s social media policy.
+4. Understand the implications of ethical issues in social media such as “sock puppetry” and “astroturfing” and provide examples and outcomes of firms and managers who used social media as a vehicle for dishonesty.
+5. List and describe tools for monitoring social media activity relating to a firm, its brands, and staff.
+6. Understand issues involved in establishing a social media presence, including the embassy approach, openness, and staffing.
+7. Discuss how firms can engage and respond through social media, and how companies should plan for potential issues and crises.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Investigate incidents where employees were fired for social media use. Prepare to discuss examples in class. Could the employer have avoided these incidents?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Use the monitoring tools mentioned in the reading to search for a favorite firm or brand. What trends do you discover? Is the online dialogue fair? How might the firm use these findings?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+Consider the case of the Cisco Fatty. Who was wrong? Advise how a firm might best handle this kind of online commentary.
+
+=================== REQUEST r000272 (3 exercises) ===================
+Book: Information Systems: A Manager's Guide to Harnessing Technology, v. 2.0
+Chapter: Google in Three Parts: Search, Online Advertising, and Beyond
+Section: Profiling and Privacy
+
+Learning objectives of this section:
+1. Understand the privacy concerns that arise as a result of using third-party or tracking cookies to build user profiles.
+2. Be aware of the negative consequences that could result from the misuse of third-party or tracking cookies.
+3. Know the steps Google has taken to demonstrate its sensitivity to privacy issues.
+4. Know the kinds of user information that Google stores, and the steps Google takes to protect the privacy of that information.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Questions and Exercises)
+Google has never built user profiles based on Gmail messages. Ads are served based on a real-time scanning of keywords. Is this enough to make you comfortable with Google’s protection of your own privacy? Why or why not?
+--- Exercise 2 (placement: end of section practice; group: Questions and Exercises)
+Which topics does “Ads Preferences Manager” avoid in its targeting system?
+--- Exercise 3 (placement: end of section practice; group: Questions and Exercises)
+Even well-intentioned firms can compromise user privacy. How have Google’s missteps compromised user privacy? As a manager, what steps would you take in developing and deploying information systems that might prevent these kinds of problems from occurring?
+
+=================== REQUEST r000273 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+List all coefficients and variable parts of each term: 10 a^2 − 5 a b − b^2 .
+[Solution given in the book: We want to think of the third term in this example − b^2 as − 1 b^2 .
+
+Terms | Coefficient | Variable Part
+
+10 a^2 | 10 | a^2
+
+− 5 a b | −5 | a b
+
+− b^2 | −1 | b^2
+Answer: Coefficients: { − 5 , − 1 , 10 } ; Variable parts: { a^2 , a b , b^2 }]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Simplify: 5 ( − 2 a + 5 b ) − 2 c .
+[Solution given in the book: Multiply only the terms grouped within the parentheses for which we are applying the distributive property.
+[image]
+[, =, 5 ⋅ ( − 2 a ) + 5 ⋅ 5 b − 2 c; , =, − 10 a + 25 b − 2 c]
+Answer: − 10 a + 25 b − 2 c]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Simplify: ( 3 x − 4 y + 1 ) ⋅ 3 .
+[Solution given in the book: Multiply all terms within the parenthesis by 3.
+[( 3 x − 4 y + 1 ) ⋅ 3, =, 3 x ⋅ 3 − 4 y ⋅ 3 + 1 ⋅ 3; , =, 9 x − 12 y + 3]
+Answer: 9 x − 12 y + 3]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Simplify: x^2 − 10 x + 8 + 5 x^2 − 6 x − 1 .
+[Solution given in the book: Identify the like terms and add the corresponding coefficients.
+[1 x^2[–] − 10 x[–][–] + 8[–][–][–] + 5 x^2[–] − 6 x[–][–] − 1[–][–][–], C o m b i n e l i k e t e r m s .; = 6 x^2 − 16 x + 7]
+Answer: 6 x^2 − 16 x + 7]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Simplify: a^2 b^2 − a b − 2 ( 2 a^2 b^2 − 5 a b + 1 ) .
+[Solution given in the book: Distribute −2 and then combine like terms.
+[a^2 b^2 − a b − 2 ( 2 a^2 b^2 − 5 a b + 1 ), =, a^2 b^2 − a b − 4 a^2 b^2 + 10 a b − 2; , =, − 3 a^2 b^2 + 9 a b − 2]
+Answer: − 3 a^2 b^2 + 9 a b − 2]
+--- Exercise 6 (placement: worked example; group: Example 6)
+Evaluate:
+(a) 5 x − 2 where x = 2/3
+(b) y^2 − y − 6 where y = − 4
+[Solution given in the book: To avoid common errors, it is a best practice to first replace all variables with parentheses, and then replace, or substitute, the appropriate given value.
+a.
+[5 x − 2, =, 5 ( ) − 2; , =, 5 ( 2/3 ) − 2; , =, 10/3 − 2/1 ⋅ 3/3; , =, (10 − 6)/3; , =, 4/3]
+b.
+[y^2 − y − 6, =, (( ))^2 − ( ) − 6; , =, (( − 4 ))^2 − ( − 4 ) − 6; , =, 16 + 4 − 6; , =, 14]
+(a) 4/3
+(b) 14]
+--- Exercise 7 (placement: worked example; group: Example 7)
+Evaluate a^3 − 8 b^3 where a = − 1 and b = 1/2 .
+[Solution given in the book: After substituting in the appropriate values, we must take care to simplify using the correct order of operations.
+[a^3 − 8 b^3, =, (( ))^3 − 8 (( ))^3, R e p l a c e v a r i a b l e s w i t h p a r e n t h e s e s .; , =, (( − 1 ))^3 − 8 (( 1/2 ))^3, S u b s t i t u t e i n t h e a p p r o p r i a t e v a l u e s .; , =, − 1 − 8 ( 1/8 ), S i m p l i f y .; , =, − 1 − 1; , =, − 2]
+Answer: −2]
+--- Exercise 8 (placement: worked example; group: Example 8)
+Evaluate (x^2 − y^2)/(2 x − 1) where x = − 3/2 and y = − 3 .
+[Solution given in the book: [(x^2 − y^2)/(2 x − 1), =, ((( ))^2 − (( ))^2)/(2 ( ) − 1); , =, ((( − 3/2 ))^2 − (( − 3 ))^2)/(2 ( − 3/2 ) − 1); , =, (9/4 − 9)/(− 3 − 1)]
+At this point we have a complex fraction. Simplify the numerator and then multiply by the reciprocal of the denominator.
+[, =, (9/4 − 9/1 ⋅ 4/4)/(− 4); , =, ((− 27)/4)/((− 4)/1); , =, (− 27)/4 ( − 1/4 ); , =, 27/16]
+Answer: 27/16]
+
+=================== REQUEST r000274 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+Evaluate sqrt(b^2 − 4 a c) where a = − 1 , b = − 7 , and c = 1/4 .
+[Solution given in the book: Substitute in the appropriate values and then simplify.
+[sqrt(b^2 − 4 a c), =, sqrt((( ))^2 − 4 ( ) ( )); , =, sqrt((( − 7 ))^2 − 4 ( − 1 ) ( 1/4 )); , =, sqrt(49 + 4 ( 1/4 )); , =, sqrt(49 + 1); , =, sqrt(50); , =, sqrt(25 ⋅ 2); , =, 5 sqrt(2)]
+Answer: 5 sqrt(2)]
+--- Exercise 2 (placement: worked example; group: Example 10)
+The diameter of a spherical balloon is 10 inches. Determine the volume rounded off to the nearest hundredth.
+[Solution given in the book: The formula for the volume of a sphere is
+V = 4/3 π r^3
+This formula gives the volume in terms of the radius, r. Therefore, divide the diameter by 2 and then substitute into the formula. Here, r = 10/2 = 5 inches and we have
+[V, =, 4/3 π r^3; , =, 4/3 π (( 5 in ))^3; , =, 4/3 π ⋅ 125 in^3; , =, (500 π)/3 in^3 ≈ 523.60 in^3]
+Answer: The volume of the balloon is approximately 523.60 cubic inches.]
+--- Exercise 3 (placement: worked example; group: Example 11)
+Jim’s road trip took 2 1/2 hours at an average speed of 66 miles per hour. How far did he travel?
+[Solution given in the book: Substitute the appropriate values into the formula and then simplify.
+[D, =, r ⋅ t; , =, ( 66 mi/hr ) ⋅ ( 2 1/2 hr ); , =, 66/1 ⋅ 5/2 mi; , =, 33 ⋅ 5 mi; , =, 165 mi]
+Answer: Jim traveled 165 miles.]
+--- Exercise 4 (placement: worked example; group: Example 12)
+Calculate the simple interest earned on a 2-year investment of $1,250 at an annual interest rate of 3 3/4 % .
+[Solution given in the book: Convert 3 3/4 % to a decimal number before using it in the formula.
+r = 3 3/4 % = 3.75 % = 0.0375
+Use this and the fact that p = $1,250 and t = 2 years to calculate the simple interest.
+[I, =, p r t; , =, ( 1 , 250 ) ( 0.0375 ) ( 2 ); , =, 93.75]
+Answer: The simple interest earned is $93.75.]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: List all of the coefficients and variable parts of each term.
+− 5 x^2 + x − 1
+[Solution given in the book: Coefficients: { − 5 , 1 , − 1 } ; variable parts: { x^2 , x }]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: List all of the coefficients and variable parts of each term.
+y^2 − 9 y + 3
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: List all of the coefficients and variable parts of each term.
+5 x^2 − 3 x y + y^2
+[Solution given in the book: Coefficients: { 5 , − 3 , 1 } ; variable parts: { x^2 , x y , y^2 }]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: List all of the coefficients and variable parts of each term.
+a^2 b^2 + 2 a b − 4
+
+=================== REQUEST r000275 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Algebra Fundamentals
+Section: Algebraic Expressions and Formulas
+
+Learning objectives of this section:
+1. Identify the parts of an algebraic expression.
+2. Apply the distributive property.
+3. Evaluate algebraic expressions.
+4. Use formulas that model common applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: List all of the coefficients and variable parts of each term.
+x^2 y + x y^2 − 3 x y + 9
+[Solution given in the book: Coefficients: { 1 , − 3 , 9 } ; variable parts: { x^2 y , x y^2 , x y }]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: List all of the coefficients and variable parts of each term.
+x^4 − x^3 + x^2 − x + 2
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+5 ( 3 x − 5 )
+[Solution given in the book: 15 x − 25]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+3 ( 4 x − 1 )
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+− 2 ( 2 x^2 − 5 x + 1 )
+[Solution given in the book: − 4 x^2 + 10 x − 2]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+− 5 ( 6 x^2 − 3 x − 1 )
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+2/3 ( 9 y^2 + 12 y − 3 )
+[Solution given in the book: 6 y^2 + 8 y − 2]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Algebraic Expressions and the Distributive Property)
+Shared instruction: Multiply.
+− 3/4 ( 8 y^2 + 20 y + 4 )

@@ -1,0 +1,634 @@
+PACKET p036.txt: 26 requests, 118 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000724 (3 exercises) ===================
+Book: Principles of Marketing, v. 2.0
+Chapter: Integrated Marketing Communications and the Changing Media Landscape
+Section: Factors Influencing the Promotion Mix, Communication Process, and Message Problems
+
+Learning objectives of this section:
+1. Understand that different factors can affect the promotion mix.
+2. Understand the communication process.
+3. Understand different types of message problems.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Explain the communication process and factors that can interfere with interpretation of messages.
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+What is the perceptual process and how does it relate to promotion?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+What is the difference between encoding and decoding a message?
+
+=================== REQUEST r000725 (3 exercises) ===================
+Book: Principles of Marketing, v. 2.0
+Chapter: Professional Selling
+Section: The Role Professional Salespeople Play
+
+Learning objectives of this section:
+1. Recognize the role professional selling plays in society and in firms’ marketing strategies.
+2. Identify the different types of sales positions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Salespeople play three primary roles. What are they?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+Salespeople create value in what two ways?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+How does each type of salesperson create value?
+
+=================== REQUEST r000726 (6 exercises) ===================
+Book: Principles of Marketing, v. 2.0
+Chapter: The Marketing Plan
+Section: Discussion Questions and Activities
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Identify the people responsible for creating marketing plans in organizations.
+2. Understand the functions of a marketing plan.
+3. Write a marketing plan.
+4. List steps in the forecasting process.
+5. Identify types of forecasting methods and their advantages and disadvantages.
+6. Discuss the methods used to improve the accuracy of forecasts.
+7. Apply marketing planning processes to ongoing business settings.
+8. Identify the role of the marketing audit.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Discussion Questions)
+In addition to CMOs, why do you believe so many other employees participate in marketing planning?
+--- Exercise 2 (placement: end of chapter practice; group: Discussion Questions)
+What is the most important part of a marketing plan? Why? What is the least important? Why?
+--- Exercise 3 (placement: end of chapter practice; group: Discussion Questions)
+Why doesn’t the execution of a marketing plan necessarily follow the same order as the plan itself?
+--- Exercise 4 (placement: end of chapter practice; group: Discussion Questions)
+What is the most important part of a marketing audit? Why? What is the least important part? Why?
+--- Exercise 5 (placement: end of chapter practice; group: Activities)
+Pick a product with which you are very familiar and create a simple marketing plan for it. Focus on one market segment.
+--- Exercise 6 (placement: end of chapter practice; group: Activities)
+Conduct an audit of a company’s marketing plan as if you were a consultant. Selecting a relatively new consumer product may be easier because it is likely to have more press available that you can use for data.
+
+=================== REQUEST r000727 (2 exercises) ===================
+Book: Principles of Social Psychology, v. 1.0
+Chapter: Influencing and Conforming
+Section: The Many Varieties of Conformity
+
+Learning objectives of this section:
+1. Describe some of the active and passive ways that conformity occurs in our everyday lives.
+2. Compare and contrast informational conformity and normative conformity.
+3. Summarize the variables that create majority and minority social influence.
+4. Outline the situational variables that influence the extent to which we conform.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Describe a time when you conformed to the opinions or behaviors of others. Interpret the conformity in terms of the concepts discussed in this section.
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Imagine you were serving on a jury trial in which you found yourself the only person who believed that the defendant was innocent. What strategies might you use to convince the majority?
+
+=================== REQUEST r000728 (3 exercises) ===================
+Book: Principles of Social Psychology, v. 1.0
+Chapter: Competition and Cooperation in Our Social Worlds
+Section: Conflict, Cooperation, Morality, and Fairness
+
+Learning objectives of this section:
+1. Review the situational variables that increase or decrease competition and conflict.
+2. Differentiate harm-based morality from social conventional morality, and explain how morality works to help people cooperate.
+3. Define distributive justice and procedural justice, and explain the influence of fairness norms on cooperation and competition.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises and Critical Thinking)
+Consider a time when you were in a type of social dilemma, perhaps with friends or family. How did your self-concern and other-concern lead you to resolve the dilemma?
+--- Exercise 2 (placement: end of section practice; group: Exercises and Critical Thinking)
+Do you think that you or people you know are victims of system justification? How would you know if you or they were?
+--- Exercise 3 (placement: end of section practice; group: Exercises and Critical Thinking)
+Discuss an example of a person who is a member of a social group and who you believe has used social creativity strategies in an attempt to improve his or her self-image. What were the strategies, and were they successful?
+
+=================== REQUEST r000729 (2 exercises) ===================
+Book: Principles of Sociological Inquiry: Qualitative and Quantitative Methods, v. 1.0
+Chapter: Survey Research: A Quantitative Technique
+Section: Analysis of Survey Data
+
+Learning objectives of this section:
+1. Define response rate, and discuss some of the current thinking about response rates.
+2. Describe what a codebook is and what purpose it serves.
+3. Define univariate, bivariate, and multivariate analysis.
+4. Describe each of the measures of central tendency.
+5. Describe what a contingency table displays.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Codebooks can range from relatively simple to quite complex. For an excellent example of a more complex codebook, check out the coding for the General Social Survey (GSS): http://publicdata.norc.org:41000/gss/documents//BOOK/GSS_Codebook.pdf.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+The GSS allows researchers to cross-tabulate GSS variables directly from its website. Interested? Check out http://www.norc.uchicago.edu/GSS+Website/Data+Analysis.
+
+=================== REQUEST r000730 (1 exercises) ===================
+Book: Principles of Sociological Inquiry: Qualitative and Quantitative Methods, v. 1.0
+Chapter: Field Research: A Qualitative Technique
+Section: Field Notes
+
+Learning objectives of this section:
+1. Define descriptive field notes.
+2. Cite the variety of ways that field researchers might take notes while in the field.
+3. Describe what should be noted when taking field notes.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Try out the note-taking exercise that my students complete in class. Find another person or two with whom you can conduct observations and take notes for about 15 minutes (perhaps someplace in your campus library, student union, or dorm). Sit near your peers who are also taking notes but do not talk with them during this portion of the exercise. Be sure to use all of your senses as you take notes: your eyes, your ears, your nose, your mouth, and your sense of touch. When your 15 minutes are up, compare notes with your peers. Where are there similarities? Where are their differences? Why do those similarities and differences exist? What strategy did you each employ to take notes? How might you approach field note taking differently were you asked to do it again?
+
+=================== REQUEST r000731 (5 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Introduction to Project Management
+Section: Project Management Defined
+
+Learning objectives of this section:
+1. Identify the Project Management Institute’s definition of project management. 1.1.1
+2. Analyze and evaluate the role of client expectations in a project. 1.1.2
+3. Define project scope. 1.1.3
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+According to PMI, project management is the application of knowledge, ________, tools, and techniques to meet project requirements.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+According to Meredith and Mantel, a project should ____ __ ______ (three words) the expectations of the client.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+If someone had asked you to define project management before you read this section, how would you have defined it? How did your definition differ from the PMI definition?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What aspect of project management was omitted from the PMI definition that is included in the definition proposed by Meredith and Mantel? If you were on the PMI decision-making body, would you vote to include it? Explain your choice.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+What is meant by the statement “The response of the client to the events of the project may be counterintuitive”?
+
+=================== REQUEST r000732 (4 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Introduction to Project Management
+Section: Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Identify the Project Management Institute’s definition of project management. 1.1.1
+2. Analyze and evaluate the role of client expectations in a project. 1.1.2
+3. Define project scope. 1.1.3
+4. Describe two defining characteristics of a project.
+5. Organize projects within projects.
+6. Identify the effect of organization type on time horizons.
+7. Compare project management and operations management.
+8. Describe the organizational options for managing projects.
+9. Identify necessary operational leadership skills.
+10. Identify additional leadership skills required of a project manager.
+11. Identify the tasks performed in a project start-up.
+12. Describe the areas of project management knowledge as defined by the Project Management Institute.
+13. Find pronunciation of terms using an online dictionary.
+14. Download software from an Internet site and install it on a computer.
+15. Capture a computer screen and paste it into a word processing document.
+16. Create a folder of project management web addresses in a web browser.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+If you were planning to change the landscaping around the location where you or a friend lives and decided to approach it like a project, describe the start-up activities you would use. Refer to the elements of a project start-up as described in this chapter.
+--- Exercise 2 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Describe a project you have worked on where you experienced scope creep. Begin by defining scope creep in your own words. Describe the project, how the scope creep occurred, and the effect it had on the project cost, quality, and completion date.
+--- Exercise 3 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Client satisfaction. Should the project manager go beyond the written requirements in the project scope statement to satisfy the client? Does the answer to this question depend on the role of the project in the organization? For example, does it matter if the organization is a consulting firm that sells project management or if the project is done for another department in the same organization? Form an opinion on this topic, and write a few paragraphs on it to organize your thoughts on the subject. Be prepared to share your thoughts with classmates. Submit the work as directed by your instructor.
+--- Exercise 4 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Organizational priorities. Consider that three different organizations are planning to construct a building for their own use. The organizations are a for-profit company, a religious group, and a local school district. Choose three project knowledge areas, and consider how the project might be affected in each of these areas by the different types of organizations behind the project. Write a few paragraphs on this topic to organize your thoughts on the subject, and be prepared to share your thoughts with classmates. Submit the work as directed by your instructor.
+
+=================== REQUEST r000733 (4 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Project Profiling
+Section: Using a Project Profile
+
+Learning objectives of this section:
+1. Identify project attributes that can be used for project profiling.
+2. Define project profiling.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Several types of project profiles use budget size, location, and __________ knowledge.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Project profiling is the process of extracting a characterization from the known _____________ of a project.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Describe how location can make a difference in the difficulty of a project.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Why is it valuable to create a project profile? Base your answer on the text of this chapter but use your own words.
+
+=================== REQUEST r000734 (4 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Understanding and Meeting Client Expectations
+Section: Nurturing a Feeling of Satisfaction
+
+Learning objectives of this section:
+1. Describe the advantages of using project milestones.
+2. Describe the advantages of including the client in celebrations and guidelines for doing so.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Managing a project using ___________ keeps the project on track and allows for periodic celebrations of achieving interim objectives.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Clients should be encouraged to ___________ in celebration of project achievements.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Why should extra effort be expended to meet a milestone when the final project’s due date is months away?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Why should the client be included in milestone celebrations?
+
+=================== REQUEST r000735 (8 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Working with People on Projects
+Section: Working with Groups and Teams
+
+Learning objectives of this section:
+1. Describe the value of trust and how it relates to contracts and complex projects.
+2. Identify four types of trust.
+3. Describe how a project manager can build trust.
+4. Identify three common meeting types and then describe how they differ.
+5. Identity types of teams.
+6. Describe the HUMM method of measuring project performance.
+7. Describe the importance of developing a project story.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+A type of trust that is formed by observing that a person’s truthfulness is supported by observable facts is called ________ _________ (two words).
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+A type of trust that is formed by knowing that the other person would not risk the penalties for being untruthful is called the high cost of ________.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+A type of trust that is formed by knowing that the other person is acting in his or her own self-interest is called ___-________ trust.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+A type of trust that is formed by evaluating a person’s motives and concluding that they are not hostile is called an attribute of ________________.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+To create trust, a manager should align official goals with ______ goals.
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+The Humm Factor is a method to collect ________ information about a project that indicates the “gut feeling” that the project team has about a project.
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+A short statement about the project that captures its purpose and character that could be relayed in less than a minute is called an _________ story.
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+How does lack of trust affect filtering of information, and how does that affect the project?
+
+=================== REQUEST r000736 (5 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Working with People on Projects
+Section: Working with Groups and Teams
+
+Learning objectives of this section:
+1. Describe the value of trust and how it relates to contracts and complex projects.
+2. Identify four types of trust.
+3. Describe how a project manager can build trust.
+4. Identify three common meeting types and then describe how they differ.
+5. Identity types of teams.
+6. Describe the HUMM method of measuring project performance.
+7. Describe the importance of developing a project story.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What are four types of trust?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How can a manager create trust?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What are three main meeting types and what are their characteristics?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+How do functional, cross-functional, and problem-solving teams differ from each other?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+What is the purpose of the Humm Factor?
+
+=================== REQUEST r000737 (8 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Communication Technologies
+Section: Types of Communication
+
+Learning objectives of this section:
+1. Identify characteristics and examples of synchronous communication.
+2. Identify characteristics and examples of asynchronous communication.
+3. Identify questions to answer when considering new communications technologies.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Communications methods that do not require both parties to participate at the same time are called _______________.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+A telephone call is an example of __________ communication.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+An exchange of e-mail messages is an example of _______________ communication.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+A __________ is an online journal used to share an individual’s thoughts and experiences.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+A video conference is an example of _____________ communications.
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+What are two examples of synchronous communications technologies that you have used?
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+What are two examples of asynchronous communications technologies that you have used?
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+What is a virtual team?
+
+=================== REQUEST r000738 (2 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Communication Technologies
+Section: Types of Communication
+
+Learning objectives of this section:
+1. Identify characteristics and examples of synchronous communication.
+2. Identify characteristics and examples of asynchronous communication.
+3. Identify questions to answer when considering new communications technologies.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Where is the reference time zone and why is it sometimes referred to as both GMT and UT?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Why are fax machines still used for legal documents?
+
+=================== REQUEST r000739 (8 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Starting a Project
+Section: Project Selection
+
+Learning objectives of this section:
+1. Describe the difference between an organization’s mission, goals, and objectives.
+2. Describe how the missions are different depending on the type of organization.
+3. Define economic terms used for choosing projects.
+4. Define a project champion and his or her role.
+5. Describe the influences of funding, timing, and unofficial considerations on project selection.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+An end toward which effort is directed that has measurable outcomes is an __________ in this text.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+A general statement of the direction an organization should take is a ______.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+If a company has to make quarterly loan payments to the bank, this is an example of a negative _______ ______ (two words).
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+If you borrow $1,000 and have to pay back $1,010 a month later, the $10 dollars is the _______.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+If a company had to choose between installing two different pieces of expensive equipment that had different expected lifetimes, different salvage values, and different production capabilities, it would compare the _______ _____ __ ________ (four words) for each option
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+On Google’s Web pages, it says that they want to “organize the world’s information and make it universally accessible and useful.” This is an example of a _______ statement.
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+An influential person who is in favor of a project is one of the project ________.
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+If upgrading the windows in a building costs $100,000 and it reduces heating and cooling costs by $5,000 a year, the investment in the window upgrade has a _____ ______ (two words) of twenty years.
+
+=================== REQUEST r000740 (6 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Starting a Project
+Section: Project Selection
+
+Learning objectives of this section:
+1. Describe the difference between an organization’s mission, goals, and objectives.
+2. Describe how the missions are different depending on the type of organization.
+3. Define economic terms used for choosing projects.
+4. Define a project champion and his or her role.
+5. Describe the influences of funding, timing, and unofficial considerations on project selection.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+The group that determines the need for a project is the ________ organization.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What are four parts of a well-written mission statement?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What is the primary mission of each of the following types of organizations: profit-making, not-for-profit, and government organizations?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What does it mean if the money spent on a project has a simple payback of five years?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Why is it important to identify project champions?
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+What is an example of funding for a project that is only available for a short period of time under special circumstances?
+
+=================== REQUEST r000741 (4 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Starting a Project
+Section: Project Scope
+
+Learning objectives of this section:
+1. Define scope and describe how it is affected by project complexity.
+2. Identify the uses of a scope document.
+3. Describe how a scope document is developed and changed.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How is the scope statement affected by the complexity of the project?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What negative aspect of the scope statement is important?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What are the uses of a scope statement?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Once a scope statement is agreed to, how is it changed and what is always required when a scope statement is changed?
+
+=================== REQUEST r000742 (4 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Starting a Project
+Section: Communications Planning
+
+Learning objectives of this section:
+1. Describe the differences between communications in an existing organization compared with a new project.
+2. Describe how the detail of the communications plan is related to the complexity of the project.
+3. Describe a communication matrix and its function.
+4. Describe conventions for naming files to indicate their content and the version.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+A table that relates types of documents, people, and their responsibilities and access is a communications ____________.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How do communications on a new project differ from communications in an existing organization?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+How does the communications plan differ for a complex project compared to a simple project? Provide an example.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What is the purpose of using a document naming convention? Describe at least three types of information that the file name could contain.
+
+=================== REQUEST r000743 (4 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Project Time Management
+Section: Managing the Schedule
+
+Learning objectives of this section:
+1. Describe methods of tracking and reporting progress.
+2. Define resource leveling.
+3. Describe methods of accelerating the schedule.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Accelerating the project schedule is also known as ________ the project.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Extra amounts of time and money that are built into the schedule to buffer against delays and extra costs are called ___________ time or funds.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What might be a drawback to a reporting method that stated project progress as a fraction of activities completed?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+How does a manager accelerate a project by using free float?
+
+=================== REQUEST r000744 (5 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Project Time Management
+Section: Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define the types of project schedules.
+2. Describe a work breakdown structure and how it relates to activities.
+3. Describe the use of graphic representations for time management.
+4. Calculate critical path, project float, early start dates, and late start dates.
+5. Describe methods of tracking and reporting progress.
+6. Define resource leveling.
+7. Describe methods of accelerating the schedule.
+8. Describe the relationship between the choice of software and project complexity.
+9. Identify the features that should be considered when selecting software for project management.
+10. Use dedicated project management software to manage changes to the work breakdown structure (WBS).
+11. Use the outline and subtotal features in a spreadsheet to create a low-complexity WBS.
+12. Use the outline feature in a word processor to create a low-complexity WBS.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Compare the Gantt and Network charts. Describe the uses of each type of chart.
+--- Exercise 2 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Choose a project with which you are familiar (it could be a simple project like John’s move) and describe how the project could be crashed using each of the methods described in the text.
+--- Exercise 3 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Describe what size project could be done using general purpose word processing and spreadsheet software and how you could structure the data in those documents to make it easier to transfer that data into a project management software, if necessary.
+--- Exercise 4 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Describe a personal experience where the average amount of work required of you was appropriate but the scheduling of that work was so uneven that there were periods when you could not get the work done on time and other periods when you did not have enough to do. Describe how you would have used resource leveling and free float to distribute your workload if you had been the manager. Consider the situations and solutions offered by classmates and suggest other ways they could have distributed their workloads more evenly.
+--- Exercise 5 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Describe your experience working with a spreadsheet to manage data such as expenses or activities. How would the ability to treat them like data by sorting and filtering help you to prepare reports?
+
+=================== REQUEST r000745 (5 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Managing Project Quality
+Section: Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define quality.
+2. Define and explain statistics terms used in quality control.
+3. Estimate the likelihood of samples falling within one, two, or three standard deviations of the mean given a normal distribution caused by random factors.
+4. Describe the historical events and forces that led up to today’s emphasis on quality as a competitive requirement.
+5. Describe quality awards in Japan and the United States.
+6. Describe quality programs and standards such as TQM, Six Sigma, and ISO 9000.
+7. Describe and calculate the cost of quality.
+8. Identify the similarities between process quality management and project quality management.
+9. Identify the differences between process quality management and project quality management.
+10. Define statistical measurement terminology.
+11. Identify sources of information for the planning process.
+12. Identify and describe the techniques for controlling project quality.
+13. Describe the results of planning and controlling quality.
+14. Describe the purpose and methods of quality assurance.
+15. Predict likely range of values in a normal distribution.
+16. Recognize assignable and unassignable causes of statistical variation.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Describe the difference between chance cause and assignable cause. How do these terms relate to Deming’s system of profound knowledge?
+--- Exercise 2 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+According to the text, why did the quality of manufactured goods decline in the United States after World War II, and how did Japan take advantage of that situation?
+--- Exercise 3 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Describe the four Japanese terms used in TQM and give an example of how they might apply to a particular product.
+--- Exercise 4 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+The auto industry has been a highly visible battleground for international competition in which quality and the public’s perception of a company’s quality have played an important role. Deming stresses that management is 85 percent of the problem and the solution to a company’s quality. What are specific examples with which you are familiar from the news or personal experience that demonstrate management leadership (or lack of leadership) toward improving quality.
+--- Exercise 5 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Consider how the four Japanese concepts of quality included in TQM are applied in your educational institution. Based on your experience with the management of your school, does the management use the principles of kaizen, atarimae hinshitsu, kansei, and miryokuteki hinshitsu? Provide an example (or counter example) of each.
+
+=================== REQUEST r000746 (5 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Managing Project Risk
+Section: Defining Risk
+
+Learning objectives of this section:
+1. Define project risk.
+2. Define the difference between known and unknown risks.
+3. Describe the difference between the business risk of the organization and project risk.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+According to PMI, project risk is a(n) ___________ event or condition that, if it occurs, has an effect on at least one project objective.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+A risk such as the future market price of a commodity is an example of a(n) _________ risk.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Define risk in your own words.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Give an example of a known risk and an unknown risk that are different from those in the text.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Describe the difference between organizational risk and project risk in your own words and give an example of each that is not used in the text.
+
+=================== REQUEST r000747 (6 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Managing Project Risk
+Section: Risk Management Process
+
+Learning objectives of this section:
+1. Identify the major elements in managing project risk.
+2. Describe the processes for identifying project risk.
+3. Describe the processes for evaluating risk.
+4. Describe the processes for mitigating risk.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+A risk ___________ plans eliminates or minimizes the impact of risk events.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Risk management is a creative process that involves identifying, evaluating, and __________ the impact of risk events
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+A process for risk assessment that is parallel to the WBS is a _________ _______ _______ (three words).
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Choose a project risk that could be related to the John’s move example that is not described in the text and describe a mitigation plan for that risk. You may choose from any part of the John’s move example that has been described in previous chapters.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+If you are planning a party at your residence, list three project risks and rate each of them for their potential impact and likelihood. Use high, medium, and low.
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Describe the similarities and differences between risk transfer and risk sharing.
+
+=================== REQUEST r000748 (6 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Managing Project Risk
+Section: Project Risk by Phases
+
+Learning objectives of this section:
+1. Describe the elements of risk management during the initiation phase.
+2. Describe the elements of risk management during the planning phase.
+3. Describe the elements of risk management during the execution phase.
+4. Describe the elements of risk management during the closeout phase.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+High-risk events that require expensive mitigation options threaten the choice of the project during the _________ phase.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+A risk breakdown structure is developed during the _______ phase.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Risk transfers and risk sharing arrangements are terminated during the ___________ phase.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+If you plan an outdoor wedding, what is a risk that would threaten the project in the initiation phase and a mitigation plan that would allow the project to proceed?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+In your own words, describe risk management during the planning phase.
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+In your own words, describe risk management during the closeout phase?
+
+=================== REQUEST r000749 (5 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Managing Project Risk
+Section: Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define project risk.
+2. Define the difference between known and unknown risks.
+3. Describe the difference between the business risk of the organization and project risk.
+4. Identify the major elements in managing project risk.
+5. Describe the processes for identifying project risk.
+6. Describe the processes for evaluating risk.
+7. Describe the processes for mitigating risk.
+8. Describe the elements of risk management during the initiation phase.
+9. Describe the elements of risk management during the planning phase.
+10. Describe the elements of risk management during the execution phase.
+11. Describe the elements of risk management during the closeout phase.
+12. Identify the relationship between project risk and external, internal, technical, and environmental complexity.
+13. Describe the benefits of estimating risk using a Monte Carlo simulation.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Choose a simple project with which you are familiar and describe a risk that is typical of each phase of the project and a mitigation plan for those four risks.
+--- Exercise 2 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Assume that you are considering the purchase of a house. What are examples of each of the four types of risk mitigation that are associated with buying a house? Explain your choice of each example and relate it to the definition of each type of risk mitigation.
+--- Exercise 3 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Assume that you are working on a complex project to add a wing to a hospital that is next to a natural wetland. Using the four categories of the Darnall-Preston Complexity Index, identify a high-impact risk and explain your choice.
+--- Exercise 4 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Choose a situation with which you are familiar where a risk event occurred that had a high impact on a project causing it to exceed the contingency allowances in the schedule or budget. Do you think this event was an unknown or known risk? What additional mitigation efforts (if any) should be used on a similar project in the future? Consider situations described by your classmates and contribute ideas for mitigation of events in their projects.
+--- Exercise 5 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Consider your personal health. What are two examples of known risks and a mitigation plan for those two risks? Describe your mitigation plan for unknown risks. Consider the risks and plans described by your classmates and make suggestions for other mitigation options.

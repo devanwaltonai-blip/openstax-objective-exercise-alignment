@@ -1,0 +1,835 @@
+PACKET p002.txt: 37 requests, 118 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000025 (4 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Holder in Due Course and Defenses
+Section: Summary and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. What a holder in due course is, and why that status is critical to commercial paper
+2. What defenses are good against a holder in due course
+3. How the holder-in-due-course doctrine is modified in consumer transactions
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Self-Test Questions)
+Personal defenses are
+
+(a) good against all holders
+(b) good against holders but not HDCs
+(c) good against HDCs but not holders
+(d) not good against any holder, HDC or otherwise
+(e) sometimes good against HDCs, depending on the facts
+[Solution given in the book: b]
+--- Exercise 2 (placement: end of chapter practice; group: Self-Test Questions)
+Fraud in the inducement is a ________________ defense.
+
+(a) real
+(b) personal
+[Solution given in the book: b]
+--- Exercise 3 (placement: end of chapter practice; group: Self-Test Questions)
+A person would not be an HDC if she
+
+(a) was notified that payment on the instrument had been refused
+(b) knew that one of the prior indorsers had been discharged
+(c) understood that the note was collateral for a loan
+(d) purchased the note at a discount
+[Solution given in the book: a]
+--- Exercise 4 (placement: end of chapter practice; group: Self-Test Questions)
+Rock Industries agreed to sell Contractor gravel to repair an airport drain field. Contractor was uncertain how many loads of gravel would be needed, so he drew a check made out to “Rock Industries” as the payee but left the amount blank, to be filled in on the job site when the last load of gravel was delivered. Five truckloads, each carrying ten tons of gravel, were required, with gravel priced at $20 per ton. Thus Contractor figured he’d pay for fifty tons, or $1,000, but Rock Industries had apparently filled in the amount as $1,400 and negotiated it to Fairchild Truck Repair. Fairchild took it in good faith for an antecedent debt. Contractor will
+
+(a) be liable to Fairchild, but only for $1,000
+(b) be liable to Fairchild for $1,400
+(c) not be liable to Fairchild because the check was materially altered
+(d) not be liable to Fairchild because it did not give “value” for it to Rock Industries
+[Solution given in the book: b]
+
+=================== REQUEST r000026 (8 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Legal Aspects of Banking
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. Banks’ relationships with their customers for payment or nonpayment of checks;
+2. Electronic funds transfers and how the Electronic Fund Transfer Act affects the bank-consumer relationship;
+3. What a wholesale funds transfer is and the scope of Article 4A;
+4. What letters of credit are and how they are used.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+What did the bank do wrong here?
+--- Exercise 2 (placement: end of chapter practice; group: Case Questions)
+Why did the court deny Meade damages for his attorneys’ fees?
+--- Exercise 3 (placement: end of chapter practice; group: Case Questions)
+Why did the court conclude that the jury-awarded damages were not supported by evidence presented at trial? What damages did the evidence support?
+--- Exercise 4 (placement: end of chapter practice; group: Case Questions)
+If a bank pays out over a forged drawer’s signature one time, and the customer (drawer) reports the forgery to the bank within thirty days, why does the bank take the loss?
+--- Exercise 5 (placement: end of chapter practice; group: Case Questions)
+Who forged the checks?
+--- Exercise 6 (placement: end of chapter practice; group: Case Questions)
+Why did Mrs. Rogers think she should not be liable for the forgeries?
+--- Exercise 7 (placement: end of chapter practice; group: Case Questions)
+In the end, who probably really suffered the loss here?
+--- Exercise 8 (placement: end of chapter practice; group: Case Questions)
+Why—apparently—did the bank withdraw its complaint against Brown at the time of trial?
+
+=================== REQUEST r000027 (3 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Legal Aspects of Banking
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. Banks’ relationships with their customers for payment or nonpayment of checks;
+2. Electronic funds transfers and how the Electronic Fund Transfer Act affects the bank-consumer relationship;
+3. What a wholesale funds transfer is and the scope of Article 4A;
+4. What letters of credit are and how they are used.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+Why does the court mention Ms. Brown’s occupation, and that she was at the time of the incident living with the man who was—at the time of trial—her husband?
+--- Exercise 2 (placement: end of chapter practice; group: Case Questions)
+What is the difference between the United States Code (USC) and the Code of Federal Regulations (CFR), both of which are cited by the court?
+--- Exercise 3 (placement: end of chapter practice; group: Case Questions)
+What damages did Ms. Brown suffer for which she was awarded $1,000? What else did she get by way of an award that is probably more important?
+
+=================== REQUEST r000028 (8 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Intellectual Property
+Section: Summary and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. The principal kinds of intellectual property
+2. The difference between patents and trade secrets, and why a company might choose to rely on trade secrets rather than obtain a patent
+3. What copyrights are, how to obtain them, and how they differ from trademarks
+4. Why some “marks” may not be eligible for trademark protection, and how to obtain trademark protection for those that are
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Exercises)
+Samuel Morse filed claims in the US Patent Office for his invention of the telegraph and also for the “use of the motive power of the electric or galvanic current…however developed, for marking or printing intelligible characters, signs or letters at any distances.” For which claim, if any, was he entitled to a patent? Why?
+--- Exercise 2 (placement: end of chapter practice; group: Exercises)
+In 1957, an inventor dreamed up and constructed a certain new kind of computer. He kept his invention a secret. Two years later, another inventor who conceived the same machine filed a patent application. The first inventor, learning of the patent application, filed for his own patent in 1963. Who is entitled to the patent, assuming that the invention was truly novel and not obvious? Why?
+--- Exercise 3 (placement: end of chapter practice; group: Exercises)
+A large company discovered that a small company was infringing one of its patents. It wrote the small company and asked it to stop. The small company denied that it was infringing. Because of personnel changes in the large company, the correspondence file was lost and only rediscovered eight years later. The large company sued. What would be the result? Why?
+--- Exercise 4 (placement: end of chapter practice; group: Exercises)
+Clifford Witter was a dance instructor at the Arthur Murray Dance Studios in Cleveland. As a condition of employment, he signed a contract not to work for a competitor. Subsequently, he was hired by the Fred Astaire Dancing Studios, where he taught the method that he had learned at Arthur Murray. Arthur Murray sued to enforce the noncompete contract. What would be result? What additional information, if any, would you need to know to decide the case?
+--- Exercise 5 (placement: end of chapter practice; group: Exercises)
+Greenberg worked for Buckingham Wax as its chief chemist, developing chemical formulas for products by testing other companies’ formulas and modifying them. Brite Products bought Buckingham’s goods and resold them under its own name. Greenberg went to work for Brite, where he helped Brite make chemicals substantially similar to the ones it had been buying from Buckingham. Greenberg had never made any written or oral commitment to Buckingham restricting his use of the chemical formulas he developed. May Buckingham stop Greenberg from working for Brite? May it stop him from working on formulas learned while working at Buckingham? Why?
+--- Exercise 6 (placement: end of chapter practice; group: Self-Test Questions)
+Which of the following cannot be protected under patent, copyright, or trademark law?
+
+(a) a synthesized molecule
+(b) a one-line book title
+(c) a one-line advertising jingle
+(d) a one-word company name
+[Solution given in the book: b]
+--- Exercise 7 (placement: end of chapter practice; group: Self-Test Questions)
+Which of the following does not expire by law?
+
+(a) a closely guarded trade secret not released to the public
+(b) a patent granted by the US Patent and Trademark Office
+(c) a copyright registered in the US Copyright Office
+(d) a federal trademark registered under the Lanham Act
+[Solution given in the book: a]
+--- Exercise 8 (placement: end of chapter practice; group: Self-Test Questions)
+A sculptor casts a marble statue of a three-winged bird. To protect against copying, the sculptor can obtain which of the following?
+
+(a) a patent
+(b) a trademark
+(c) a copyright
+(d) none of the above
+[Solution given in the book: c]
+
+=================== REQUEST r000029 (2 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Intellectual Property
+Section: Summary and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. The principal kinds of intellectual property
+2. The difference between patents and trade secrets, and why a company might choose to rely on trade secrets rather than obtain a patent
+3. What copyrights are, how to obtain them, and how they differ from trademarks
+4. Why some “marks” may not be eligible for trademark protection, and how to obtain trademark protection for those that are
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Self-Test Questions)
+A stock analyst discovers a new system for increasing the value of a stock portfolio. He may protect against use of his system by other people by securing
+
+(a) a patent
+(b) a copyright
+(c) a trademark
+(d) none of the above
+[Solution given in the book: d]
+--- Exercise 2 (placement: end of chapter practice; group: Self-Test Questions)
+A company prints up its customer list for use by its sales staff. The cover page carries a notice that says “confidential.” A rival salesman gets a copy of the list. The company can sue to recover the list because the list is
+
+(a) patented
+(b) copyrighted
+(c) a trade secret
+(d) none of the above
+[Solution given in the book: c]
+
+=================== REQUEST r000030 (2 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: The Nature and Regulation of Real Estate and the Environment
+Section: Rights Incident to Possession and Ownership of Real Estate
+
+Learning objectives of this section:
+1. Understand that property owners have certain rights in the airspace above their land, in the minerals beneath their land, and even in water that adjoins their land.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Steve Hannaford farms in western Nebraska. The farm has passed to succeeding generations of Hannafords, who use water from the North Platte River for irrigation purposes. The headlands of the North Platte are in Colorado, but use of the water from the North Platte by Nebraskans preceded use of the water by settlers in Colorado. What theory of water rights governs Nebraska and Colorado residents? Can the state of Colorado divert and use water in such a way that less of it reaches western Nebraska and the Hannaford farm? Why or why not?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Jamie Stoner decides to put solar panels on the south face of his roof. Jamie lives on a block of one- and two-bedroom bungalows in South Miami, Florida. In 2009, someone purchases the house next door and within two years decides to add a second and third story. This proposed addition will significantly decrease the utility of Jamie’s solar array. Does Jamie have any rights that would limit what his new neighbors can do on their own land?
+
+=================== REQUEST r000031 (3 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Communication in the Information Age
+Section: New Media
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. What are the four ways the new media are changing the relationship between communication on the one hand and government and politics on the other?
+2. What is WikiLeaks.org?
+3. What limits the ability of the new media to improve citizen education and enhance public life?
+4. What is the political potential of the new media?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How do new media make it difficult for governments to keep secrets? What effect do you think that will have on politics?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How does blogging differ from traditional journalism? What are the advantages of blogging as a form of journalism? What are the disadvantages?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+In what sense do new media make everyone potentially a journalist? Do you agree that this also makes everyone potentially a public figure?
+
+=================== REQUEST r000032 (3 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: The Constitution and the Structure of Government Power
+Section: Constitutional Principles and Provisions
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. What is the separation of powers?
+2. What are checks and balances?
+3. What is bicameralism?
+4. What are the Articles of the Constitution?
+5. What is the Bill of Rights?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Why was conflict between the different branches of government built into the Constitution? What are the advantages and disadvantages of a system of checks and balances?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How is the Constitution different from the Articles of Confederation? How did the authors of the Constitution address the concerns of those who worried that the new federal government would be too strong?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What do you think is missing from the Constitution? Are there any constitutional amendments you would propose?
+
+=================== REQUEST r000033 (3 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Federalism
+Section: The Meanings of Federalism
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. How has the meaning of federalism changed over time?
+2. Why has the meaning of federalism changed over time?
+3. What are states’ rights and dual, cooperative, and competitive federalism?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What view of federalism allowed the Confederate states to justify seceding from the United States? How might this view make it difficult for the federal government to function in the long run?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What are the differences between dual federalism and cooperative federalism? What social forces led to the federal state governments working together in a new way?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+How is federalism portrayed in the movies and television shows you’ve seen? Why do you think it is portrayed that way?
+
+=================== REQUEST r000034 (3 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Federalism
+Section: Why Federalism Works (More or Less)
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. How do national, state, and local governments interact to make federalism work more or less?
+2. How are interest groups involved in federalism?
+3. What are the ideological and political attitudes toward federalism of the Democratic and Republican parties?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How do the perspectives of national, state, and local governments complement one another? What are the strengths of each perspective?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Why do you think Democrats are more likely to prefer to make policy at the national level? Why are Republicans more likely to prefer to leave policymaking to state and local governments?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+How did conflicts between the national government and state and local governments contribute to damage caused by Hurricane Katrina? Why do you think federalism broke down in that case?
+
+=================== REQUEST r000035 (2 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Civil Liberties
+Section: Civil Liberties in the Information Age
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. Which civil liberty is vital to media operations and why?
+2. Why are civil liberties vulnerable to media frames?
+3. Why is the media’s depiction of civil liberties ambivalent?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How do the television programs and movies you have seen about the legal system treat the issue of civil liberties? Who are the heroes of these shows, and what are they fighting for?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+To what extent do you think there is a tradeoff between civil liberties and law and order? To what extent is it possible to protect individual rights and maintain civil order at the same time?
+
+=================== REQUEST r000036 (3 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Civil Rights
+Section: Civil Rights in the Information Age
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. How do media portrayals of civil rights activities vary?
+2. How and why do civil rights organizers exert pressure on media outlets?
+3. How are new media being used to serve the interests of civil rights groups and raise awareness of civil rights issues?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What do you think makes people sympathetic to discrimination claims? What makes them more likely to dismiss them?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How are people of the same race, gender, sexual orientation, or disability as you portrayed in the media? Do you think they are portrayed realistically?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Do you support any civil rights groups? How do these groups use the media to bring attention to their cause?
+
+=================== REQUEST r000037 (2 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Public Opinion
+Section: What Is Public Opinion?
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. What is public opinion?
+2. What are the different interpretations of public opinion?
+3. How does an attitude differ from an opinion?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Have you ever participated in an opinion poll? Did you feel that you were able to adequately convey your feelings about the issues you were asked about?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What are the different ideas about what public opinion really is? What might the advantages of looking at public opinion in each of those different ways be?
+
+=================== REQUEST r000038 (3 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Public Opinion
+Section: Polling the Public
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. How have public opinion polls developed historically?
+2. What are the different types of public opinion polls?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Why did newspapers begin running straw polls? What incentive did newspapers have to ensure their polls were representative?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How was the 1936 Literary Digest presidential poll flawed? Why did most journalists fail to predict Truman’s reelection in 1948?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What is the purpose of push polling? Why is it generally considered to be dishonest or manipulative?
+
+=================== REQUEST r000039 (3 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Participation, Voting, and Social Movements
+Section: What Is Political Participation?
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. What are the ways in which Americans participate in politics?
+2. What factors influence voter turnout in elections?
+3. How do Americans participate in groups?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What are some of the ways you have participated in politics? What motivated you to get involved?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What political causes do you care the most about? What do you think is the best way for you to advance those causes?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Do you think people who have committed serious crimes should be allowed to vote? How do you think not letting them vote might affect what kind of policy is made?
+
+=================== REQUEST r000040 (2 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Participation, Voting, and Social Movements
+Section: Why People Participate
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. How do people become politically mobilized?
+2. How interested are Americans in taking part in politics?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Are you aware of interest groups’ and political campaigns’ efforts to mobilize you? What techniques do they use to try to reach people like you?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Why do you think Americans have become less engaged in politics? Why do you think they were more engaged during the 2008 election?
+
+=================== REQUEST r000041 (2 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Political Parties
+Section: Party in Government
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. What constitutes the party in government?
+2. How do presidents use their position as symbolic leader of their political party?
+3. What are legislative parties?
+4. What is divided government, and what challenges does it pose for presidential leadership?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What role does the president play in party politics? What role do legislative parties play?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What might the advantages and disadvantages of divided government be? Would you prefer the executive and legislative branches be controlled by the same party or by different parties?
+
+=================== REQUEST r000042 (2 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Political Parties
+Section: Party Identification
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. How do Americans affiliate with a political party?
+2. What are partisan coalitions?
+3. What happens during a partisan realignment or dealignment?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Do you consider yourself either a Republican or a Democrat? What makes you identify with one party rather than the other?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Why do parties go through realignment? How does realignment allow parties to adapt to a changing electorate?
+
+=================== REQUEST r000043 (2 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Political Parties
+Section: Political Parties in the Information Age
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. How do political parties publicize their leaders, candidates, and causes?
+2. How do the media depict political parties?
+3. In what ways has the relationship of the media and political parties changed over time?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Why is publicity important to political parties? What are the different strategies parties employ to stay in the public eye and get their messages across?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Why does media coverage of political parties tend to exaggerate the conflicts between them? What incentive do the media have to portray politics as conflictual?
+
+=================== REQUEST r000044 (2 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Congress
+Section: Committees
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. What criteria do members use when seeking congressional committee assignments?
+2. What are the prestige committees in the House and Senate?
+3. What is the function of investigative committees?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What is the role of congressional committees? What determines which committees members of Congress seek to be on?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What are generally considered to be the most powerful and prestigious committees in Congress? What do you think makes those committees so influential?
+
+=================== REQUEST r000045 (4 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: The Presidency
+Section: How Presidents Get Things Done
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. How does the president try to set the agenda for the political system, especially Congress?
+2. What challenges does the president face in achieving his agenda?
+3. What are the strengths and weaknesses of the presidential veto?
+4. Can and do presidents lead Congress?
+5. What are the president’s powers as chief executive?
+6. Why do presidents give so many speeches?
+7. How do presidents seek public approval?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What tools does the president have to set the political agenda? What determines what’s on the president’s own agenda?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How do presidents use their veto power? What are the disadvantages of vetoing or threatening to veto legislation?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+How does the president’s position as chief executive allow him to act quickly and decisively? What powers does the president have to respond to events directly?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What factors affect the president’s public approval ratings? What can presidents do to increase their approval ratings?
+
+=================== REQUEST r000046 (3 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: The Courts
+Section: Selecting Federal Judges
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. What factors influence the selection of federal judges?
+2. What is the confirmation process?
+3. Under what circumstances are the media important in the confirmation (or not) of Supreme Court nominees?
+4. Why are some nominations unsuccessful and others successful?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What qualities do you think are important in Supreme Court justices? Do you think the confirmation process is a good way of selecting justices?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How does public opinion affect who gets appointed to the Supreme Court? What role do you think public opinion should play?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Imagine you were helping prepare a nominee for the nominations process. What advice would you give?
+
+=================== REQUEST r000047 (3 exercises) ===================
+Book: American Government and Politics in the Information Age, v. 1.0
+Chapter: Foreign and National Security Policies
+Section: Influence from Congress and Outside Government
+
+Learning objectives of this section:
+(The book introduces them with: "After reading this section, you should be able to answer the following questions:")
+1. How does Congress influence foreign policy?
+2. How have presidents attempted to deal with congressional involvement in international affairs?
+3. What nongovernmental groups influence foreign policy and how?
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What formal constitutional powers does Congress have that allow it to influence foreign policy?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Why might it be difficult for Congress to limit the president’s power to send troops into combat, even though it is Congress that has the formal power to declare war?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Why do you think the American public is relatively uninterested in foreign affairs? What foreign policy issues do you think Americans care about the most?
+
+=================== REQUEST r000048 (2 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Effective Business Communication
+Section: Why Is It Important to Communicate Well?
+
+Learning objectives of this section:
+1. Recognize the importance of communication in gaining a better understanding of yourself and others.
+2. Explain how communication skills help you solve problems, learn new things, and build your career.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Imagine that you have been hired to make “cold calls” to ask people whether they are familiar with a new restaurant that has just opened in your neighborhood. Write a script for the phone call. Ask a classmate to copresent as you deliver the script orally in class, as if you were making a phone call to the classmate. Discuss your experience with the rest of the class.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Imagine you have been assigned the task of creating a job description. Identify a job, locate at least two sample job descriptions, and create one. Please present the job description to the class and note to what degree communication skills play a role in the tasks or duties you have included.
+
+=================== REQUEST r000049 (3 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Effective Business Writing
+Section: Getting Started
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Explain how written communication is similar to oral communication, and how it is different.
+2. Explain how reading, writing, and critical thinking contribute to becoming a good writer.
+3. Identify six basic qualities that characterize good business writing.
+4. Identify and explain the rhetorical elements and cognate strategies that contribute to good writing.
+5. Describe and identify three styles of writing.
+6. Demonstrate the appropriate use of colloquial, casual, and formal writing in at least one document of each style.
+7. Understand the rules that govern written language.
+8. Understand the legal implications of business writing.
+9. Describe some common barriers to written communication and how to overcome them.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Introductory Exercises)
+Take a moment to write three words that describe your success in writing.
+--- Exercise 2 (placement: other; group: Introductory Exercises)
+Make a list of words that you associate with writing. Compare your list with those of your classmates.
+--- Exercise 3 (placement: other; group: Introductory Exercises)
+Briefly describe your experience writing and include one link to something you like to read in your post.
+
+=================== REQUEST r000050 (3 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Effective Business Writing
+Section: Good Writing
+
+Learning objectives of this section:
+1. Identify six basic qualities that characterize good business writing.
+2. Identify and explain the rhetorical elements and cognate strategies that contribute to good writing.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Choose a piece of business writing that attracts your interest. What made you want to read it? Share your thoughts with your classmates.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Choose a piece of business writing and evaluate it according to the qualities of good writing presented in this section. Do you think the writing qualifies as “good”? Why or why not? Discuss your opinion with your classmates.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Identify the ethos, pathos, and logos in a document. Share and compare with classmates.
+
+=================== REQUEST r000051 (3 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Writing Preparation
+Section: A Planning Checklist for Business Messages
+
+Learning objectives of this section:
+1. Understand who, what, where, when, why, and how as features of writing purpose.
+2. Describe the planning process and essential elements of a business document.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Write a one-page letter to a new customer introducing a new product or service. Compare your result to the letters your classmates wrote. What do the letters have in common? How do they differ from one another?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Write a memo that addresses a new norm or protocol, such as the need to register with a new company that will be handling all the organization’s business-related travel, with specific expectations including what information is needed, when, and to whom.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Make a list of the written communication that you read, skim, or produce in a one day. Please share your results with the class.
+
+=================== REQUEST r000052 (4 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Writing
+Section: Organization
+
+Learning objectives of this section:
+1. Understand how to develop and organize content in patterns that are appropriate for your document and audience.
+2. Demonstrate your ability to order, outline, and emphasize main points in one or more written assignments.
+3. Demonstrate how to compose logically organized paragraphs, sentences, and transitions in one or more written assignments.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What functions does organization serve in a document? Can they be positive or negative? Explain and discuss with a classmate.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Create an outline from a sample article or document. Do you notice an organizational pattern? Explain and discuss with a classmate.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Which of the following sentences are good examples of correct and clear business English? For sentences needing improvement, describe what is wrong and write a sentence that corrects the problem. Discuss your answers with your classmates.
+
+(a) Marlys has been chosen to receive a promotion next month.
+(b) Because her work is exemplary.
+(c) At such time as it becomes feasible, it is the intention of our department to facilitate a lunch meeting to congratulate Marlys
+(d) As a result of budget allocation analysis and examination of our financial condition, it is indicated that salary compensation for Marlys can be increased to a limited degree.
+(e) When will Marlys’s promotion be official?
+(f) I am so envious!
+(g) Among those receiving promotions, Marlys, Bob, Germaine, Terry, and Akiko.
+(h) The president asked all those receiving promotions come to the meeting.
+(i) Please attend a meeting for all employees who will be promoted next month.
+(j) Marlys intends to use her new position to mentor employees joining the firm, which will encourage commitment and good work habits.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Find an example of a poor sentence or a spelling or grammar error that was published online or in print and share your finding with the class.
+
+=================== REQUEST r000053 (6 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Writing
+Section: Writing Style
+
+Learning objectives of this section:
+1. Demonstrate your ability to prepare and present information using a writing style that will increase understanding, retention, and motivation to act.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Select at least three examples of writing from different kinds of sources, such as a government Web site, a textbook, a popular magazine, and a novel. According to the style characteristics discussed in this section, how would you characterize the style of each? Select a paragraph to rewrite in a different style—for example, if the style is formal, make it informal; if the selection is written in active voice, make it passive. Discuss your results with your classmates.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What are some qualities of a good business writing style? What makes certain styles more appropriate for business than others? Discuss your thoughts with a classmate.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Find an example of formal writing and write an informal version. Please share with your classmates.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Find an example of informal writing and write a formal version. Please share with your classmates
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+You are assigned to a work team that has to come up with a formal declaration and an informal explanation for the declaration. The declaration could be a memo indicating that your business will be observing a holiday (each team should have a different holiday).
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+How would you characterize your writing style? Do you need to make modifications to make your style suitable for business writing? Write a one- to two-page essay on this subject.
+
+=================== REQUEST r000054 (4 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Revising and Presenting Your Writing
+Section: General Revision Points to Consider
+
+Learning objectives of this section:
+1. Discuss the process of revision
+2. List three general elements of every document that require revision
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Select a document, such as an article from a Web site, newspaper, magazine, or a piece of writing you have completed for a course. Evaluate the document according to the four main categories described in this section. Could the document benefit from revision in any of these areas? Discuss your findings with your classmates.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Interview a coworker or colleague and specifically ask how much time and attention they dedicate to the revision process of their written work. Compare your results with classmates.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Find a particularly good example of writing according to the above criteria. Review it and share it with your classmates.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Find a particularly bad example of writing according to the above criteria. Review it and share it with your classmates.
+
+=================== REQUEST r000055 (3 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Revising and Presenting Your Writing
+Section: Evaluating the Work of Others
+
+Learning objectives of this section:
+1. Describe five elements of critical analysis to use in evaluating someone else’s writing.
+2. Demonstrate how to deliver an evaluation constructively and respectfully.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Select a piece of writing from a Web site, book, newspaper, or magazine. Imagine that you are delivering an evaluation to the author of the piece. Using the strategies in this section, write a tactful and diplomatic critique. Your instructor may choose to make this a class exercise, asking students to exchange papers and evaluate each others’ writing.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Select a piece of writing from a Web site, book, newspaper, or magazine. Imagine that you are editing it half its original length. Share the article and your revised copy with your classmates.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What responsibility do you have to point out the need for correction in a document when the author or team leader outranks you at work? Does it make a difference if you anticipate they will take the feedback negatively? How do you reconcile these concerns with your responsibility to the organization? Share and discuss your responses with your classmates.
+
+=================== REQUEST r000056 (2 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Developing Business Presentations
+Section: Getting Started
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Describe the steps in the process of planning a speech.
+2. Identify the general purpose and specific purpose of a speech
+3. Understand the importance of research in developing your topic.
+4. Use resources to gather information effectively.
+5. Document your sources correctly and avoid plagiarism.
+6. Describe common myths and realities of public speaking.
+7. Overcome common obstacles in public speaking.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Introductory Exercises)
+1. Complete the following self-inventory by brainstorming as many items as you can for each category. Think about anything you know, find interesting, or are involved in which relates to the topics below. Have you traveled to a different city, state, or country? Do you have any projects in other classes you find interesting? List them in the questions below.
+- What do you read?
+- What do you play or do for fun?
+- What do you watch (visual media)?
+- Where do you live or have you lived?
+- What places have you visited (travel)?
+- Whom do you know?
+- What’s important to you?
+- If you could change one thing in the world, what would it be?
+Choose your three favorite categories from the list above and circle them. Then ask a friend what they would be most interested in hearing about. Ask more than one friend, and keep score of which item attracts the most attention. Make sure you keep track of who likes which category.
+--- Exercise 2 (placement: other; group: Introductory Exercises (cont.))
+2. What do you know about the world?
+(a) What is the most populous country on the planet?
+
+(1) United States
+(2) India
+(3) China
+(4) Brazil
+(b) The United States is home to more foreign-born residents than any other country. Which country has the next-highest number of foreign-born residents?
+
+(1) Russia
+(2) England
+(3) India
+(4) Argentina
+(c) As of 2008, what percentage of the world’s population lived in an urban setting?
+
+(1) 15 percent
+(2) 30 percent
+(3) 50 percent
+(4) 60 percent
+(d) The world’s population was about 6.5 billion in early 2009. In what year is this figure expected to double to 13 billion?
+
+(1) 2090
+(2) 2027
+(3) 2067
+(4) 2109
+[Solution given in the book: Answers: a. 3, b. 1, c. 3, d. 3.]
+
+=================== REQUEST r000057 (2 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Nonverbal Delivery
+Section: Getting Started
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Demonstrate nonverbal communication and describe its role in the communication process.
+2. Understand and explain the principles of nonverbal communication.
+3. Describe the similarities and differences among eight general types of nonverbal communication.
+4. Demonstrate how to use movement to increase the effectiveness of your presentation.
+5. Demonstrate how to use visual aids effectively in your presentation.
+6. Demonstrate three ways to improve nonverbal communication.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Introductory Exercises)
+It’s not just what you say but how you say it. Choose a speech to watch. Examples may include famous speeches by historical figures like Martin Luther King Jr. or Winston Churchill, current elected officials, or perhaps candidates for local and state office that may be televised. Other examples could be from a poetry slam, a rap performance, or a movie. Watch the presentation without sound and see what you observe. Does the speaker seem comfortable and confident? Aggressive or timid? If possible, repeat the speech a second time with the sound on. Do your perceptions change? What patterns do you observe?
+--- Exercise 2 (placement: other; group: Introductory Exercises)
+Invasion of space. When someone “invades” your space, how do you feel? Threatened, surprised, interested, or repulsed? We can learn a lot from each other as we come to be more aware of the normative space expectations and boundaries. Set aside ten minutes where you can “people watch” in a public setting. Make a conscious effort to notice how far apart they stand from people they communicate. Record your results. Your best estimate is fine and there is no need to interrupt people, just watch and record. Consider noting if they are male or female, or focus only on same-sex conversations. When you have approximate distances for at least twenty conversations or ten minutes have passed, add up the results and look for a pattern. Compare your findings with those of a classmate.
+
+=================== REQUEST r000058 (5 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Presentations to Inform
+Section: Preparing Your Speech to Inform
+
+Learning objectives of this section:
+1. Discuss and provide examples of ways to incorporate ethics in a speech.
+2. Construct an effective speech to inform.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Identify an event or issue in the news that interests you. On at least three different news networks or Web sites, find and watch video reports about this issue. Compare and contrast the coverage of the issue. Do the networks or Web sites differ in their assumptions about viewers’ prior knowledge? Do they give credit to any sources of information? To what extent do they each measure up to the ethical principles described in this section? Discuss your findings with your classmates.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Find an example of reciprocity in a television program and write two to three paragraphs describing it. Share and compare with your classmates.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Find an example of honesty in a television program and write two to three paragraphs describing it. Share and compare with your classmates.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Find an example of exploitation depicted in the media. Describe how the exploitation is communicated with words and images and share with the class.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Compose a general purpose statement and thesis statement for a speech to inform. Now create a sample outline. Share with a classmate and see if he or she offers additional points to consider.
+
+=================== REQUEST r000059 (3 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Business Presentations in Action
+Section: Sound Bites and Quotables
+
+Learning objectives of this section:
+1. Discuss elements that make a sound bite effective.
+2. Choose a sound bite or quote from a written or verbal message.
+3. Prepare a quote that is memorable.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Choose a product or service that you find appealing. Try to come up with several sound bites, slogans, or quotes that meet all four criteria. You may look to company sales materials or interviews as a source for this exercise, and if you pull a quote from an online interview, please post the link when you complete your assignment. Discuss how the sound bite, slogan, or quote meets all four criteria in your response.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Match these phrases with their sources.
+
+Product, Business or Person | Sound Bite, Slogan, or Memorable Quote
+
+A. Nike | 1. Where’s the beef?
+
+B. Barack Obama | 2. Ask not what your country can do for you, but what you can do for your country.
+
+C. Homer Simpson | 3. Huge. That’s huge, or huge.
+
+D. Wendy’s | 4. Just do it!
+
+E. John F. Kennedy | 5. It’s amazing how much you can get done when you’re not trying to take credit for it.
+
+F. Neil Armstrong | 6. D’oh!
+
+G. Paris Hilton | 7. That’s one small step for a man; one giant leap for mankind.
+
+H. Franklin D. Roosevelt | 8. A diamond is forever.
+
+I. De Beers Consolidated | 9. The only thing we have to fear is fear itself.
+
+Answers: A-4, B-5, C-6, D-1, E-2, F-7, G-3, H-9, I-8
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Indicate at least one sound bite or memorable quote and who said it. Please share your results with classmates and compare your results.
+
+=================== REQUEST r000060 (3 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Business Presentations in Action
+Section: Celebrations: Toasts and Roasts
+
+Learning objectives of this section:
+1. Discuss the role, function, and importance of a toast.
+2. Discuss the elements of an effective toast.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+You are called upon to propose a toast to your team leader after your group has just completed a large contract. Work on this project wasn’t always easy, but now is the time for celebration and recognition. Write a sample toast in no more than thirty words. Compare your results with your classmates.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What should someone propose a toast to? How should they propose it? Write your response and include an example. Compare with classmates.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+If you were the subject of a roast, what would you feel comfortable having people say, do, or show to make fun of you in public? Write your response and include an example. Compare with classmates.
+
+=================== REQUEST r000061 (3 exercises) ===================
+Book: Business Communication for Success, v. 1.0
+Chapter: Business Presentations in Action
+Section: Introducing a Speaker
+
+Learning objectives of this section:
+1. Understand how to introduce a speaker in a courteous and professional manner.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Introduce a classmate who is about to present a report, document, or speech to the class. You can draw information from the Web (MySpace, Facebook, Twitter), the person’s résumé, or even a personal interview. You will need to prepare your introduction in advance and may want to consider incorporating a quote from the document they will discuss. Keep your remarks to thirty seconds and your written introduction to no more than a hundred words.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Watch an introduction of a speaker—televised award ceremonies offer plenty of examples—and note one example that you consider effective, and one that you consider ineffective. Explain why you rated them this way. Report your response and the Web links.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+List five facts, points, or things about yourself and your career that you would want an audience to know. Post your results and compare with classmates.

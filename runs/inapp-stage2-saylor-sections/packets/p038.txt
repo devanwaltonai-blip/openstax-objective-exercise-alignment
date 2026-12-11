@@ -1,0 +1,903 @@
+PACKET p038.txt: 43 requests, 117 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000789 (2 exercises) ===================
+Book: Small Business Management in the 21st Century, v. 1.0
+Chapter: Marketing Strategy
+Section: The Marketing Strategy Process
+
+Learning objectives of this section:
+1. Describe the marketing strategy process.
+2. Explain why segmentation, target market, differentiation, positioning, and website decisions are so important for the small business.
+3. Describe the marketing strategy decision areas for each element of the marketing mix.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Develop the marketing objectives for Frank’s All-American BarBeQue restaurant in Darien, Connecticut.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Explain the differences between an onground marketing strategy and an online marketing strategy.
+
+=================== REQUEST r000790 (2 exercises) ===================
+Book: Small Business Management in the 21st Century, v. 1.0
+Chapter: Marketing Strategy
+Section: Marketing Strategy and Promotion
+
+Learning objectives of this section:
+1. Understand the role of promotion in the marketing mix and its importance to a company.
+2. Understand the different ways that a small business can promote its products or services.
+3. Explain the differences and similarities in the marketing communications mix of online and onground businesses.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Frank’s All-American BarBeQue has historically taken a very low-key approach to promoting the business, choosing to rely on word-of-mouth communication. Robert believes that Frank needs to increase the sophistication of the marketing communications. Design an IMC plan for Frank’s BarBeQue. Keep the following in mind: (1) Frank’s is a small business with a very limited IMC budget; (2) advertising in prime time and national television are not options; and (3) Frank’s is selling both food and its BBQ sauces.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Choose two products or services that you purchased recently from small businesses, one from an online business and one from an onground business. The products should be different from those chosen for price. For each product or service, identify the various media that were used to promote the product or the service and analyze the marketing communications mix. Do you agree with the marketing communications mix that was used? What recommendations would you make for change? Tip: If you are not sure whether an online business can be considered a small business, type in the name of the business plus “corporate HQ” into Google or your preferred search engine. The search should return results that include the number of employees. As long as the company has fewer than five hundred employees, you are all set.
+
+=================== REQUEST r000791 (1 exercises) ===================
+Book: Small Business Management in the 21st Century, v. 1.0
+Chapter: Marketing Strategy
+Section: The Three Threads
+
+Learning objectives of this section:
+1. Understand the role of marketing strategy in delivering customer value.
+2. Explain how marketing strategy can positively and negatively impact cash flow.
+3. Explain how digital technology and the e-environment are impacting marketing strategy.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+You run a small, specialized electronics firm that produces unique and highly sophisticated products. Your sales are evenly split between military contracts and commercial aviation. Two years ago, during a recent economic downturn, your business was under considerable cost pressure. To reduce costs, you switched from two American-based suppliers to a Taiwanese manufacturer. Last week, a national newspaper released a story that revealed that this Taiwanese manufacturer was using counterfeit chips produced in mainland China. This is clearly illegal, but things were made even worse by the speculation that the Chinese-made chips might be mechanisms that could be used in cyber warfare. It looks as though there will be at least one congressional investigation that will examine the national security issues associated with the counterfeit chips. Unfortunately, your firm was prominently mentioned in the article as one of the firms that had purchased a large number of these chips. This could have a major impact on a firm of your size.
+(1) What should you do?
+(2) How would you develop a marketing communications plan to deal with this crisis?
+(3) How would you deal with the anticipated cash-flow crisis?
+(4) How should you handle the issue of customer value?
+
+=================== REQUEST r000792 (3 exercises) ===================
+Book: Small Business Management in the 21st Century, v. 1.0
+Chapter: Accounting and Cash Flow
+Section: Understanding the Need for Accounting Systems
+
+Learning objectives of this section:
+1. Understand why a basic knowledge of accounting is important for a small business.
+2. Understand the importance of selecting an accountant to enhance the overall operation of a business.
+3. Define the two major approaches to accounting systems: cash versus accruals.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Identify five local businesses and talk to their owners. Ask them about how they handle their accounting needs. Do they do it all themselves or do they use an accountant or an accounting service? If they use an accountant or an accounting service, ask them in what way—merely to prepare taxes or do they draw on them for other advice?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Identify five local accountants or accounting firms. Ask them about the services that they provide to small businesses. If possible, try to determine the cost of these services.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Ask the five local businesses which system they use—cash or accrual—and why they use it.
+
+=================== REQUEST r000793 (1 exercises) ===================
+Book: Small Business Management in the 21st Century, v. 1.0
+Chapter: People and Organization
+Section: The Three Threads
+
+Learning objectives of this section:
+1. Explain how people and organization can add to customer value.
+2. Explain how decisions about people and organization can impact cash flow.
+3. Explain how technology and the e-environment are impacting people and organization.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Select a small business with between fifty and seventy-five employees. Set up an interview with the president or one of the other members of top management. Ask the person to describe the organizational structure of the business, and then ask him or her to discuss whether the structure helps or hinders his or her relationships with customers. Lastly, ask if there is anything about the organizational structure he or she would change—and why.
+
+=================== REQUEST r000794 (3 exercises) ===================
+Book: Small Business Management in the 21st Century, v. 1.0
+Chapter: The Search for Efficiency and Effectiveness
+Section: Creativity
+
+Learning objectives of this section:
+1. Understand the three fundamental innovation strategies.
+2. Understand what supports creativity in individuals and businesses.
+3. Learn what may repress creativity in individuals.
+4. Learn about some tools that may help individuals and organizations become more creative.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What do you believe are your own personal blocks to being more creative?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Brainstorm with several colleagues and come up with five innovative concepts for a local restaurant.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Draw a mind map for how you might become better in managing time.
+
+=================== REQUEST r000795 (1 exercises) ===================
+Book: Small Business Management in the 21st Century, v. 1.0
+Chapter: Icebergs and Escapes
+Section: Disaster Assistance
+
+Learning objectives of this section:
+1. Learn about the sources of disaster assistance for the physical and/or economic losses of small business.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+As part of the disaster management plan, Robert has asked the student team to prepare a specific plan for obtaining disaster assistance under the assumption that both physical and economic damages will occur. Review the various options and the material from the previous section in this chapter and then make specific recommendations. It is expected that you will go beyond the information presented in the text.
+
+=================== REQUEST r000796 (2 exercises) ===================
+Book: Social Problems: Continuity and Change, v. 1.0
+Chapter: Racial and Ethnic Inequality
+Section: Explaining Racial and Ethnic Inequality
+
+Learning objectives of this section:
+1. Understand cultural explanations for racial and ethnic inequality.
+2. Describe structural explanations for racial and ethnic inequality.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Which of the three explanations of racial and ethnic inequality makes the most sense to you? Why?
+--- Exercise 2 (placement: end of section practice; group: For Your Review)
+Why should a belief in the biological inferiority of people of color be considered racist?
+
+=================== REQUEST r000797 (2 exercises) ===================
+Book: Social Problems: Continuity and Change, v. 1.0
+Chapter: Gender Inequality
+Section: The Benefits and Costs of Being Male
+
+Learning objectives of this section:
+1. List some of the benefits of being male.
+2. List some of the costs of being male.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+What do you think is the most important advantage, privilege, or benefit that men enjoy in the United States? Explain your answer.
+--- Exercise 2 (placement: end of section practice; group: For Your Review)
+What do you think is the most significant cost or disadvantage that men experience? Again, explain your answer.
+
+=================== REQUEST r000798 (2 exercises) ===================
+Book: Social Problems: Continuity and Change, v. 1.0
+Chapter: Crime and Criminal Justice
+Section: The Problem of Crime
+
+Learning objectives of this section:
+1. Understand the extent of public concern about crime.
+2. Explain how the news media contribute to myths about crime.
+3. Describe how crime in the United States is measured.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Why do you think so many Americans are afraid of crime even though the crime rate has greatly declined since the early 1990s?
+--- Exercise 2 (placement: end of section practice; group: For Your Review)
+Why is it difficult to measure crime accurately? Why is the measurement of crime by the FBI inaccurate?
+
+=================== REQUEST r000799 (1 exercises) ===================
+Book: Social Problems: Continuity and Change, v. 1.0
+Chapter: Schools and Education
+Section: Sociological Perspectives on Education
+
+Learning objectives of this section:
+1. List the major functions of education.
+2. Explain the problems that conflict theory sees in education.
+3. Describe how symbolic interactionism understands education.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Review how the functionalist, conflict, and symbolic interactionist perspectives understand and explain education. Which of these three approaches do you most prefer? Why?
+
+=================== REQUEST r000800 (4 exercises) ===================
+Book: Social Problems: Continuity and Change, v. 1.0
+Chapter: Health and Health Care
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. List the assumptions of the functionalist, conflict, and symbolic interactionist perspectives on health and medicine.
+2. Describe how the nations of the world differ in important indicators of health and illness.
+3. Explain the health-care model found in industrial nations other than the United States.
+4. Describe how and why social class, race and ethnicity, and gender affect physical health and health care in the United States.
+5. Summarize the differences that social class, race and ethnicity, and gender make for mental health.
+6. Summarize the problems associated with the model of private insurance that characterizes the US health system.
+7. Explain how and why mistakes and infections occur in hospitals.
+8. Describe any two other problems in US health care other than the lack of health insurance.
+9. Explain how the United States could improve the quality of health and health care.
+10. List strategies that will improve global health.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Using What You Know)
+You have been working for two months as a volunteer in a hospital in or near your hometown. Your duties include bringing food to patients, talking with them, and otherwise helping them to feel comfortable. However, you have noticed that many of the physicians and nurses you have seen coming into patients’ rooms do not wash their hands, and you doubt that they washed their hands immediately before entering the rooms. What, if anything, do you do? Explain your answer.
+--- Exercise 2 (placement: end of chapter practice; group: What You Can Do)
+Shared instruction: To help deal with the health and health-care problems discussed in this chapter, you may wish to do any of the following:
+Volunteer at a local hospital or health clinic.
+--- Exercise 3 (placement: end of chapter practice; group: What You Can Do)
+Shared instruction: To help deal with the health and health-care problems discussed in this chapter, you may wish to do any of the following:
+Start a group on your campus to advocate for national health insurance, or join an existing group in the nearby community.
+--- Exercise 4 (placement: end of chapter practice; group: What You Can Do)
+Shared instruction: To help deal with the health and health-care problems discussed in this chapter, you may wish to do any of the following:
+Volunteer for a local agency that tries to address the health-care needs of low-income children and their families.
+
+=================== REQUEST r000801 (2 exercises) ===================
+Book: Sociology: Understanding and Changing the Social World, Comprehensive Edition, v. 1.0
+Chapter: Social Structure and Social Interaction
+Section: Social Interaction in Everyday Life
+
+Learning objectives of this section:
+1. Describe what is meant by dramaturgy and by impression management.
+2. Provide one example of role conflict or role strain.
+3. List one or two gender differences in nonverbal communication.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Describe a recent example of how you tried to manage the impression you were conveying in a social interaction.
+--- Exercise 2 (placement: end of section practice; group: For Your Review)
+Describe a recent example of a role problem that you experienced and what you did, if anything, to reduce this problem.
+
+=================== REQUEST r000802 (2 exercises) ===================
+Book: Sociology: Understanding and Changing the Social World, Comprehensive Edition, v. 1.0
+Chapter: Groups and Organizations
+Section: Formal Organizations
+
+Learning objectives of this section:
+1. Describe the three types of formal organizations.
+2. List the defining characteristics of bureaucracies.
+3. Discuss any two disadvantages of bureaucracies.
+4. Explain Michels’s iron law of oligarchy.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Think of any bureaucracy with which you have had some experience. Describe evidence that it was characterized by any three of the defining characteristics of bureaucracies.
+--- Exercise 2 (placement: end of section practice; group: For Your Review)
+Do you share Max Weber’s view that bureaucracies must be impersonal and alienating? Explain your answer.
+
+=================== REQUEST r000803 (2 exercises) ===================
+Book: Sociology: Understanding and Changing the Social World, Comprehensive Edition, v. 1.0
+Chapter: Deviance, Crime, and Social Control
+Section: Social Control and the Relativity of Deviance
+
+Learning objectives of this section:
+1. Define deviance, crime, and social control.
+2. Understand why Émile Durkheim said deviance is normal.
+3. Understand what is meant by the relativity of deviance.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+In what ways is deviance considered relative?
+--- Exercise 2 (placement: end of section practice; group: For Your Review)
+Why did Durkheim consider deviance a normal part of society?
+
+=================== REQUEST r000804 (2 exercises) ===================
+Book: Sociology: Understanding and Changing the Social World, Comprehensive Edition, v. 1.0
+Chapter: Social Stratification
+Section: Economic Inequality and Poverty in the United States
+
+Learning objectives of this section:
+1. Understand trends in U.S. inequality.
+2. Explain the social distribution of U.S. poverty.
+3. Distinguish the structural and individual explanations of poverty.
+4. List the major effects of poverty.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Do you agree with the criticism of the official measure of poverty in the United States, or do you think it is probably accurate enough because it has been used since the 1960s? Explain your answer.
+--- Exercise 2 (placement: end of section practice; group: For Your Review)
+Which explanation of poverty makes the most sense to you? Why?
+
+=================== REQUEST r000805 (1 exercises) ===================
+Book: Sociology: Understanding and Changing the Social World, Comprehensive Edition, v. 1.0
+Chapter: Global Stratification
+Section: The Impact of Global Poverty
+
+Learning objectives of this section:
+1. List the major indicators of human development that reflect the impact of global poverty.
+2. Describe how women in poor nations fare worse than men in those nations.
+3. Provide two examples that illustrate the plight of children in poor nations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Some scholars attribute global violence against women to women’s general inequality, and some scholars attribute it to men’s biological nature. Why do you think global violence against women is so common?
+
+=================== REQUEST r000806 (1 exercises) ===================
+Book: Sociology: Understanding and Changing the Social World, Comprehensive Edition, v. 1.0
+Chapter: Race and Ethnicity
+Section: Racial and Ethnic Relations: An American Dilemma
+
+Learning objectives of this section:
+1. Describe the targets of 19th-century mob violence in U.S. cities.
+2. Discuss why the familiar saying “The more things change, the more they stay the same” applies to the history of race and ethnicity in the United States.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Describe why Myrdal said U.S. race relations were an “American dilemma.”
+
+=================== REQUEST r000807 (2 exercises) ===================
+Book: Sociology: Understanding and Changing the Social World, Comprehensive Edition, v. 1.0
+Chapter: Race and Ethnicity
+Section: Race and Ethnicity in the 21st Century
+
+Learning objectives of this section:
+1. Discuss why there is cause for hope and despair in regard to race and ethnic relations in the United States.
+2. Summarize the debate over affirmative action.
+3. Summarize recent reaction to growing immigration into the United States.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+How hopeful are you in regard to race and ethnicity in the United States? Explain your answer.
+--- Exercise 2 (placement: end of section practice; group: For Your Review)
+Do you think the United States should try to increase immigration, reduce immigration, or let its level stay about the same? Explain your answer.
+
+=================== REQUEST r000808 (2 exercises) ===================
+Book: Sociology: Understanding and Changing the Social World, Comprehensive Edition, v. 1.0
+Chapter: Politics and Government
+Section: Types of Political Systems
+
+Learning objectives of this section:
+1. Discuss the advantages and disadvantages of representative democracy.
+2. Explain why authoritarian and totalitarian regimes are more unstable politically than democracies and monarchies.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Why are democracies generally more stable than authoritarian or totalitarian regimes?
+--- Exercise 2 (placement: end of section practice; group: For Your Review)
+Why is legitimate authority as Max Weber conceived it not a characteristic of authoritarian or totalitarian regimes?
+
+=================== REQUEST r000809 (1 exercises) ===================
+Book: Sociology: Understanding and Changing the Social World, Comprehensive Edition, v. 1.0
+Chapter: Education
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Explain why compulsory education arose during the 19th century.
+2. Outline some scholars’ criticisms of the rise of compulsory education.
+3. List the major functions of education.
+4. Explain the problems that conflict theory sees in education.
+5. Describe how symbolic interactionism understands education.
+6. Summarize social class, gender, and racial and ethnic differences in educational attainment.
+7. Describe the impact that education has on income.
+8. Discuss how education affects social and moral attitudes.
+9. Describe how schooling in the United States helps perpetuate social inequality.
+10. Explain the difference between de jure segregation and de facto segregation.
+11. Summarize the evidence on the effectiveness of single-sex education.
+12. Describe the extent of school violence and the controversy over zero-tolerance policies.
+13. Discuss how and why social inequality in the larger society manifests itself in higher education.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Using Sociology)
+It is October, and you are now in your second year of teaching fifth graders in a poor urban neighborhood. You don’t have enough textbooks for your 40 students, and the ones you do have are very much out of date. Worse yet, there is a leak in your classroom ceiling that seems to be getting worse every week, even though you asked that it be repaired, and a foul odor arose a few days ago from a nearby bathroom and also seems to be getting worse. You decide you have at least four choices: (a) quit your job immediately and look for another job; (b) stay through the end of the academic year and then quit, while keeping quiet about your concerns about the school; (c) complain to the principal and/or perhaps to school district officials; or (d) ask for an interview with the local newspaper to bring your school’s problems to light. What do you decide to do? Explain your answer.
+
+=================== REQUEST r000810 (2 exercises) ===================
+Book: Sociology: Understanding and Changing the Social World, Comprehensive Edition, v. 1.0
+Chapter: Religion
+Section: Sociological Perspectives on Religion
+
+Learning objectives of this section:
+1. Summarize the major functions of religion.
+2. Explain the views of religion held by the conflict perspective.
+3. Explain the views of religion held by the symbolic interactionist perspective.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: For Your Review)
+Of the several functions of religion that were discussed, which function do you think is the most important? Why?
+--- Exercise 2 (placement: end of section practice; group: For Your Review)
+Which of the three theoretical perspectives on religion makes the most sense to you? Explain your choice.
+
+=================== REQUEST r000811 (2 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: Ethics Matters: Understanding the Ethics of Public Speaking
+Section: Free Speech
+
+Learning objectives of this section:
+1. Define the concept of free speech and discuss its origins.
+2. Discuss the First Amendment to the US Constitution in terms of free speech.
+3. Describe how free speech relates to other freedoms guaranteed by the First Amendment to the US Constitution.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What are your campus’s internal codes on speech and free speech? Do you have free speech areas on campus? If so, how are they used and regulated?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Some college campuses have experienced controversy in recent years when they invited speakers such as Ward Churchill or those who deny that the Holocaust occurred to campus. Discuss in a small group how these controversies reflect the importance of free speech in our society.
+
+=================== REQUEST r000812 (4 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: Audience Analysis
+Section: Three Types of Audience Analysis
+
+Learning objectives of this section:
+1. Understand how to gather and use demographic information.
+2. Understand how to gather and use psychographic information.
+3. Understand how to gather and use situational information.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+List the voluntary (political party, campus organization, etc.) and involuntary (age, race, sex, etc.) groups to which you belong. After each group, write a sentence or phrase about how that group influences your experience as a student.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Visit http://www.claritas.com/MyBestSegments/Default.jsp and http://homes.point2.com and report on the demographic information found for several different towns or zip codes. How would this information be useful in preparing an audience analysis?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+In a short paragraph, define the term “fairness.” Compare your definition with someone else’s definition. What factors do you think contributed to differences in definition?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+With a partner, identify an instance when you observed a speaker give a poor speech due to failing to analyze the situation. What steps could the speaker have taken to more effectively analyze the situation?
+
+=================== REQUEST r000813 (2 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: Finding a Purpose and Selecting a Topic
+Section: Specific Purposes
+
+Learning objectives of this section:
+1. Understand the process of extending a general purpose into a specific purpose.
+2. Integrate the seven tips for creating specific purposes.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+You’ve been asked to give a series of speeches on the importance of health care in poverty-stricken countries. One audience will consist of business men and women, one audience will consist of religious leaders, and another audience will consist of high school students. How would you need to adjust your speech’s purpose for each of these different audiences? How do these different audiences alter the rhetorical situation?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+For the following list of topics, think about how you could take the same topic and adjust it for each of the different general purposes (inform, persuade, and entertain). Write out the specific purpose for each of your new speech topics. Here are the three general topic areas to work with: the First Amendment to the US Constitution, iPods, and literacy in the twenty-first century.
+
+=================== REQUEST r000814 (2 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: Researching Your Speech
+Section: What Is Research?
+
+Learning objectives of this section:
+1. Explain why research is fun and useful.
+2. Differentiate between primary and secondary research.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Make a list of research projects you have conducted in your academic career. Did your research help revise facts, theories, or applications?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+With a group of classmates, identify when it is better to use primary research and when it is better to use secondary research.
+
+=================== REQUEST r000815 (3 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: Creating the Body of a Speech
+Section: Keeping Your Speech Moving
+
+Learning objectives of this section:
+1. Understand the importance of transitions within a speech.
+2. Identify and be able to use a variety of transition words to create effective transitions within a speech.
+3. Understand how to use a variety of strategies to help audience members keep up with a speech’s content: internal previews, internal summaries, and signposts.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Using the main points you created earlier in this chapter, create clear transitions between each main point. Look at the possible transition words in Table 10.1 "Transition Words" See which words are best suited for your speech. Try your transitions out on a friend or classmate to see if the transition makes sense to other people.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Take your most complicated main point and create an internal preview for that main point and then end the point with an internal summary.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Think about your current speech. Where can you use signposts to help focus your audience’s attention? Try at least two different ways of phrasing your signposts and then decide which one is better to use.
+
+=================== REQUEST r000816 (8 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: Creating the Body of a Speech
+Section: Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Revisit the function of a specific purpose.
+2. Understand how to make the transition from a specific purpose to a series of main points.
+3. Be able to narrow a speech from all the possible points to the main points.
+4. Explain how to prepare meaningful main points.
+5. Differentiate among the common speech organizational patterns: categorical/topical, comparison/contrast, spatial, chronological, biographical, causal, problem-cause-solution, and psychological.
+6. Understand how to choose the best organizational pattern, or combination of patterns, for a specific speech.
+7. Understand the importance of transitions within a speech.
+8. Identify and be able to use a variety of transition words to create effective transitions within a speech.
+9. Understand how to use a variety of strategies to help audience members keep up with a speech’s content: internal previews, internal summaries, and signposts.
+10. See what a full speech body looks like in order to identify major components of the speech body.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Speaking Ethically)
+Shared instruction: Johanna was in the midst of preparing her speech. She’d done the research and found a number of great sources for her speech. The specific purpose of her speech was to persuade a group of wildlife experts to step up their help for saving the water channel between the islands of Maui and Lanai, an area where humpback whales migrate during the winter to give birth.
+Johanna had a very strong first point and a strong third point, but she just couldn’t shake the fact that her middle point really was underdeveloped and not as strong as the other two. In fact, the middle point was originally going to
+Is it unethical to use a main point that you know is underdeveloped?
+--- Exercise 2 (placement: end of chapter practice; group: Speaking Ethically)
+Shared instruction: Johanna was in the midst of preparing her speech. She’d done the research and found a number of great sources for her speech. The specific purpose of her speech was to persuade a group of wildlife experts to step up their help for saving the water channel between the islands of Maui and Lanai, an area where humpback whales migrate during the winter to give birth.
+Johanna had a very strong first point and a strong third point, but she just couldn’t shake the fact that her middle point really was underdeveloped and not as strong as the other two. In fact, the middle point was originally going to
+Should a speaker ever purposefully put less credible information in the middle of a speech, knowing that people are less likely to remember that information?
+--- Exercise 3 (placement: end of chapter practice; group: Speaking Ethically)
+Shared instruction: Johanna was in the midst of preparing her speech. She’d done the research and found a number of great sources for her speech. The specific purpose of her speech was to persuade a group of wildlife experts to step up their help for saving the water channel between the islands of Maui and Lanai, an area where humpback whales migrate during the winter to give birth.
+Johanna had a very strong first point and a strong third point, but she just couldn’t shake the fact that her middle point really was underdeveloped and not as strong as the other two. In fact, the middle point was originally going to
+If you were Johanna, what would you do?
+--- Exercise 4 (placement: end of chapter practice; group: End-of-Chapter Assessment)
+Juan is finishing writing his specific purpose. He brainstorms about his specific purpose and finally settles on three topics he plans on talking about during his speech. What are these three topics called?
+
+(a) specific topics
+(b) main points
+(c) generalized topics
+(d) specific points
+(e) main topics
+[Solution given in the book: b]
+--- Exercise 5 (placement: end of chapter practice; group: End-of-Chapter Assessment)
+Which speech format does the following outline represent?
+
+Specific Purpose | To inform my audience about the life of Paris Hilton
+
+Main Points | I. Describe Paris Hilton’s life before she became famous.
+
+II. Describe Paris Hilton’s first job as a model working for Donald Trump.
+
+III. Describe Paris Hilton’s transition from model to media personality.
+
+(a) atopical
+(b) categorical/topical
+(c) biographical
+(d) spatial
+(e) psychological
+[Solution given in the book: c]
+--- Exercise 6 (placement: end of chapter practice; group: End-of-Chapter Assessment)
+Which speech format does the following outline represent?
+
+Specific Purpose | To persuade my audience to invest in VetoMax
+
+Main Points | I. Tell the history of VetoMax.
+
+II. Explain the VetoMax advantage.
+
+III. Describe the VetoMax pledge to investors.
+
+(a) atopical
+(b) categorical/topical
+(c) biographical
+(d) spatial
+(e) psychological
+[Solution given in the book: b]
+--- Exercise 7 (placement: end of chapter practice; group: End-of-Chapter Assessment)
+Bobby is creating a speech related to the Hawaiian islands. He plans on talking about each of the islands in order from southeast to northwest. Which speech format is probably the most effective for Bobby’s speech?
+
+(a) atopical
+(b) categorical/topical
+(c) biographical
+(d) spatial
+(e) psychological
+[Solution given in the book: d]
+--- Exercise 8 (placement: end of chapter practice; group: End-of-Chapter Assessment)
+What is a phrase or sentence that indicates that a speaker is moving from one main point in a speech to another main point in a speech?
+
+(a) transition
+(b) guidepost
+(c) internal preview
+(d) internal summary
+(e) thesis statement
+[Solution given in the book: a]
+
+=================== REQUEST r000817 (2 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: Concluding with Power
+Section: Steps of a Conclusion
+
+Learning objectives of this section:
+1. Examine the three steps of an effective conclusion: restatement of the thesis, review of the main points, and concluding device.
+2. Differentiate among Miller’s (1946) ten concluding devices.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Take the last speech you gave in class and rework the speech’s conclusion to reflect the three parts of a conclusion. Now do the same thing with the speech you are currently working on for class.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Think about the speech you are currently working on in class. Write out concluding statements using three of the devices discussed in this chapter. Which of the devices would be most useful for your speech? Why?
+
+=================== REQUEST r000818 (3 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: The Importance of Language
+Section: Oral versus Written Language
+
+Learning objectives of this section:
+1. Understand the importance of language.
+2. Explain the difference between denotative and connotative definitions.
+3. Understand how denotative and connotative definitions can lead to misunderstandings.
+4. Differentiate between oral and written language.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Find a magazine article and examine its language choices. Which uses of language could be misunderstood as a result of a reader’s connotative application of meaning?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Think of a situation in your own life where denotative or connotative meanings led to a conflict. Why do you think you and the other person had different associations of meaning?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Read a short newspaper article. Take that written article and translate it into language that would be orally appropriate. What changes did you make to adjust the newspaper article from written to oral language? Orally present the revised article to a classmate or friend. Were you successful in adapting your language to oral style?
+
+=================== REQUEST r000819 (2 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: The Importance of Language
+Section: Six Elements of Language
+
+Learning objectives of this section:
+1. Understand the six elements of language important for public speakers.
+2. Utilize the six elements of language in your own public speeches.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Find a passage in a specialized book or upper-level textbook that expresses a complex idea. Rewrite the passage so that it is clear and avoids jargon. Test out your explanation by seeing if the message is clear to someone unfamiliar with the topic and by seeing if it is an accurate revision to someone who is very familiar with the topic.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Find a written copy of a speech at least one page in length (Vital Speeches of the Day is an excellent source for this exercise). Summarize the speech accurately and completely in one paragraph. Then reduce your summary to twenty words. How did you go about changing your language for greater economy of word use?
+
+=================== REQUEST r000820 (3 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: Delivering the Speech
+Section: Using Notes Effectively
+
+Learning objectives of this section:
+1. Know how to use notecards to free you from your manuscript.
+2. Know how to use notecards to stay organized while you make audience contact.
+3. Understand how to develop effective notecards for a speech.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Using the introduction to your speech, create a 4 × 6 notecard that includes the grabber, the thesis statement, and the preview. Test it by standing as you would during a speech and using it to guide you.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Answer these questions: Is it absolutely crucial to utter every word on your outline? Are there some words or phrases that are crucially important? How can you use your notecards to focus on the most important ideas?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Select key terms from your speech that you believe will trigger your recall of the sequence of main ideas in your speech. Use them as the basis of your next four notecards. Test the cards by practicing with them to see whether your selected terms are the ones you should use.
+
+=================== REQUEST r000821 (3 exercises) ===================
+Book: Stand Up, Speak Out: The Practice and Ethics of Public Speaking, v. 1.0
+Chapter: Speaking to Entertain
+Section: Special-Occasion Speeches
+
+Learning objectives of this section:
+1. Identify the different types of ceremonial speaking.
+2. Describe the different types of inspirational speaking.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Imagine you’ve been asked to speak before a local civic organization such as the Kiwanis or Rotary Club. Develop a sample speech of introduction that you would like someone to give to introduce you.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+You’ve been asked to roast your favorite celebrity. Develop a two-minute roast.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Develop a speech of commencement for your public speaking class.
+
+=================== REQUEST r000822 (4 exercises) ===================
+Book: Sustainability, Innovation, and Entrepreneurship, v. 1.0
+Chapter: History
+Section: Environmental Issues Become Visible and Regulated
+
+Learning objectives of this section:
+1. Gain an understanding of environmental issues’ historical antecedents.
+2. Identify key events leading to regulatory action.
+3. Understand how those events shaped eventual business actions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How do you think Americans’ experience of abundance, economic growth, and faith in technology influenced perceptions about the environment?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How did these perceptions change over time and why?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Compare your awareness of environmental and health concerns with that of your parents or other adults of your parents’ generation. Name any differences you notice between the generations.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What parallels, if any, do you see between today’s discussions about environmental issues and the history provided here?
+
+=================== REQUEST r000823 (1 exercises) ===================
+Book: Sustainability, Innovation, and Entrepreneurship, v. 1.0
+Chapter: Entrepreneurship and Sustainability Innovation Analysis
+Section: Molecular Thinking
+
+Learning objectives of this section:
+1. Explore systems thinking at the molecular level.
+2. Focus on materials innovation.
+3. Provide examples of green chemistry applications.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Contact your local government and ask about chemical compounds from industrial and commercial activity that end up in the water and air. What are the government’s major concerns? What are the sources of problematic chemicals? What is being done to reduce their release? Go to http://blog.epa.gov/blog/2010/12/17/tri or http://www.epa.gov/tri to read about the Toxic Release Inventory. Search the inventory for evidence of hazardous chemicals used in your area.
+
+=================== REQUEST r000824 (3 exercises) ===================
+Book: Sustainability, Innovation, and Entrepreneurship, v. 1.0
+Chapter: Energy and Climate
+Section: Frito-Lay North America: The Making of a Net-Zero Snack Chip
+
+Learning objectives of this section:
+1. Understand how measurable sustainability goals can drive business decisions.
+2. Explain how projects within a company can contribute to larger changes in corporate culture and sustainability.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+If you are Al Halverson, what considerations are in the forefront of your mind as you consider the net-zero facility decision? If you oppose the idea, what arguments would you garner? If you favor the decision, what is your rationale?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Optional: For the Casa Grande facility, calculate the metric tons of GHG emissions from electricity and natural gas usage for each year from 2002 to 2007. (Pay close attention to units when applying emissions factors.)
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Optional: Project the estimated reduction in GHG emissions and operating cost savings that will result from the proposed net zero project in years 2008–2010. Assume for the purposes of your analysis that all equipment upgrades are made immediately at the start of 2008.
+
+=================== REQUEST r000825 (3 exercises) ===================
+Book: Sustainability, Innovation, and Entrepreneurship, v. 1.0
+Chapter: Energy and Climate
+Section: Calera: Entrepreneurship, Innovation, and Sustainability
+
+Learning objectives of this section:
+1. Give an example of how biomimicry can be used to help solve business problems.
+2. Identify the unique challenges of a sustainability-oriented start-up in a mature and conservative industry.
+3. Analyze how a highly innovative company, still in the research and demonstration stage, will identify early customers and generate revenues to prove the commercial viability of the technology.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Describe each of the following for Calera:
+
+(a) entrepreneur
+(b) opportunity
+(c) product
+(d) concept
+(e) resources
+(f) market
+(g) entry
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What are Calera’s major challenges now? What does the company have to get right in the short run to succeed? Prepare your analysis as a presentation with recommendations.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Name advantages or disadvantages in having the financial backing of Vinod Khosla.
+
+=================== REQUEST r000826 (4 exercises) ===================
+Book: Sustainability, Innovation, and Entrepreneurship, v. 1.0
+Chapter: Clean Products and Health
+Section: Green Supply Chains
+
+Learning objectives of this section:
+1. Learn the definition of a green supply chain.
+2. Understand how integration of green and sustainability knowledge can improve the performance of supply chains.
+3. Define reverse logistics, life cycle assessment, and design for environment in the context of supply chains.
+4. Gain insight into the strategic value of greening your supply chain.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Select a common product and identify the many inputs and stages in its production that were required to deliver it to your hands.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Now analyze ways to “green” that supply chain; try to think of every possible way to apply sustainability concepts to optimize the supply-chain outcomes.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Discuss the barriers you might find in implementing that supply-chain strategy with real suppliers.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Go to the Green Design Institute at Carnegie Mellon University (http://www.eiolca.net) and explore the LCA method.
+
+=================== REQUEST r000827 (3 exercises) ===================
+Book: Sustainability, Innovation, and Entrepreneurship, v. 1.0
+Chapter: Buildings
+Section: Greening Facilities: Hermes Microtech Inc.
+
+Learning objectives of this section:
+1. Compare internal and external impediments to a company’s shift toward a sustainability strategy for a new building design.
+2. Understand how and why decision participants might end up at cross purposes in implementing green building designs.
+3. Identify traits of successful sustainability innovation processes.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What are the major challenges facing Heather Glen?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What obstacles did she confront in the past, and how did those help prepare her for her current task?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What can she do to successfully implement this new project?
+
+=================== REQUEST r000828 (6 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Organic Compounds of Oxygen
+Section: Physical Properties of Alcohols
+
+Learning objectives of this section:
+1. Explain why the boiling points of alcohols are higher than those of ethers and alkanes of similar molar masses.
+2. Explain why alcohols and ethers of four or fewer carbon atoms are soluble in water while comparable alkanes are not soluble.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Concept Review Exercises)
+Why is ethanol more soluble in water than 1-hexanol?
+[Solution given in the book: Ethanol has an OH group and only 2 carbon atoms; 1-hexanol has one OH group for 6 carbon atoms and is thus more like a (nonpolar) hydrocarbon than ethanol is.]
+--- Exercise 2 (placement: in text check; group: Concept Review Exercises)
+Why does 1-butanol have a lower boiling point than 1-hexanol?
+[Solution given in the book: The molar mass of 1-hexanol is greater than that of 1-butanol.]
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following exercises without consulting tables in the text.
+Arrange these alcohols in order of increasing boiling point: ethanol, methanol, and 1-propanol.
+[Solution given in the book: methanol < ethanol < 1-propanol]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following exercises without consulting tables in the text.
+Which has the higher boiling point—butane or 1-propanol?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following exercises without consulting tables in the text.
+Arrange these alcohols in order of increasing solubility in water: 1-butanol, methanol, and 1-octanol.
+[Solution given in the book: 1-octanol < 1-butanol < methanol]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Shared instruction: Answer the following exercises without consulting tables in the text.
+Arrange these compounds in order of increasing solubility in water: 1-butanol, ethanol, and pentane.
+
+=================== REQUEST r000829 (8 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Lipids
+Section: Fats and Oils
+
+Learning objectives of this section:
+1. Explain why fats and oils are referred to as triglycerides.
+2. Explain how the fatty acid composition of the triglycerides determines whether a substance is a fat or oil.
+3. Describe the importance of key reactions of triglycerides, such as hydrolysis, hydrogenation, and oxidation.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Concept Review Exercises)
+What functions does fat serve in the body?
+[Solution given in the book: Fats provide energy for living organisms. They also provide insulation for body organs and transport fat-soluble vitamins.]
+--- Exercise 2 (placement: in text check; group: Concept Review Exercises)
+Which of these triglycerides would you expect to find in higher amounts in oils? In fats? Justify your choice.
+
+[image]
+[Solution given in the book: The triglyceride on the left is expected to be present in higher amounts in fats because it is composed of a greater number of saturated fatty acids. The triglyceride on the right is expected to be present in higher amounts in oils because it is composed of a greater number of unsaturated fatty acids.]
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Draw the structure for each compound.
+
+(a) trimyristin
+(b) a triglyceride likely to be found in peanut oil
+[Solution given in the book: [image]]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Draw the structure for each compound.
+
+(a) tripalmitin
+(b) a triglyceride likely to be found in butter
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Draw structures to write the reaction for the complete hydrogenation of tripalmitolein (see Table 17.1 "Some Common Fatty Acids Found in Natural Fats" for the condensed structure of palmitoleic acid). Name the product formed.
+[Solution given in the book: [image]]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Draw structures to write the reaction for the complete hydrogenation of trilinolein (see Table 17.1 "Some Common Fatty Acids Found in Natural Fats" for the condensed structure of linoleic acid). Name the product formed.
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Draw structures to write the reaction for the hydrolysis of trilaurin in a basic solution (see Table 17.1 "Some Common Fatty Acids Found in Natural Fats" for the condensed structure of lauric acid).
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Draw structures to write the reaction for the hydrolysis of tristearin in a basic solution (see Table 17.1 "Some Common Fatty Acids Found in Natural Fats" for the condensed structure of stearic acid).
+
+=================== REQUEST r000830 (2 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Lipids
+Section: Fats and Oils
+
+Learning objectives of this section:
+1. Explain why fats and oils are referred to as triglycerides.
+2. Explain how the fatty acid composition of the triglycerides determines whether a substance is a fat or oil.
+3. Describe the importance of key reactions of triglycerides, such as hydrolysis, hydrogenation, and oxidation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+(a) What compounds with a disagreeable odor are formed when butter becomes rancid?
+(b) How are these compounds formed?
+(c) How can rancidity be prevented?
+[Solution given in the book: (a) smaller carboxylic acids, such as butyric, caprylic, and capric acids
+(b) These compounds are formed by the hydrolysis of the triglycerides found in butter.
+(c) Rancidity can be prevented by covering the butter (to keep out moisture) and storing it in a refrigerator. (Cold temperatures slow down hydrolysis reactions.)]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+(a) What compound with a disagreeable odor is formed when unsaturated fatty acids react with oxygen in the atmosphere?
+(b) How can this process be prevented?
+
+=================== REQUEST r000831 (8 exercises) ===================
+Book: The Basics of General, Organic, and Biological Chemistry, v. 1.0
+Chapter: Amino Acids, Proteins, and Enzymes
+Section: Enzyme Cofactors and Vitamins
+
+Learning objectives of this section:
+1. Explain why vitamins are necessary in the diet.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Concept Review Exercises)
+What is the difference between a cofactor and a coenzyme?
+[Solution given in the book: A coenzyme is one type of cofactor. Coenzymes are organic molecules required by some enzymes for activity. A cofactor can be either a coenzyme or an inorganic ion.]
+--- Exercise 2 (placement: in text check; group: Concept Review Exercises)
+How are vitamins related to coenzymes?
+[Solution given in the book: Coenzymes are synthesized from vitamins.]
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Identify each vitamin as water soluble or fat soluble.
+
+(a) vitamin D
+(b) vitamin C
+(c) vitamin B_12
+[Solution given in the book: (a) fat soluble
+(b) water soluble
+(c) water soluble]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Identify each vitamin as water soluble or fat soluble.
+
+(a) niacin
+(b) cholecalciferol
+(c) biotin
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+What vitamin is needed to form each coenzyme?
+
+(a) pyridoxal phosphate
+(b) flavin adenine dinucleotide
+(c) coenzyme A
+(d) nicotinamide adenine dinucleotide
+[Solution given in the book: (a) vitamin B_6 or pyridoxine
+(b) vitamin B_2 or riboflavin
+(c) pantothenic acid
+(d) vitamin B_3 or niacin]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+What coenzyme is formed from each vitamin?
+
+(a) niacin
+(b) thiamine
+(c) cyanocobalamin
+(d) pantothenic acid
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+What is the function of each vitamin or coenzyme?
+
+(a) flavin adenine dinucleotide
+(b) vitamin A
+(c) biotin
+[Solution given in the book: (a) needed by enzymes that catalyze oxidation-reduction reactions in which two hydrogen atoms are transferred
+(b) needed for the formation of vision pigments
+(c) needed by enzymes that catalyze carboxylation reactions]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+What is the function of each vitamin or coenzyme?
+
+(a) vitamin K
+(b) pyridoxal phosphate
+(c) tetrahydrofolate

@@ -1,0 +1,30 @@
+{
+ "task": "items",
+ "stage": 2,
+ "date": "2026-12-11",
+ "queue": "data/v0.3/annotation_queue.jsonl.gz",
+ "prepare_command": "04_annotate.py prepare --queue data/v0.3/annotation_queue.jsonl.gz --publisher \"Saylor Academy\" --sample 5000 --max-per-section 100000 --seed 20261210",
+ "units": 5007,
+ "sections": 528,
+ "subjects": 31,
+ "requests": 939,
+ "packets": 43,
+ "per_packet": 120,
+ "coders": {
+  "in-app coder A": "all 5,007 exercises, 43 sessions",
+  "in-app coder B": "732 exercises, 7 sessions (see second_coding/)"
+ },
+ "annotator_model_as_reported_by_coder_sessions": "claude-opus-5-5",
+ "route": "assistant sessions inside the Claude Duet app, one session per packet per coder; not the Messages or Batches API",
+ "sampling_settings": "not set and not visible from inside the app",
+ "codebook": "codebook_used.md (identical to pipeline/codebook_prompt.md at commit a135b3e)",
+ "tokens_reported_by_the_app_for_the_coder_sessions": {
+  "coderA_packets_001_to_012": "about 2,250,000 (per-session figures not kept)",
+  "coderA_packets_013_to_028": 2872355,
+  "coderA_packets_029_to_043": 2794775,
+  "coderB_random_tenth": 918705,
+  "coderB_algebra_addon": 360893,
+  "total": "about 9,200,000, roughly eight times stage 1"
+ },
+ "overlap_with_stage_1": "38 of the 240 stage 1 validation exercises fall in this sample and were coded again here by a new coder A session"
+}

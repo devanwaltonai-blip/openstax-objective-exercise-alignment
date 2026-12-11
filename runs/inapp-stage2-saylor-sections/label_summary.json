@@ -1,0 +1,833 @@
+{
+ "n": 5007,
+ "bloom": {
+  "apply": 3166,
+  "understand": 959,
+  "remember": 439,
+  "evaluate": 241,
+  "analyze": 127,
+  "create": 75
+ },
+ "knowledge": {
+  "procedural": 3107,
+  "conceptual": 1430,
+  "factual": 407,
+  "metacognitive": 63
+ },
+ "format": {
+  "numeric_or_symbolic": 2277,
+  "short_text": 1483,
+  "graph_or_diagram": 474,
+  "extended_text": 309,
+  "other": 257,
+  "multiple_choice": 118,
+  "fill_in_blank": 41,
+  "proof_or_derivation": 22,
+  "true_false": 18,
+  "matching": 7,
+  "code": 1
+ },
+ "alignment": {
+  "direct": 3482,
+  "partial": 1272,
+  "none": 253
+ },
+ "confidence": {
+  "high": 3036,
+  "medium": 1771,
+  "low": 200
+ },
+ "needs_missing_material": {
+  "False": 4451,
+  "True": 556
+ },
+ "n_objectives_listed": {
+  "0": 253,
+  "1": 3839,
+  "2": 865,
+  "3": 42,
+  "4": 6,
+  "5": 2
+ },
+ "by_subject": {
+  "US history": {
+   "n": 89,
+   "bloom": {
+    "understand": 51,
+    "evaluate": 20,
+    "analyze": 18
+   },
+   "alignment": {
+    "direct": 45,
+    "partial": 40,
+    "none": 4
+   },
+   "missing_material": 0,
+   "low_confidence": 2
+  },
+  "accounting": {
+   "n": 123,
+   "bloom": {
+    "apply": 45,
+    "remember": 42,
+    "understand": 33,
+    "evaluate": 2,
+    "analyze": 1
+   },
+   "alignment": {
+    "none": 71,
+    "partial": 31,
+    "direct": 21
+   },
+   "missing_material": 43,
+   "low_confidence": 26
+  },
+  "algebra and precalculus": {
+   "n": 2237,
+   "bloom": {
+    "apply": 2172,
+    "understand": 55,
+    "create": 4,
+    "analyze": 3,
+    "evaluate": 2,
+    "remember": 1
+   },
+   "alignment": {
+    "direct": 1938,
+    "partial": 271,
+    "none": 28
+   },
+   "missing_material": 25,
+   "low_confidence": 8
+  },
+  "business": {
+   "n": 53,
+   "bloom": {
+    "understand": 21,
+    "evaluate": 19,
+    "apply": 6,
+    "remember": 3,
+    "analyze": 2,
+    "create": 2
+   },
+   "alignment": {
+    "partial": 21,
+    "direct": 19,
+    "none": 13
+   },
+   "missing_material": 31,
+   "low_confidence": 7
+  },
+  "business communication": {
+   "n": 57,
+   "bloom": {
+    "understand": 24,
+    "create": 9,
+    "evaluate": 9,
+    "apply": 6,
+    "analyze": 5,
+    "remember": 4
+   },
+   "alignment": {
+    "direct": 27,
+    "partial": 22,
+    "none": 8
+   },
+   "missing_material": 0,
+   "low_confidence": 9
+  },
+  "business ethics": {
+   "n": 160,
+   "bloom": {
+    "understand": 56,
+    "evaluate": 50,
+    "create": 19,
+    "apply": 13,
+    "analyze": 12,
+    "remember": 10
+   },
+   "alignment": {
+    "partial": 85,
+    "direct": 75
+   },
+   "missing_material": 61,
+   "low_confidence": 21
+  },
+  "business law": {
+   "n": 107,
+   "bloom": {
+    "understand": 43,
+    "apply": 29,
+    "remember": 21,
+    "evaluate": 8,
+    "analyze": 6
+   },
+   "alignment": {
+    "direct": 66,
+    "partial": 33,
+    "none": 8
+   },
+   "missing_material": 45,
+   "low_confidence": 11
+  },
+  "career planning": {
+   "n": 55,
+   "bloom": {
+    "apply": 34,
+    "understand": 10,
+    "evaluate": 6,
+    "analyze": 3,
+    "remember": 2
+   },
+   "alignment": {
+    "direct": 37,
+    "partial": 17,
+    "none": 1
+   },
+   "missing_material": 0,
+   "low_confidence": 10
+  },
+  "chemistry": {
+   "n": 263,
+   "bloom": {
+    "apply": 170,
+    "understand": 61,
+    "remember": 27,
+    "analyze": 5
+   },
+   "alignment": {
+    "direct": 170,
+    "partial": 77,
+    "none": 16
+   },
+   "missing_material": 28,
+   "low_confidence": 3
+  },
+  "college success": {
+   "n": 72,
+   "bloom": {
+    "remember": 36,
+    "understand": 27,
+    "apply": 7,
+    "evaluate": 2
+   },
+   "alignment": {
+    "partial": 46,
+    "direct": 23,
+    "none": 3
+   },
+   "missing_material": 2,
+   "low_confidence": 1
+  },
+  "communication": {
+   "n": 76,
+   "bloom": {
+    "understand": 35,
+    "apply": 12,
+    "evaluate": 10,
+    "analyze": 9,
+    "create": 7,
+    "remember": 3
+   },
+   "alignment": {
+    "partial": 28,
+    "direct": 25,
+    "none": 23
+   },
+   "missing_material": 8,
+   "low_confidence": 3
+  },
+  "criminal law": {
+   "n": 55,
+   "bloom": {
+    "understand": 34,
+    "apply": 11,
+    "evaluate": 8,
+    "remember": 2
+   },
+   "alignment": {
+    "partial": 38,
+    "direct": 17
+   },
+   "missing_material": 33,
+   "low_confidence": 2
+  },
+  "economics": {
+   "n": 34,
+   "bloom": {
+    "apply": 16,
+    "understand": 13,
+    "remember": 3,
+    "evaluate": 1,
+    "analyze": 1
+   },
+   "alignment": {
+    "direct": 22,
+    "partial": 11,
+    "none": 1
+   },
+   "missing_material": 2,
+   "low_confidence": 3
+  },
+  "entrepreneurship": {
+   "n": 38,
+   "bloom": {
+    "understand": 15,
+    "analyze": 7,
+    "create": 7,
+    "evaluate": 6,
+    "apply": 3
+   },
+   "alignment": {
+    "partial": 27,
+    "direct": 9,
+    "none": 2
+   },
+   "missing_material": 17,
+   "low_confidence": 9
+  },
+  "finance": {
+   "n": 62,
+   "bloom": {
+    "understand": 27,
+    "remember": 16,
+    "apply": 9,
+    "analyze": 6,
+    "evaluate": 4
+   },
+   "alignment": {
+    "direct": 40,
+    "partial": 19,
+    "none": 3
+   },
+   "missing_material": 15,
+   "low_confidence": 4
+  },
+  "geographic information systems": {
+   "n": 34,
+   "bloom": {
+    "apply": 12,
+    "understand": 9,
+    "evaluate": 6,
+    "analyze": 4,
+    "create": 2,
+    "remember": 1
+   },
+   "alignment": {
+    "direct": 21,
+    "partial": 13
+   },
+   "missing_material": 1,
+   "low_confidence": 5
+  },
+  "geography": {
+   "n": 191,
+   "bloom": {
+    "understand": 99,
+    "remember": 88,
+    "apply": 3,
+    "analyze": 1
+   },
+   "alignment": {
+    "partial": 90,
+    "direct": 83,
+    "none": 18
+   },
+   "missing_material": 1,
+   "low_confidence": 5
+  },
+  "information systems": {
+   "n": 106,
+   "bloom": {
+    "understand": 45,
+    "remember": 33,
+    "evaluate": 16,
+    "analyze": 7,
+    "apply": 5
+   },
+   "alignment": {
+    "partial": 62,
+    "direct": 41,
+    "none": 3
+   },
+   "missing_material": 0,
+   "low_confidence": 6
+  },
+  "international business": {
+   "n": 54,
+   "bloom": {
+    "remember": 19,
+    "understand": 17,
+    "evaluate": 10,
+    "analyze": 6,
+    "apply": 1,
+    "create": 1
+   },
+   "alignment": {
+    "direct": 29,
+    "partial": 23,
+    "none": 2
+   },
+   "missing_material": 10,
+   "low_confidence": 4
+  },
+  "literature": {
+   "n": 87,
+   "bloom": {
+    "understand": 34,
+    "analyze": 15,
+    "remember": 14,
+    "evaluate": 11,
+    "apply": 10,
+    "create": 3
+   },
+   "alignment": {
+    "partial": 46,
+    "direct": 26,
+    "none": 15
+   },
+   "missing_material": 33,
+   "low_confidence": 31
+  },
+  "management": {
+   "n": 48,
+   "bloom": {
+    "understand": 17,
+    "remember": 13,
+    "evaluate": 10,
+    "apply": 6,
+    "create": 1,
+    "analyze": 1
+   },
+   "alignment": {
+    "partial": 25,
+    "direct": 21,
+    "none": 2
+   },
+   "missing_material": 4,
+   "low_confidence": 3
+  },
+  "marketing": {
+   "n": 66,
+   "bloom": {
+    "understand": 31,
+    "apply": 14,
+    "remember": 11,
+    "evaluate": 5,
+    "create": 5
+   },
+   "alignment": {
+    "direct": 42,
+    "partial": 23,
+    "none": 1
+   },
+   "missing_material": 5,
+   "low_confidence": 4
+  },
+  "music": {
+   "n": 47,
+   "bloom": {
+    "apply": 39,
+    "remember": 7,
+    "understand": 1
+   },
+   "alignment": {
+    "direct": 37,
+    "partial": 9,
+    "none": 1
+   },
+   "missing_material": 21,
+   "low_confidence": 1
+  },
+  "nutrition": {
+   "n": 51,
+   "bloom": {
+    "understand": 23,
+    "apply": 12,
+    "evaluate": 8,
+    "create": 7,
+    "remember": 1
+   },
+   "alignment": {
+    "direct": 28,
+    "partial": 18,
+    "none": 5
+   },
+   "missing_material": 12,
+   "low_confidence": 2
+  },
+  "political science": {
+   "n": 45,
+   "bloom": {
+    "understand": 40,
+    "evaluate": 3,
+    "apply": 1,
+    "remember": 1
+   },
+   "alignment": {
+    "direct": 31,
+    "partial": 13,
+    "none": 1
+   },
+   "missing_material": 0,
+   "low_confidence": 7
+  },
+  "project management": {
+   "n": 103,
+   "bloom": {
+    "understand": 43,
+    "remember": 42,
+    "apply": 10,
+    "evaluate": 5,
+    "analyze": 3
+   },
+   "alignment": {
+    "direct": 53,
+    "partial": 46,
+    "none": 4
+   },
+   "missing_material": 0,
+   "low_confidence": 2
+  },
+  "psychology": {
+   "n": 39,
+   "bloom": {
+    "understand": 27,
+    "apply": 6,
+    "evaluate": 3,
+    "remember": 1,
+    "create": 1,
+    "analyze": 1
+   },
+   "alignment": {
+    "partial": 23,
+    "direct": 15,
+    "none": 1
+   },
+   "missing_material": 2,
+   "low_confidence": 5
+  },
+  "sociology": {
+   "n": 31,
+   "bloom": {
+    "evaluate": 14,
+    "understand": 11,
+    "apply": 3,
+    "remember": 2,
+    "analyze": 1
+   },
+   "alignment": {
+    "partial": 23,
+    "direct": 5,
+    "none": 3
+   },
+   "missing_material": 2,
+   "low_confidence": 5
+  },
+  "statistics": {
+   "n": 437,
+   "bloom": {
+    "apply": 387,
+    "understand": 39,
+    "remember": 6,
+    "analyze": 4,
+    "create": 1
+   },
+   "alignment": {
+    "direct": 374,
+    "partial": 55,
+    "none": 8
+   },
+   "missing_material": 93,
+   "low_confidence": 0
+  },
+  "workplace software": {
+   "n": 137,
+   "bloom": {
+    "apply": 95,
+    "remember": 30,
+    "understand": 11,
+    "analyze": 1
+   },
+   "alignment": {
+    "direct": 101,
+    "partial": 29,
+    "none": 7
+   },
+   "missing_material": 60,
+   "low_confidence": 0
+  },
+  "writing": {
+   "n": 50,
+   "bloom": {
+    "apply": 29,
+    "understand": 7,
+    "create": 6,
+    "analyze": 5,
+    "evaluate": 3
+   },
+   "alignment": {
+    "direct": 41,
+    "partial": 8,
+    "none": 1
+   },
+   "missing_material": 2,
+   "low_confidence": 1
+  }
+ },
+ "by_role": {
+  "chapter_review": {
+   "n": 805,
+   "bloom": {
+    "apply": 761,
+    "understand": 23,
+    "remember": 13,
+    "evaluate": 7,
+    "analyze": 1
+   }
+  },
+  "end_of_chapter_practice": {
+   "n": 566,
+   "bloom": {
+    "apply": 230,
+    "understand": 142,
+    "evaluate": 87,
+    "remember": 45,
+    "analyze": 34,
+    "create": 28
+   }
+  },
+  "other": {
+   "n": 51,
+   "bloom": {
+    "understand": 28,
+    "evaluate": 7,
+    "apply": 6,
+    "remember": 6,
+    "analyze": 3,
+    "create": 1
+   }
+  },
+  "end_of_section_practice": {
+   "n": 3225,
+   "bloom": {
+    "apply": 1921,
+    "understand": 709,
+    "remember": 344,
+    "evaluate": 132,
+    "analyze": 80,
+    "create": 39
+   }
+  },
+  "worked_example": {
+   "n": 206,
+   "bloom": {
+    "apply": 199,
+    "understand": 7
+   }
+  },
+  "in_text_check": {
+   "n": 154,
+   "bloom": {
+    "understand": 50,
+    "apply": 49,
+    "remember": 31,
+    "analyze": 9,
+    "evaluate": 8,
+    "create": 7
+   }
+  }
+ },
+ "recode": {
+  "n": 502,
+  "subjects": 29,
+  "all_six_fields_identical": 279,
+  "needs_missing_material_agree": 449,
+  "missing_a": 121,
+  "missing_b": 96,
+  "identical_notes": 7,
+  "by_subject_bloom_agreement": {
+   "US history": [
+    9,
+    0.889
+   ],
+   "accounting": [
+    6,
+    1.0
+   ],
+   "business": [
+    6,
+    0.5
+   ],
+   "business communication": [
+    22,
+    1.0
+   ],
+   "business ethics": [
+    33,
+    0.697
+   ],
+   "business law": [
+    37,
+    0.838
+   ],
+   "career planning": [
+    7,
+    0.857
+   ],
+   "chemistry": [
+    50,
+    0.98
+   ],
+   "college success": [
+    10,
+    0.9
+   ],
+   "communication": [
+    24,
+    0.917
+   ],
+   "criminal law": [
+    10,
+    1.0
+   ],
+   "economics": [
+    4,
+    1.0
+   ],
+   "entrepreneurship": [
+    7,
+    0.571
+   ],
+   "finance": [
+    8,
+    1.0
+   ],
+   "geographic information systems": [
+    2,
+    1.0
+   ],
+   "geography": [
+    22,
+    0.818
+   ],
+   "information systems": [
+    38,
+    0.842
+   ],
+   "international business": [
+    13,
+    1.0
+   ],
+   "literature": [
+    27,
+    0.815
+   ],
+   "management": [
+    7,
+    1.0
+   ],
+   "marketing": [
+    4,
+    1.0
+   ],
+   "music": [
+    6,
+    1.0
+   ],
+   "nutrition": [
+    12,
+    0.833
+   ],
+   "project management": [
+    19,
+    0.895
+   ],
+   "psychology": [
+    9,
+    0.889
+   ],
+   "sociology": [
+    13,
+    1.0
+   ],
+   "statistics": [
+    24,
+    1.0
+   ],
+   "workplace software": [
+    67,
+    0.985
+   ],
+   "writing": [
+    6,
+    1.0
+   ]
+  }
+ },
+ "overlap_with_stage1": {
+  "n": 38,
+  "bloom": 0.868,
+  "knowledge": 0.921,
+  "format": 0.974,
+  "alignment": 0.816
+ },
+ "most_common_label_tuple_share_by_subject": {
+  "US history": 0.258,
+  "accounting": 0.203,
+  "algebra and precalculus": 0.667,
+  "business": 0.132,
+  "business communication": 0.105,
+  "business ethics": 0.206,
+  "business law": 0.215,
+  "career planning": 0.309,
+  "chemistry": 0.422,
+  "college success": 0.194,
+  "communication": 0.158,
+  "criminal law": 0.509,
+  "economics": 0.206,
+  "entrepreneurship": 0.158,
+  "finance": 0.242,
+  "geographic information systems": 0.176,
+  "geography": 0.288,
+  "information systems": 0.198,
+  "international business": 0.241,
+  "literature": 0.103,
+  "management": 0.167,
+  "marketing": 0.258,
+  "music": 0.298,
+  "nutrition": 0.235,
+  "political science": 0.644,
+  "project management": 0.184,
+  "psychology": 0.308,
+  "sociology": 0.419,
+  "statistics": 0.634,
+  "workplace software": 0.533,
+  "writing": 0.16
+ },
+ "bloom_share_weighted_to_saylor_core_by_section_weight": {
+  "apply": 0.529,
+  "understand": 0.254,
+  "remember": 0.111,
+  "evaluate": 0.06,
+  "analyze": 0.029,
+  "create": 0.017
+ },
+ "bloom_share_unweighted": {
+  "apply": 0.632,
+  "understand": 0.192,
+  "remember": 0.088,
+  "evaluate": 0.048,
+  "analyze": 0.025,
+  "create": 0.015
+ },
+ "bloom_share_without_algebra_and_precalculus": {
+  "n": 2770,
+  "apply": 0.359,
+  "understand": 0.326,
+  "remember": 0.158,
+  "evaluate": 0.086,
+  "analyze": 0.045,
+  "create": 0.026
+ }
+}

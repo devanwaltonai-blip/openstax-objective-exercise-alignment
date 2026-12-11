@@ -1,0 +1,568 @@
+PACKET p001.txt: 25 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000000 (7 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: Western Expansion, the New South, and Industrial America, 1870–1890
+Section: Winning and Losing the West
+
+Learning objectives of this section:
+1. Explain the importance of homesteading and railroads in Western history. Describe the importance of cattle drives and barbed wire to the development of agriculture and ranching.
+2. Compare the experiences of racial and ethnic minorities in the North and West to the challenges faced by African Americans in the South. How were the strategies used by each of these groups related? Why did whites in these regions discriminate against ethnic and racial minorities while remaining critical of white Southerners for limiting the freedoms of former slaves?
+3. Identify the various strategies used by suffragists during the 1870s and 1880s. Analyze the arguments and strategies of leading women’s rights advocates. Analyze the reasons that some women sought to work within nineteenth-century notions about gender while others were more radical and sought to overturn these notions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+How did the actions of the federal government affect Western expansion? Summarize the history of Western expansion between 1865 and 1890, with an emphasis on the experience of ordinary Americans from diverse backgrounds. Is the story of Western expansion the story of progress or the story of exploitation? Is it a story of individual or collective action? What are the enduring lessons of the West? Has the story of the West been manipulated or distorted in ways that might distract from these lessons?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+Summarize the importance of homesteaders, railroads, cattle drive, and mining within the context of Western history. How did these economic activities shape life in the West and the rest of the nation?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+Why might the mythic West emphasize cowboys and conflict instead of the importance of federal policy and the action of ordinary families? In what ways did the creation of the mythic Old West distort the actual history of the West?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+In what ways did the challenges of the West reflect the class struggles between the wealthy and the poor in urban America? In what ways might the West been more egalitarian?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+Summarize the struggle for women’s suffrage in the West and the rest of the nation from Reconstruction through the 1880s. Why might women’s suffrage have been more successful in the West, and what might this suggest about women’s roles within the West itself?
+--- Exercise 6 (placement: end of section practice; group: Review and Critical Thinking)
+How does the exodus demonstrate Northern sentiment regarding Reconstruction? In what ways does the exodus demonstrate black agency? What were the challenges black migrants faced as they moved to the West?
+--- Exercise 7 (placement: end of section practice; group: Review and Critical Thinking)
+The Compromise of 1877 is typically cited as the end of Reconstruction. Might the exodus of 1879–1880 better represent the end of Reconstruction, or does it demonstrate that even Northern whites were never sincere in their expressed concern for the welfare of former slaves?
+
+=================== REQUEST r000001 (4 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: Populism and Imperialism, 1890–1900
+Section: Immigration, Ethnicity, and the “Nadir of Race Relations”
+
+Learning objectives of this section:
+1. Explain who the “new immigrants” were and why many Americans opposed their arrival in the United States. Describe the actions that were aimed at trying to limit migration from Central and Southern Europe during the 1890s.
+2. Explain what historians mean when they refer to the 1890s as “the nadir of race relations.” List the kinds of evidence that might support this conclusion, as well as ideas and examples that show race relations were no worse, or were even better, than during Reconstruction and the 1880s.
+3. Describe the ways that African Americans defended their rights and strengthened their communities during the 1890s. At the same time, explain the significance of lynching on those efforts. Analyze the meaning of lynching and Jim Crow, and describe the ways black Americans faced such injustice.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+How were the “new” immigrants different from previous groups who came to America, and why did nativists oppose their arrival? What kinds of strategies did nativists propose?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+Why would some politicians seek to require literacy tests for immigrants, while others would oppose such restrictions? How does the immigration debate of the 1890s compare to that of the present day?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+How did literacy tests and poll taxes affect Southern politics? What was the impact of the white-only primary? What were obstacles did African Americans who sought to exercise their constitutional right to vote face in the South in the 1890s?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+In what ways might the late nineteenth century be the nadir of race relations? In what ways might it be considered an era of progress? What was the intent of Jim Crow laws, and how did African Americans confront these laws during this era? Explain your answer using historical examples.
+
+=================== REQUEST r000002 (5 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: From Populism to the Progressive Era, 1900–1912
+Section: National Politics during the Progressive Era
+
+Learning objectives of this section:
+1. Explain the importance of national Progressive political leaders such as Teddy Roosevelt. Describe Roosevelt’s philosophy about the role of the federal government at home and abroad.
+2. Describe the way the federal government sought to resolve conflicts between labor and management and prevent monopolies during the Progressive Era. Explain how this strategy compares to the ways government dealt with trusts and labor disputes in the past.
+3. Summarize the presidential election of 1912. Explain the reasons for Wilson’s victory and the role Roosevelt played as a third-party candidate. Also, explain why nearly a million voters supported the candidacy of Eugene Debs. Explain the ideas and goals of the Socialist Party and how they compared to those of the Progressives.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+How did Roosevelt emerge as the leading political figure of the early 1900s? How do his political views change over time and influence US history?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+What were the major laws and decisions affecting corporations during these years? How do they reflect changing views about the role of government?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+Describe the ways that Taft and Roosevelt sought to preserve natural resources. In what ways was the conservation movement of the early 1900s similar to and different from later environmental movements?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+Was the United States an imperialist nation during these years? Identify US objectives in Latin America and provide examples of the impact the United States had upon various Latin American nations in the early 1900s.
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+What was the significance of the election of 1912? How did Wilson capture the presidency in a landslide without winning a majority of the popular vote?
+
+=================== REQUEST r000003 (5 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: From Populism to the Progressive Era, 1900–1912
+Section: The Progressives
+
+Learning objectives of this section:
+1. Identify the various methods used by Progressive reformers and list the various issues they supported. Describe the perspectives and ideas that united the Progressives, and evaluate their effectiveness in promoting the reforms they supported.
+2. Summarize the campaigns for Prohibition, public education, and other leading Progressive reforms. Describe Progressive efforts to promote more efficient and responsive government at the local and national levels.
+3. Describe the ways that Progressives sought to protect children and end child labor. Explain the obstacles they faced, and evaluate the effectiveness of their strategies.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+Who were the Muckrakers? Why would a Progressive leader such as Teddy Roosevelt offer both praise and criticism for the Muckrakers?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+How did Progressive reformers influence the political culture of the 1900s? How effective were they in promoting their ideas?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+Did women have a unique role within the Progressive movement, or were their efforts and contributions similar to those of men? What can we learn about the Progressive movement by considering the history of the early 1900s from the perspective of various women?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+Summarize the efforts of Progressives in passing child labor laws. What can one learn about the political environment of the early 1900s and prevailing notions about the role of government from these campaigns?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+Why were new laws permitting citizens to directly submit legislation through referendum and the initiative important? What was “municipal socialism,” and why did it attract so many supporters who opposed socialism in general?
+
+=================== REQUEST r000004 (5 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: From Populism to the Progressive Era, 1900–1912
+Section: Radicalism and the Limits of Egalitarian Reform
+
+Learning objectives of this section:
+1. Describe the ways that women were affected by the Progressive Movement. Explain how women advanced the struggle for women’s rights during this era and what challenges they had to overcome.
+2. Evaluate the Progressive Era in terms of race relations. Summarize the difference of perspective between Booker T. Washington and W. E. B. Du Bois within the context of race relations at the turn of the century.
+3. Explain how immigration shifted at the turn of the century. Explain why this shift led to stronger opposition among nativists. Describe the obstacles new immigrants to the United States faced and the way immigrants sought to meet these challenges.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+How did women challenge views about gender during the early years of the Progressive Era? Summarize the fight for women’s suffrage between 1900 and 1912.
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+What were the perspectives of Booker T. Washington and W. E. B. Du Bois? What might account for their difference of perspective? How did these two views conflict and complement each other?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+How did African Americans confront Jim Crow during the early 1900s? If you were to write a book on the Civil Rights Movement, would you include these early years or focus exclusively on the period after World War II?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+Summarize the experiences of Mexican and Asian immigrants during this era. Why do you think federal policies regarding migration were different for these groups?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+Compare the discrimination faced by Jews and other “new immigrants” from central and southern Europe to other groups of Americans. How might have the creation of “whiteness” as a racial category mediated these prejudices in later decades?
+
+=================== REQUEST r000005 (5 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: Roaring Twenties to the Great Depression, 1920–1932
+Section: Prosperity and Its Limits
+
+Learning objectives of this section:
+1. Summarize the major issues of the Harding administration. Explain why Harding was able to enjoy considerable public support during his lifetime but would later be regarded by many as one of the least effective presidents in US history.
+2. Explain the ways that industry and labor changed in the 1920s. Explain why union membership declined even as the nation experienced an increase in the number of jobs.
+3. Describe the growth of the consumer culture during the 1920s. Explain how consumerism affected the United States during this decade.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+How does the Sheppard-Towner Act reflect the political environment of the 1920s and government expectations at that time? Why might the AMA choose to oppose such measures, and why would this organization present social welfare programs for women and children as analogous to Socialism?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+Ford became infamous for his negative views of the working class. Why might someone with such views voluntarily pay such high wages?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+Why did labor union membership decline during the 1920s? What were the arguments for and against union membership during this era?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+How did the emerging field of marketing affect the United States during the 1920s? What were the goals of marketers, and how were their tactics different from the ways goods were promoted in previous generations?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+How did baseball reflect American life and culture during the 1920s? How do the Negro Leagues and the experiences of racial and ethnic minorities in sport demonstrate the opportunities and challenges faced by nonwhites at this time?
+
+=================== REQUEST r000006 (5 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: Roaring Twenties to the Great Depression, 1920–1932
+Section: Popular Culture and a Renaissance in Harlem
+
+Learning objectives of this section:
+1. Explain the ways that popular culture influenced ideas about gender and the lives of young women during the 1920s. Also describe the way culture, religion, and science intersected during these years.
+2. Evaluate the ways that the rise of the Garvey Movement and the Harlem Renaissance reflected African American culture and life.
+3. Describe the popular culture of the 1920s. Analyze the impact of consumerism upon this culture, and describe the ways the United States was becoming more secular.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+Explain the ways that college life reflected the cultural changes of the 1920s. In what ways were the 1920s a more liberal decade, and in what ways was the decade more conservative?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+What was the significance of the Scopes trial? How does the trial reflect the cultural divides of US life in the 1920s?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+What was the Harlem Renaissance? How was the message of black America as expressed by artists and writers in the 1920s relevant to all Americans? Why might few history surveys written prior to the 1970s include any mention of the Harlem Renaissance?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+What was the significance of the work of historian Carter G. Woodson? Might his argument about the danger of miseducation be applied to other fields of inquiry?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+What was new about the “new woman” of the 1920s? In what ways did life for American women change during this decade?
+
+=================== REQUEST r000007 (5 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: Roaring Twenties to the Great Depression, 1920–1932
+Section: The Crash: From Decadence to Depression
+
+Learning objectives of this section:
+1. Explain the various causes of the Great Depression. Analyze the reasons for the stock market’s decline, the banking crisis, and the decline of consumer demand.
+2. Evaluate the response of the Hoover administration to the growing economic turmoil of the early 1930s. Explain how customs of limited government restrained this response, while at the same time exploring the ways that Hoover sought to expand the role of government to meet the crisis in new ways.
+3. Summarize the issues of the election of 1932. Explain how Roosevelt was able to win by a landslide while previous Democrats had been defeated by Republicans by equally large margins in previous elections.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+How did speculation and debt lead to the stock market crash? Did the stock market crash cause the Great Depression? If you believe it did, why would the market partially recover in 1930?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+Explain the role of the stock market, banking, international affairs, and declining consumer demand in causing the Great Depression.
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+Most Americans were angered by the Hoover administration and blamed the president for the state of the economy by the time of the 1932 election. Was this criticism fair? Answer this question in context of both the causes of the Depression and the traditions of limited government up to this time.
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+Did Roosevelt unite the various competing factions of the Democratic Party in 1932, or was his landslide more a reflection of another factor?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+Socialists argued that the Depression revealed the true nature of Capitalism and its insatiable drive for maximizing profit that led to instability. What do you think? Did the Great Depression show the need for government intervention to prevent the downfall of the Capitalist system?
+
+=================== REQUEST r000008 (6 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: The New Deal and Origins of World War II, 1932–1939
+Section: The First New Deal, 1933–1935
+
+Learning objectives of this section:
+1. Explain how President Roosevelt stabilized the banking sector. Identify the changes to the banking and investment industry that occurred between 1933 and 1935.
+2. Summarize each of the leading New Deal agencies that were created in the first years of the New Deal. Explain how the role of the federal government changed between 1933 and 1935, using these programs as examples.
+3. Analyze the federal government’s attempts to create a more ordered economy through the National Recovery Administration. Explain how the government sought to mitigate conflicts between industry and labor, as well as the reasons why the Supreme Court declared the NRA to be unconstitutional.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+How did Roosevelt stabilize the banking system? What were the positive and negative consequences of the federal government’s much more active role in the economy?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+Briefly summarize each of the major New Deal programs. In what ways were these programs related? Might any of these programs conflicted with other New Deal initiatives?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+In what ways did politics—both local and national—influence the direction of the New Deal?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+How did the New Deal seek to develop the West and South? What were the leading crises of these two regions, and how were they similar and different from one another? What was the long-term consequence of the New Deal for the South and the West?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+Roosevelt had once agreed with the internationalist perspective of fellow Democrat Woodrow Wilson, who had hoped the United States would take a leading role in the League of Nations. What might have led to the change of perspective a decade later?
+--- Exercise 6 (placement: end of section practice; group: Review and Critical Thinking)
+What was the Good Neighbor Policy? Do you think Roosevelt’s commitment to Latin American autonomy was influenced by a desire to reduce the cost of US commitments and investment overseas?
+
+=================== REQUEST r000009 (5 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: America and World War II, 1941–1945
+Section: Pearl Harbor and the Arsenal of Democracy
+
+Learning objectives of this section:
+1. Explain why Japan took the calculated risk of attacking the US Pacific Fleet at Pearl Harbor. Summarize their tactical and strategic thinking, and evaluate what other options the Japanese military might have considered.
+2. Detail the transition from civilian to military production. Explain the federal government’s role in managing the economy and the lasting changes that wartime mobilization brought to US society.
+3. Describe how the United States financed the war effort. Explain the importance of civilian opinion regarding the war and the role of the general public in making the transition from peacetime to war.
+4. Explain how the United States was able to create a large army and navy within a year of the attack against Pearl Harbor. Describe how the emergency of war challenged prevailing notions of race, gender, and sexual orientation, as well as how these notions affected wartime mobilization.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+Why did Japanese leaders decide to attack Pearl Harbor? What did they hope to gain? Did they believe the United States would respond, and if so, why were they willing to take this risk?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+Some might argue that the governmental control of the economy Friedrich Hayek warned about in The Road to Serfdom typified not only a Socialist state but also the powerful central government of the United States during World War II. What do you think? Were the federal government’s efforts to direct the economy and wartime production similar to Socialism? If so, why did the United States not become a Socialist nation? Or, do you believe that the growth of the government in World War II put the United States on the road to Socialism Hayek warned of?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+How did gender affect the nation’s industry and military as it mobilized for war? What were the expectations of men and women at this time, and how might the war have challenged the gendered differences of those expectations?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+How significant was the labor of real-life “Rosie the Riveters” during World War II? Do you think the greater significance is the total material output of these laborers or the way these women challenged prevailing notions of gender? Could the United States have won the war without an increase in female laborers?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+The military would not authorize homosexual service in the military until the twenty-first century. Why might so many homosexual service members have been tolerated by the military during World War II? What might account for the lack of concern regarding this issue among military leaders and the general public?
+
+=================== REQUEST r000010 (4 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: America and World War II, 1941–1945
+Section: Double V: Freedom Abroad, Freedom at Home
+
+Learning objectives of this section:
+1. Detail the reasons for the creation of women’s service units within the military and the unique history of these organizations. Explain how these units reflect America’s notion of gender at the time and how women’s service in the military challenged those assumptions.
+2. Explain how Native Americans, Asian Americans, Japanese Americans, and Mexican Americans served their nation despite the discrimination they faced. Compare the experience of these groups to that of African Americans.
+3. Compare the experiences of African Americans in the military during World War II to the efforts of black leaders to promote racial equality in the United States. Explain the connection between black military service, the Double-V campaign, and civil rights activism in the twentieth century.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+It has been said that armies usually reflect the societies they defend. Was the military a progressive organization in terms of race, ethnicity, and gender, or did it simply mirror the larger society? How did the personnel demands of the military influence the experiences of women, homosexuals, and minorities?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+In what ways might World War II be viewed as the origin of the civil rights movement? How did various racial and ethnic groups attempt to connect wartime service and the rhetoric of US leaders to their fight for equal rights?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+Explain the reasons why the US government chose to intern Japanese Americans. Review the government’s handling of the issue of “enemy aliens” in Hawaii and the West Coast and how it affected the war.
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+Referring to the way that wartime demand led many US companies to hire black women for the first time, one African American woman responded to a question about the meaning of the war by saying that “Hitler was the one that got us out of white folks’ kitchens.” How does this oral history source explain the importance of the war to black economic mobility? What else does this quote tell us about the importance of job opportunities for black women beyond domestic service?
+
+=================== REQUEST r000011 (4 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: The Cold War at Home and Abroad, 1945–1953
+Section: Postwar Europe, Asia, and the Middle East
+
+Learning objectives of this section:
+1. Explain the origins of the Cold War in terms of diplomatic, political, and military history.
+2. Using examples from Europe, Asia, and the Middle East, explain how the Cold War affected global history in the years following World War II.
+3. Describe the creation of the United Nations and outline its organizational structure.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+What were the causes of the Cold War? To what degree were the interests of the United States and Soviet Union incompatible? Could the Cold War have been avoided? If so, how?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+What motivated the United States to establish the Marshall Plan? Why might Stalin have insisted that Eastern European nations reject US aid?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+What was the immediate and the long-term impact of covert CIA operations around the globe?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+The shah of Iran embraced the West, while King Saud sought to spread puritanical Islam and Sharia law. Why would the United States form alliances with both of these leaders? What motivated them to form alliances with the United States?
+
+=================== REQUEST r000012 (3 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: The Cold War at Home and Abroad, 1945–1953
+Section: Red Scares, Lavender Scares, and the Quest for Equality during the Early Cold War
+
+Learning objectives of this section:
+1. Explain how the development of atomic weapons affected the relationship between America and the Soviet Union. Examine the ways that the military and diplomatic concerns about nuclear proliferation affected US culture and society.
+2. Describe the Red Scare and the Lavender Scare in the context of the Cold War. Explain why the government feared that leftists and homosexuals threatened the security of the nation. Finally, explain the impact of the Lavender Scare on the later Gay Rights Movement.
+3. Place the importance of the integration of the military and Brown v. Board within the larger narrative of the black freedom struggle. Explain the role of African Americans in these events, and explain why the government decided to end segregation in two of its leading institutions after years of enforcing racial separation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+How did the Cold War impact the domestic political climate within the United States? Describe the development of nuclear arsenals and the way nuclear weapons changed strategic military planning.
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+Compare the Red Scare to the Lavender Scare. Explain how both reflected the culture of the time period, and how both were related to the Cold War. Describe the way both affected various individuals.
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+Describe the way that African Americans and Mexican Americans confronted segregation in the postwar period. Describe the major legal case of this time period related to school segregation.
+
+=================== REQUEST r000013 (5 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: The Cold War and the Affluent Society, 1954–1963
+Section: The Global Cold War during the Eisenhower Administration
+
+Learning objectives of this section:
+1. Explain how the actions of people in developing nations (commonly referred to at this time as the “Third World”) had an impact upon the history of the Cold War. Discuss the ways that leaders of developing nations demonstrated agency, and explain how their options were influenced and limited by the United States and Soviet Union.
+2. Evaluate the increasing US presence in Vietnam between World War II and the end of the 1950s. Explain why US forces chose to support France and ultimately decided to replace the French in the fight against the forces of Ho Chi Minh.
+3. Explain US strategy in the Cold War during the Eisenhower administration. Demonstrate the importance of events in Africa, Asia, and Latin America, as well as the role played by science and technology in the Cold War.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+Why did the United States support Ho Chi Minh during World War II, only to later aid France as it tried to retake Vietnam from the Vietminh?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+Even today, Cold War histories in the United States usually present people of developing nations as passive victims or pawns of the United States and Soviet Union. In what ways might this perspective limit the accuracy of the Cold War narrative? How did the leaders of developing nations determine the course of their own actions, and in what ways did these actions shape the history of the Cold War?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+How were events in the Middle East influenced by the Cold War? Why did the United States hesitate to provide military aid to assist the Hungarian Revolution? How were the risks that the United States was trying to avoid similar in these two examples?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+How did science and technology affect the Cold War? What actions did the United States take to promote scientific advancement, and what motivated these policies?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+Because he was a military leader, many predicted that Eisenhower would increase the use of America’s armed forces around the globe. What do you think? Was President Eisenhower more likely to use the military than other presidents? Did his established reputation as a military hero play a role in his decisions regarding national defense?
+
+=================== REQUEST r000014 (5 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: The 1970s
+Section: Vietnam, Détente, and Watergate
+
+Learning objectives of this section:
+1. President Nixon claimed that antiwar protesters and public opinion about the war would not impact his policies regarding Vietnam. Describe those protests and the various opinions and perspectives about the war. Discuss how they likely did impact the president and the rest of the nation.
+2. Explain Nixon’s strategy regarding the war in Vietnam, and explain why a growing number of Americans opposed his policies. Summarize the process by which the war in Vietnam ended. Explain how the American withdrawal was accomplished and how it affected South Vietnam.
+3. Discuss the process by which the Nixon administration came to be involved in illegal operations, and explain how the Watergate break-in became linked to the president.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+What did Nixon mean by “peace with honor?” Were his actions as president consistent with this campaign promise? If not, what other options did he have regarding the Vietnam War?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+How could a candidate such as George McGovern fare so poorly in the general election of 1972, even among those who desired an immediate end to the Vietnam War? Why was Nixon able to present himself as a moderate?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+How could over two years elapse between the Watergate burglary and the impeachment trial and resignation of President Nixon? Was there any way that Nixon might have prevented the public from discovering his role in the break-in? What would have occurred if Nixon had immediately admitted that there was a connection between his supporters and the break-in?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+Given his tremendous lead in the polls, few suspected Nixon was behind the Watergate break-in. What led Nixon to approve operations that violated the law? How did his willingness to conduct these kinds of operations outside the law affect his presidency? Why might an American public that expects and even supports the use of these techniques by US intelligence forces abroad react with such indignation to Nixon’s use of domestic surveillance?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+How did Vietnam and Watergate change America?
+
+=================== REQUEST r000015 (6 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: The 1970s
+Section: Détente, Decline, and Domestic Politics
+
+Learning objectives of this section:
+1. Discuss the connections between the energy crisis and US foreign policy in the Middle East. Analyze the influence of the Cold War on America’s actions in the Middle East during the late 1960s and early 1970s. Also, consider the importance of domestic economic and strategic policy concerns as they influenced Middle Eastern affairs at this time.
+2. Summarize Nixon’s foreign policy regarding the Soviet Union and China. Explain why a cold warrior such as Nixon would decide to simultaneously reach out to China and the Soviet Union during an era in which the relationship between these nations had declined.
+3. Summarize the key issues and events surrounding leading domestic issues, such as the economy, environment, welfare, and abortion/reproductive rights in the early 1970s. Present various perspectives on each of these controversial issues in a way that demonstrates an understanding of the way various Americans interpreted each.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+Throughout the 1970s, the United States still produced the majority of the oil it consumed. How did an organization such as OPEC suddenly produce an energy crisis? How did the OPEC embargo affect the United States in the 1970s, and to what degree did the energy crisis change America?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+What motivated the leaders of the United States, Soviet Union, and China in regard to their relationships with one another during the 1970s? Evaluate the role of détente in terms of Cold War history. Do you think the leaders of these nations were genuine in their desire to reduce Cold War tensions, or were they motivated by other factors?
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+Explain why policies such as urban renewal and the effects of such policies such as gentrification might be controversial. How might the perspectives of different residents of the same city reflect their experiences?
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+How “new” was Nixon’s strategy of New Federalism? Evaluate Nixon’s domestic policies regarding the welfare state and the environment. Would you consider Nixon to be a liberal or conservative when it comes to the welfare state?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+Evaluate the response of Nixon and Ford toward the economic crisis of the early and mid-1970s. What dominated their thinking regarding the economy, and what other strategies might they have attempted?
+--- Exercise 6 (placement: end of section practice; group: Review and Critical Thinking)
+What was the message of the Combahee River Collective, and how did this group challenge the feminist movement?
+
+=================== REQUEST r000016 (5 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: America in Our Time, 1992–Present
+Section: From the Center to the Edge: America during the George W. Bush Administration
+
+Learning objectives of this section:
+1. Explain the leading priorities of the Bush administration before the September 11 attack. Summarize the perspective of Democrats and many moderate Republicans in response to the first nine months of the new president’s administration.
+2. Summarize the impact of George Bush’s presidency
+3. Explain how the September 11 attack led to the invasion of Iraq from both the perspective of the Bush administration and the critics of the president. Explain how Bush was able to defeat John Kerry in the 2004 election, despite concerns about Iraq and the huge federal deficits that had increased each year during Bush’s first term.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+Explain how George W. Bush was able to come from behind in the polls and win the 2000 presidential election. Describe the controversy regarding disputed votes in Florida and explain how Bush could win the election despite polling fewer votes than his opponent. Offer your own analysis about whether the United States should continue to utilize the electoral college system.
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+Summarize the events of September 11 and describe the way that this terrorist attack affected the nation. Describe the immediate reaction of the nation as well as the federal government’s attempts to prevent future terrorist attacks.
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+Given Osama bin Laden’s opposition to Saddam Hussein and other leaders of Iraq, why then did the United States decide to use its military to topple Hussein’s government after the September 11 attacks? Describe the reasons cited in favor of and against the invasion of Iraq. Explain the ways that the Bush administration led the nation to war.
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+Summarize the election of 2004. How did the Bush administration manage to defeat the candidacy of John Kerry despite its own unpopularity with many voters?
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+Analyze the effectiveness of Bush’s second term in office, both at home and abroad. Be sure to discuss the wars in Afghanistan and Iraq as well as domestic issues such as taxes, the budget, and the government’s response to Hurricane Katrina.
+
+=================== REQUEST r000017 (5 exercises) ===================
+Book: A History of the United States Vol. 2, v. 1.0
+Chapter: America in Our Time, 1992–Present
+Section: Diversity in the New America
+
+Learning objectives of this section:
+1. Explain what multiculturalism is and why so many Americans had differing views on the benefits of celebrating America’s cultural diversity.
+2. Summarize the history of controversial state laws in Arizona and California regarding immigration. Analyze the arguments for and against these bills using examples from history.
+3. Explain the goals of Third-Wave Feminism and Critical Race Theory. Using specific examples, analyze the legal cases regarding affirmative action and “Don’t Ask Don’t Tell” in comparison to cases regarding civil rights in previous generations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review and Critical Thinking)
+What is multiculturalism, and why would its tenets arouse such strong opposition amongst social conservatives?
+--- Exercise 2 (placement: end of section practice; group: Review and Critical Thinking)
+Describe the controversy regarding the issue of immigration along America’s southern border during the past two decades. Explain the history of California’s Proposition 187 and Arizona Senate Bill 1070. Describe the way that college students throughout the Borderlands sought to impact the debate regarding immigration.
+--- Exercise 3 (placement: end of section practice; group: Review and Critical Thinking)
+What is Third Wave Feminism and Critical Race Theory? Provide examples of how these ideas might impact a current debate regarding race and gender equality in the United States.
+--- Exercise 4 (placement: end of section practice; group: Review and Critical Thinking)
+Discuss legal cases such as Gratz v. Bollinger that have dealt with race and affirmative action. Describe various perspectives regarding these cases and affirmative action.
+--- Exercise 5 (placement: end of section practice; group: Review and Critical Thinking)
+President Clinton revised the ban against homosexuals in the military with a policy known as “Don’t Ask, Don’t Tell.” Explain the history of this policy and discuss the history of gay rights in the military from World War II to the present.
+
+=================== REQUEST r000018 (3 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Corporate Social Responsibility and Business Ethics
+Section: Major Ethical Perspectives
+
+Learning objectives of this section:
+1. Describe the various major theories about ethics in human decision making.
+2. Begin considering how the major theories about ethics apply to difficult choices in life and business.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: XYZ Motor Corporation begins to get customer complaints about two models of its automobiles. Customers have had near-death experiences from sudden acceleration; they would be driving along a highway at normal speed when suddenly the car would begin to accelerate, and efforts to stop the acceleration by braking fail to work. Drivers could turn off the ignition and come to a safe stop, but XYZ does not instruct buyers of its cars to do so, nor is this a common reaction among drivers who experience sudden acceleration.
+Internal investigations of half a dozen accidents in US locations come to the 
+Can XYZ’s approach to this problem be justified under utilitarian theory? If so, how? If not, why not?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: XYZ Motor Corporation begins to get customer complaints about two models of its automobiles. Customers have had near-death experiences from sudden acceleration; they would be driving along a highway at normal speed when suddenly the car would begin to accelerate, and efforts to stop the acceleration by braking fail to work. Drivers could turn off the ignition and come to a safe stop, but XYZ does not instruct buyers of its cars to do so, nor is this a common reaction among drivers who experience sudden acceleration.
+Internal investigations of half a dozen accidents in US locations come to the 
+What would Kant advise XYZ to do? Explain.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: XYZ Motor Corporation begins to get customer complaints about two models of its automobiles. Customers have had near-death experiences from sudden acceleration; they would be driving along a highway at normal speed when suddenly the car would begin to accelerate, and efforts to stop the acceleration by braking fail to work. Drivers could turn off the ignition and come to a safe stop, but XYZ does not instruct buyers of its cars to do so, nor is this a common reaction among drivers who experience sudden acceleration.
+Internal investigations of half a dozen accidents in US locations come to the 
+What would the “virtuous” approach be for XYZ in this situation?
+
+=================== REQUEST r000019 (1 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Corporate Social Responsibility and Business Ethics
+Section: An Ethical Decision Model
+
+Learning objectives of this section:
+1. Understand one model for ethical decision making: a process to arrive at the most ethical option for an individual or a business organization, using a virtue ethics approach combined with some elements of stakeholder analysis and utilitarianism.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Consider XYZ in the exercises for Section 2.2.5 "Josephson’s Core Values Analysis and Decision Process" and use the core values decision-making model. What are XYZ’s options when they first notice that two of their models are causing sudden acceleration incidents that put their customers at risk? Who are the stakeholders? What options most clearly meet the criteria for each of the core values?
+
+=================== REQUEST r000020 (8 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Introduction to Sales and Leases
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. Why the law of commercial transactions is separate from the common law
+2. What is meant by “commercial transactions” and how the Uniform Commercial Code (UCC) deals with them in general
+3. The scope of Article 2, Article 2A, and the Convention on Contracts for the International Sale of Goods
+4. What obligations similar to the common law’s are imposed on parties to a UCC contract, and what obligations different from the common law’s are imposed
+5. The difference between a consumer lease and a finance lease
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+You may recall in (Reference mayer_1.0-ch15 not found in Book) the discussion of the “substantial performance” doctrine. It says that if a common-law contract is not completely, but still “substantially,” performed, the nonbreaching party still owes something on the contract. And it was noted there that under the UCC, there is no such doctrine. Instead, the “perfect tender” rule applies: the goods delivered by the seller must be exactly right. Does the distinction between the substantial performance doctrine and the perfect tender rule shed light on what difference applying the common law or the UCC would make in this case?
+--- Exercise 2 (placement: end of chapter practice; group: Case Questions)
+If Pittsley won on remand, what would she get?
+--- Exercise 3 (placement: end of chapter practice; group: Case Questions)
+In discussing the predominant factor test, the court here quotes from the Ninth Circuit, a federal court of appeals. What is a federal court doing making rules for a state court?
+--- Exercise 4 (placement: end of chapter practice; group: Case Questions)
+How is the UCC’s ten-day-reply doctrine in issue here?
+--- Exercise 5 (placement: end of chapter practice; group: Case Questions)
+Five justices thought the farmers here should be classified as “merchants,” and four of them thought otherwise. What argument did the majority have against calling the farmers “merchants”? What argument did the dissent have as to why they should not be called merchants?
+--- Exercise 6 (placement: end of chapter practice; group: Case Questions)
+Each side marshaled persuasive precedent from other jurisdictions to support its contention. As a matter of public policy, is one argument better than another?
+--- Exercise 7 (placement: end of chapter practice; group: Case Questions)
+What does the court mean when it says the defendants are not excluded from the definition of merchants “as a matter of law”?
+--- Exercise 8 (placement: end of chapter practice; group: Case Questions)
+Why would a finance lease have such an iron-clad, “hell or high water” noncancellation clause as is apparently common and demonstrated here?
+
+=================== REQUEST r000021 (4 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Introduction to Sales and Leases
+Section: Cases
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. Why the law of commercial transactions is separate from the common law
+2. What is meant by “commercial transactions” and how the Uniform Commercial Code (UCC) deals with them in general
+3. The scope of Article 2, Article 2A, and the Convention on Contracts for the International Sale of Goods
+4. What obligations similar to the common law’s are imposed on parties to a UCC contract, and what obligations different from the common law’s are imposed
+5. The difference between a consumer lease and a finance lease
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Case Questions)
+On what basis did the lower court rule in the defendant’s favor?
+--- Exercise 2 (placement: end of chapter practice; group: Case Questions)
+What is an acceleration clause?
+--- Exercise 3 (placement: end of chapter practice; group: Case Questions)
+What was Mr. Arora’s main defense? What concern did the court have with it?
+--- Exercise 4 (placement: end of chapter practice; group: Case Questions)
+The appeals court helpfully suggested several arguments the defendant might make on remand to be relieved of his contract obligations. What were they?
+
+=================== REQUEST r000022 (3 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Products Liability
+Section: Introduction: Why Products-Liability Law Is Important
+
+Learning objectives of this section:
+1. Understand why products-liability law underwent a revolution in the twentieth century.
+2. Recognize that courts play a vital role in policing the free enterprise system by adjudicating how the true costs of modern consumer culture are allocated.
+3. Know the names of the modern causes of action for products-liability cases.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How does the separation of production from consumption affect products-liability issues?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What other changes in production and consumption have caused the need for the development of products-liability law?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+How can it be said that courts adjudicate the allocation of the costs of a consumer-oriented economy?
+
+=================== REQUEST r000023 (4 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Bailments and the Storage, Shipment, and Leasing of Goods
+Section: The Storage and Shipping of Goods
+
+Learning objectives of this section:
+1. Understand a warehouser’s liability for losing goods, what types of losses a warehouser is liable for, and what rights the warehouser has concerning the goods.
+2. Know the duties, liabilities, and exceptions to liability a carrier of freight has, and what rights the carrier has.
+3. Understand the liability that is imposed on entities whose business it is to carry passengers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How are warehousers any different from the more generic bailees?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How do the duties and liabilities of warehousers differ from those of carriers?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What rights do warehousers and carriers have to ensure their payment?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+May a carrier limit its liability for losses not its fault?
+
+=================== REQUEST r000024 (8 exercises) ===================
+Book: Advanced Business Law and the Legal Environment, v. 1.0
+Chapter: Holder in Due Course and Defenses
+Section: Summary and Exercises
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should understand the following:")
+1. What a holder in due course is, and why that status is critical to commercial paper
+2. What defenses are good against a holder in due course
+3. How the holder-in-due-course doctrine is modified in consumer transactions
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Exercises)
+Mike signed and delivered a note for $9,000 to Paul Payee in exchange for Paul’s tractor. Paul transferred the note to Hilda, who promised to pay $7,500 for it. After Hilda had paid Paul $5,000 of the promised $7,500, Hilda learned that Mike had a defense: the tractor was defective. How much, if anything, can Hilda collect from Mike on the note, and why?
+--- Exercise 2 (placement: end of chapter practice; group: Exercises)
+In Exercise 1, if Hilda had paid Paul $7,500 and then learned of Mike’s defense, how much—if any of the amount—could she collect from Mike?
+--- Exercise 3 (placement: end of chapter practice; group: Exercises)
+Tex fraudulently sold a boat, to which he did not have title, to Sheryl for $30,000 and received, as a deposit from her, a check in the amount of $5,000. He deposited the check in his account at First Bank and immediately withdrew $3,000 of the proceeds. When Sheryl discovered that Tex had no title, she called her bank (the drawee) and stopped payment on the check. Tex, in the meantime, disappeared. First Bank now wishes to collect the $3,000 from Sheryl, but she claims it is not an HDC because it did not give value for the check in that the payment to Tex was conditional: the bank retained the right to collect from Tex if it could not collect on the check. Is Sheryl correct? Explain.
+--- Exercise 4 (placement: end of chapter practice; group: Exercises)
+Corporation draws a check payable to First Bank. The check is given to an officer of Corporation (known to Bank), who is instructed to deliver it to Bank in payment of a debt owed by Corporation to Bank. Instead, the officer, intending to defraud Corporation, delivers the check to Bank in payment of his personal debt. Bank has received funds of Corporation that have been used for the personal benefit of the officer. Corporation asserts a claim to the proceeds of the check against Bank. Is Bank an HDC of the check?
+--- Exercise 5 (placement: end of chapter practice; group: Exercises)
+Contractor contracted with Betty Baker to install a new furnace in Baker’s business. Baker wrote a check for $8,000 (the price quoted by Contractor) payable to Furnace Co., which Contractor delivered to Furnace Co. in payment of his own debt to it. Furnace Co. knew nothing of what went on between Contractor and Baker. When Contractor did not complete the job, Baker stopped payment on the check. Furnace Co. sued Baker, who defended by claiming failure of consideration. Is this a good defense against Furnace Co.?
+--- Exercise 6 (placement: end of chapter practice; group: Exercises)
+Benson purchased a double-paned, gas-filled picture window for his house from Wonder Window, making a $200 deposit and signing an installment contract, which is here set out in its entirety:
+
+October 3, 2012
+
+I promise to pay to Wonder Window or order the sum of $1,000 in five equal installments of $200.
+
+[Signed] Benson
+
+Wonder Window negotiated the installment contract to Devon, who took the instrument for value, in good faith, without notice of any claim or defense of any party, and without question of the instrument’s authenticity. After Benson made three payments, the window fogged up inside and was unacceptable. Benson wants his money back from Wonder Window, and he wants to discontinue further payments. Can he do that? Explain.
+--- Exercise 7 (placement: end of chapter practice; group: Exercises)
+The Turmans executed a deed of trust note (a note and mortgage) dated November 12, 2012, for $100,000 payable to Ward’s Home Improvement, Inc. The note was consideration for a contract: Ward was to construct a home on the Turmans’ property. The same day, Ward executed a separate written assignment of the note to Robert L. Pomerantz, which specifically used the word “assigns.” Ward did not endorse the note to Pomerantz or otherwise write on it. Ward did not complete the house; to do so would require the expenditure of an additional $42,000. Pomerantz maintained he is a holder in due course of the $100,000 note and demanded payment from the Turmans. Does he get paid? Explain.
+--- Exercise 8 (placement: end of chapter practice; group: Self-Test Questions)
+Which defeats a person from being an HDC?
+
+(a) She takes the paper in return for a promise by the maker or drawer to perform a service in the future.
+(b) She subjectively takes it in good faith, but most people would recognize the deal as suspect.
+(c) The instrument contains a very clever, almost undetectable forged signature.
+(d) The instrument was postdated.
+(e) All these are grounds to defeat the HDC status.
+[Solution given in the book: a]

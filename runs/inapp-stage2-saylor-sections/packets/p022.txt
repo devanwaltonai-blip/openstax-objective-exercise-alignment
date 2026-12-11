@@ -1,0 +1,733 @@
+PACKET p022.txt: 15 requests, 114 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000456 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+− x^2 − 5 x + 3 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+25 t^2 + 30 t + 9 = 0
+[Solution given in the book: 0; one rational solution]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+9 t^2 − 12 t + 4 = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Find a nonzero integer p so that the following equations have one real solution. (Hint: If the discriminant is zero, then there will be one real solution.)
+p x^2 − 4 x − 1 = 0
+[Solution given in the book: p = − 4]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Find a nonzero integer p so that the following equations have one real solution. (Hint: If the discriminant is zero, then there will be one real solution.)
+x^2 − 8 x + p = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Find a nonzero integer p so that the following equations have one real solution. (Hint: If the discriminant is zero, then there will be one real solution.)
+x^2 + p x + 25 = 0
+[Solution given in the book: p = ± 10]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Find a nonzero integer p so that the following equations have one real solution. (Hint: If the discriminant is zero, then there will be one real solution.)
+x^2 − 2 x + p^2 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+When talking about a quadratic equation in standard form a x^2 + b x + c = 0 , why is it necessary to state that a ≠ 0 ? What would happen if a is equal to zero?
+[Solution given in the book: Answer may vary]
+
+=================== REQUEST r000457 (2 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Research and discuss the history of the quadratic formula and solutions to quadratic equations.
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Solve m x^2 + n x + p = 0 for x by completing the square.
+[Solution given in the book: Answer may vary]
+
+=================== REQUEST r000458 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+x^2 − 81 = 0
+[Solution given in the book: ±9]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+y^2 − 1/4 = 0
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+9 x^2 − 8 = 0
+[Solution given in the book: ± (2 sqrt(2))/3]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+5 x^2 − 12 = 0
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+2 y^2 − 7 = 0
+[Solution given in the book: ± (sqrt(14))/2]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+3 y^2 − 6 = 0
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+(( 2 x − 3 ))^2 − 16 = 0
+[Solution given in the book: − 1/2 , 7/2]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+4 (( x − 1 ))^2 − 5 = 0
+
+=================== REQUEST r000459 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+9 (( x − 3 ))^2 + 4 = 0
+[Solution given in the book: 3 ± 2/3 i]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+5 (( 2 x + 1 ))^2 + 1 = 0
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+2 x^2 + 10 = 0
+[Solution given in the book: ± i sqrt(5)]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+x^2 + 64 = 0
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+The height in feet of an object dropped from a 20-foot stepladder is given by h ( t ) = − 16 t^2 + 20 where t represents the time in seconds after the object has been dropped. How long does it take the object to hit the ground after it has been dropped? Round to the nearest tenth of a second.
+[Solution given in the book: 1.1 seconds]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by extracting the roots.
+A 20-foot ladder, leaning against a building, reaches a height of 19 feet. How far is the base of the ladder from the wall? Round to the nearest tenth of a foot.
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + 4 x − 5 = 0
+[Solution given in the book: −5,1]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + 2 x − 17 = 0
+
+=================== REQUEST r000460 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 − 4 x + 1 = 0
+[Solution given in the book: 2 ± sqrt(3)]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 − 6 x − 2 = 0
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 − 3 x − 1 = 0
+[Solution given in the book: (3 ± sqrt(13))/2]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + 5 x − 6 = 0
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + x − 2 = 0
+[Solution given in the book: −2, 1]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 − x − 4 = 0
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+5 x^2 − 10 x + 1 = 0
+[Solution given in the book: (5 ± 2 sqrt(5))/5]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+4 x^2 + 8 x − 3 = 0
+
+=================== REQUEST r000461 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+2 x^2 − 6 x + 1 = 0
+[Solution given in the book: (3 ± sqrt(7))/2]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+3 x^2 + 10 x + 6 = 0
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+2 x^2 + 6 x + 5 = 0
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+x ( x + 9 ) + 10 = 5 x + 2
+[Solution given in the book: − 2 ± 2 i]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Extracting Square Roots and Completing the Square)
+Shared instruction: Solve by completing the square.
+( 2 x + 5 ) ( x + 2 ) = 8 x + 7
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+2 x^2 − x − 6 = 0
+[Solution given in the book: − 3/2 , 2]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+3 x^2 + x − 4 = 0
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+9 x^2 + 12 x + 2 = 0
+[Solution given in the book: (− 2 ± sqrt(2))/3]
+
+=================== REQUEST r000462 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+25 x^2 − 10 x − 1 = 0
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− x^2 + 8 x − 2 = 0
+[Solution given in the book: 4 ± sqrt(14)]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− x^2 − x + 1 = 0
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+5 − 2 x − x^2 = 0
+[Solution given in the book: − 1 ± sqrt(6)]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+2 + 4 x − 3 x^2 = 0
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+3 x^2 − 2 x + 4 = 0
+[Solution given in the book: 1/3 ± (sqrt(11))/3 i]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+7 x^2 − x + 1 = 0
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− x^2 + 2 x − 6 = 0
+[Solution given in the book: 1 ± i sqrt(5)]
+
+=================== REQUEST r000463 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− 3 x^2 + 4 x − 2 = 0
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+36 x^2 + 60 x + 25 = 0
+[Solution given in the book: − 5/6]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+72 x^2 + 54 x − 35 = 0
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+1.3 x^2 − 2.8 x − 4.2 = 0
+[Solution given in the book: x ≈ − 1.0 , x ≈ 3.2]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+5.5 x^2 − 4.1 x + 2.2 = 0
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+(( x + 2 ))^2 − 3 x = 4
+[Solution given in the book: −1, 0]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+(( 3 x + 1 ))^2 − 6 = 6 x − 3
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+The height in feet of a baseball tossed upward at a speed of 48 feet per second from the ground is given by the function, h ( t ) = − 16 t^2 + 48 t , where t represents the time in seconds after the ball is tossed. At what time does the baseball reach a height of 18 feet? Round off to the nearest hundredth of a second.
+[Solution given in the book: The ball will reach 18 feet at 0.44 seconds and again at 2.56 seconds.]
+
+=================== REQUEST r000464 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+The height in feet reached by a model rocket launched from a 3-foot platform is given by the function h ( t ) = − 16 t^2 + 256 t + 3 where t represents time in seconds after launch. At what times will the rocket reach 1,000 feet? Round off to the nearest tenth of a second.
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Use the discriminant to determine the number and type of solutions.
+− x^2 + 6 x + 1 = 0
+[Solution given in the book: Two irrational solutions]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Use the discriminant to determine the number and type of solutions.
+− x^2 + x − 3 = 0
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Use the discriminant to determine the number and type of solutions.
+4 x^2 − 4 x + 1 = 0
+[Solution given in the book: One rational solution]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Quadratic Formula)
+Shared instruction: Use the discriminant to determine the number and type of solutions.
+16 x^2 − 9 = 0
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Solve using any method.
+x^2 − 4 x − 96 = 0
+[Solution given in the book: −8, 12]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Solve using any method.
+25 x^2 + x = 0
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Solve using any method.
+25 t^2 − 1 = 0
+[Solution given in the book: ± 1/5]
+
+=================== REQUEST r000465 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Solve using any method.
+t^2 + 25 = 0
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Solve using any method.
+y^2 − y − 7 = 0
+[Solution given in the book: (1 ± sqrt(29))/2]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Solve using any method.
+5 y^2 − 25 y = 0
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Solve using any method.
+2 x^2 − 9 = 0
+[Solution given in the book: ± (3 sqrt(2))/2]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Solve using any method.
+25 x^2 − 10 x + 1 = 0
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Solve using any method.
+(( 2 x + 5 ))^2 − 9 = 0
+[Solution given in the book: −4, −1]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Solve using any method.
+( x − 2 ) ( x − 5 ) = 5
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Solve using any method.
+The length of a rectangle is 3 inches less than twice the width. If the area of the rectangle measures 30 square inches, then find the dimensions of the rectangle. Round off to the nearest hundredth of an inch.
+[Solution given in the book: Length: 6.38 inches; width: 4.69 inches]
+
+=================== REQUEST r000466 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Solve using any method.
+The value in dollars of a new car is modeled by the function V ( t ) = 125 t^2 − 2,500 t + 18,000 where t represents the number of years since it was purchased. Determine the age of the car when its value is $18,000.
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find all solutions.
+x^4 − 16 x^2 + 48 = 0
+[Solution given in the book: ± 2 , ± 2 sqrt(3)]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find all solutions.
+x^(2 / 3) − x^(1 / 3) − 20 = 0
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find all solutions.
+x^(− 2) − 5 x^(− 1) − 50 = 0
+[Solution given in the book: − 1/5 , 1/10]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find all solutions.
+(( (t + 3)/t ))^2 + 11 ( (t + 3)/t ) − 12 = 0
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find all solutions.
+x + 2 sqrt(x) − 24 = 0
+[Solution given in the book: 16]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find all solutions.
+2 x^(1 / 2) − 3 x^(1 / 4) + 1 = 0
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find all solutions.
+4 (( 1/(x + 1) ))^2 − 4 ( 1/(x + 1) ) − 3 = 0
+[Solution given in the book: −3, − 1/3]
+
+=================== REQUEST r000467 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find all solutions.
+5 t^(− 2) − 27 t^(− 1) − 18 = 0
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find all solutions.
+3 x^(2 / 3) − 5 x^(1 / 3) + 2 = 0
+[Solution given in the book: 1, 8/27]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find all solutions.
+4 x + 4 sqrt(x) + 1 = 0
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find all solutions.
+16 y^4 − 25 = 0
+[Solution given in the book: ± (sqrt(5))/2 , ± (sqrt(5))/2 i]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find all solutions.
+x^(− 2) − 64 = 0
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find the set of all roots.
+f ( x ) = x^2 − 50
+[Solution given in the book: { ± 5 sqrt(2) }]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find the set of all roots.
+f ( x ) = x^3 − 64
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find the set of all roots.
+f ( x ) = x^4 − 81
+[Solution given in the book: { ± 3 , ± 3 i }]
+
+=================== REQUEST r000468 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find the set of all roots.
+f ( x ) = x^4 + 8 x
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find a quadratic equation with integer coefficients and the given set of solutions.
+{ 4/3 , − 1/2 }
+[Solution given in the book: 6 x^2 − 5 x − 4 = 0]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find a quadratic equation with integer coefficients and the given set of solutions.
+{ ± sqrt(5) }
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find a quadratic equation with integer coefficients and the given set of solutions.
+{ ± 4 sqrt(2) }
+[Solution given in the book: x^2 − 32 = 0]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find a quadratic equation with integer coefficients and the given set of solutions.
+{ ± 6 i }
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find a quadratic equation with integer coefficients and the given set of solutions.
+{ 2 ± i }
+[Solution given in the book: x^2 − 4 x + 5 = 0]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Equations Quadratic in Form)
+Shared instruction: Find a quadratic equation with integer coefficients and the given set of solutions.
+{ 3 ± sqrt(5) }
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Determine the x- and y-intercepts.
+y = 2 x^2 + 5 x − 12
+[Solution given in the book: x-intercepts: (−4, 0), ( 3/2 , 0 ) ; y-intercept: (0, −12)]
+
+=================== REQUEST r000469 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Determine the x- and y-intercepts.
+y = x^2 − 18
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Determine the x- and y-intercepts.
+y = x^2 + 4 x + 7
+[Solution given in the book: x-intercepts: none; y-intercept: (0, 7)]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Determine the x- and y-intercepts.
+y = − 9 x^2 + 12 x − 4
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Find the vertex and the line of symmetry.
+y = x^2 − 4 x − 12
+[Solution given in the book: Vertex: (2, −16); line of symmetry: x = 2]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Find the vertex and the line of symmetry.
+y = − x^2 + 8 x − 1
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Find the vertex and the line of symmetry.
+y = x^2 + 3 x − 1
+[Solution given in the book: Vertex: ( − 3/2 , − 13/4 ) ; line of symmetry: x = − 3/2]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+y = x^2 + 8 x + 12
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+y = − x^2 − 6 x + 7
+
+=================== REQUEST r000470 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+3. Solve quadratic equations using the quadratic formula.
+4. Use the determinant to determine the number and type of solutions to a quadratic equation.
+5. Develop a general strategy for solving quadratic equations.
+6. Solve equations that are quadratic in form.
+7. Graph a parabola.
+8. Find the intercepts and vertex of a parabola.
+9. Find the maximum and minimum y-value.
+10. Find the vertex of a parabola by completing the square.
+11. Check solutions to quadratic inequalities with one variable.
+12. Understand the geometric relationship between solutions to quadratic inequalities and their graphs.
+13. Solve quadratic inequalities.
+14. Solve polynomial inequalities.
+15. Solve rational inequalities.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+y = − 2 x^2 − 4
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+y = x^2 + 4 x
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+y = 4 x^2 − 4 x + 1
+[Solution given in the book: [image]]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+y = − 2 x^2
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+y = − 2 x^2 + 8 x − 7
+[Solution given in the book: [image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Graph. Find the vertex and the y-intercept. In addition, find the x-intercepts if they exist.
+y = 3 x^2 − 1
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Determine the maximum or minimum y-value.
+y = x^2 − 10 x + 1
+[Solution given in the book: Minimum: y = − 24]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Quadratic Functions and Their Graphs)
+Shared instruction: Determine the maximum or minimum y-value.
+y = − 3 x^2 + 2 x − 1
+[Solution given in the book: Maximum: y = − 2/3]

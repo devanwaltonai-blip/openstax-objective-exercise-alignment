@@ -1,0 +1,666 @@
+PACKET p016.txt: 15 requests, 119 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000366 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+Factor: 12 y^3 − 26 y^2 − 10 y .
+[Solution given in the book: Begin by factoring out the GCF.
+12 y^3 − 26 y^2 − 10 y = 2 y ( 6 y^2 − 13 y − 5 )
+After factoring out 2 y , the coefficients of the resulting trinomial are smaller and have fewer factors. We can factor the resulting trinomial using 6 = 2 ( 3 ) and 5 = ( 5 ) ( 1 ) . Notice that these factors can produce −13 in two ways:
+[2 ( − 5 ) + 3 ( − 1 ), =, − 10 − 3 = − 13; 2 ( 1 ) + 3 ( − 5 ), =, 2 − 15 = − 13]
+Because the last term is −5, the correct combination requires the factors 1 and 5 to be opposite signs. Here we use 2(1) = 2 and 3(−5) = −15 because the sum is −13 and the product of (1)(−5) = −5.]
+--- Exercise 2 (placement: worked example; group: Example 10)
+Factor: − 18 x^6 − 69 x^4 + 12 x^2 .
+[Solution given in the book: In this example, the GCF is 3 x^2 . Because the leading coefficient is negative we begin by factoring out − 3 x^2 .
+− 18 x^6 − 69 x^4 + 12 x^2 = − 3 x^2 ( 6 x^4 + 23 x^2 − 4 )
+At this point, factor the remaining trinomial as usual, remembering to write the − 3 x^2 as a factor in the final answer. Use 6 = 1(6) and −4 = 4(−1) because 1 ( − 1 ) + 6 ( 4 ) = 23 . Therefore,
+[− 18 x^6 − 69 x^4 + 12 x^2, =, − 3 x^2 ( 6 x^4 + 23 x^2 − 4 ); , =, − 3 x^2 ( x^2 ) ( 6 x^2 ); , =, − 3 x^2 ( x^2 + 4 ) ( 6 x^2 − 1 )]
+Answer: − 3 x^2 ( x^2 + 4 ) ( 6 x^2 − 1 ) . The check is left to the reader.]
+--- Exercise 3 (placement: worked example; group: Example 11)
+Factor using the AC method: 18 x^2 − 31 x + 6 .
+[Solution given in the book: Here a = 18, b = −31, and c = 6.
+[a c, =, 18 ( 6 ); , =, 108]
+Factor 108, and search for factors whose sum is −31.
+[108, =, − 1 ( − 108 ); , =, − 2 ( − 54 ); , =, − 3 ( − 36 ); , =, − 4 ( − 27 ) ✓; , =, − 6 ( − 18 ); , =, − 9 ( − 12 )]
+In this case, the sum of the factors −27 and −4 equals the middle coefficient, −31. Therefore, − 31 x = − 27 x − 4 x , and we can write
+18 x^2 − 31 x + 6 = 18 x^2 − 27 x − 4 x + 6
+Factor the equivalent expression by grouping.
+[18 x^2 − 31 x + 6, =, 18 x^2 − 27 x − 4 x + 6; , =, 9 x ( 2 x − 3 ) − 2 ( 2 x − 3 ); , =, ( 2 x − 3 ) ( 9 x − 2 )]
+Answer: ( 2 x − 3 ) ( ]
+--- Exercise 4 (placement: worked example; group: Example 12)
+Factor using the AC method: 4 x^2 y^2 − 7 x y − 15 .
+[Solution given in the book: Here a = 4, b = −7, and c = −15.
+[a c, =, 4 ( − 15 ); , =, − 60]
+Factor −60 and search for factors whose sum is −7.
+[− 60, =, 1 ( − 60 ); , =, 2 ( − 30 ); , =, 3 ( − 20 ); , =, 4 ( − 15 ); , =, 5 ( − 12 ) ✓; , =, 6 ( − 10 )]
+The sum of factors 5 and −12 equals the middle coefficient, −7. Replace − 7 x y with 5 x y − 12 x y .
+[4 x^2 y^2 − 7 x y − 15, =, 4 x^2 y^2 + 5 x y − 12 x y − 15 F a c t o r b y g r o u p i n g .; , =, x y ( 4 x y + 5 ) − 3 ( 4 x y + 5 ); , =, ( 4 x y + 5 ) ( x y − 3 )]
+Answer: ( 4 x y + 5 ) ( x y − 3 ) . The check is left to the reader.]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^2 + 5 x − 6
+[Solution given in the book: ( x − 1 ) ( x + 6 )]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^2 + 3 x − 18
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^2 − 14 x + 48
+[Solution given in the book: ( x − 6 ) ( x − 8 )]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^2 − 15 x + 54
+
+=================== REQUEST r000367 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^2 + 11 x − 30
+[Solution given in the book: Prime]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^2 − 2 x + 24
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^2 − 18 x + 81
+[Solution given in the book: (( x − 9 ))^2]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^2 − 22 x + 121
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^2 − x y − 20 y^2
+[Solution given in the book: ( x − 5 y ) ( x + 4 y )]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^2 + 10 x y + 9 y^2
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^2 y^2 + 5 x y − 50
+[Solution given in the book: ( x y − 5 ) ( x y + 10 )]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^2 y^2 − 16 x y + 48
+
+=================== REQUEST r000368 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+a^2 − 6 a b − 72 b^2
+[Solution given in the book: ( a + 6 b ) ( a − 12 b )]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+a^2 − 21 a b + 80 b^2
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+u^2 + 14 u v − 32 v^2
+[Solution given in the book: ( u − 2 v ) ( u + 16 v )]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+m^2 + 7 m n − 98 n^2
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+(( x + y ))^2 − 2 ( x + y ) − 8
+[Solution given in the book: ( x + y − 4 ) ( x + y + 2 )]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+(( x − y ))^2 − 2 ( x − y ) − 15
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^4 − 7 x^2 − 8
+[Solution given in the book: ( x^2 − 8 ) ( x^2 + 1 )]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^4 + 13 x^2 + 30
+
+=================== REQUEST r000369 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^4 − 8 x^2 − 48
+[Solution given in the book: ( x^2 + 4 ) ( x^2 − 12 )]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^4 + 25 x^2 + 24
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+y^4 − 20 y^2 + 100
+[Solution given in the book: (( y^2 − 10 ))^2]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+y^4 + 14 y^2 + 49
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^4 + 3 x^2 y^2 + 2 y^4
+[Solution given in the book: ( x^2 + y^2 ) ( x^2 + 2 y^2 )]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^4 − 8 x^2 y^2 + 15 y^4
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+a^4 b^4 − 4 a^2 b^2 + 4
+[Solution given in the book: (( a^2 b^2 − 2 ))^2]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+a^4 + 6 a^2 b^2 + 9 b^4
+
+=================== REQUEST r000370 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^6 − 18 x^3 − 40
+[Solution given in the book: ( x^3 − 20 ) ( x^3 + 2 )]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^6 + 18 x^3 + 45
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^6 − x^3 y^3 − 6 y^6
+[Solution given in the book: ( x^3 + 2 y^3 ) ( x^3 − 3 y^3 )]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^6 + x^3 y^3 − 20 y^6
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^6 y^6 + 2 x^3 y^3 − 15
+[Solution given in the book: ( x^3 y^3 − 3 ) ( x^3 y^3 + 5 )]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^6 y^6 + 16 x^3 y^3 + 48
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^(2 n) + 12 x^n + 32
+[Solution given in the book: ( x^n + 4 ) ( x^n + 8 )]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^(2 n) + 41 x^n + 40
+
+=================== REQUEST r000371 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Factoring Trinomials of the Form x2+bx+c)
+Shared instruction: Factor.
+x^(2 n) + 2 a x^n + a^2
+[Solution given in the book: (( x^n + a ))^2]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+3 x^2 + 20 x − 7
+[Solution given in the book: ( 3 x − 1 ) ( x + 7 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+2 x^2 − 9 x − 5
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+6 a^2 + 13 a + 6
+[Solution given in the book: ( 2 a + 3 ) ( 3 a + 2 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+4 a^2 + 11 a + 6
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+6 x^2 + 7 x − 10
+[Solution given in the book: ( 6 x − 5 ) ( x + 2 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+4 x^2 − 25 x + 6
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+24 y^2 − 35 y + 4
+[Solution given in the book: ( 8 y − 1 ) ( 3 y − 4 )]
+
+=================== REQUEST r000372 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+10 y^2 − 23 y + 12
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+14 x^2 − 11 x + 9
+[Solution given in the book: Prime]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+9 x^2 + 6 x + 8
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+4 x^2 − 28 x + 49
+[Solution given in the book: (( 2 x − 7 ))^2]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+36 x^2 − 60 x + 25
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+27 x^2 − 6 x − 8
+[Solution given in the book: ( 9 x + 4 ) ( 3 x − 2 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+24 x^2 + 17 x − 20
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+6 x^2 + 23 x y − 4 y^2
+[Solution given in the book: ( 6 x − y ) ( x + 4 y )]
+
+=================== REQUEST r000373 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+10 x^2 − 21 x y − 27 y^2
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+8 a^2 b^2 − 18 a b + 9
+[Solution given in the book: ( 4 a b − 3 ) ( 2 a b − 3 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+12 a^2 b^2 − a b − 20
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+8 u^2 − 26 u v + 15 v^2
+[Solution given in the book: ( 2 u − 5 v ) ( 4 u − 3 v )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+24 m^2 − 26 m n + 5 n^2
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+4 a^2 − 12 a b + 9 b^2
+[Solution given in the book: (( 2 a − 3 b ))^2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+16 a^2 + 40 a b + 25 b^2
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+5 (( x + y ))^2 − 9 ( x + y ) + 4
+[Solution given in the book: ( x + y − 1 ) ( 5 x + 5 y − 4 )]
+
+=================== REQUEST r000374 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+7 (( x − y ))^2 + 15 ( x − y ) − 18
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+7 x^4 − 22 x^2 + 3
+[Solution given in the book: ( x^2 − 3 ) ( 7 x^2 − 1 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+5 x^4 − 41 x^2 + 8
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+4 y^6 − 3 y^3 − 10
+[Solution given in the book: ( y^3 − 2 ) ( 4 y^3 + 5 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+12 y^6 + 4 y^3 − 5
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+5 a^4 b^4 − a^2 b^2 − 18
+[Solution given in the book: ( a^2 b^2 − 2 ) ( 5 a^2 b^2 + 9 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+21 a^4 b^4 + 5 a^2 b^2 − 4
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+6 x^6 y^6 + 17 x^3 y^3 + 10
+[Solution given in the book: ( 6 x^3 y^3 + 5 ) ( x^3 y^3 + 2 )]
+
+=================== REQUEST r000375 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+16 x^6 y^6 + 46 x^3 y^3 + 15
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+8 x^(2 n) − 10 x^n − 25
+[Solution given in the book: ( 2 x^n − 5 ) ( 4 x^n + 5 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+30 x^(2 n) − 11 x^n − 6
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+36 x^(2 n) + 12 a x^n + a^2
+[Solution given in the book: (( 6 x^n + a ))^2]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+9 x^(2 n) − 12 a x^n + 4 a^2
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+− 3 x^2 + 14 x + 5
+[Solution given in the book: − ( x − 5 ) ( 3 x + 1 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+− 2 x^2 + 13 x − 20
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+− x^2 − 10 x + 24
+[Solution given in the book: − ( x − 2 ) ( x + 12 )]
+
+=================== REQUEST r000376 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+− x^2 + 8 x + 48
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+54 − 12 x − 2 x^2
+[Solution given in the book: − 2 ( x − 3 ) ( x + 9 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+60 + 5 x − 5 x^2
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+4 x^3 + 16 x^2 + 20 x
+[Solution given in the book: 4 x ( x^2 + 4 x + 5 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+2 x^4 − 12 x^3 + 14 x^2
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+2 x^3 − 8 x^2 y − 24 x y^2
+[Solution given in the book: 2 x ( x + 2 y ) ( x − 6 y )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+6 x^3 − 9 x^2 y − 6 x y^2
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+4 a^3 b − 4 a^2 b^2 − 24 a b^3
+[Solution given in the book: 4 a b ( a − 3 b ) ( a + 2 b )]
+
+=================== REQUEST r000377 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+15 a^4 b − 33 a^3 b^2 + 6 a^2 b^3
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+3 x^5 y + 30 x^3 y^3 + 75 x y^5
+[Solution given in the book: 3 x y (( x^2 + 5 y^2 ))^2]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+45 x^5 y^2 − 60 x^3 y^4 + 20 x y^6
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+4 − 25 x^2
+[Solution given in the book: ( 2 − 5 x ) ( 2 + 5 x )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+8 x^3 − y^3
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+9 x^2 − 12 x y + 4 y^2
+[Solution given in the book: (( 3 x − 2 y ))^2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+30 a^2 − 57 a b − 6 b^2
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+10 a^2 − 5 a − 6 a b + 3 b
+[Solution given in the book: ( 2 a − 1 ) ( 5 a − 3 b )]
+
+=================== REQUEST r000378 (7 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+3 x^3 − 4 x^2 + 9 x − 12
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+x^2 + 4 y^2
+[Solution given in the book: Prime]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+x^2 − x + 2
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+15 a^3 b^2 + 6 a^2 b^3 − 3 a b^4
+[Solution given in the book: 3 a b^2 ( 5 a^2 + 2 a b − b^2 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Factoring Trinomials of the Form ax2+bx+c)
+Shared instruction: Factor.
+54 x^2 − 63 x
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board)
+Create your own trinomial of the form a x^2 + b x + c that factors. Share it, along with the solution, on the discussion board.
+[Solution given in the book: Answer may vary]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board)
+Create a trinomial of the form a x^2 + b x + c that does not factor and share it along with the reason why it does not factor.
+
+=================== REQUEST r000379 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Solve: 1/x + 2/(x^2) = (x + 9)/(2 x^2) .
+[Solution given in the book: We first make a note of the restriction on x, x ≠ 0 . We then multiply both sides by the LCD, which in this case equals 2 x^2 .
+[2 x^2 ⋅ ( 1/x + 2/(x^2) ), =, 2 x^2 ⋅ ( (x + 9)/(2 x^2) ), M u l t i p l y b o t h s i d e s b y t h e L C D .; 2 x^2 ⋅ 1/x + 2 x^2 ⋅ 2/(x^2), =, 2 x^2 ⋅ (x + 9)/(2 x^2), D i s t r i b u t e .; 2 x + 4, =, x + 9, S i m p l i f y a n d t h e n s o l v e .; x, =, 5, ]
+Check your answer. Substitute x = 5 into the original equation and see if you obtain a true statement.
+[1/x + 2/(x^2), =, (x + 9)/(2 x^2), O r i g i n a l e q u a t i o n; 1/5 + 2/(5^2), =, (5 + 9)/(2 (( ]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Solve: (3 ( x + 2 ))/(x − 4) − (x + 4)/(x − 2) = (x − 2)/(x − 4) .
+[Solution given in the book: In this example, there are two restrictions, x ≠ 4 and x ≠ 2 . Begin by multiplying both sides by the LCD, ( x − 2 ) ( x − 4 ) .
+[( x − 2 ) ( x − 4 ) ⋅ ( (3 ( x + 2 ))/(x − 4) − (x + 4)/(x − 2) ), =, ( x − 2 ) ( x − 4 ) ⋅ ( (x − 2)/(x − 4) ); ( x − 2 ) ( x − 4 ) ⋅ (3 ( x + 2 ))/(x − 4) − ( x − 2 ) ( x − 4 ) ⋅ (x + 4)/(x − 2), =, ( x − 2 ) ( x − 4 ) ⋅ (x − 2)/(x − 4); 3 ( x + 2 ) ( x − 2 ) − ( x + 4 ) ( x − 4 ), =, ( x − 2 ) ( x − 2 ); 3 ( x^2 − 4 ) − ( x^2 − 16 ), =, x^2 − 2 x − 2 x + 4; 3 x^2 − 12 − x^2 + 16, =, x^2 − 4 x + 4; 2 x^2 + 4, =, x^2 − 4 x + 4]
+After distributing and simplifying bo]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Solve: (2 x)/(3 x + 1) = 1/(x − 5) − (4 ( x − 1 ))/(3 x^2 − 14 x − 5) .
+[Solution given in the book: Step 1: Factor all denominators and determine the LCD.
+[(2 x)/(3 x + 1), =, 1/(x − 5) − (4 ( x − 1 ))/(3 x^2 − 14 x − 5); (2 x)/(( 3 x + 1 )), =, 1/(( x − 5 )) − (4 ( x − 1 ))/(( 3 x + 1 ) ( x − 5 ))]
+The LCD is ( 3 x + 1 ) ( x − 5 ) .
+Step 2: Identify the restrictions. In this case, x ≠ − 1/3 and x ≠ 5 .
+Step 3: Multiply both sides of the equation by the LCD. Distribute carefully and then simplify.
+[( 3 x + 1 ) ( x − 5 ) ⋅ (2 x)/(( 3 x + 1 )), =, ( 3 x + 1 ) ( x − 5 ) ⋅ ( 1/(( x − 5 )) − (4 ( x − 1 ))/(( 3 x + 1 ) ( x − 5 )) ); ( 3 x + 1 ) ( x − 5 ) ⋅ (2 x)/(( 3 x + 1 )), =, ( 3 x + 1 ) ( x −]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Solve: 1 + (5 x + 22)/(x^2 + 3 x − 4) = (x + 4)/(x − 1) .
+[Solution given in the book: To identify the LCD, first factor the denominators.
+[1 + (5 x + 22)/(x^2 + 3 x − 4), =, (x + 4)/(x − 1); 1 + (5 x + 22)/(( x + 4 ) ( x − 1 )), =, (x + 4)/(( x − 1 ))]
+Multiply both sides by the LCD, ( x + 4 ) ( x − 1 ) , distributing carefully.
+[( x + 4 ) ( x − 1 ) ⋅ ( 1 + (5 x + 22)/(( x + 4 ) ( x − 1 )) ), =, ( x + 4 ) ( x − 1 ) ⋅ (x + 4)/(( x − 1 )); ( x + 4 ) ( x − 1 ) ⋅ 1 + ( x + 4 ) ( x − 1 ) ⋅ (( 5 x + 22 ))/(( x + 4 ) ( x − 1 )), =, ( x + 4 ) ( x − 1 ) ⋅ (( x + 4 ))/(( x − 1 )); ( x + 4 ) ( x − 1 ) + ( 5 x + 22 ), =, ( x + 4 ) ( x + 4 ); x^2 − x + 4 x − 4 + 5 x + 22, =, x^2 + 4 x + 4 x]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Solve: (3 x)/(2 x − 3) − (3 ( 4 x + 3 ))/(4 x^2 − 9) = x/(2 x + 3) .
+[Solution given in the book: First, factor the denominators.
+(3 x)/(( 2 x − 3 )) − (3 ( 4 x + 3 ))/(( 2 x + 3 ) ( 2 x − 3 )) = x/(( 2 x + 3 ))
+Take note that the restrictions on the domain are x ≠ ± 3/2 . To clear the fractions, multiply by the LCD, ( 2 x + 3 ) ( 2 x − 3 ) .
+[[(3 x ⋅ ( 2 x + 3 ) ( 2 x − 3 ))/(( 2 x − 3 )) − (3 ( 4 x + 3 ) ⋅ ( 2 x + 3 ) ( 2 x − 3 ))/(( 2 x + 3 ) ( 2 x − 3 )), =, (x ⋅ ( 2 x + 3 ) ( 2 x − 3 ))/(( 2 x + 3 )); 3 x ( 2 x + 3 ) − 3 ( 4 x + 3 ), =, x ( 2 x − 3 ); 6 x^2 + 9 x − 12 x − 9, =, 2 x^2 − 3 x; 6 x^2 − 3 x − 9, =, 2 x^2 − 3 x; 4 x^2 − 9, =, 0; ( 2 x + 3 ) ( 2 x − 3 ), =, 0; , , ]; [2 x + ]
+--- Exercise 6 (placement: worked example; group: Example 6)
+Solve: 6 + x^(− 1) = x^(− 2) .
+[Solution given in the book: Begin by removing the negative exponents.
+[6 + x^(− 1), =, x^(− 2); 6 + 1/x, =, 1/(x^2)]
+Here we can see the restriction, x ≠ 0 . Next, multiply both sides by the LCD, x^2 .
+[x^2 ⋅ ( 6 + 1/x ), =, x^2 ⋅ ( 1/(x^2) ), , , , , , , , ; x^2 ⋅ 6 + x^2 ⋅ 1/x, =, x^2 ⋅ 1/(x^2), , , , , , , , ; 6 x^2 + x, =, 1, , , , , , , , ; 6 x^2 + x − 1, =, 0, , , , , , , , ; ( 3 x − 1 ) ( 2 x + 1 ), =, 0, , , , , , , , ; , , , , , , , , , , ; , , , , , , , , , , ; 3 x − 1, =, 0, , , o r, , , 2 x + 1, =, 0; 3 x, =, 1, , , , , , 2 x, =, − 1; x, =, 1/3, , , , , , x, =, − 1/2]
+Answer: − 1/2 , 1/3]
+--- Exercise 7 (placement: worked example; group: Example 7)
+Solve: (5 n − 1)/5 = (3 n)/2 .
+[Solution given in the book: When cross multiplying, be sure to group 5 n − 1 .
+[image]
+( 5 n − 1 ) ⋅ 2 = 5 ⋅ 3 n
+Apply the distributive property in the next step.
+[( 5 n − 1 ) ⋅ 2, =, 5 ⋅ 3 n, ; 10 n − 2, =, 15 n, D i s t r i b u t e .; − 2, =, 5 n, S o l v e .; (− 2)/5, =, n, ]
+Answer: n = − 2/5]
+--- Exercise 8 (placement: worked example; group: Example 8)
+Solve: 1/2 − 4/x = − x/8 .
+[Solution given in the book: Obtain a single algebraic fraction on the left side by subtracting the equivalent fractions with a common denominator.
+[1/2 ⋅ x/x − 4/x ⋅ 2/2, =, − x/8; x/(2 x) − 8/(2 x), =, − x/8; (x − 8)/(2 x), =, − x/8]
+Note that x ≠ 0 , cross multiply, and then solve for x.
+[(x − 8)/(2 x), =, (− x)/8; 8 ( x − 8 ), =, − x ⋅ 2 x; 8 x − 64, =, − 2 x^2; 2 x^2 + 8 x − 64, =, 0; 2 ( x^2 + 4 x − 32 ), =, 0; 2 ( x − 4 ) ( x + 8 ), =, 0]
+Next, set each variable factor equal to zero.
+[x − 4, =, 0, , , or, , , x + 8, =, 0; x, =, 4, , , , , , x, =, − 8]
+The check is left to the reader.
+Answer: −8, 4]
+
+=================== REQUEST r000380 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Solving Rational Equations
+
+Learning objectives of this section:
+1. Solve rational equations.
+2. Solve literal equations, or formulas, involving rational expressions.
+3. Solve applications involving the reciprocal of unknowns.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+The reciprocal of the combined resistance R of two resistors R_1 and R_2 in parallel is given by the formula 1/R = 1/R_1 + 1/R_2 . Solve for R in terms of R_1 and R_2 .
+[image]
+[Solution given in the book: The goal is to isolate R on one side of the equation. Begin by multiplying both sides of the equation by the LCD, R R_1 R_2 .
+[R R_1 R_2 ⋅ 1/R, =, R R_1 R_2 ⋅ 1/R_1 + R R_1 R_2 ⋅ 1/R_2; R_1 R_2, =, R R_2 + R R_1; R_1 R_2, =, R ( R_2 + R_1 ); (R_1 R_2)/(R_2 + R_1), =, R]
+Answer: R = (R_1 R_2)/(R_1 + R_2)]
+--- Exercise 2 (placement: worked example; group: Example 10)
+A positive integer is 3 less than another. If the reciprocal of the smaller integer is subtracted from twice the reciprocal of the larger, then the result is 1/20 . Find the two integers.
+[Solution given in the book: Let n represent the larger positive integer.
+Let n − 3 represent the smaller positive integer.
+Set up an algebraic equation.
+[image]
+Solve this rational expression by multiplying both sides by the LCD. The LCD is 20 n ( n − 3 ) .
+[2/n − 1/(n − 3), =, 1/20; 20 n ( n − 3 ) ⋅ ( 2/n − 1/(n − 3) ), =, 20 n ( n − 3 ) ⋅ ( 1/20 ); 20 n ( n − 3 ) ⋅ 2/n − 20 n ( n − 3 ) ⋅ 1/(n − 3), =, 20 n ( n − 3 ) ⋅ ( 1/20 )]
+[[40 ( n − 3 ) − 20 n, =, n ( n − 3 ); 40 n − 120 − 20 n, =, n^2 − 3 n; 20 n − 120, =, n^2 − 3 n; 0, =, n^2 − 23 n + 120; 0, =, ( n − 8 ) ( n − 15 )]; ; ; [n − 8, =, 0, , , or, , , n − 15, =, 0;]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+3/x + 2 = 1/(3 x)
+[Solution given in the book: − 4/3]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+5 − 1/(2 x) = − 1/x
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+7/(x^2) + 3/(2 x) = 1/(x^2)
+[Solution given in the book: −4]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+4/(3 x^2) + 1/(2 x) = 1/(3 x^2)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+1/6 + 2/(3 x) = 7/(2 x^2)
+[Solution given in the book: −7, 3]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Solving Rational Equations)
+Shared instruction: Solve.
+1/12 − 1/(3 x) = 1/(x^2)

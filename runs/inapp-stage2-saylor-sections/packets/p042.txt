@@ -1,0 +1,709 @@
+PACKET p042.txt: 22 requests, 115 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000898 (3 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: North Africa and Southwest Asia
+Section: Israel and Its Neighbors
+
+Learning objectives of this section:
+1. Summarize how the region of Palestine has evolved into the current Jewish State of Israel. Identify and locate the territories that have been annexed to Israel over the years.
+2. Understand the division between the West Bank and the Gaza Strip and the Jewish State of Israel. Outline the complications of the one-state and two-state solutions to this division.
+3. Describe the differences between the governments of Jordan and Syria.
+4. Outline the political arrangements of the government leadership positions in Lebanon.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Where was the “Paris of the Middle East”? What happened to the city in 1975?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+How has Lebanon attempted to satisfy all the political factions in their government?
+--- Exercise 3 (placement: end of section practice; group: Geography Exercise)
+Identify the following key places on a map:
+- Allepo
+- Bekaa Valley
+- Dead Sea
+- Euphrates River
+- Gaza Strip
+- Golan Heights
+- Gulf of Aqaba
+- Jordan River
+- Lebanon Mountains
+- Negev Desert
+- Sea of Galilee
+- Sinai Peninsula
+- Tel Aviv
+- Transjordan
+- West Bank
+
+=================== REQUEST r000899 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: North Africa and Southwest Asia
+Section: Central Asia and Afghanistan
+
+Learning objectives of this section:
+1. Understand that Central Asia is a landlocked region that receives little rainfall and has to rely on water from major rivers flowing from the mountains in the east.
+2. Summarize how Central Asia has been transitioning from a Soviet-dominated region to independent states and what has been occurring in the various states to adapt to the new economic environment.
+3. Describe how the Aral Sea has been affected by the practices of water use in the region and the environmental consequences that have resulted from water use policies.
+4. Explain the geopolitical history of Afghanistan and why this area has been so difficult to govern under a central government.
+5. Learn why there is continual conflict in Afghanistan between Western military forces and local Taliban insurgents.
+6. Understand the principle that globalization of the economy forces political units to compete over natural resources.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Why is Central Asia often referred to as Turkestan? What does the suffix “stan” indicate?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+Which country in Central Asia has a forward capital and why?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+How is the Tengiz basin important to the global economy? Where is it located?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+How have problems with the Aral Sea affected the people of the region?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+What is attracting multinational corporations to Central Asia? How do the corporations impact politics?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+What happened in Tajikistan after it received independence in 1991? How did this affect the country?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+List at least five general trends that have been occurring in Central Asia since the collapse of the Soviet Union.
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+Why did the CIA get involved in the 1980s war in Afghanistan? Who acted as a CIA contact?
+
+=================== REQUEST r000900 (3 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: North Africa and Southwest Asia
+Section: Central Asia and Afghanistan
+
+Learning objectives of this section:
+1. Understand that Central Asia is a landlocked region that receives little rainfall and has to rely on water from major rivers flowing from the mountains in the east.
+2. Summarize how Central Asia has been transitioning from a Soviet-dominated region to independent states and what has been occurring in the various states to adapt to the new economic environment.
+3. Describe how the Aral Sea has been affected by the practices of water use in the region and the environmental consequences that have resulted from water use policies.
+4. Explain the geopolitical history of Afghanistan and why this area has been so difficult to govern under a central government.
+5. Learn why there is continual conflict in Afghanistan between Western military forces and local Taliban insurgents.
+6. Understand the principle that globalization of the economy forces political units to compete over natural resources.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What role did the Taliban once have in Afghanistan’s government? Why were not they allies with Iran?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What are the main methods of gaining wealth in Afghanistan today? How might this change in the future?
+--- Exercise 3 (placement: end of section practice; group: Geography Exercise)
+Identify the following key places on a map:
+- Amu Darya River
+- Aral Sea
+- Aydar Lake
+- Caspian Sea
+- Hindu Kush
+- Kandahar
+- Kara Kum Canal
+- Kara Kum Desert
+- Karakorum Ranges
+- Kyzyl Kum Desert
+- Little Aral Sea
+- Pamir Knot
+- Pamirs
+- Samarkand
+- Syr Darya River
+- Tengiz basin
+- Tian Shan
+
+=================== REQUEST r000901 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: South Asia
+Section: Introducing the Realm
+
+Learning objectives of this section:
+1. Summarize the realm’s physical geography. Identify each country’s main features and physical attributes and locate the realm’s main river systems.
+2. Understand the dynamics of the monsoon and how it affects human activities.
+3. Outline the early civilizations of South Asia and learn how they gave rise to the early human development patterns that have shaped the realm.
+4. Describe how European colonialism impacted the realm.
+5. Learn about the basic demographic trends the realm is experiencing. Understand how rapid population growth is a primary concern for the countries of South Asia.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Why are the Himalayan Mountains continuing to increase in elevation? Which of the countries of South Asia border the Himalayas?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What are the three major rivers of South Asia? Where do they start and what bodies of water do they flow into? Why have these river basins been such an important part of the early civilizations of the realm and why are they core population areas today?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+Why does the monsoon usually arrive in late May or early June? What is the main precipitation pattern that accompanies the monsoon? Why is the monsoon a major source of support for South Asia’s large population?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What changes did British colonialism bring to South Asia? When did the British control South Asia? Why do you think the British lost control when they did?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+Why is the high population growth rate a serious concern for South Asian countries? What can these countries do to address the high population growth rate?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+How can Pakistan have a higher fertility rate than Bangladesh but still have the same growth rate and doubling time?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+Why would the country of the Maldives be concerned about climate change?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+How would you assess the status of each country with regard to the index of economic development?
+
+=================== REQUEST r000902 (3 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: South Asia
+Section: Introducing the Realm
+
+Learning objectives of this section:
+1. Summarize the realm’s physical geography. Identify each country’s main features and physical attributes and locate the realm’s main river systems.
+2. Understand the dynamics of the monsoon and how it affects human activities.
+3. Outline the early civilizations of South Asia and learn how they gave rise to the early human development patterns that have shaped the realm.
+4. Describe how European colonialism impacted the realm.
+5. Learn about the basic demographic trends the realm is experiencing. Understand how rapid population growth is a primary concern for the countries of South Asia.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What are the three dominant religions of the realm? How did religion play a role in establishing the realms’ borders? What happened to East Pakistan?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+How can the principle of doubling time be used to assess a country’s future potential? What is the general formula to calculate a population’s doubling time?
+--- Exercise 3 (placement: end of section practice; group: Geography Exercise)
+Identify the following key places on a map:
+- Arabian Sea
+- Baluchistan
+- Bay of Bengal
+- Brahmaputra River
+- Central Indian Plateau
+- Chota-Nagpur Plateau
+- Deccan Plateau
+- Eastern Ghats
+- Ganges River
+- Himalayas
+- Indian Ocean
+- Indus River
+- Kashmir
+- Mt. Everest
+- Punjab
+- Thar Desert
+- Western Ghats
+
+=================== REQUEST r000903 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: South Asia
+Section: India
+
+Learning objectives of this section:
+1. Outline the basic activities of British colonialism that affected the realm.
+2. Understand the basic qualities of the rural and urban characteristics of India.
+3. Summarize the main economic activities and economic conditions in India.
+4. Describe the differences between various geographic regions of India.
+5. Explain the measures the Indian government has taken to protect the biodiversity of India.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Outline the main ways in which British colonialism impacted South Asia.
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What are the three main language families in India? What is the lingua franca?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+List the main qualities that are different between the rural and urban areas of India.
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+How did British colonizers transport resources from the hinterland to the port cities for export back to Great Britain? How has this system changed since 1947?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+Explain the various ways in which the rapid population growth is impacting India.
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+Why is India a major target for BPO?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+List various ways the Indian film industry impacts India and the world.
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+How is economic development different between Western India and Eastern India?
+
+=================== REQUEST r000904 (3 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: South Asia
+Section: India
+
+Learning objectives of this section:
+1. Outline the basic activities of British colonialism that affected the realm.
+2. Understand the basic qualities of the rural and urban characteristics of India.
+3. Summarize the main economic activities and economic conditions in India.
+4. Describe the differences between various geographic regions of India.
+5. Explain the measures the Indian government has taken to protect the biodiversity of India.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Outline some cultural differences between the North and the South in India.
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+How has the government of India worked to protect the biodiversity of the natural environment? What are some of the animals that are being protected?
+--- Exercise 3 (placement: end of section practice; group: Geography Exercise)
+Identify the following key places on a map:
+- Agra
+- Bangalore
+- Bombay (Mumbai)
+- Bhopal
+- Calcutta (Kolkata)
+- Delhi
+- Goa
+- Hyderabad
+- Jaipur
+- Kathiawar Peninsula
+- Madras (Chennai)
+- New Delhi
+
+=================== REQUEST r000905 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: South Asia
+Section: Religions of India and South Asia
+
+Learning objectives of this section:
+1. Outline the basic religions of the realm. Name the largest minority religion.
+2. Understand the basic structure and concepts of Hinduism, including the caste system.
+3. Describe how Buddhism differs from Hinduism.
+4. Summarize religions other than Buddhism and Hinduism that are prominent in India.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What are the major religions in India in terms of population percentage?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What are four of the main concepts of Hinduism? How is yoga related to Hinduism?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+Who are the three main deities in the Hindu tradition? What are each of these three associated with?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+Is the caste system a centripetal force or a centrifugal force? In other words, does it divide or unite India?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+What is the relationship between Hinduism and the Ganges River? What are ghats used for?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+What is the caste system based on? How does one become a member of a caste level?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+Does the United States have a caste system? What other countries or groups have caste-type levels?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+What is the difference between Hinduism and Buddhism? Who started Buddhism, and when?
+
+=================== REQUEST r000906 (2 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: South Asia
+Section: Religions of India and South Asia
+
+Learning objectives of this section:
+1. Outline the basic religions of the realm. Name the largest minority religion.
+2. Understand the basic structure and concepts of Hinduism, including the caste system.
+3. Describe how Buddhism differs from Hinduism.
+4. Summarize religions other than Buddhism and Hinduism that are prominent in India.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What are the three main branches of Buddhism, based on geographic location?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What are the general aspects of Jainism? How is this religion different from Islam?
+
+=================== REQUEST r000907 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: East Asia
+Section: Introducing the Realm
+
+Learning objectives of this section:
+1. Outline the countries and territories that are included in East Asia. Describe the main physical features and climate types of each country.
+2. Understand the relationship between physical geography and human populations in East Asia.
+3. Summarize the main objectives in building the Three Gorges Dam.
+4. Describe how colonialism impacted China. Outline the various countries and regions that were controlled by colonial interests.
+5. Outline the three-way split in China after its revolution and where each of the three groups ended up.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Outline the countries or territories that make up the region known as East Asia.
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+How is East Asia separated from the rest of Asia? How did this keep the realm isolated for many centuries?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+What is the only landlocked country in East Asia? Describe its physical features.
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What are the main climate types in each of the countries in East Asia?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+Where are the four main river basins in China Proper? How do they contribute to China’s development?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+What are the three main benefits of the Three Gorges Dam? What are three of the negative impacts?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+What was significant about the Han and Qing Dynasties? When did dynastic rule end in China?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+How did the British attempt to break down Chinese culture? What was China’s response?
+
+=================== REQUEST r000908 (3 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: East Asia
+Section: Introducing the Realm
+
+Learning objectives of this section:
+1. Outline the countries and territories that are included in East Asia. Describe the main physical features and climate types of each country.
+2. Understand the relationship between physical geography and human populations in East Asia.
+3. Summarize the main objectives in building the Three Gorges Dam.
+4. Describe how colonialism impacted China. Outline the various countries and regions that were controlled by colonial interests.
+5. Outline the three-way split in China after its revolution and where each of the three groups ended up.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What was the relationship between Japan, Korea, and China before World War II?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What was the three-way split in China about? What happened to each of the three groups?
+--- Exercise 3 (placement: end of section practice; group: Geography Exercise)
+Identify the following key places on a map:
+- Altay Mountains
+- Chang Jiang River
+- China Proper
+- Chongqing
+- Formosa
+- Gobi Desert
+- Guangzhou
+- Hainan Island
+- Harbin
+- Hong Kong
+- Huang He River
+- Inner Mongolia
+- Karakoram Ranges
+- Liao River
+- Macau
+- Nanjing
+- North China Plain
+- Northeast China Plain
+- Pamirs
+- Pearl River
+- Shanghai
+- Shenyang
+- Shenzhen
+- Songhua River
+- Taiwan
+- Takla Makan Desert
+- Three Gorges Dam
+- Tianjin
+- Tian Shan
+- Tibet
+- Western China
+- Wuhan
+- Xizang
+- Yangtze River
+- Yellow River
+
+=================== REQUEST r000909 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: East Asia
+Section: Japan and Korea (North and South)
+
+Learning objectives of this section:
+1. Summarize the physical geography of the Korean peninsula.
+2. Understand how North Korea and South Korea developed independently.
+3. Outline the political structure of North Korea.
+4. Describe how South Korea developed a high standard of living and a prosperous economy.
+5. Express how the concept of regional complementarity can apply to the Koreas.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What climate types are found in Japan? How does climate type correspond to population?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+Why has Japan never experienced a strong rural-to-urban shift in its population?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+What is the ethnic makeup of Japan? Why does this pattern exist in Japan?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+Does Japan have a high or low population growth rate? What problems arise from this situation?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+How did Japan become an economic superpower after 1945?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+How would South Korean soap operas pose a serious threat to North Korea?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+How did South Korea develop such a robust economy with such a small physical area?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+Why are thousands of US soldiers positioned on the DMZ?
+
+=================== REQUEST r000910 (3 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: East Asia
+Section: Japan and Korea (North and South)
+
+Learning objectives of this section:
+1. Summarize the physical geography of the Korean peninsula.
+2. Understand how North Korea and South Korea developed independently.
+3. Outline the political structure of North Korea.
+4. Describe how South Korea developed a high standard of living and a prosperous economy.
+5. Express how the concept of regional complementarity can apply to the Koreas.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+How does North Korea’s policy of juche align with the global economy?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+Explain how the concept of regional complementarity applies to the two Koreas.
+--- Exercise 3 (placement: end of section practice; group: Geography Exercise)
+Identify the following key places on a map:
+- Edo
+- Hokkaido
+- Honshu
+- Kansai District
+- Kanto Plain
+- Kawasaki
+- Kobe
+- Korea Strait
+- Kurile Islands
+- Kyoto
+- Kyushu
+- Mt. Fuji
+- Osaka
+- Pyongyang
+- Sakhalin Island
+- Sea of Japan
+- Seoul
+- Shikoku
+- Yellow Sea
+- Tokyo
+- Yokohama
+
+=================== REQUEST r000911 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: Southeast Asia
+Section: The Mainland Countries
+
+Learning objectives of this section:
+1. Summarize the main economic activities of each country.
+2. Understand how Vietnam was divided by civil war and the impact the war had on the country.
+3. Realize how the country of Laos is addressing its rural landlocked economic situation.
+4. Describe the radical conditions that led to the creation of Democratic Kampuchea.
+5. Outline the physical geography of Thailand and how this country has developed its economy.
+6. Comprehend the conditions in Burma. Learn why the Burmese people would be opposing the government.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What are the main physical features and qualities of the mainland region of Southeast Asia?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What are the two main core areas of Vietnam? Which river is associated with each city?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+What prompted the United States to enter into the conflict in Vietnam? Did Vietnam attack the United States?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What river flows through parts of Laos? What is the main economic activity in Laos?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+What geographic aspect isolates the country of Laos and restricts its globalization efforts?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+Who was Pol Pot? What type of society did he attempt to create? What were some of his methods?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+What were the Killing Fields? What people were targeted to be eliminated? Why were these people killed?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+What attracts tourism to Cambodia, Laos, or Thailand? Why aren’t more tourists going to Burma?
+
+=================== REQUEST r000912 (3 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: Southeast Asia
+Section: The Mainland Countries
+
+Learning objectives of this section:
+1. Summarize the main economic activities of each country.
+2. Understand how Vietnam was divided by civil war and the impact the war had on the country.
+3. Realize how the country of Laos is addressing its rural landlocked economic situation.
+4. Describe the radical conditions that led to the creation of Democratic Kampuchea.
+5. Outline the physical geography of Thailand and how this country has developed its economy.
+6. Comprehend the conditions in Burma. Learn why the Burmese people would be opposing the government.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What is the main religion in Southeast Asia? Who is considered the defender of this faith?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+Who is Aung San Suu Kyi? How is she a reflection of conditions in her country?
+--- Exercise 3 (placement: end of section practice; group: Geography Exercise)
+Identify the following key places on a map:
+- Andaman Sea
+- Golden Triangle
+- Malay Peninsula
+- Mandalay
+- Naypyidaw
+- Rangoon
+
+=================== REQUEST r000913 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: Australia and New Zealand
+Section: Australia
+
+Learning objectives of this section:
+1. Summarize the colonial exploitation and development of Australia.
+2. Understand the basic characteristics of Australia’s physical geography.
+3. Outline how the core-periphery spatial relationship applies to Australia.
+4. Describe the country’s general cultural attributes.
+5. Summarize the methods used for the country to gain national wealth.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Name the European country that colonized Australia. What was the original reason for colonizing Australia?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What are Australia’s main political divisions? What is the vast interior called?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+What are some of Australia’s main physical features? How are they developed for tourism?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What are the main climate types in Australia? How does climate relate to population?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+What type of government does Australia have? What is its capital city? Who is head of state?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+Outline the core-periphery relationship in Australia. What distinguishes the core areas?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+How does Australia compare with the Asian economic tigers? How do they support each other?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+How does Australia maintain a high standard of living when it exports few manufactured products?
+
+=================== REQUEST r000914 (3 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: Australia and New Zealand
+Section: Australia
+
+Learning objectives of this section:
+1. Summarize the colonial exploitation and development of Australia.
+2. Understand the basic characteristics of Australia’s physical geography.
+3. Outline how the core-periphery spatial relationship applies to Australia.
+4. Describe the country’s general cultural attributes.
+5. Summarize the methods used for the country to gain national wealth.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What are Australia’s main exports? Who is their main trading partner?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What stage is the country in with regard to the index of economic development?
+--- Exercise 3 (placement: end of section practice; group: Geography Exercise)
+Identify the following key places on a map:
+- Adelaide
+- Arafura Sea
+- Australian Capital Territory
+- Brisbane
+- Canberra
+- Cape York
+- Coral Sea
+- Darling-Murray River
+- Darwin
+- Gibson Desert
+- Gold Coast
+- Great Artesian Basin
+- Great Australian Bight
+- Great Barrier Reef
+- Great Dividing Range
+- Great Sandy Desert
+- Great Victoria Desert
+- Gulf of Carpentaria
+- Hobart
+- Melbourne
+- New South Wales
+- Northern Territory
+- Outback
+- Perth
+- Queensland
+- Sydney
+- Simpson Desert
+- South Australia
+- Tasman Sea
+- Tasmania
+- Timor Sea
+- Victoria
+- Western Australia
+
+=================== REQUEST r000915 (6 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Introduction: What Is Literary Theory and Why Should I Care?
+Section: What Is the Writing Process?
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the kinds of questions that literary theories attempt to answer.
+2. Explore the relevance of literary theory to undergraduate studies.
+3. Review the steps of the writing process.
+4. Develop a plan for engaging with the writing process in a literature class.
+5. Summarize the elements of effective academic argument.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+How do you typically approach writing assignments in your classes? When do you start working? Do you employ any prewriting techniques?
+--- Exercise 2 (placement: in text check; group: Your Process)
+Have you ever been given the chance to revise your writing after receiving feedback from your peers or your instructor? How did the act of revising change your relationship to your paper?
+--- Exercise 3 (placement: in text check; group: Your Process)
+Describe your writing process.
+--- Exercise 4 (placement: in text check; group: Your Process)
+Do you normally engage in the stages listed previously?
+--- Exercise 5 (placement: in text check; group: Your Process)
+If not, why? If so, what part of the process do you find most helpful?
+--- Exercise 6 (placement: in text check; group: Your Process)
+Share your process with the class to discover the variety in approaches writers take when writing.
+
+=================== REQUEST r000916 (8 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Introduction: What Is Literary Theory and Why Should I Care?
+Section: Introducing an Academic Argument
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the kinds of questions that literary theories attempt to answer.
+2. Explore the relevance of literary theory to undergraduate studies.
+3. Review the steps of the writing process.
+4. Develop a plan for engaging with the writing process in a literature class.
+5. Summarize the elements of effective academic argument.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+As you work through this text, these process descriptions will make more sense if you’ve read the literary work under discussion. For this section, you should read Washington Irving’s short story “The Legend of Sleepy Hollow.” Our discussion of student research and writing will reveal important plot details that you may want to discover on your own first. You can read this as an e-text provided by the University of Virginia (http://etext.lib.virginia.edu/etcbin/toccer-new2?id=IrvLege.sgm&images=images/modeng&data=/texts/english/modeng/parsed&tag=public&part=1&division=div1).
+
+You can also listen to a free audiobook of “The Legend of Sleepy Hollow” at Librivox (http://librivox.org/the-legend-of-sleepy-hollow-by-washington-irving).
+--- Exercise 2 (placement: in text check; group: Your Process)
+Shared instruction: After you finish Monica’s introduction, jot down the answer to these questions:
+How does this introduction entice you to read on? What lines grab your attention? Can you articulate why they do?
+--- Exercise 3 (placement: in text check; group: Your Process)
+Shared instruction: After you finish Monica’s introduction, jot down the answer to these questions:
+Are any of the statements overly strong? “Must” we read the story in this particular way to understand it? Are there ways to tone down the language?
+--- Exercise 4 (placement: in text check; group: Your Process)
+Shared instruction: After you finish Monica’s introduction, jot down the answer to these questions:
+What do you think will come next in this paper? You have just read “The Legend of Sleepy Hollow”—are there details from the story that you think Monica will cite in the longer paper?
+--- Exercise 5 (placement: in text check; group: Your Process)
+Shared instruction: The University of Virginia provides a number of free modules to help college writers understand the parts of argument we discuss here. To better understand the parts of an effective introduction, you might work through the following modules:
+“Problem Frames Start Here”: http://redschoolhouse.org/drupal/?q=problem-frames/motivate/LRSintheWild.
+--- Exercise 6 (placement: in text check; group: Your Process)
+Shared instruction: The University of Virginia provides a number of free modules to help college writers understand the parts of argument we discuss here. To better understand the parts of an effective introduction, you might work through the following modules:
+“Problem Frame Elements”: http://redschoolhouse.org/drupal/?q=problem-frames/frame/LRSintheWild.
+--- Exercise 7 (placement: in text check; group: Your Process)
+Shared instruction: The University of Virginia provides a number of free modules to help college writers understand the parts of argument we discuss here. To better understand the parts of an effective introduction, you might work through the following modules:
+“State the Consequences of a Conceptual Problem by Answering ‘So What?’”: http://redschoolhouse.org/drupal/?q=problem-frames/consequences/LRSintheWild.
+--- Exercise 8 (placement: in text check; group: Your Process)
+You can practice developing an effective subclaim using the module “Build Your Argument around a Significant Claim” (http://redschoolhouse.org/drupal/?q=claims/significant/LRSintheWild).
+
+=================== REQUEST r000917 (3 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Introduction: What Is Literary Theory and Why Should I Care?
+Section: Introducing an Academic Argument
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the kinds of questions that literary theories attempt to answer.
+2. Explore the relevance of literary theory to undergraduate studies.
+3. Review the steps of the writing process.
+4. Develop a plan for engaging with the writing process in a literature class.
+5. Summarize the elements of effective academic argument.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+Choose a literary work to analyze, preferably a short story or short lyric poem.
+--- Exercise 2 (placement: in text check; group: Your Process)
+Develop a working thesis that makes a claim about the work, knowing that this thesis claim may be revised.
+--- Exercise 3 (placement: in text check; group: Your Process)
+Create an informal outline that highlights the major stages of your argument—the evidence that you will use to support your thesis claim.
+
+=================== REQUEST r000918 (4 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Introduction: What Is Literary Theory and Why Should I Care?
+Section: Understanding the Body of Monica’s Argument
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the kinds of questions that literary theories attempt to answer.
+2. Explore the relevance of literary theory to undergraduate studies.
+3. Review the steps of the writing process.
+4. Develop a plan for engaging with the writing process in a literature class.
+5. Summarize the elements of effective academic argument.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Your Process)
+Do you sometimes struggle to move beyond your introduction and begin writing the body of an assigned paper? Do you struggle with organizing your thoughts over several pages? Jot down some thoughts about the elements of writing that you struggle with.
+--- Exercise 2 (placement: in text check; group: Your Process)
+You can practice developing effective reasons using the modules “Distinguish between Reasons and Evidence” (http://redschoolhouse.org/drupal/?q=reasons/dist/LRSintheWild) and “Choose a Parallel or Sequential Order for Your Reasons” (http://redschoolhouse.org/drupal/?q=reasons/ordering/LRSintheWild)
+--- Exercise 3 (placement: in text check; group: Your Process)
+You can practice incorporating evidence into your writing using the modules “What Counts as Evidence” (http://redschoolhouse.org/drupal/?q=evidence/what-counts/LRSintheWild) and “Explain Your Evidence” (http://redschoolhouse.org/drupal/evidence/explain/see-it).
+--- Exercise 4 (placement: in text check; group: Your Process)
+You can practice responding to alternative points of view in your writing using the modules “Accommodate Alternative Points of View” (http://redschoolhouse.org/drupal/AandR/alternatives/see-it) and “Respond to the Substance of Readers’ Objections” (http://redschoolhouse.org/drupal/?q=AandR/objections/LRSintheWild).
+
+=================== REQUEST r000919 (4 exercises) ===================
+Book: Writing about Literature through Theory, v. 1.0
+Chapter: Introduction: What Is Literary Theory and Why Should I Care?
+Section: End-of-Chapter Assessment
+
+Learning objectives of this chapter (the section lists none of its own):
+1. Examine the kinds of questions that literary theories attempt to answer.
+2. Explore the relevance of literary theory to undergraduate studies.
+3. Review the steps of the writing process.
+4. Develop a plan for engaging with the writing process in a literature class.
+5. Summarize the elements of effective academic argument.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Writing Exercises)
+Freewriting exercise. You’ve probably heard the word “theory” before, perhaps in science classes. Spend ten minutes writing about how your understanding of literary theory developed as you read this chapter compared to your previous understanding of the word theory. What similarities do you see between literary theories and theories in other fields? What differences? Why do you think different fields all employ this word?
+--- Exercise 2 (placement: end of chapter practice; group: Writing Exercises)
+Try to outline an argument you’ve had at some time in your life. For this exercise we don’t mean an academic argument. No, we mean an argument with a friend, sibling, parent, or maybe even a teacher! Think about that argument using the terms we introduced in this chapter. What claims did you make? What claims did your interlocutor make in response? Did either of you employ evidence? What kind of evidence? Can you create a diagram of the argument’s major elements? Once you’ve charted the argument, discuss it with your classmates. How do the elements of that “real” argument compare with the elements of academic argument you learned about in this chapter?
+--- Exercise 3 (placement: end of chapter practice; group: Instructor Supplement: Class Exercises)
+Students understand many of the basic principles of argument; they usually know when someone makes a persuasive case (during a conversation, say), and usually they know when someone’s case is weak (to put it crudely: they know when to call “BS!” on someone). They don’t usually think of these instincts as applicable to academic discourse. For this exercise, then, you will stage academic argument as a debate, which is a genre that even writing-phobic students often jump into with gusto. Divide the class into groups and then pose at least two broad, genuinely open questions about the work you’re reading in class (for instance, “Is Huckleberry Finn a racist novel?”).
+
+Assign pairs of groups to debate each question, with one group arguing each side of the debate. Give each group fifteen minutes to prepare their “case” for the debate. Instruct each group to nominate a speaker. At the end of their time, groups must present their case in turn. The groups working on the other question(s) will vote to determine the debate “winner.” If you have time, you could also have a second round, giving each group five minutes to prepare rebuttals after each group has presented their initial arguments.
+
+Finally, follow up on these debates by asking students to identify the parts of academic argument within the points they made during the debate. What claims did they make? What subclaims? What kinds of evidence did they use to support their claims? Did they respond to their opponents’ points or ignore them?
+--- Exercise 4 (placement: end of chapter practice; group: Instructor Supplement: Class Exercises)
+During the latter half of this chapter, we referred students to the University of Virginia’s wonderful Little Red Schoolhouse Online (LRSO), a site that helps students learn the principles of effective academic argument. If you’re interested in incorporating LRSO more fully into your class, see the site’s overview of “Teaching with the Schoolhouse” (http://redschoolhouse.org/drupal/welcome#4).

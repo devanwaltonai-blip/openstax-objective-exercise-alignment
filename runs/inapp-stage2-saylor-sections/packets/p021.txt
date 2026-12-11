@@ -1,0 +1,625 @@
+PACKET p021.txt: 15 requests, 118 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000441 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+y^2 = ( 2 y + 3 ) ( y − 1 ) − 2 ( y − 1 )
+[Solution given in the book: (1 ± sqrt(5))/2]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+( 2 y + 5 ) ( y − 5 ) − y ( y − 8 ) = − 24
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+(( t + 2 ))^2 = 3 ( 3 t + 1 )
+[Solution given in the book: (5 ± sqrt(21))/2]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+( 3 t + 2 ) ( t − 4 ) − ( t − 8 ) = 1 − 10 t
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square and round the solutions to the nearest hundredth.
+(( 2 x − 1 ))^2 = 2 x
+[Solution given in the book: 0.19, 1.31]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square and round the solutions to the nearest hundredth.
+(( 3 x − 2 ))^2 = 5 − 15 x
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square and round the solutions to the nearest hundredth.
+( 2 x + 1 ) ( 3 x + 1 ) = 9 x + 4
+[Solution given in the book: −0.45, 1.12]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square and round the solutions to the nearest hundredth.
+( 3 x + 1 ) ( 4 x − 1 ) = 17 x − 4
+
+=================== REQUEST r000442 (6 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square and round the solutions to the nearest hundredth.
+9 x ( x − 1 ) − 2 ( 2 x − 1 ) = − 4 x
+[Solution given in the book: 0.33, 0.67]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square and round the solutions to the nearest hundredth.
+(( 6 x + 1 ))^2 − 6 ( 6 x + 1 ) = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Create an equation of your own that can be solved by extracting the roots. Share it, along with the solution, on the discussion board.
+[Solution given in the book: Answer may vary]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Explain why the technique of extracting roots greatly expands our ability to solve quadratic equations.
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Explain why the technique for completing the square described in this section requires that the leading coefficient be equal to 1.
+[Solution given in the book: Answer may vary]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Derive a formula for the diagonal of a square in terms of its sides.
+
+=================== REQUEST r000443 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Solve using the quadratic formula: 2 x^2 − 7 x − 15 = 0 .
+[Solution given in the book: Begin by identifying the coefficients of each term: a, b, and c.
+a = 2 b = − 7 c = − 15
+Substitute these values into the quadratic formula and then simplify.
+[x, =, (− b ± sqrt(b^2 − 4 a c))/(2 a); , =, (− ( − 7 ) ± sqrt((( − 7 ))^2 − 4 ( 2 ) ( − 15 )))/(2 ( 2 )); , =, (7 ± sqrt(49 + 120))/4; , =, (7 ± sqrt(169))/4; , =, (7 ± 13)/4]
+Separate the “plus or minus” into two equations and simplify further.
+[x, =, (7 − 13)/4, , , or, , , x, =, (7 + 13)/4; x, =, (− 6)/4, , , , , , x, =, 20/4; x, =, − 3/2, , , , , , x, =, 5]
+Answer: The solutions are − 3/2 and 5.]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Solve using the quadratic formula: 3 x^2 + 6 x − 2 = 0 .
+[Solution given in the book: Begin by identifying a, b, and c.
+a = 3 b = 6 c = − 2
+Substitute these values into the quadratic formula.
+[x, =, (− b ± sqrt(b^2 − 4 a c))/(2 a); , =, (− ( 6 ) ± sqrt((( 6 ))^2 − 4 ( 3 ) ( − 2 )))/(2 ( 3 )); , =, (− 6 ± sqrt(36 + 24))/6; , =, (− 6 ± sqrt(60))/6]
+At this point we see that 60 = 4 × 15 and thus the fraction can be simplified further.
+[, =, (− 6 ± sqrt(60))/6; , =, (− 6 ± sqrt(4 × 15))/6; , =, (− 6 ± 2 sqrt(15))/6; , =, (2 ( − 3 ± sqrt(15) ))/(6[3]); , =, (− 3 ± sqrt(15))/3]
+It is important to point out that there are two solutions here:
+x = (− 3 − sqrt(15))/3 or x = (− 3 + sqrt(1]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Solve using the quadratic formula: x^2 − 45 = 0 .
+[Solution given in the book: This equation is equivalent to
+1 x^2 + 0 x − 45 = 0
+And we can use the following coefficients:
+a = 1 b = 0 c = − 45
+Substitute these values into the quadratic formula.
+[x, =, (− b ± sqrt(b^2 − 4 a c))/(2 a); , =, (− ( 0 ) ± sqrt((( 0 ))^2 − 4 ( 1 ) ( − 45 )))/(2 ( 1 )); , =, (0 ± sqrt(0 + 180))/2; , =, (± sqrt(180))/2; , =, (± sqrt(36 × 5))/2; , =, (± 6 sqrt(5))/2; , =, ± 3 sqrt(5)]
+Since the coefficient of x was 0, we could have solved this equation by extracting the roots. As an exercise, solve it using this method and verify that the results are the same.
+Answer: The solutions are ± 3 sqrt(]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Solve using the quadratic formula: x^2 − 4 x + 29 = 0 .
+[Solution given in the book: Begin by identifying a, b, and c. Here
+a = 1 b = − 4 c = 29
+Substitute these values into the quadratic formula and then simplify.
+[x, =, (− b ± sqrt(b^2 − 4 a c))/(2 a), , , ; , =, (− ( − 4 ) ± sqrt((( − 4 ))^2 − 4 ( 1 ) ( 29 )))/(2 ( 1 )), , , ; , =, (4 ± sqrt(16 − 116))/2, , , ; , =, (4 ± sqrt(− 100))/2, , , N e g a t i v e r a d i c a n d; , =, (4 ± 10 i)/2, , , T w o c o m p l e x s o l u t i o n s; , =, 4/2 ± (10 i)/2, , , ; , =, 2 ± 5 i, , , ]
+Check these solutions by substituting them into the original equation.
+C h e c k x = 2 − 5 i | C h e c k x = 2 + 5 i
+
+[x^2 − 4 x + 29, =, 0; (( 2 ]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Solve: ( 5 x + 1 ) ( x − 1 ) = x ( x + 1 ) .
+[Solution given in the book: Step 1: Write the quadratic equation in standard form, with zero on one side of the equal sign.
+[( 5 x + 1 ) ( x − 1 ), =, x ( x + 1 ); 5 x^2 − 5 x + x − 1, =, x^2 + x; 5 x^2 − 4 x − 1, =, x^2 + x; 4 x^2 − 5 x − 1, =, 0]
+Step 2: Identify a, b, and c for use in the quadratic formula. Here
+a = 4 b = − 5 c = − 1
+Step 3: Substitute the appropriate values into the quadratic formula and then simplify.
+[x, =, (− b ± sqrt(b^2 − 4 a c))/(2 a); , =, (− ( − 5 ) ± sqrt((( − 5 ))^2 − 4 ( 4 ) ( − 1 )))/(2 ( 4 )); , =, (5 ± sqrt(25 + 16))/8; , =, (5 ± sqrt(41))/8]
+Answer: The solution is (5 ± sqrt(41))/8 .]
+--- Exercise 6 (placement: worked example; group: Example 6)
+Determine the type and number of solutions: 2 x^2 + x + 3 = 0 .
+[Solution given in the book: We begin by identifying a, b, and c. Here
+a = 2 b = 1 c = 3
+Substitute these values into the discriminant and simplify.
+[b^2 − 4 a c, =, (( 1 ))^2 − 4 ( 2 ) ( 3 ); , =, 1 − 24; , =, − 23]
+Since the discriminant is negative, we conclude that there are no real solutions. They are complex.
+Answer: Two complex solutions.]
+--- Exercise 7 (placement: worked example; group: Example 7)
+Determine the type and number of solutions: 6 x^2 − 5 x − 1 = 0 .
+[Solution given in the book: In this example,
+a = 6 b = − 5 c = − 1
+Substitute these values into the discriminant and simplify.
+[b^2 − 4 a c, =, (( − 5 ))^2 − 4 ( 6 ) ( − 1 ); , =, 25 + 24; , =, 49]
+Since the discriminant is positive, we conclude that the equation has two real solutions. Furthermore, since the discriminant is a perfect square, we obtain two rational solutions.
+Answer: Two rational solutions]
+--- Exercise 8 (placement: worked example; group: Example 8)
+Determine the type and number of solutions: 25 x^2 − 20 x + 4 = 0 .
+[Solution given in the book: Here a = 25 , b = − 20 , and c = 4 , and we have
+[b^2 − 4 a c, =, (( − 20 ))^2 − 4 ( 25 ) ( 4 ); , =, 400 − 400; , =, 0]
+Since the discriminant is 0, we conclude that the equation has only one real solution, a double root.
+Answer: One rational solution]
+
+=================== REQUEST r000444 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+Determine the type and number of solutions: x^2 − 2 x − 4 = 0 .
+[Solution given in the book: Here a = 1 , b = − 2 , and c = − 4 , and we have
+[b^2 − 4 a c, =, (( − 2 ))^2 − 4 ( 1 ) ( − 4 ); , =, 4 + 16; , =, 20]
+Since the discriminant is positive, we can conclude that the equation has two real solutions. Furthermore, since 20 is not a perfect square, both solutions are irrational.
+Answer: Two irrational solutions.]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Identify the coefficients, a, b and c, used in the quadratic formula. Do not solve.
+x^2 − x + 3 = 0
+[Solution given in the book: a = 1 ; b = − 1 ; c = 3]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Identify the coefficients, a, b and c, used in the quadratic formula. Do not solve.
+5 x^2 − 2 x − 8 = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Identify the coefficients, a, b and c, used in the quadratic formula. Do not solve.
+4 x^2 − 9 = 0
+[Solution given in the book: a = 4 ; b = 0 ; c = − 9]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Identify the coefficients, a, b and c, used in the quadratic formula. Do not solve.
+x^2 + 3 x = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Identify the coefficients, a, b and c, used in the quadratic formula. Do not solve.
+− x^2 + 2 x − 7 = 0
+[Solution given in the book: a = − 1 ; b = 2 ; c = − 7]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Identify the coefficients, a, b and c, used in the quadratic formula. Do not solve.
+− 2 x^2 − 5 x + 2 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Identify the coefficients, a, b and c, used in the quadratic formula. Do not solve.
+p x^2 − q x − 1 = 0
+[Solution given in the book: a = p ; b = − q ; c = − 1]
+
+=================== REQUEST r000445 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Identify the coefficients, a, b and c, used in the quadratic formula. Do not solve.
+p^2 x^2 − x + 2 q = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Identify the coefficients, a, b and c, used in the quadratic formula. Do not solve.
+(( x − 5 ))^2 = 49
+[Solution given in the book: a = 1 ; b = − 10 ; c = − 24]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Identify the coefficients, a, b and c, used in the quadratic formula. Do not solve.
+(( 2 x + 1 ))^2 = 2 x − 1
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by factoring and then solve using the quadratic formula. Check answers.
+x^2 − 6 x − 16 = 0
+[Solution given in the book: −2, 8]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by factoring and then solve using the quadratic formula. Check answers.
+x^2 − 3 x − 18 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by factoring and then solve using the quadratic formula. Check answers.
+2 x^2 + 7 x − 4 = 0
+[Solution given in the book: − 4 , 1/2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by factoring and then solve using the quadratic formula. Check answers.
+3 x^2 + 5 x − 2 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by factoring and then solve using the quadratic formula. Check answers.
+4 y^2 − 9 = 0
+[Solution given in the book: ± 3/2]
+
+=================== REQUEST r000446 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by factoring and then solve using the quadratic formula. Check answers.
+9 y^2 − 25 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by factoring and then solve using the quadratic formula. Check answers.
+5 t^2 − 6 t = 0
+[Solution given in the book: 0 , 6/5]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by factoring and then solve using the quadratic formula. Check answers.
+t^2 + 6 t = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by factoring and then solve using the quadratic formula. Check answers.
+− x^2 + 9 x − 20 = 0
+[Solution given in the book: 4, 5]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by factoring and then solve using the quadratic formula. Check answers.
+− 2 x^2 − 3 x + 5 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by factoring and then solve using the quadratic formula. Check answers.
+16 y^2 − 24 y + 9 = 0
+[Solution given in the book: 3/4]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by factoring and then solve using the quadratic formula. Check answers.
+4 y^2 − 20 y + 25 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by extracting the roots and then solve using the quadratic formula. Check answers.
+x^2 − 18 = 0
+[Solution given in the book: ± 3 sqrt(2)]
+
+=================== REQUEST r000447 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by extracting the roots and then solve using the quadratic formula. Check answers.
+x^2 − 12 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by extracting the roots and then solve using the quadratic formula. Check answers.
+x^2 + 20 = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by extracting the roots and then solve using the quadratic formula. Check answers.
+3 x^2 + 2 = 0
+[Solution given in the book: ± (i sqrt(6))/3]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by extracting the roots and then solve using the quadratic formula. Check answers.
+5 x^2 + 3 = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by extracting the roots and then solve using the quadratic formula. Check answers.
+(( x + 2 ))^2 + 9 = 0
+[Solution given in the book: − 2 ± 3 i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by extracting the roots and then solve using the quadratic formula. Check answers.
+(( x − 4 ))^2 + 1 = 0
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by extracting the roots and then solve using the quadratic formula. Check answers.
+(( 2 x + 1 ))^2 − 2 = 0
+[Solution given in the book: (− 1 ± sqrt(2))/2]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve by extracting the roots and then solve using the quadratic formula. Check answers.
+(( 3 x + 1 ))^2 − 5 = 0
+
+=================== REQUEST r000448 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+x^2 − 5 x + 1 = 0
+[Solution given in the book: (5 ± sqrt(21))/2]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+x^2 − 7 x + 2 = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+x^2 + 8 x + 5 = 0
+[Solution given in the book: − 4 ± sqrt(11)]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+x^2 − 4 x + 2 = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+y^2 − 2 y + 10 = 0
+[Solution given in the book: 1 ± 3 i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+y^2 − 4 y + 13 = 0
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+2 x^2 − 10 x − 1 = 0
+[Solution given in the book: (5 ± 3 sqrt(3))/2]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+2 x^2 − 4 x − 3 = 0
+
+=================== REQUEST r000449 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+3 x^2 − x + 2 = 0
+[Solution given in the book: 1/6 ± (sqrt(23))/6 i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+4 x^2 − 3 x + 1 = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+5 u^2 − 2 u + 1 = 0
+[Solution given in the book: 1/5 ± 2/5 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+8 u^2 − 20 u + 13 = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− y^2 + 16 y − 62 = 0
+[Solution given in the book: 8 ± sqrt(2)]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− y^2 + 14 y − 46 = 0
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− 2 t^2 + 4 t + 3 = 0
+[Solution given in the book: (2 ± sqrt(10))/2]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− 4 t^2 + 8 t + 1 = 0
+
+=================== REQUEST r000450 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+1/2 y^2 + 5 y + 3/2 = 0
+[Solution given in the book: − 5 ± sqrt(22)]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+3 y^2 + 1/2 y − 1/3 = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+2 x^2 − 1/2 x + 1/4 = 0
+[Solution given in the book: 1/8 ± (sqrt(7))/8 i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+3 x^2 − 2/3 x + 1/3 = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+1.2 x^2 − 0.5 x − 3.2 = 0
+[Solution given in the book: x ≈ − 1.4 or x ≈ 1.9]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+0.4 x^2 + 2.3 x + 1.1 = 0
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+2.5 x^2 − x + 3.6 = 0
+[Solution given in the book: x ≈ 0.2 ± 1.2 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− 0.8 x^2 + 2.2 x − 6.1 = 0
+
+=================== REQUEST r000451 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+− 2 y^2 = 3 ( y − 1 )
+[Solution given in the book: (− 3 ± sqrt(33))/4]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+3 y^2 = 5 ( 2 y − 1 )
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+(( t + 1 ))^2 = 2 t + 7
+[Solution given in the book: ± sqrt(6)]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+(( 2 t − 1 ))^2 = 73 − 4 t
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+( x + 5 ) ( x − 1 ) = 2 x + 1
+[Solution given in the book: − 1 ± sqrt(7)]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+( x + 7 ) ( x − 2 ) = 3 ( x + 1 )
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+2 x ( x − 1 ) = − 1
+[Solution given in the book: 1/2 ± 1/2 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+x ( 2 x + 5 ) = 3 x − 5
+
+=================== REQUEST r000452 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+3 t ( t − 2 ) + 4 = 0
+[Solution given in the book: 1 ± (sqrt(3))/3 i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+5 t ( t − 1 ) = t − 4
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+(( 2 x + 3 ))^2 = 16 x + 4
+[Solution given in the book: 1/2 ± i]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using the quadratic formula.
+(( 2 y + 5 ))^2 − 12 ( y + 1 ) = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Assume p and q are nonzero integers and use the quadratic formula to solve for x.
+p x^2 + x + 1 = 0
+[Solution given in the book: x = (− 1 ± sqrt(1 − 4 p))/(2 p)]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Assume p and q are nonzero integers and use the quadratic formula to solve for x.
+x^2 + p x + 1 = 0
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Assume p and q are nonzero integers and use the quadratic formula to solve for x.
+x^2 + x − p = 0
+[Solution given in the book: x = (− 1 ± sqrt(1 + 4 p))/2]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Assume p and q are nonzero integers and use the quadratic formula to solve for x.
+x^2 + p x + q = 0
+
+=================== REQUEST r000453 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Assume p and q are nonzero integers and use the quadratic formula to solve for x.
+p^2 x^2 + 2 p x + 1 = 0
+[Solution given in the book: x = − 1/p]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Assume p and q are nonzero integers and use the quadratic formula to solve for x.
+x^2 − 2 q x + q^2 = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+The height in feet reached by a baseball tossed upward at a speed of 48 feet per second from the ground is given by h ( t ) = − 16 t^2 + 48 t , where t represents time in seconds after the ball is tossed. At what time does the baseball reach 24 feet? (Round to the nearest tenth of a second.)
+[Solution given in the book: 0.6 seconds and 2.4 seconds]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+The height in feet of a projectile launched upward at a speed of 32 feet per second from a height of 64 feet is given by h ( t ) = − 16 t^2 + 32 t + 64 . At what time after launch does the projectile hit the ground? (Round to the nearest tenth of a second.)
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+The profit in dollars of running an assembly line that produces custom uniforms each day is given by P ( t ) = − 40 t^2 + 960 t − 4,000 where t represents the number of hours the line is in operation. Determine the number of hours the assembly line should run in order to make a profit of $1,760 per day.
+[Solution given in the book: 12 hours]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+A manufacturing company has determined that the daily revenue R in thousands of dollars is given by R ( n ) = 12 n − 0.6 n^2 where n represents the number of pallets of product sold. Determine the number of pallets that must be sold in order to maintain revenues at 60 thousand dollars per day.
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+The area of a rectangle is 10 square inches. If the length is 3 inches more than twice the width, then find the dimensions of the rectangle. (Round to the nearest hundredth of an inch.)
+[Solution given in the book: Length: 6.22 inches; width: 1.61 inches]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+The area of a triangle is 2 square meters. If the base is 2 meters less than the height, then find the base and the height. (Round to the nearest hundredth of a meter.)
+
+=================== REQUEST r000454 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+To safely use a ladder, the base should be placed about 1/4 of the ladder’s length away from the wall. If a 32-foot ladder is used safely, then how high against a building does the top of the ladder reach? (Round to the nearest tenth of a foot.)
+[Solution given in the book: 31.0 feet]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+The length of a rectangle is twice its width. If the diagonal of the rectangle measures 10 centimeters, then find the dimensions of the rectangle. (Round to the nearest tenth of a centimeter.)
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+Assuming dry road conditions and average reaction times, the safe stopping distance in feet of a certain car is given by d ( x ) = 1/20 x^2 + x where x represents the speed of the car in miles per hour. Determine the safe speed of the car if you expect to stop in 50 feet. (Round to the nearest mile per hour.)
+[Solution given in the book: 23 miles per hour]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+The width of a rectangular solid is 2.2 centimeters less than its length and the depth measures 10 centimeters.
+
+[image]
+
+Determine the length and width if the total volume of the solid is 268.8 cubic centimeters.
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+An executive traveled 25 miles in a car and then another 30 miles on a helicopter. If the helicopter was 10 miles per hour less than twice as fast as the car and the total trip took 1 hour, then what was the average speed of the car? (Round to the nearest mile per hour.)
+[Solution given in the book: 42 miles per hour]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Quadratic Formula)
+Shared instruction: Solve using algebra.
+Joe can paint a typical room in 1.5 hours less time than James. If Joe and James can paint 2 rooms working together in an 8-hour shift, then how long does it take James to paint a single room? (Round to the nearest tenth of an hour.)
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+x^2 − x + 1 = 0
+[Solution given in the book: −3; two complex solutions]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+x^2 + 2 x + 3 = 0
+
+=================== REQUEST r000455 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Quadratic Formula
+
+Learning objectives of this section:
+1. Solve quadratic equations using the quadratic formula.
+2. Use the determinant to determine the number and type of solutions to a quadratic equation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+x^2 − 5 x − 5 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+3 x^2 − 1 x − 2 = 0
+[Solution given in the book: 25; two rational solutions]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+9 y^2 + 2 = 0
+[Solution given in the book: −72; two complex solutions]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+2 x^2 + 3 x = 0
+[Solution given in the book: 9; two rational solutions]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+4 x^2 − 5 x = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+1/2 x^2 − 2 x + 5/2 = 0
+[Solution given in the book: −1; two complex solutions]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+1/2 x^2 − x − 1/2 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: The Discriminant)
+Shared instruction: Calculate the discriminant and use it to determine the number and type of solutions. Do not solve.
+− x^2 − 3 x + 4 = 0
+[Solution given in the book: 25; two rational solutions]

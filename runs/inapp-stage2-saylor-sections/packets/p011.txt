@@ -1,0 +1,641 @@
+PACKET p011.txt: 15 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000291 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Using Transformations to Graph Functions
+
+Learning objectives of this section:
+1. Define the rigid transformations and use them to sketch graphs.
+2. Define the non-rigid transformations and use them to sketch graphs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+g ( x ) = (( x + 1 ))^2
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+g ( x ) = (( x − 5 ))^2 + 2
+[Solution given in the book: [image]
+
+y = x^2 ; Shift right 5 units and up 2 units; domain: ℝ ; range: [ 2 , ∞ )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+g ( x ) = (( x + 2 ))^2 − 5
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+h ( x ) = | x + 4 |
+[Solution given in the book: [image]
+
+y = | x | ; Shift left 4 units; domain: ℝ ; range: [ 0 , ∞ )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+h ( x ) = | x − 1 | − 3
+[Solution given in the book: [image]
+
+y = | x | ; Shift right 1 unit and down 3 units; domain: ℝ ; range: [ − 3 , ∞ )]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+h ( x ) = | x + 2 | − 5
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+g ( x ) = sqrt(x) − 5
+[Solution given in the book: [image]
+
+y = sqrt(x) ; Shift down 5 units; domain: [ 0 , ∞ ) ; range: [ − 5 , ∞ )]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+g ( x ) = sqrt(x − 2) + 1
+[Solution given in the book: [image]
+
+y = sqrt(x) ; Shift right 2 units and up 1 unit; domain: [ 2 , ∞ ) ; range: [ 1 , ∞ )]
+
+=================== REQUEST r000292 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Using Transformations to Graph Functions
+
+Learning objectives of this section:
+1. Define the rigid transformations and use them to sketch graphs.
+2. Define the non-rigid transformations and use them to sketch graphs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+g ( x ) = sqrt(x + 2) + 3
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+h ( x ) = (( x − 2 ))^3
+[Solution given in the book: [image]
+
+y = x^3 ; Shift right 2 units; domain: ℝ ; range: ℝ]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+h ( x ) = x^3 + 4
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+h ( x ) = (( x − 1 ))^3 − 4
+[Solution given in the book: [image]
+
+y = x^3 ; Shift right 1 unit and down 4 units; domain: ℝ ; range: ℝ]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+h ( x ) = (( x + 1 ))^3 + 3
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+f ( x ) = 1/(x − 2)
+[Solution given in the book: [image]
+
+y = 1/x ; Shift right 2 units; domain: ( − ∞ , 2 ) ∪ ( 2 , ∞ ) ; range: ( − ∞ , 0 ) ∪ ( 0 , ∞ )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+f ( x ) = 1/(x + 3)
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+f ( x ) = 1/x + 5
+[Solution given in the book: [image]
+
+y = 1/x ; Shift up 5 units; domain: ( − ∞ , 0 ) ∪ ( 0 , ∞ ) ; range: ( − ∞ , 1 ) ∪ ( 1 , ∞ )]
+
+=================== REQUEST r000293 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Using Transformations to Graph Functions
+
+Learning objectives of this section:
+1. Define the rigid transformations and use them to sketch graphs.
+2. Define the non-rigid transformations and use them to sketch graphs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+f ( x ) = 1/(x + 1) − 2
+[Solution given in the book: [image]
+
+y = 1/x ; Shift left 1 unit and down 2 units; domain: ( − ∞ , − 1 ) ∪ ( − 1 , ∞ ) ; range: ( − ∞ , − 2 ) ∪ ( − 2 , ∞ )]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+f ( x ) = 1/(x − 3) + 3
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+g ( x ) = − 4
+[Solution given in the book: [image]
+
+Basic graph y = − 4 ; domain: ℝ ; range: {−4}]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+g ( x ) = 2
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+f ( x ) = root[3](x − 2) + 6
+[Solution given in the book: [image]
+
+y = root[3](x) ; Shift up 6 units and right 2 units; domain: ℝ ; range: ℝ]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the given function. Identify the basic function and translations used to sketch the graph. Then state the domain and range.
+f ( x ) = root[3](x + 8) − 4
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the piecewise functions.
+h ( x ) = { [x^2 + 2 if x < 0; x + 2 if x ≥ 0]
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the piecewise functions.
+h ( x ) = { [x^2 − 3 if x < 0; sqrt(x) − 3 if x ≥ 0]
+
+=================== REQUEST r000294 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Using Transformations to Graph Functions
+
+Learning objectives of this section:
+1. Define the rigid transformations and use them to sketch graphs.
+2. Define the non-rigid transformations and use them to sketch graphs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the piecewise functions.
+h ( x ) = { [x^3 − 1 if x < 0; | x − 3 | − 4 if x ≥ 0]
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the piecewise functions.
+h ( x ) = { [x^3, if, x < 0; (( x − 1 ))^2 − 1, if, x ≥ 0]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the piecewise functions.
+h ( x ) = { [x^2 − 1 if x < 0; 2 if x ≥ 0]
+[Solution given in the book: [image]]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the piecewise functions.
+h ( x ) = { [x + 2, if, x < 0; (( x − 2 ))^2, if, x ≥ 0]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the piecewise functions.
+h ( x ) = { [(( x + 10 ))^2 − 4 if x < − 8; x + 4 if − 8 ≤ x < − 4; sqrt(x + 4) if x ≥ − 4]
+[Solution given in the book: [image]]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Graph the piecewise functions.
+f ( x ) = { [x + 10 if x ≤ − 10; | x − 5 | − 15 if − 10 < x ≤ 20; 10 if x > 20]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Vertical and Horizontal Translations)
+Shared instruction: Write an equation that represents the function whose graph is given.
+[image]
+[Solution given in the book: f ( x ) = sqrt(x − 5)]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Match the graph the given function definition.
+f ( x ) = − 3 | x |
+[Solution given in the book: b]
+
+=================== REQUEST r000295 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Using Transformations to Graph Functions
+
+Learning objectives of this section:
+1. Define the rigid transformations and use them to sketch graphs.
+2. Define the non-rigid transformations and use them to sketch graphs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Match the graph the given function definition.
+f ( x ) = − (( x + 3 ))^2 − 1
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Match the graph the given function definition.
+f ( x ) = − | x + 1 | + 2
+[Solution given in the book: d]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Match the graph the given function definition.
+f ( x ) = − x^2 + 1
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Match the graph the given function definition.
+f ( x ) = − 1/3 | x |
+[Solution given in the book: f]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Match the graph the given function definition.
+f ( x ) = − (( x − 2 ))^2 + 2
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+f ( x ) = − x + 5
+[Solution given in the book: [image]]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+f ( x ) = − | x | − 3
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+g ( x ) = − | x − 1 |
+[Solution given in the book: [image]]
+
+=================== REQUEST r000296 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Using Transformations to Graph Functions
+
+Learning objectives of this section:
+1. Define the rigid transformations and use them to sketch graphs.
+2. Define the non-rigid transformations and use them to sketch graphs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+f ( x ) = − (( x + 2 ))^2
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+h ( x ) = sqrt(− x) + 2
+[Solution given in the book: [image]]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+g ( x ) = − sqrt(x) + 2
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+g ( x ) = − ( x + 2 ())^3
+[Solution given in the book: [image]]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+h ( x ) = − sqrt(x − 2) + 1
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+g ( x ) = − x^3 + 4
+[Solution given in the book: [image]]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+f ( x ) = − x^2 + 6
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+f ( x ) = − 3 | x |
+[Solution given in the book: [image]]
+
+=================== REQUEST r000297 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Using Transformations to Graph Functions
+
+Learning objectives of this section:
+1. Define the rigid transformations and use them to sketch graphs.
+2. Define the non-rigid transformations and use them to sketch graphs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+g ( x ) = − 2 x^2
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+h ( x ) = 1/2 ( x − 1 ())^2
+[Solution given in the book: [image]]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+h ( x ) = 1/3 ( x + 2 ())^2
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+g ( x ) = − 1/2 sqrt(x − 3)
+[Solution given in the book: [image]]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+f ( x ) = − 5 sqrt(x + 2)
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+f ( x ) = 4 sqrt(x − 1) + 2
+[Solution given in the book: [image]]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+h ( x ) = − 2 x + 1
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+g ( x ) = − 1/4 ( x + 3 ())^3 − 1
+[Solution given in the book: [image]]
+
+=================== REQUEST r000298 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Using Transformations to Graph Functions
+
+Learning objectives of this section:
+1. Define the rigid transformations and use them to sketch graphs.
+2. Define the non-rigid transformations and use them to sketch graphs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+f ( x ) = − 5 ( x − 3 ())^2 + 3
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+h ( x ) = − 3 | x + 4 | − 2
+[Solution given in the book: [image]]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+f ( x ) = − 1/x
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+f ( x ) = − 1/(x + 2)
+[Solution given in the book: [image]]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Reflections and Dilations)
+Shared instruction: Use the transformations to graph the following functions.
+f ( x ) = − 1/(x + 1) + 2
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Use different colors to graph the family of graphs defined by y = k x^2 , where k ∈ { 1 , 1/2 , 1/3 , 1/4 } . What happens to the graph when the denominator of k is very large? Share your findings on the discussion board.
+[Solution given in the book: Answer may vary]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Graph f ( x ) = sqrt(x) and g ( x ) = − sqrt(x) on the same set of coordinate axes. What does the general shape look like? Try to find a single equation that describes the shape. Share your findings.
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Explore what happens to the graph of a function when the domain values are multiplied by a factor a before the function is applied, f ( a x ) . Develop some rules for this situation and share them on the discussion board.
+[Solution given in the book: Answer may vary]
+
+=================== REQUEST r000299 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Solving Absolute Value Equations and Inequalities
+
+Learning objectives of this section:
+1. Review the definition of absolute value.
+2. Solve absolute value equations.
+3. Solve absolute value inequalities.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Solve: | x + 2 | = 3 .
+[Solution given in the book: In this case, the argument of the absolute value is x + 2 and must be equal to 3 or −3.
+[image]
+Therefore, to solve this absolute value equation, set x + 2 equal to ±3 and solve each linear equation as usual.
+[, | x + 2 | = 3, ; x + 2 = − 3, or, x + 2 = 3; x = − 5, , x = 1]
+Answer: The solutions are −5 and 1.]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Solve: | 2 x + 3 | = 4 .
+[Solution given in the book: Here the argument of the absolute value is 2 x + 3 and can be equal to −4 or 4.
+[, , | 2 x + 3 |, =, 4, , ; 2 x + 3, =, − 4, or, 2 x + 3, =, 4; 2 x, =, − 7, , 2 x, =, 1; x, =, − 7/2, , x, =, 1/2]
+Check to see if these solutions satisfy the original equation.
+
+Check x = − 7/2 | Check x = 1/2
+
+[| 2 x + 3 |, =, 4; | 2 ( − 7/2 ) + 3 |, =, 4; | − 7 + 3 |, =, 4; | − 4 |, =, 4; 4, =, 4 ✓] | [| 2 x + 3 |, =, 4; | 2 ( 1/2 ) + 3 |, =, 4; | 1 + 3 |, =, 4; | 4 |, =, 4; 4, =, 4 ✓]
+Answer: The solutions are − 7/2 and 1/2 .]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Solve: 2 | 5 x − 1 | − 3 = 9 .
+[Solution given in the book: Step 1: Isolate the absolute value to obtain the form | X | = p .
+[2 | 5 x − 1 | − 3, =, 9, A d d 3 t o b o t h s i d e s .; 2 | 5 x − 1 |, =, 12, D i v i d e b o t h s i d e s b y 2 .; | 5 x − 1 |, =, 6]
+Step 2: Set the argument of the absolute value equal to ±p. Here the argument is 5 x − 1 and p = 6 .
+[5 x − 1 = − 6, or, 5 x − 1 = 6]
+Step 3: Solve each of the resulting linear equations.
+[5 x − 1, =, − 6, or, 5 x − 1, =, 6; 5 x, =, − 5, , 5 x, =, 7; x, =, − 1, , x, =, 7/5]
+Step 4: Verify the solutions in the original equation.
+
+Check x = − 1 | Check x = 7/5
+
+[2 | 5 x − 1 | − 3, =, 9; 2 | 5 (]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Solve: | 7 x − 6 | + 3 = 3 .
+[Solution given in the book: Begin by isolating the absolute value.
+[| 7 x − 6 | + 3, =, 3, S u b t r a c t 3 o n b o t h s i d e s .; | 7 x − 6 |, =, 0]
+Only zero has the absolute value of zero, | 0 | = 0 . In other words, | X | = 0 has one solution, namely X = 0 . Therefore, set the argument 7 x − 6 equal to zero and then solve for x.
+[7 x − 6, =, 0; 7 x, =, 6; x, =, 6/7]
+Geometrically, one solution corresponds to one point of intersection.
+[image]
+Answer: The solution is 6/7 .]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Solve: | x + 7 | + 5 = 4 .
+[Solution given in the book: Begin by isolating the absolute value.
+[| x + 7 | + 5, =, 4, S u b t r a c t 5 o n b o t h s i d e s .; | x + 7 |, =, − 1]
+In this case, we can see that the isolated absolute value is equal to a negative number. Recall that the absolute value will always be positive. Therefore, we conclude that there is no solution. Geometrically, there is no point of intersection.
+[image]
+Answer: There is no solution, Ø.]
+--- Exercise 6 (placement: worked example; group: Example 6)
+Solve: | 2 x − 5 | = | x − 4 | .
+[Solution given in the book: Set 2 x − 5 equal to ± ( x − 4 ) and then solve each linear equation.
+[, , | 2 x − 5 |, =, | x − 4 |, , ; 2 x − 5, =, − ( x − 4 ), or, 2 x − 5, =, + ( x − 4 ); 2 x − 5, =, − x + 4, , 2 x − 5, =, x − 4; 3 x, =, 9, , x, =, 1; x, =, 3, , , , ]
+To check, we substitute these values into the original equation.
+
+Check x = 1 | Check x = 3
+
+[| 2 x − 5 |, =, | x − 4 |; | 2 ( 1 ) − 5 |, =, | ( 1 ) − 4 |; | − 3 |, =, | − 3 |; 3, =, 3 ✓] | [| 2 x − 5 |, =, | x − 4 |; | 2 ( 3 ) − 5 |, =, | ( 3 ) − 4 |; | 1 |, =, | − 1 |; 1, =, 1 ✓]
+As an exercise, use a graphing utility to graph both f ( x ) = | 2 x − 5 | a]
+--- Exercise 7 (placement: worked example; group: Example 7)
+Solve and graph the solution set: | x + 2 | < 3 .
+[Solution given in the book: Bound the argument x + 2 by −3 and 3 and solve.
+[| x + 2 | < 3; − 3 < x + 2 < 3; − 3 − 2 < x + 2 − 2 < 3 − 2; − 5 < x < 1]
+Here we use open dots to indicate strict inequalities on the graph as follows.
+[image]
+Answer: Using interval notation, ( − 5 , 1 ) .]
+--- Exercise 8 (placement: worked example; group: Example 8)
+Solve: 4 | x + 3 | − 7 ≤ 5 .
+[Solution given in the book: Begin by isolating the absolute value.
+[4 | x + 3 | − 7, ≤, 5; 4 | x + 3 |, ≤, 12; | x + 3 |, ≤, 3]
+Next, apply the theorem and rewrite the absolute value inequality as a compound inequality.
+[| x + 3 | ≤ 3; − 3 ≤ x + 3 ≤ 3]
+Solve.
+[− 3 ≤ x + 3 ≤ 3; − 3 − 3 ≤ x + 3 − 3 ≤ 3 − 3; − 6 ≤ x ≤ 0]
+Shade the solutions on a number line and present the answer in interval notation. Here we use closed dots to indicate inclusive inequalities on the graph as follows:
+[image]
+Answer: Using interval notation, [ − 6 , 0 ]]
+
+=================== REQUEST r000300 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Solving Absolute Value Equations and Inequalities
+
+Learning objectives of this section:
+1. Review the definition of absolute value.
+2. Solve absolute value equations.
+3. Solve absolute value inequalities.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 9)
+Solve and graph the solution set: | x + 2 | > 3 .
+Solve
+The argument x + 2 must be less than −3 or greater than 3.
+[, | x + 2 | > 3, ; x + 2 < − 3, or, x + 2 > 3; x < − 5, , x > 1]
+[image]
+[Solution given in the book: Answer: Using interval notation, ( − ∞ , − 5 ) ∪ ( 1 , ∞ ) .]
+--- Exercise 2 (placement: worked example; group: Example 10)
+Solve: 3 + 2 | 4 x − 7 | ≥ 13 .
+[Solution given in the book: Begin by isolating the absolute value.
+[3 + 2 | 4 x − 7 |, ≥, 13; 2 | 4 x − 7 |, ≥, 10; | 4 x − 7 |, ≥, 5]
+Next, apply the theorem and rewrite the absolute value inequality as a compound inequality.
+[, | 4 x − 7 | ≥ 5, ; 4 x − 7 ≤ − 5, or, 4 x − 7 ≥ 5]
+Solve.
+[4 x − 7, ≤, − 5, or, 4 x − 7, ≥, 5; 4 x, ≤, 2, , 4 x, ≥, 12; 4 x, ≤, 2/4, , x, ≥, 3; 4 x, ≤, 1/2, , , , ]
+Shade the solutions on a number line and present the answer using interval notation.
+[image]
+Answer: Using interval notation, ( − ∞ , 1/2 ] ∪ [ 3 , ∞ )]
+--- Exercise 3 (placement: worked example; group: Example 11)
+Solve and graph: | 2 x − 1 | + 5 > 2 .
+[Solution given in the book: Begin by isolating the absolute value.
+[| 2 x − 1 | + 5, >, 2; | 2 x − 1 |, >, − 3]
+Notice that we have an absolute value greater than a negative number. For any real number x the absolute value of the argument will always be positive. Hence, any real number will solve this inequality.
+[image]
+Geometrically, we can see that f ( x ) = | 2 x − 1 | + 5 is always greater than g ( x ) = 2 .
+[image]
+Answer: All real numbers, ℝ .]
+--- Exercise 4 (placement: worked example; group: Example 12)
+Solve and graph: | x + 1 | + 4 ≤ 3 .
+[Solution given in the book: Begin by isolating the absolute value.
+[| x + 1 | + 4, ≤, 3; | x + 1 |, ≤, − 1]
+In this case, we can see that the isolated absolute value is to be less than or equal to a negative number. Again, the absolute value will always be positive; hence, we can conclude that there is no solution.
+Geometrically, we can see that f ( x ) = | x + 1 | + 4 is never less than g ( x ) = 3 .
+[image]
+Answer: Ø]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| x | = 9
+[Solution given in the book: −9, 9]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| x | = 1
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| x − 7 | = 3
+[Solution given in the book: 4, 10]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| x − 2 | = 5
+
+=================== REQUEST r000301 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Solving Absolute Value Equations and Inequalities
+
+Learning objectives of this section:
+1. Review the definition of absolute value.
+2. Solve absolute value equations.
+3. Solve absolute value inequalities.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| x + 12 | = 0
+[Solution given in the book: −12]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| x + 8 | = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| x + 6 | = − 1
+[Solution given in the book: Ø]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 2 y − 1 | = 13
+[Solution given in the book: −6, 7]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 3 y − 5 | = 16
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| − 5 t + 1 | = 6
+[Solution given in the book: −1, 7/5]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| − 6 t + 2 | = 8
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 1/2 x − 2/3 | = 1/6
+[Solution given in the book: 1, 5/3]
+
+=================== REQUEST r000302 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Solving Absolute Value Equations and Inequalities
+
+Learning objectives of this section:
+1. Review the definition of absolute value.
+2. Solve absolute value equations.
+3. Solve absolute value inequalities.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 2/3 x + 1/4 | = 5/12
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 0.2 x + 1.6 | = 3.6
+[Solution given in the book: −26, 10]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 0.3 x − 1.2 | = 2.7
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 5 ( y − 4 ) + 5 | = 15
+[Solution given in the book: 0, 6]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 2 ( y − 1 ) − 3 y | = 4
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 5 x − 7 | + 3 = 10
+[Solution given in the book: 0, 14/5]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 3 x − 8 | − 2 = 6
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+9 + | 7 x + 1 | = 9
+[Solution given in the book: − 1/7]
+
+=================== REQUEST r000303 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Solving Absolute Value Equations and Inequalities
+
+Learning objectives of this section:
+1. Review the definition of absolute value.
+2. Solve absolute value equations.
+3. Solve absolute value inequalities.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+4 − | 2 x − 3 | = 4
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+3 | x − 8 | + 4 = 25
+[Solution given in the book: 1, 15]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+2 | x + 6 | − 3 = 17
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+9 + 5 | x − 1 | = 4
+[Solution given in the book: Ø]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+11 + 6 | x − 4 | = 5
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+8 − 2 | x + 1 | = 4
+[Solution given in the book: −3, 1]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+12 − 5 | x − 2 | = 2
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+1/2 | x − 5 | − 2/3 = − 1/6
+[Solution given in the book: 4, 6]
+
+=================== REQUEST r000304 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Solving Absolute Value Equations and Inequalities
+
+Learning objectives of this section:
+1. Review the definition of absolute value.
+2. Solve absolute value equations.
+3. Solve absolute value inequalities.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+1/3 | x + 1/2 | + 1 = 3/2
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+− 2 | 7 x + 1 | − 4 = 2
+[Solution given in the book: Ø]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+− 3 | 5 x − 3 | + 2 = 5
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+1.2 | t − 2.8 | − 4.8 = 1.2
+[Solution given in the book: −2.2, 7.8]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+3.6 | t + 1.8 | − 2.6 = 8.2
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+1/2 | 2 ( 3 x − 1 ) − 3 | + 1 = 4
+[Solution given in the book: − 1/6 , 11/6]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+2/3 | 4 ( 3 x + 1 ) − 1 | − 5 = 3
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 5 x − 7 | = | 4 x − 2 |
+[Solution given in the book: 1, 5]
+
+=================== REQUEST r000305 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Graphing Functions and Inequalities
+Section: Solving Absolute Value Equations and Inequalities
+
+Learning objectives of this section:
+1. Review the definition of absolute value.
+2. Solve absolute value equations.
+3. Solve absolute value inequalities.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 8 x − 3 | = | 7 x − 12 |
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 5 y + 8 | = | 2 y + 3 |
+[Solution given in the book: − 5/3 , − 11/7]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 7 y + 2 | = | 5 y − 2 |
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 5 ( x − 2 ) | = | 3 x |
+[Solution given in the book: 5/4 , 5]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 3 ( x + 1 ) | = | 7 x |
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 2/3 x + 1/2 | = | 3/2 x − 1/3 |
+[Solution given in the book: − 1/13 , 1]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 3/5 x − 5/2 | = | 1/2 x + 2/5 |
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Absolute Value Equations Solve.)
+| 1.5 t − 3.5 | = | 2.5 t + 0.5 |
+[Solution given in the book: −4, 0.75]

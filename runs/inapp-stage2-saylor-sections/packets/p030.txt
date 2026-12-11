@@ -1,0 +1,785 @@
+PACKET p030.txt: 17 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000597 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Chemical Reactions and Equations
+Section: Types of Chemical Reactions: Single- and Double-Displacement Reactions
+
+Learning objectives of this section:
+1. Recognize chemical reactions as single-replacement reactions and double-replacement reactions.
+2. Use the periodic table, an activity series, or solubility rules to predict whether single-replacement reactions or double-replacement reactions will occur.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Use the periodic table or the activity series to predict if each single-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) NaI + Cl_2 → ?
+(b) AgCl + Au → ?
+[Solution given in the book: (a) 2NaI + Cl_2 → 2NaCl + I_2
+(b) No reaction occurs.]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Use the periodic table or the activity series to predict if each single-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) Pt + H_3PO_4 → ?
+(b) Li + H_2O → ? (Hint: treat H_2O as if it were composed of H^+ and OH^− ions.)
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Assuming that each double-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Zn(NO_3)_2 + NaOH → ?
+(b) HCl + Na_2S → ?
+[Solution given in the book: (a) Zn(NO_3)_2 + 2NaOH → Zn(OH)_2 + 2NaNO_3
+(b) 2HCl + Na_2S → 2NaCl + H_2S]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Assuming that each double-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Ca(C_2H_3O_2)_2 + HNO_3 → ?
+(b) Na_2CO_3 + Sr(NO_2)_2 → ?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Assuming that each double-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Pb(NO_3)_2 + KBr → ?
+(b) K_2O + MgCO_3 → ?
+[Solution given in the book: (a) Pb(NO_3)_2 + 2KBr → PbBr_2 + 2KNO_3
+(b) K_2O + MgCO_3 → K_2CO_3 + MgO]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Assuming that each double-replacement reaction occurs, predict the products and write each balanced chemical equation.
+
+(a) Sn(OH)_2 + FeBr_3 → ?
+(b) CsNO_3 + KCl → ?
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Use the solubility rules to predict if each double-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) Pb(NO_3)_2 + KBr → ?
+(b) K_2O + Na_2CO_3 → ?
+[Solution given in the book: (a) Pb(NO_3)_2 + 2KBr → PbBr_2(s) + 2KNO_3
+(b) No reaction occurs.]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Use the solubility rules to predict if each double-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) Na_2CO_3 + Sr(NO_2)_2 → ?
+(b) (NH_4)_2SO_4 + Ba(NO_3)_2 → ?
+
+=================== REQUEST r000598 (2 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Chemical Reactions and Equations
+Section: Types of Chemical Reactions: Single- and Double-Displacement Reactions
+
+Learning objectives of this section:
+1. Recognize chemical reactions as single-replacement reactions and double-replacement reactions.
+2. Use the periodic table, an activity series, or solubility rules to predict whether single-replacement reactions or double-replacement reactions will occur.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Use the solubility rules to predict if each double-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) K_3PO_4 + SrCl_2 → ?
+(b) NaOH + MgCl_2 → ?
+[Solution given in the book: (a) 2K_3PO_4 + 3SrCl_2 → Sr_3(PO_4)_2(s) + 6KCl
+(b) 2NaOH + MgCl_2 → 2NaCl + Mg(OH)_2(s)]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Use the solubility rules to predict if each double-replacement reaction will occur and, if so, write a balanced chemical equation.
+
+(a) KC_2H_3O_2 + Li_2CO_3 → ?
+(b) KOH + AgNO_3 → ?
+
+=================== REQUEST r000599 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Stoichiometry and the Mole
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define stoichiometry.
+2. Relate quantities in a balanced chemical reaction on a molecular basis.
+3. Describe the unit mole.
+4. Relate the mole quantity of substance to its mass.
+5. Balance a chemical equation in terms of moles.
+6. Use the balanced equation to construct conversion factors in terms of moles.
+7. Calculate moles of one substance from moles of another substance using a balanced chemical equation.
+8. From a given number of moles of a substance, calculate the mass of another substance involved using the balanced chemical equation.
+9. From a given mass of a substance, calculate the moles of another substance involved using the balanced chemical equation.
+10. From a given mass of a substance, calculate the mass of another substance involved using the balanced chemical equation.
+11. Define and determine theoretical yields, actual yields, and percent yields.
+12. Identify a limiting reagent from a set of reactants.
+13. Calculate how much product will be produced from the limiting reagent.
+14. Calculate how much reactant(s) remains when the reaction is complete.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Additional Exercises)
+How many molecules of O_2 will react with 6.022 × 10^23 molecules of H_2 to make water? The reaction is 2H_2(g) + O_2(g) → 2H_2O(ℓ).
+[Solution given in the book: 1.2044 × 10^24 molecules]
+--- Exercise 2 (placement: end of chapter practice; group: Additional Exercises)
+How many molecules of H_2 will react with 6.022 × 10^23 molecules of N_2 to make ammonia? The reaction is N_2(g) + 3H_2(g) → 2NH_3(g).
+--- Exercise 3 (placement: end of chapter practice; group: Additional Exercises)
+How many moles are present in 6.411 kg of CO_2? How many molecules is this?
+[Solution given in the book: 145.7 mol; 8.77 × 10^25 molecules]
+--- Exercise 4 (placement: end of chapter practice; group: Additional Exercises)
+How many moles are present in 2.998 mg of SCl_4? How many molecules is this?
+--- Exercise 5 (placement: end of chapter practice; group: Additional Exercises)
+What is the mass in milligrams of 7.22 × 10^20 molecules of CO_2?
+[Solution given in the book: 52.8 mg]
+--- Exercise 6 (placement: end of chapter practice; group: Additional Exercises)
+What is the mass in kilograms of 3.408 × 10^25 molecules of SiS_2?
+--- Exercise 7 (placement: end of chapter practice; group: Additional Exercises)
+What is the mass in grams of 1 molecule of H_2O?
+[Solution given in the book: 2.99 × 10^−23 g]
+--- Exercise 8 (placement: end of chapter practice; group: Additional Exercises)
+What is the mass in grams of 1 atom of Al?
+
+=================== REQUEST r000600 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Stoichiometry and the Mole
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define stoichiometry.
+2. Relate quantities in a balanced chemical reaction on a molecular basis.
+3. Describe the unit mole.
+4. Relate the mole quantity of substance to its mass.
+5. Balance a chemical equation in terms of moles.
+6. Use the balanced equation to construct conversion factors in terms of moles.
+7. Calculate moles of one substance from moles of another substance using a balanced chemical equation.
+8. From a given number of moles of a substance, calculate the mass of another substance involved using the balanced chemical equation.
+9. From a given mass of a substance, calculate the moles of another substance involved using the balanced chemical equation.
+10. From a given mass of a substance, calculate the mass of another substance involved using the balanced chemical equation.
+11. Define and determine theoretical yields, actual yields, and percent yields.
+12. Identify a limiting reagent from a set of reactants.
+13. Calculate how much product will be produced from the limiting reagent.
+14. Calculate how much reactant(s) remains when the reaction is complete.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Additional Exercises)
+What is the volume of 3.44 mol of Ga if the density of Ga is 6.08 g/mL?
+[Solution given in the book: 39.4 mL]
+--- Exercise 2 (placement: end of chapter practice; group: Additional Exercises)
+What is the volume of 0.662 mol of He if the density of He is 0.1785 g/L?
+--- Exercise 3 (placement: end of chapter practice; group: Additional Exercises)
+For the chemical reaction
+
+2C_4H_10(g) + 13O_2(g) → 8CO_2(g) + 10H_2O(ℓ)
+
+assume that 13.4 g of C_4H_10 reacts completely to products. The density of CO_2 is 1.96 g/L. What volume in liters of CO_2 is produced?
+[Solution given in the book: 20.7 L]
+--- Exercise 4 (placement: end of chapter practice; group: Additional Exercises)
+For the chemical reaction
+
+2GaCl_3(s) + 3H_2(g) → 2Ga(ℓ) + 6HCl(g)
+
+if 223 g of GaCl_3 reacts completely to products and the density of Ga is 6.08 g/mL, what volume in milliliters of Ga is produced?
+--- Exercise 5 (placement: end of chapter practice; group: Additional Exercises)
+Calculate the mass of each product when 100.0 g of CuCl react according to the reaction
+
+2CuCl(aq) → CuCl_2(aq) + Cu(s)
+
+What do you notice about the sum of the masses of the products? What concept is being illustrated here?
+[Solution given in the book: 67.91 g of CuCl_2; 32.09 g of Cu. The two masses add to 100.0 g, the initial amount of starting material, demonstrating the law of conservation of matter.]
+--- Exercise 6 (placement: end of chapter practice; group: Additional Exercises)
+Calculate the mass of each product when 500.0 g of SnCl_2 react according to the reaction
+
+2SnCl_2(aq) → SnCl_4(aq) + Sn(s)
+
+What do you notice about the sum of the masses of the products? What concept is being illustrated here?
+--- Exercise 7 (placement: end of chapter practice; group: Additional Exercises)
+What mass of CO_2 is produced from the combustion of 1 gal of gasoline? The chemical formula of gasoline can be approximated as C_8H_18. Assume that there are 2,801 g of gasoline per gallon.
+[Solution given in the book: 8,632 g]
+--- Exercise 8 (placement: end of chapter practice; group: Additional Exercises)
+What mass of H_2O is produced from the combustion of 1 gal of gasoline? The chemical formula of gasoline can be approximated as C_8H_18. Assume that there are 2,801 g of gasoline per gallon.
+
+=================== REQUEST r000601 (6 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Stoichiometry and the Mole
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define stoichiometry.
+2. Relate quantities in a balanced chemical reaction on a molecular basis.
+3. Describe the unit mole.
+4. Relate the mole quantity of substance to its mass.
+5. Balance a chemical equation in terms of moles.
+6. Use the balanced equation to construct conversion factors in terms of moles.
+7. Calculate moles of one substance from moles of another substance using a balanced chemical equation.
+8. From a given number of moles of a substance, calculate the mass of another substance involved using the balanced chemical equation.
+9. From a given mass of a substance, calculate the moles of another substance involved using the balanced chemical equation.
+10. From a given mass of a substance, calculate the mass of another substance involved using the balanced chemical equation.
+11. Define and determine theoretical yields, actual yields, and percent yields.
+12. Identify a limiting reagent from a set of reactants.
+13. Calculate how much product will be produced from the limiting reagent.
+14. Calculate how much reactant(s) remains when the reaction is complete.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Additional Exercises)
+A chemical reaction has a theoretical yield of 19.98 g and a percent yield of 88.40%. What is the actual yield?
+[Solution given in the book: 17.66 g]
+--- Exercise 2 (placement: end of chapter practice; group: Additional Exercises)
+A chemical reaction has an actual yield of 19.98 g and a percent yield of 88.40%. What is the theoretical yield?
+--- Exercise 3 (placement: end of chapter practice; group: Additional Exercises)
+Given the initial amounts listed, what is the limiting reagent, and how much of the other reactants are in excess?
+
+P_4[35 .0 g] + 3NaOH[12 . 7 g] + 3H_2 O[9 . 33 g] → 2Na_2 HPO_4 + PH_3
+[Solution given in the book: The limiting reagent is NaOH; 21.9 g of P_4 and 3.61 g of H_2O are left over.]
+--- Exercise 4 (placement: end of chapter practice; group: Additional Exercises)
+Given the initial amounts listed, what is the limiting reagent, and how much of the other reactants are in excess?
+
+2NaCrO_2[46 . 3 g] + 3NaBrO_4[88 . 2 g] + 2NaOH[32 . 5 g] → 3NaBrO_3 + 2Na_2 CrO_4 + H_2 O
+--- Exercise 5 (placement: end of chapter practice; group: Additional Exercises)
+Verify that it does not matter which product you use to predict the limiting reagent by using both products in this combustion reaction to determine the limiting reagent and the amount of the reactant in excess. Initial amounts of each reactant are given.
+
+C_3 H_8[26 . 3 g] + 5O_2[21 . 8 g] → 3CO_2 (g) + 4H_2 O( ℓ )
+[Solution given in the book: Both products predict that O_2 is the limiting reagent; 20.3 g of C_3H_8 are left over.]
+--- Exercise 6 (placement: end of chapter practice; group: Additional Exercises)
+Just in case you suspect Exercise 21 is rigged, do it for another chemical reaction and verify that it does not matter which product you use to predict the limiting reagent by using both products in this combustion reaction to determine the limiting reagent and the amount of the reactant in excess. Initial amounts of each reactant are given.
+
+2P_4[35 .0 g] + 6NaOH[12 . 7 g] + 6H_2 O[9 . 33 g] → 3 Na_2 HPO_4 + 5 PH_3
+
+=================== REQUEST r000602 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Gases
+Section: Other Gas Laws
+
+Learning objectives of this section:
+1. Review other simple gas laws.
+2. Learn and apply the combined gas law.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 7)
+A 2.45 L volume of gas contains 4.5 × 10^21 gas particles. How many gas particles are there in 3.87 L if the gas is at constant pressure and temperature?
+[Solution given in the book: We can set up Avogadro’s law as follows:
+(2 .45 L)/(4.5 × 10^21 particles) = (3 .87 L)/n_2
+We algebraically rearrange to solve for n_2:
+n_2 = (( 3 .87 L )(4 .5 × 10^21 particles))/(2.45 L)
+The L units cancel, so we solve for n_2:
+n_2 = 7.1 × 10^21 particles]
+--- Exercise 2 (placement: in text check; group: Example 7 > Test Yourself)
+A 12.8 L volume of gas contains 3.00 × 10^20 gas particles. At constant temperature and pressure, what volume does 8.22 × 10^18 gas particles fill?
+[Solution given in the book: 0.351 L]
+--- Exercise 3 (placement: worked example; group: Example 8)
+A sample of gas at an initial volume of 8.33 L, an initial pressure of 1.82 atm, and an initial temperature of 286 K simultaneously changes its temperature to 355 K and its volume to 5.72 L. What is the final pressure of the gas?
+[Solution given in the book: We can use the combined gas law directly; all the units are consistent with each other, and the temperatures are given in Kelvin. Substituting,
+((1 .82 atm)(8 .33 L))/(286 K) = (P_2 (5 .72 L))/(355 K)
+We rearrange this to isolate the P_2 variable all by itself. When we do so, certain units cancel:
+((1 .82 atm)(8 .33 L) (355 K))/((286 K) (5 .72 L)) = P_2
+Multiplying and dividing all the numbers, we get
+P_2 = 3.29 atm
+Ultimately, the pressure increased, which would have been difficult to predict because two properties of the gas were changing.]
+--- Exercise 4 (placement: in text check; group: Example 8 > Test Yourself)
+If P_1 = 662 torr, V_1 = 46.7 mL, T_1 = 266 K, P_2 = 409 torr, and T_2 = 371 K, what is V_2?
+[Solution given in the book: 105 mL]
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+State Gay-Lussac’s law.
+[Solution given in the book: The pressure of a gas is proportional to its absolute temperature.]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+State Avogadro’s law.
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Use Gay-Lussac’s law to determine the final pressure of a gas whose initial pressure is 602 torr, initial temperature is 356 K, and final temperature is 277 K. Assume volume and amount are held constant.
+[Solution given in the book: 468 torr]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Use Gay-Lussac’s law to determine the final temperature of a gas whose initial pressure is 1.88 atm, initial temperature is 76.3 K, and final pressure is 6.29 atm. Assume volume and amount are held constant.
+
+=================== REQUEST r000603 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Gases
+Section: Other Gas Laws
+
+Learning objectives of this section:
+1. Review other simple gas laws.
+2. Learn and apply the combined gas law.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+If 3.45 × 10^22 atoms of Ar have a volume of 1.55 L at a certain temperature and pressure, what volume do 6.00 × 10^23 atoms of Ar have at the same temperature and pressure?
+[Solution given in the book: 27.0 L]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+If 5.55 × 10^22 atoms of He occupy a volume of 2.06 L at 0°C at 1.00 atm pressure, what volume do 2.08 × 10^23 atoms of He occupy under the same conditions?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Use Avogadro’s law to determine the final volume of a gas whose initial volume is 6.72 L, initial amount is 3.88 mol, and final amount is 6.10 mol. Assume pressure and temperature are held constant.
+[Solution given in the book: 10.6 L]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Use Avogadro’s law to determine the final amount of a gas whose initial volume is 885 mL, initial amount is 0.552 mol, and final volume is 1,477 mL. Assume pressure and temperature are held constant.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Use the combined gas law to complete this table. Assume that the amount remains constant in all cases.
+
+V_1 = | P_1 = | T_1 = | V_2 = | P_2 = | T_2 =
+
+56.9 mL | 334 torr | 266 K | | 722 torr | 334 K
+
+0.976 L | 2.33 atm | 443 K | 1.223 L | | 355 K
+
+3.66 L | 889 torr | 23°C | 2.19 L | 739 torr |
+[Solution given in the book: V_1 = | P_1 = | T_1 = | V_2 = | P_2 = | T_2 =
+
+56.9 mL | 334 torr | 266 K | 33.1 mL | 722 torr | 334 K
+
+0.976 L | 2.33 atm | 443 K | 1.223 L | 1.49 atm | 355 K
+
+3.66 L | 889 torr | 23°C | 2.19 L | 739 torr | 147 K, or −126°C]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Use the combined gas law to complete this table. Assume that the amount remains constant in all cases.
+
+V_1 = | P_1 = | T_1 = | V_2 = | P_2 = | T_2 =
+
+56.7 mL | 1.07 atm | −34°C | | 998 torr | 375 K
+
+3.49 L | 338 torr | 45°C | 1,236 mL | | 392 K
+
+2.09 mL | 776 torr | 45°C | 0.461 mL | 0.668 atm |
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+A gas starts at the conditions 78.9 mL, 3.008 atm, and 56°C. Its conditions change to 35.6 mL and 2.55 atm. What is its final temperature?
+[Solution given in the book: 126 K, or −147°C]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+The initial conditions of a sample of gas are 319 K, 3.087 L, and 591 torr. What is its final pressure if volume is changed to 2.222 L and temperature is changed to 299 K?
+
+=================== REQUEST r000604 (2 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Gases
+Section: Other Gas Laws
+
+Learning objectives of this section:
+1. Review other simple gas laws.
+2. Learn and apply the combined gas law.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+A gas starts with initial pressure of 7.11 atm, initial temperature of 66°C, and initial volume of 90.7 mL. If its conditions change to 33°C and 14.33 atm, what is its final volume?
+[Solution given in the book: 40.6 mL]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+A sample of gas doubles its pressure and doubles its absolute temperature. By what amount does the volume change?
+
+=================== REQUEST r000605 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Acids and Bases
+Section: The pH Scale
+
+Learning objectives of this section:
+1. Define pH.
+2. Determine the pH of acidic and basic solutions.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 12)
+Label each solution as acidic, basic, or neutral based only on the stated pH.
+(1) milk of magnesia, pH = 10.5
+(2) pure water, pH = 7
+(3) wine, pH = 3.0
+[Solution given in the book: (1) With a pH greater than 7, milk of magnesia is basic. (Milk of magnesia is largely Mg(OH)_2.)
+(2) Pure water, with a pH of 7, is neutral.
+(3) With a pH of less than 7, wine is acidic.]
+--- Exercise 2 (placement: in text check; group: Example 12 > Test Yourself)
+Identify each substance as acidic, basic, or neutral based only on the stated pH.
+(1) human blood, pH = 7.4
+(2) household ammonia, pH = 11.0
+(3) cherries, pH = 3.6
+[Solution given in the book: (1) basic
+(2) basic
+(3) acidic]
+--- Exercise 3 (placement: worked example; group: Example 13)
+What are [H^+] and [OH^−] for an aqueous solution whose pH is 4.88?
+[Solution given in the book: We need to evaluate the expression
+[H^+] = 10^−4.88
+Depending on the calculator you use, the method for solving this problem will vary. In some cases, the “−4.88” is entered and a “10^x” key is pressed; for other calculators, the sequence of keystrokes is reversed. In any case, the correct numerical answer is as follows:
+[H^+] = 1.3 × 10^−5 M
+Because 4.88 has two digits after the decimal point, [H^+] is limited to two significant figures. From this, [OH^−] can be determined:
+([OH)^(−) ] = (1 × 10^(− 14))/(1.3 × 10^(− 5)) = 7.7 × 10^(− 10) M]
+--- Exercise 4 (placement: in text check; group: Example 13 > Test Yourself)
+What are [H^+] and [OH^−] for an aqueous solution whose pH is 10.36?
+[Solution given in the book: [H^+] = 4.4 × 10^−11 M; [OH^−] = 2.3 × 10^−4 M]
+--- Exercise 5 (placement: worked example; group: Example 14)
+The pH of a solution is 8.22. What are pOH, [H^+], and [OH^−]?
+[Solution given in the book: Because the sum of pH and pOH equals 14, we have
+8.22 + pOH = 14
+Subtracting 8.22 from 14, we get
+pOH = 5.78
+Now we evaluate the following two expressions:
+[H^+] = 10^−8.22
+[OH^−] = 10^−5.78
+So
+[H^+] = 6.0 × 10^−9 M
+[OH^−] = 1.7 × 10^−6 M]
+--- Exercise 6 (placement: in text check; group: Example 14 > Test Yourself)
+The pOH of a solution is 12.04. What are pH, [H^+], and [OH^−]?
+[Solution given in the book: pH = 1.96; [H^+] = 1.1 × 10^−2 M; [OH^−] = 9.1 × 10^−13 M]
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Define pH. How is it related to pOH?
+[Solution given in the book: pH is the negative logarithm of [H^+] and is equal to 14 − pOH.]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Define pOH. How is it related to pH?
+
+=================== REQUEST r000606 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Acids and Bases
+Section: The pH Scale
+
+Learning objectives of this section:
+1. Define pH.
+2. Determine the pH of acidic and basic solutions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What is the pH range for an acidic solution?
+[Solution given in the book: pH < 7]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What is the pH range for a basic solution?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What is [H^+] for a neutral solution?
+[Solution given in the book: 1.0 × 10^−7 M]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What is [OH^−] for a neutral solution? Compare your answer to Exercise 6. Does this make sense?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Which substances in Table 12.3 "Typical pH Values of Various Substances*" are acidic?
+[Solution given in the book: Every entry above pure water is acidic.]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Which substances in Table 12.3 "Typical pH Values of Various Substances*" are basic?
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+What is the pH of a solution when [H^+] is 3.44 × 10^−4 M?
+[Solution given in the book: 3.46]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+What is the pH of a solution when [H^+] is 9.04 × 10^−13 M?
+
+=================== REQUEST r000607 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Acids and Bases
+Section: The pH Scale
+
+Learning objectives of this section:
+1. Define pH.
+2. Determine the pH of acidic and basic solutions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What is the pH of a solution when [OH^−] is 6.22 × 10^−7 M?
+[Solution given in the book: 7.79]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What is the pH of a solution when [OH^−] is 0.0222 M?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What is the pOH of a solution when [H^+] is 3.44 × 10^−4 M?
+[Solution given in the book: 10.54]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What is the pOH of a solution when [H^+] is 9.04 × 10^−13 M?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+What is the pOH of a solution when [OH^−] is 6.22 × 10^−7 M?
+[Solution given in the book: 6.21]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+What is the pOH of a solution when [OH^−] is 0.0222 M?
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+If a solution has a pH of 0.77, what is its pOH, [H^+], and [OH^−]?
+[Solution given in the book: pOH = 13.23; [H^+] = 1.70 × 10^−1 M; [OH^−] = 5.89 × 10^−14 M]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+If a solution has a pOH of 13.09, what is its pH, [H^+], and [OH^−]?
+
+=================== REQUEST r000608 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Oxidation and Reduction
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define oxidation and reduction.
+2. Assign oxidation numbers to atoms in simple compounds.
+3. Recognize a reaction as an oxidation-reduction reaction.
+4. Learn to balanced simple redox reactions by inspection.
+5. Learn to balance complex redox reactions by the half reaction method.
+6. Use the solvent, or parts of it, as a reactant or a product in balancing a redox reaction.
+7. Learn the parts of a voltaic cell.
+8. Combine half reactions to determine the voltage of a voltaic cell.
+9. Understand how voltaic cells are used as batteries.
+10. Describe electrolysis from a perspective of redox reactions.
+11. Give examples of electrolysis applications.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Additional Exercises)
+Oxidation was once defined as chemically adding oxygen to a substance. Use this reaction to argue that this definition is consistent with the modern definition of oxidation.
+
+2Mg + O_2 → 2MgO
+[Solution given in the book: As oxygen is added to magnesium, it is being oxidized. In modern terms, the Mg atoms are losing electrons and being oxidized, while the electrons are going to the O atoms.]
+--- Exercise 2 (placement: end of chapter practice; group: Additional Exercises)
+Reduction was once defined as chemically adding hydrogen to a substance. Use this reaction to argue that this definition is consistent with the modern definition of reduction.
+
+C_2H_2 + 2H_2 → C_2H_6
+--- Exercise 3 (placement: end of chapter practice; group: Additional Exercises)
+Assign oxidation numbers to the atoms in each substance.
+
+(a) Kr (krypton)
+(b) krypton tetrafluoride (KrF_4)
+(c) dioxygen difluoride (O_2F_2)
+[Solution given in the book: (a) Kr: 0
+(b) Kr: +4; F: −1
+(c) O: +1; F: −1]
+--- Exercise 4 (placement: end of chapter practice; group: Additional Exercises)
+Assign oxidation numbers to the atoms in each substance.
+
+(a) lithium hydride (LiH)
+(b) potassium peroxide (K_2O_2)
+(c) potassium fluoride (KF)
+--- Exercise 5 (placement: end of chapter practice; group: Additional Exercises)
+N atoms can have a wide range of oxidation numbers. Assign oxidation numbers for the N atom in each compound, all of which are known compounds.
+
+(a) N_2O_5
+(b) N_2O_4
+(c) NO_2
+(d) NO
+(e) N_2H_4
+(f) NH_3
+[Solution given in the book: (a) +5
+(b) +4
+(c) +4
+(d) +2
+(e) −2
+(f) −3]
+--- Exercise 6 (placement: end of chapter practice; group: Additional Exercises)
+Cr atoms can have a wide range of oxidation numbers. Assign oxidation numbers for the Cr atom in each compound, all of which are known compounds.
+
+(a) Na_2CrO_4
+(b) Na_2Cr_2O_7
+(c) CrF_5
+(d) CrCl_3
+(e) CrCl_2
+--- Exercise 7 (placement: end of chapter practice; group: Additional Exercises)
+Balance this redox reaction by inspection.
+
+S_8 + O_2 → SO_2
+[Solution given in the book: S_8 + 8O_2 → 8SO_2]
+--- Exercise 8 (placement: end of chapter practice; group: Additional Exercises)
+Balance this redox reaction by inspection.
+
+C_18H_38 + O_2 → CO_2 + H_2O
+
+=================== REQUEST r000609 (8 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Oxidation and Reduction
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define oxidation and reduction.
+2. Assign oxidation numbers to atoms in simple compounds.
+3. Recognize a reaction as an oxidation-reduction reaction.
+4. Learn to balanced simple redox reactions by inspection.
+5. Learn to balance complex redox reactions by the half reaction method.
+6. Use the solvent, or parts of it, as a reactant or a product in balancing a redox reaction.
+7. Learn the parts of a voltaic cell.
+8. Combine half reactions to determine the voltage of a voltaic cell.
+9. Understand how voltaic cells are used as batteries.
+10. Describe electrolysis from a perspective of redox reactions.
+11. Give examples of electrolysis applications.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Additional Exercises)
+Balance this redox reaction by the half reaction method by assuming an acidic solution.
+
+Cr_2O_7^2− + Fe → Cr^3+ + Fe^3+
+[Solution given in the book: 14H^+ + Cr_2O_7^2− + 2Fe → 2Cr^3+ + 7H_2O + 2Fe^3+]
+--- Exercise 2 (placement: end of chapter practice; group: Additional Exercises)
+Balance the redox reaction in Exercise 9 by the half reaction method by assuming a basic solution.
+--- Exercise 3 (placement: end of chapter practice; group: Additional Exercises)
+The uranyl ion (UO_2^2+) is a fairly stable ion of uranium that requires strong reducers to reduce the oxidation number of uranium further. Balance this redox reaction using the half reaction method by assuming an acidic solution.
+
+UO_2^2+ + HN_3 → U + N_2
+[Solution given in the book: 6HN_3 + UO_2^2+ → U + 2H_2O + 9N_2 + 2H^+]
+--- Exercise 4 (placement: end of chapter practice; group: Additional Exercises)
+Balance the redox reaction in Exercise 11 by the half reaction method by assuming a basic solution.
+--- Exercise 5 (placement: end of chapter practice; group: Additional Exercises)
+Zinc metal can be dissolved by acid, which contains H^+ ions. Demonstrate that this is consistent with the fact that this reaction has a spontaneous voltage:
+
+Zn + 2H^+ → Zn^2+ + H_2
+[Solution given in the book: The voltage of the reaction is +0.76 V, which implies a spontaneous reaction.]
+--- Exercise 6 (placement: end of chapter practice; group: Additional Exercises)
+Copper metal cannot be dissolved by acid, which contains H^+ ions. Demonstrate that this is consistent with the fact that this reaction has a nonspontaneous voltage:
+
+Cu + 2H^+ → Cu^2+ + H_2
+--- Exercise 7 (placement: end of chapter practice; group: Additional Exercises)
+A disproportionation reaction occurs when a single reactant is both oxidized and reduced. Balance and determine the voltage of this disproportionation reaction. Use the data in Table 14.1 "Standard Reduction Potentials of Half Reactions".
+
+Cr^2+ → Cr + Cr^3+
+[Solution given in the book: 3Cr^2+ → Cr + 2Cr^3+; −0.50 V]
+--- Exercise 8 (placement: end of chapter practice; group: Additional Exercises)
+A disproportionation reaction occurs when a single reactant is both oxidized and reduced. Balance and determine the voltage of this disproportionation reaction. Use the data in Table 14.1 "Standard Reduction Potentials of Half Reactions".
+
+Fe^2+ → Fe + Fe^3+
+
+=================== REQUEST r000610 (6 exercises) ===================
+Book: Introductory Chemistry, v. 1.0
+Chapter: Oxidation and Reduction
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define oxidation and reduction.
+2. Assign oxidation numbers to atoms in simple compounds.
+3. Recognize a reaction as an oxidation-reduction reaction.
+4. Learn to balanced simple redox reactions by inspection.
+5. Learn to balance complex redox reactions by the half reaction method.
+6. Use the solvent, or parts of it, as a reactant or a product in balancing a redox reaction.
+7. Learn the parts of a voltaic cell.
+8. Combine half reactions to determine the voltage of a voltaic cell.
+9. Understand how voltaic cells are used as batteries.
+10. Describe electrolysis from a perspective of redox reactions.
+11. Give examples of electrolysis applications.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Additional Exercises)
+What would be overall reaction for a fuel cell that uses CH_4 as the fuel?
+[Solution given in the book: CH_4 + 2O_2 → CO_2 + 2H_2O]
+--- Exercise 2 (placement: end of chapter practice; group: Additional Exercises)
+What would be overall reaction for a fuel cell that uses gasoline (general formula C_8H_18) as the fuel?
+--- Exercise 3 (placement: end of chapter practice; group: Additional Exercises)
+When NaCl undergoes electrolysis, sodium appears at the cathode. Is the definition of cathode the same for an electrolytic cell as it is for a voltaic cell?
+[Solution given in the book: yes because reduction occurs at the cathode]
+--- Exercise 4 (placement: end of chapter practice; group: Additional Exercises)
+When NaCl undergoes electrolysis, chlorine appears at the anode. Is the definition of anode the same for an electrolytic cell as it is for a voltaic cell?
+--- Exercise 5 (placement: end of chapter practice; group: Additional Exercises)
+An award is being plated with pure gold before it is presented to a recipient. If the area of the award is 55.0 cm^2 and will be plated with 3.00 µm of Au, what mass of Au will be plated on the award? The density of Au is 19.3 g/cm^3.
+[Solution given in the book: 0.318 g]
+--- Exercise 6 (placement: end of chapter practice; group: Additional Exercises)
+The unit of electrical charge is called the coulomb (C). It takes 96,500 coulombs of charge to reduce 27.0 g of Al from Al^3+ to Al metal. At 1,040 cm^3, how many coulombs of charge were needed to reduce the aluminum in the cap of the Washington monument, assuming the cap is pure Al? The density of Al is 2.70 g/cm^3.
+
+=================== REQUEST r000611 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Introduction
+Section: Basic Definitions and Concepts
+
+Learning objectives of this section:
+1. To learn the basic definitions used in statistics and some of its key concepts.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Explain what is meant by the term population.
+[Solution given in the book: A population is the total collection of objects that are of interest in a statistical study.]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Explain what is meant by the term sample.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Explain how a sample differs from a population.
+[Solution given in the book: A sample, being a subset, is typically smaller than the population. In a statistical study, all elements of a sample are available for observation, which is not typically the case for a population.]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Explain what is meant by the term sample data.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Explain what a parameter is.
+[Solution given in the book: A parameter is a value describing a characteristic of a population. In a statistical study the value of a parameter is typically unknown.]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Explain what a statistic is.
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+Give an example of a population and two different characteristics that may be of interest.
+[Solution given in the book: All currently registered students at a particular college form a population. Two population characteristics of interest could be the average GPA and the proportion of students over 23 years.]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+Describe the difference between descriptive statistics and inferential statistics. Illustrate with an example.
+
+=================== REQUEST r000612 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Introduction
+Section: Basic Definitions and Concepts
+
+Learning objectives of this section:
+1. To learn the basic definitions used in statistics and some of its key concepts.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Identify each of the following data sets as either a population or a sample:
+
+(a) The grade point averages (GPAs) of all students at a college.
+(b) The GPAs of a randomly selected group of students on a college campus.
+(c) The ages of the nine Supreme Court Justices of the United States on January 1, 1842.
+(d) The gender of every second customer who enters a movie theater.
+(e) The lengths of Atlantic croakers caught on a fishing trip to the beach.
+[Solution given in the book: (a) Population.
+(b) Sample.
+(c) Population.
+(d) Sample.
+(e) Sample.]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Identify the following measures as either quantitative or qualitative:
+
+(a) The 30 high-temperature readings of the last 30 days.
+(b) The scores of 40 students on an English test.
+(c) The blood types of 120 teachers in a middle school.
+(d) The last four digits of social security numbers of all students in a class.
+(e) The numbers on the jerseys of 53 football players on a team.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Identify the following measures as either quantitative or qualitative:
+
+(a) The genders of the first 40 newborns in a hospital one year.
+(b) The natural hair color of 20 randomly selected fashion models.
+(c) The ages of 20 randomly selected fashion models.
+(d) The fuel economy in miles per gallon of 20 new cars purchased last month.
+(e) The political affiliation of 500 randomly selected voters.
+[Solution given in the book: (a) Qualitative.
+(b) Qualitative.
+(c) Quantitative.
+(d) Quantitative.
+(e) Qualitative.]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+A researcher wishes to estimate the average amount spent per person by visitors to a theme park. He takes a random sample of forty visitors and obtains an average of $28 per person.
+
+(a) What is the population of interest?
+(b) What is the parameter of interest?
+(c) Based on this sample, do we know the average amount spent per person by visitors to the park? Explain fully.
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+A researcher wishes to estimate the average weight of newborns in South America in the last five years. He takes a random sample of 235 newborns and obtains an average of 3.27 kilograms.
+
+(a) What is the population of interest?
+(b) What is the parameter of interest?
+(c) Based on this sample, do we know the average weight of newborns in South America? Explain fully.
+[Solution given in the book: (a) All newborn babies in South America in the last five years.
+(b) The average birth weight of all newborn babies in South America in the last five years.
+(c) No, not exactly, but we know the approximate value of the average.]
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+A researcher wishes to estimate the proportion of all adults who own a cell phone. He takes a random sample of 1,572 adults; 1,298 of them own a cell phone, hence 1298∕1572 ≈ .83 or about 83% own a cell phone.
+
+(a) What is the population of interest?
+(b) What is the parameter of interest?
+(c) What is the statistic involved?
+(d) Based on this sample, do we know the proportion of all adults who own a cell phone? Explain fully.
+--- Exercise 7 (placement: end of section practice; group: Exercises)
+A sociologist wishes to estimate the proportion of all adults in a certain region who have never married. In a random sample of 1,320 adults, 145 have never married, hence 145∕1320 ≈ .11 or about 11% have never married.
+
+(a) What is the population of interest?
+(b) What is the parameter of interest?
+(c) What is the statistic involved?
+(d) Based on this sample, do we know the proportion of all adults who have never married? Explain fully.
+[Solution given in the book: (a) All adults in the region.
+(b) The proportion of the adults in the region who have never married.
+(c) The proportion computed from the sample, 0.1.
+(d) No, not exactly, but we know the approximate value of the proportion.]
+--- Exercise 8 (placement: end of section practice; group: Exercises)
+(a) What must be true of a sample if it is to give a reliable estimate of the value of a particular population parameter?
+(b) What must be true of a sample if it is to give certain knowledge of the value of a particular population parameter?
+
+=================== REQUEST r000613 (8 exercises) ===================
+Book: Introductory Statistics, v. 1.0
+Chapter: Descriptive Statistics
+Section: Measures of Central Location
+
+Learning objectives of this section:
+1. To learn the concept of the “center” of a data set.
+2. To learn the meaning of each of three measures of the center of a data set—the mean, the median, and the mode—and how to compute each one.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Find Σ x , Σ x^2 , and Σ (( x − 1 ))^2 for the data set
+1 3 4
+[Solution given in the book: [Σ x, =, 1 + 3 + 4 = 8; Σ x^2, =, 1^2 + 3^2 + 4^2 = 1 + 9 + 16 = 26; Σ (( x − 1 ))^2, =, (( 1 − 1 ))^2 + (( 3 − 1 ))^2 + (( 4 − 1 ))^2 = 0^2 + 2^2 + 3^2 = 13]]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Find the mean of the sample data
+2 − 1 0 2
+[Solution given in the book: bar(x) = (Σ x)/n = (2 + ( − 1 ) + 0 + 2)/4 = 3/4 = 0.75]
+--- Exercise 3 (placement: worked example; group: Example 3)
+A random sample of ten students is taken from the student body of a college and their GPAs are recorded as follows.
+[1.90, 3.00, 2.53, 3.71, 2.12, 1.76, 2.71, 1.39, 4.00, 3.33]
+Find the sample mean.
+[Solution given in the book: [bar(x), =, (Σ^(​) x)/n = (1.90 + 3.00 + 2.53 + 3.71 + 2.12 + 1.76 + 2.71 + 1.39 + 4.00 + 3.33)/10; , =, 26.45/10 = 2.645]]
+--- Exercise 4 (placement: worked example; group: Example 4)
+A random sample of 19 women beyond child-bearing age gave the following data, where x is the number of children and f is the frequency of that value, the number of times it occurred in the data set.
+[x, 0, 1, 2, 3, 4; f, 3, 6, 6, 3, 1]
+Find the sample mean.
+[Solution given in the book: In this example the data are presented by means of a data frequency table, introduced in Chapter 1 "Introduction". Each number in the first line of the table is a number that appears in the data set; the number below it is how many times it occurs. Thus the value 0 is observed three times, that is, three of the measurements in the data set are 0, the value 1 is observed six times, and so on. In the context of the problem this means that three women in the sample have had no children, six have had exactly one child, and so on. The explicit list of all the observations in this data set is theref]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Compute the sample median for the data of Note 2.11 "Example 2".
+[Solution given in the book: The data in numerical order are −1, 0, 2, 2. The two middle measurements are 0 and 2, so x[~] = ( 0 + 2 ) ∕ 2 = 1 .]
+--- Exercise 6 (placement: worked example; group: Example 6)
+Compute the sample median for the data of Note 2.12 "Example 3".
+[Solution given in the book: The data in numerical order are
+1.39 1.76 1.90 2.12 2.53 2.71 3.00 3.33 3.71 4.00
+The number of observations is ten, which is even, so there are two middle measurements, the fifth and sixth, which are 2.53 and 2.71. Therefore the median of these data is x[~] = ( 2.53 + 2.71 ) ∕ 2 = 2.62 .]
+--- Exercise 7 (placement: worked example; group: Example 7)
+Compute the sample median for the data of Note 2.13 "Example 4".
+[Solution given in the book: The data in numerical order are
+0 0 0 1 1 1 1 1 1 2 2 2 2 2 2 3 3 3 4
+The number of observations is 19, which is odd, so there is one middle measurement, the tenth. Since the tenth measurement is 2, the median is x[~] = 2 .
+It is important to note that we could have computed the median without first explicitly listing all the observations in the data set. We already saw in Note 2.13 "Example 4" how to find the number of observations directly from the frequencies listed in the table: n = 3 + 6 + 6 + 3 + 1 = 19 . As just above we figure out that the median is the tenth observation. The second li]
+--- Exercise 8 (placement: worked example; group: Example 8)
+Find the mode of the following data set.
+− 1 0 2 0
+[Solution given in the book: The value 0 is most frequently observed and therefore the mode is 0.]

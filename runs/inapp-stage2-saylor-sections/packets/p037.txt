@@ -1,0 +1,820 @@
+PACKET p037.txt: 39 requests, 119 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000750 (5 exercises) ===================
+Book: Project Management from Simple to Complex, v. 1.1
+Chapter: Project Procurement and Closure
+Section: Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Identify the factors that are considered when deciding whether to buy goods from within the organization or to obtain them from outsiders.
+2. Identify what factors are considered when deciding to outsource or perform the work within the organization.
+3. Describe the role of suppliers.
+4. Describe the role of vendors.
+5. Describe the role of partners.
+6. Identify factors that determine which type of contract to select.
+7. Describe the types of fixed cost contracts.
+8. Describe the types of cost reimbursable contracts.
+9. Describe the components of the procurement plan.
+10. Identify the decisions made when selecting the type of contract.
+11. Describe how bidders are qualified, solicited, and chosen.
+12. Identify the methods used to manage the contracts.
+13. Describe the procedures for closing out contracts.
+14. Describe the elements and purpose of the postproject review process.
+15. Identify the types of documents that should be archived.
+16. Identify the objectives of the project closeout celebration.
+17. Locate commodities in online catalogs.
+18. Use an RFQ template obtained online.
+19. Use an RFP template obtained online.
+20. Describe and interpret D&B financial reports using definitions from the D&B website.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Describe an activity that would require an RFP and why it should be handled with an RFP instead of a RFQ or a partnership.
+--- Exercise 2 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Describe a procurement task. Rate it for the amount of uncertainty of the scope, cost, schedule, and risk. Choose a contract type and explain why that contract type would be an appropriate choice for that set of uncertainties.
+--- Exercise 3 (placement: end of chapter practice; group: Essay Questions)
+Shared instruction: Write several paragraphs to provide more in-depth analysis and consideration when answering the following questions.
+Describe requirements of a particular quality method, and describe how a postproject review would meet that standard.
+--- Exercise 4 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Research the document retention standards at an organization of your choice that apply to normal business records. Describe how those standards would or would not meet the needs of project document archival. Be prepared to compare the standards of the organization you described with those described by your classmates.
+--- Exercise 5 (placement: end of chapter practice; group: Discussion)
+Shared instruction: The exercises in this section are designed to promote exchange of information among students in the classroom or in an online discussion. The exercises are more open ended, which means that what you find might be completely different from what your classmates find, and you can all benefit by sharing what you have learned.
+Describe a situation with which you are familiar where conflicts arose over completion of punch list items or fixing items to complete a project.
+
+=================== REQUEST r000751 (2 exercises) ===================
+Book: Research Methods in Psychology, v. 1.0
+Chapter: Research Ethics
+Section: From Moral Principles to Ethics Codes
+
+Learning objectives of this section:
+1. Describe the history of ethics codes for scientific research with human participants.
+2. Summarize the American Psychological Association Ethics Code—especially as it relates to informed consent, deception, debriefing, research with nonhuman animals, and scholarly integrity.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Practice: Read the Nuremberg Code, the Belmont Report, and Standard 8 of the APA Ethics Code. List five specific similarities and five specific differences among them.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Discussion: In a study on the effects of disgust on moral judgment, participants were asked to judge the morality of disgusting acts, including people eating a dead pet and passionate kissing between a brother and sister (Haidt, Koller, & Dias, 1993). If you were on the IRB that reviewed this protocol, what concerns would you have with it? Refer to the appropriate sections of the APA Ethics Code.
+
+=================== REQUEST r000752 (1 exercises) ===================
+Book: Research Methods in Psychology, v. 1.0
+Chapter: Theory in Psychology
+Section: Using Theories in Psychological Research
+
+Learning objectives of this section:
+1. Explain how researchers in psychology test their theories, and give a concrete example.
+2. Explain how psychologists reevaluate theories in light of new results, including some of the complications involved.
+3. Describe several ways to incorporate theory into your own research.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Practice: Find a recent empirical research report in a professional journal. Read the introduction and highlight in different colors descriptions of phenomena, theories, and hypotheses.
+
+=================== REQUEST r000753 (3 exercises) ===================
+Book: Research Methods in Psychology, v. 1.0
+Chapter: Psychological Measurement
+Section: Understanding Psychological Measurement
+
+Learning objectives of this section:
+1. Define measurement and give several examples of measurement in psychology.
+2. Explain what a psychological construct is and give several examples.
+3. Distinguish conceptual from operational definitions, give examples of each, and create simple operational definitions.
+4. Distinguish the four levels of measurement, give examples of each, and explain why this distinction is important.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Practice: Complete the Rosenberg Self-Esteem Scale and compute your overall score.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Practice: Think of three operational definitions for sexual jealousy, decisiveness, and social anxiety. Consider the possibility of self-report, behavioral, and physiological measures. Be as precise as you can.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Practice: For each of the following variables, decide which level of measurement is being used.
+
+(a) A college instructor measures the time it takes his students to finish an exam by looking through the stack of exams at the end. He assigns the one on the bottom a score of 1, the one on top of that a 2, and so on.
+(b) A researcher accesses her participants’ medical records and counts the number of times they have seen a doctor in the past year.
+(c) Participants in a research study are asked whether they are right-handed or left-handed.
+
+=================== REQUEST r000754 (1 exercises) ===================
+Book: Research Methods in Psychology, v. 1.0
+Chapter: Nonexperimental Research
+Section: Correlational Research
+
+Learning objectives of this section:
+1. Define correlational research and give several examples.
+2. Explain why a researcher might choose to conduct correlational research rather than experimental research or another type of nonexperimental research.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Discussion: For each of the following, decide whether it is most likely that the study described is experimental or correlational and explain why.
+
+(a) An educational researcher compares the academic performance of students from the “rich” side of town with that of students from the “poor” side of town.
+(b) A cognitive psychologist compares the ability of people to recall words that they were instructed to “read” with their ability to recall words that they were instructed to “imagine.”
+(c) A manager studies the correlation between new employees’ college grade point averages and their first-year performance reports.
+(d) An automotive engineer installs different stick shifts in a new car prototype, each time asking several people to rate how comfortable the stick shift feels.
+(e) A food scientist studies the relationship between the temperature inside people’s refrigerators and the amount of bacteria on their food.
+(f) A social psychologist tells some research participants that they need to hurry over to the next building to complete a study. She tells others that they can take their time. Then she observes whether they stop to help a research assistant who is pretending to be hurt.
+
+=================== REQUEST r000755 (2 exercises) ===================
+Book: Research Methods in Psychology, v. 1.0
+Chapter: Nonexperimental Research
+Section: Quasi-Experimental Research
+
+Learning objectives of this section:
+1. Explain what quasi-experimental research is and distinguish it clearly from both experimental and correlational research.
+2. Describe three different types of quasi-experimental research designs (nonequivalent groups, pretest-posttest, and interrupted time series) and identify examples of each one.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Practice: Imagine that two college professors decide to test the effect of giving daily quizzes on student performance in a statistics course. They decide that Professor A will give quizzes but Professor B will not. They will then compare the performance of students in their two sections on a common final exam. List five other variables that might differ between the two sections that could affect the results.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Discussion: Imagine that a group of obese children is recruited for a study in which their weight is measured, then they participate for 3 months in a program that encourages them to be more active, and finally their weight is measured again. Explain how each of the following might affect the results:
+
+(a) regression to the mean
+(b) spontaneous remission
+(c) history
+(d) maturation
+
+=================== REQUEST r000756 (1 exercises) ===================
+Book: Research Methods in Psychology, v. 1.0
+Chapter: Nonexperimental Research
+Section: Qualitative Research
+
+Learning objectives of this section:
+1. List several ways in which qualitative research differs from quantitative research in psychology.
+2. Describe the strengths and weaknesses of qualitative research in psychology compared with quantitative research.
+3. Give examples of qualitative research in psychology.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Discussion: What are some ways in which a qualitative study of girls who play youth baseball would be likely to differ from a quantitative study on the same topic?
+
+=================== REQUEST r000757 (2 exercises) ===================
+Book: Research Methods in Psychology, v. 1.0
+Chapter: Complex Research Designs
+Section: Multiple Independent Variables
+
+Learning objectives of this section:
+1. Explain why researchers often include multiple independent variables in their studies.
+2. Define factorial design, and use a factorial design table to represent and interpret simple factorial designs.
+3. Distinguish between main effects and interactions, and recognize and give examples of each.
+4. Sketch and interpret bar graphs and line graphs showing the results of studies with simple factorial designs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Practice: Return to the five article titles presented at the beginning of this section. For each one, identify the independent variables and the dependent variable.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Practice: Create a factorial design table for an experiment on the effects of room temperature and noise level on performance on the SAT. Be sure to indicate whether each independent variable will be manipulated between subjects or within subjects and explain why.
+
+=================== REQUEST r000758 (4 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: The Nature of Risk: Losses and Opportunities
+Section: Perils and Hazards
+
+Learning objectives of this section:
+1. In this section you will learn the terminology used by risk professionals to note different risk concepts.
+2. You will learn about causes of losses—perils and the hazards, which are the items increasing the chance of loss.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+What are perils?
+--- Exercise 2 (placement: end of section practice; group: Discussion Questions)
+What are hazards?
+--- Exercise 3 (placement: end of section practice; group: Discussion Questions)
+Why do we not just call perils and hazards by the name “risk,” as is often done in common English conversations?
+--- Exercise 4 (placement: end of section practice; group: Discussion Questions)
+Discuss the perils and hazards in box Note 1.48 "Is Airport Security Worth It to You?".
+
+=================== REQUEST r000759 (3 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: Risk Attitudes: Expected Utility Theory and Demand for Hedging
+Section: Biases Affecting Choice under Uncertainty
+
+Learning objectives of this section:
+1. In this section the student learns that an individual’s behavior cannot always be characterized within an expected utility framework. Biases and other behavioral aspects make individuals deviate from the behavior predicted by the E(U) theory.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+Describe the Kahneman and Tversky value function. What evidence do they offer to back it up?
+--- Exercise 2 (placement: end of section practice; group: Discussion Questions)
+Are shapes other than the ones given by utility functions and value function possible? Provide examples and discuss the implications of the shapes.
+--- Exercise 3 (placement: end of section practice; group: Discussion Questions)
+Discuss similarities and dissimilarities between availability bias, experience bias, and failure to ignore sunk costs.?
+
+=================== REQUEST r000760 (1 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: Evolving Risk Management: Fundamental Tools
+Section: Projected Frequency and Severity and Cost-Benefit Analysis—Capital Budgeting
+
+Learning objectives of this section:
+1. In this section we focus on an example of how to compute the frequency and severity of losses (learned in Chapter 2 "Risk Measurement and Metrics").
+2. We also forecast these measures and conduct a cost-benefit analysis for loss control.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+Following is the loss data for slip-and-fall shoppers’ medical claims of the grocery store chain Derelex for the years 2004–2008.
+
+(a) Calculate the severity and frequency of the losses.
+(b) Forecast the severity and frequency for next year using the appendix to this chapter.
+(c) If a new mat can help lower the severity of slips and falls by 50 percent in the third year from now, what will be the projected severity in 3 years if the mats are used?
+(d) What should be the costs today for this mats to break even? Use cost-benefit analysis at 6 percent.
+
+Year | Number of Slip and Fall Claims | Slip-and-Fall Losses
+
+2004 | 1,100 | $1,650,000
+
+2005 | 900 | $4,000,000
+
+2006 | 700 | $3,000,000
+
+2007 | 1,000 | $12,300,000
+
+2008 | 1,400 | $10,500,000
+
+=================== REQUEST r000761 (4 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: The Evolution of Risk Management: Enterprise Risk Management
+Section: Enterprise Risk Management within Firm Goals
+
+Learning objectives of this section:
+1. In this section you will learn how the ERM function integrates well into the firm’s main theoretical and actual goal: to maximize value. We show a hypothetical example of ERM adding value to a firm.
+2. We also discuss the ambiguities regarding the firm goals.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+Discuss the different firm goals that companies seek to fulfill in the late 2000s.
+--- Exercise 2 (placement: end of section practice; group: Discussion Questions)
+How does the risk management function contribute to firm goals?
+--- Exercise 3 (placement: end of section practice; group: Discussion Questions)
+Find a company’s income statement and show how the enterprise risk management functions contribute at least two actions to increase the firm’s value.
+--- Exercise 4 (placement: end of section practice; group: Discussion Questions)
+How might firm stakeholders’ goals conflict? How might such conflicting goals affect value maximization objectives?
+
+=================== REQUEST r000762 (3 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: Fundamental Doctrines Affecting Insurance Contracts
+Section: Requirements of a Contract
+
+Learning objectives of this section:
+(The book introduces them with: "In this section we elaborate on general requirements of contracts:")
+1. Offer, acceptance, and consideration
+2. Competent parties
+3. Legal purpose
+4. Legal form
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+What are the requirements of a contract? Provide an example.
+--- Exercise 2 (placement: end of section practice; group: Discussion Questions)
+A talented high school senior is entered into the National Basketball Association Draft, selected by a team, and ultimately signs a play contract. Why might this contract be disputed as unenforceable?
+--- Exercise 3 (placement: end of section practice; group: Discussion Questions)
+Following construction of a storage shed on his property, a homeowner refuses to pay the builder the full amount agreed upon orally for performance of this service. Can the builder sue the homeowner and collect damages for breach of contract? Why or why not?
+
+=================== REQUEST r000763 (3 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: Property Risk Management
+Section: Global Property Exposures
+
+Learning objectives of this section:
+(The book introduces them with: "In this section we elaborate on the following:")
+1. Global risk exposures in the international competitive landscape
+2. Risk control measures for reducing common global risks
+3. Insurance options for global risk exposures
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+What is different about international property exposures compared with U.S. property exposures?
+--- Exercise 2 (placement: end of section practice; group: Discussion Questions)
+Why might an American company operating in a foreign country choose to purchase nonadmitted coverage?
+--- Exercise 3 (placement: end of section practice; group: Discussion Questions)
+Describe the steps of political risk management.
+
+=================== REQUEST r000764 (7 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: Multirisk Management Contracts: Business
+Section: Commercial Package Policy and Commercial Property Coverages
+
+Learning objectives of this section:
+(The book introduces them with: "In this section we elaborate on the following commercial property insurance solutions:")
+1. Introduction and overview of the commercial package policy (CPP)
+2. The commercial property policy of the CPP
+3. The building and personal property (BPP) form of the commercial property policy and business interruption coverage (BIC)
+4. Causes of loss options in the BPP and BIC
+5. Major features of BPP and BIC
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+What types of property are covered in the BPP? What are some examples of excluded property, and why are they excluded?
+--- Exercise 2 (placement: end of section practice; group: Discussion Questions)
+How can an insured get around the coinsurance provision in the BPP? Why might an insured prefer to do this?
+--- Exercise 3 (placement: end of section practice; group: Discussion Questions)
+What kinds of losses are covered in the BIC? Provide examples.
+--- Exercise 4 (placement: end of section practice; group: Discussion Questions)
+The building where Alpha Mortgage Company’s office was located received minor smoke damage, forcing the company to relocate its operations for one month. Assuming standard BIC coverage and the following hypothetical conditions, what amount of benefits could the company expect to receive?
+
+Preloss Financial Information
+
+Average monthly revenues | $220,000
+
+Average monthly payroll | $100,000
+
+Monthly heat, electricity, water | $25,000
+
+Monthly rent for leased office | $25,000
+
+Monthly interest expense | $10,000
+
+Monthly marketing expense | $5,000
+
+Monthly other expenses | $5,000
+
+Postloss Financial Information for One Month
+
+Revenues | $170,000
+
+Payroll | $100,000
+
+Utilities | $30,000
+
+Rent on leased office | $0
+
+Rent for temporary space | $50,000
+
+Interest expense | $0
+
+Marketing expense | $6,000
+
+Other expenses | $12,000
+--- Exercise 5 (placement: end of section practice; group: Discussion Questions)
+The Bravo Multiplex Movie Theater has a BIC coverage limit of $200,000 with a coinsurance percentage of 50 percent. Over the previous one-year period, the theater’s net income and operating expenses totaled $400,000. If Bravo is forced to shut down one of its eight theaters for six months (incurring a total loss of $60,000), how much will BIC cover? Does the company have enough insurance? Do they have other options?
+--- Exercise 6 (placement: end of section practice; group: Discussion Questions)
+Assume that the Steinman Shoe Station owns the $1 million building in which it operates, maintains inventory and other business properties in the building worth $700,000, and often has possession of people’s property up to a value of $50,000 while they are being repaired. For each of the following losses, what, if anything, will Steinman’s BPP insurer pay? Limits are $1 million on coverage A and $800,000 on coverage B. The broad causes-of-loss form is used and there was no e-commerce endorsement. Explain your answers.
+
+(a) Wind damage rips off tiles from the roof, costing $20,000 to replace. The actual cash value is $17,000.
+(b) An angry arsonist starts a fire. The building requires repairs of $15,000, $17,000 of inventory is destroyed, and $2,000 of other people’s property is burned.
+(c) A water pipe bursts, destroying $22,000 of inventory and requiring $10,000 to repair the pipe.
+(d) The computer system crashes for three days.
+--- Exercise 7 (placement: end of section practice; group: Discussion Questions)
+Steinman also bought a BIC with a limit of $250,000 and a 50 percent coinsurance clause. No other endorsements are used. A limited income statement for last year is shown below.
+
+Revenues | $2,000,000
+
+Less:
+
+Cost of goods sold | $800,000
+
+Utilities | $200,000
+
+Payroll | $400,000
+
+Other expenses | $300,000
+
+| $1,700,000
+
+Profit | $300,000
+
+(a) How much in expenses does Steinman expect to be noncontinuing in the event of a shutdown? Explain.
+(b) What is the longest shutdown period Steinman would expect following a loss?
+(c) If a three-month closing occurred following the roof collapsing due to the weight of snow, what do you think would be the loss? Explain.
+
+=================== REQUEST r000765 (5 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: Life Cycle Financial Risks
+Section: The Risks Related to Mortality
+
+Learning objectives of this section:
+(The book introduces them with: "In this section we elaborate on the risk of a premature death:")
+1. The ways that mortality risk causes loss
+2. The use of mortality tables and life expectancy tables in assessing the probabilities of premature death
+3. Mortality changes over time
+4. Quantifying the intensity of the risk through the economic value of a person
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+What are life tables used for? How are life tables distinguished from mortality tables?
+--- Exercise 2 (placement: end of section practice; group: Discussion Questions)
+Who primarily bears the risk associated with premature death?
+--- Exercise 3 (placement: end of section practice; group: Discussion Questions)
+Describe briefly some of the changes in mortality patterns that have been observed over the years.
+--- Exercise 4 (placement: end of section practice; group: Discussion Questions)
+Explain how present value can be utilized to estimate the economic value of life.
+--- Exercise 5 (placement: end of section practice; group: Discussion Questions)
+What does it mean to you that your mortality risk may be between 8 and 12 percent? Is this a risk whose probability is so low that you don’t worry about it? Or are the consequences of its occurrence such that it must be dealt with regardless of its likelihood?
+
+=================== REQUEST r000766 (3 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: Life Cycle Financial Risks
+Section: The Risks Related to Health and Disability
+
+Learning objectives of this section:
+(The book introduces them with: "In this section we elaborate on the following:")
+1. Why health risks are the most difficult of the life cycle risks to manage
+2. Global health statistics regarding medicine
+3. Cost as a function of medical care
+4. Where health costs are focused throughout one’s lifetime
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+When are the majority of health-related risks borne in a lifetime?
+--- Exercise 2 (placement: end of section practice; group: Discussion Questions)
+What relationship would you expect to see between the figures produced at the same time by DALY and HALE on a given population?
+--- Exercise 3 (placement: end of section practice; group: Discussion Questions)
+Do you think smoking is the sole reason why life expectancies of smokers are lower than those of nonsmokers? Why might smokers have reduced life expectancies that are not reflected by the mortality table?
+
+=================== REQUEST r000767 (7 exercises) ===================
+Book: Risk Management for Enterprises and Individuals, v. 1.0
+Chapter: Employment-Based Risk Management (General)
+Section: The Flexibility Issue, Cafeteria Plans, and Flexible Spending Accounts
+
+Learning objectives of this section:
+(The book introduces them with: "In this section we elaborate on the flexible features of employee benefits, including the following:")
+1. How flexible benefits allow employees to have choices
+2. The major components of cafeteria plans
+3. The tax incentives of premium conversion plans
+4. Savings made possible by flexible spending accounts (FSAs)
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion Questions)
+Cafeteria plans have become increasingly popular. What factors contributed to the increased use of these plans?
+--- Exercise 2 (placement: end of section practice; group: Discussion Questions)
+How might a flexible benefit plan achieve desirable goals for your employer as well as for you?
+--- Exercise 3 (placement: end of section practice; group: Discussion Questions)
+Create examples of core plus and modular cafeteria plans that include many benefits and cash.
+--- Exercise 4 (placement: end of section practice; group: Discussion Questions)
+Under what circumstances can employees change flexible benefit elections during the year?
+--- Exercise 5 (placement: end of section practice; group: Discussion Questions)
+In what ways are costs controlled by allowing employees more choice among benefits?
+--- Exercise 6 (placement: end of section practice; group: Discussion Questions)
+How can adverse selection be combated in benefit selection?
+--- Exercise 7 (placement: end of section practice; group: Discussion Questions)
+How are FSAs funded? What are the limitations of FSAs?
+
+=================== REQUEST r000768 (4 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Your Life Dictates Your Job Search, Not the Reverse
+Section: Students: Graduating from School
+
+Learning objectives of this section:
+1. Understand exactly what you need to do to secure a full-time job, if you are a senior who either had or did not have a summer internship prior to graduation.
+2. Determine a potential career path if you are a senior with a liberal arts degree, or any type of degree, and you haven’t a clue as to what you want to do when you graduate.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+If you know exactly what industry you will enter, what “next steps” should you take to better position yourself?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+If you have a liberal arts education, pair up with another liberal arts major and brainstorm about what industries and jobs could use your strengths. Business majors should do the same.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+If you are a junior and you received a full-time offer from your summer employer, ensure you know what your next steps are.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+If you are looking for a summer internship, identify the top ten companies in which you are most interested and use the six-step job search process outlined in the remainder of this book to obtain an offer from your dream employer.
+
+=================== REQUEST r000769 (2 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Your Life Dictates Your Job Search, Not the Reverse
+Section: Returning to the Workforce
+
+Learning objectives of this section:
+1. Understand how gaps in employment history affect your hiring potential.
+2. Develop strategies for how to talk about gaps in a truthful and positive way.
+3. Learn how to overcome other potential obstacles relating to employment gaps.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+If you are returning from the workforce, write your story about why you took time off. Then edit your story by half and again by half, until you have the three top points of your time away. This is your compelling and concise message.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Review your time off month by month or year by year and itemize specific accomplishments. Use a job description for a job you are targeting and make a case for how your accomplishments during the gap translate to the target job.
+
+=================== REQUEST r000770 (3 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Your Life Dictates Your Job Search, Not the Reverse
+Section: Changing Careers
+
+Learning objectives of this section:
+1. Understand how career change is different from a traditional job search.
+2. Get strategies for how to modify your job search to account for a career change.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+If you are a student, take out your transcript and résumé to date and think about what types of jobs your history suggests. If you are not sure, get a group of students to do this exercise together or ask a trusted mentor to join you. If the answers you get are not areas of interest, list related courses you can take or experiences you can get before you graduate.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+If you are an experienced professional considering a career change, map your existing résumé to a job description in the area you are targeting. What is missing? Make a list of action items with a timetable for how you can fill in the gaps.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+If you have assumed that you need specific job experience or a specific degree, call a professional association for your area of interest and ask about typical member profiles. Check your assumptions before adding items to your to-do list, especially additional schooling.
+
+=================== REQUEST r000771 (3 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Overview of the Six-Step Job Search Process
+Section: Prerequisite 4: Resources
+
+Learning objectives of this section:
+1. Understand what things you need and can put in place now to support your job search.
+2. Identify support systems for your job search.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Do you have time, space, and money set aside for your job search? Review the sections with suggested activities and actually set up your schedule, audit your workspace, and create a budget.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+In what areas are you underresourced or lacking? Do you need to talk to family members about financial support? Do you need to find the closest office supply and services store? Do you have an unrealistic amount of activities in your current schedule and need to make cuts?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What specific next steps will you take to line up your resources prior to your job search? Schedule a specific date and time for the conversation with family. Schedule a specific date and time to visit office supply stores. Pick activities to drop and make arrangements to delegate these or get out of any commitments.
+
+=================== REQUEST r000772 (3 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 2: Create a Compelling Marketing Campaign, Part I: Résumé
+Section: Purpose and Goal of a Résumé
+
+Learning objectives of this section:
+1. Understand that a résumé is a marketing document that sells your candidacy and represents you when you are not there.
+2. Get specific ideas of how to quantify your accomplishments and create a résumé that proves your worth to past employers, which then proves your worth to future employers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Quantify two or three accomplishments for each of your past employers (this can include paid and nonpaid work experiences).
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Create two or three bullets for each of your past work experiences and use them to note quantified accomplishments.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Share your bullet points with a peer and ask that person to critique your points while you critique your peer’s accomplishments.
+
+=================== REQUEST r000773 (4 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 2: Create a Compelling Marketing Campaign, Part I: Résumé
+Section: Header and Objective
+
+Learning objectives of this section:
+1. Make certain that your header is professional and gives your prospective employers a positive first impression.
+2. Learn the importance of clarity when writing an objective.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Draft the header to your résumé, including all core components.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Create professional voice mails for your cell phone and your home phone if they will be used for your job search.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Create a professional e-mail address separate from your school e-mail address, unless you already have one. This is especially important when you enter your senior year.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Draft two objectives: one that references a specific job and another that references an entry-level position in a certain industry.
+
+=================== REQUEST r000774 (4 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 2: Create a Compelling Marketing Campaign, Part I: Résumé
+Section: Education Section
+
+Learning objectives of this section:
+1. Learn how to present your education to position you for success with your résumé reader.
+2. Include vital information regarding your GPA, major and minor selection, and extracurricular activities so prospective employers can get a sense for your focus.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Create your education section, using the details listed in this chapter.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Include all important aspects of this section: your expected year of graduation, GPA (if over 3.3), major and minor, relevant coursework, and extracurricular activities.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Pair up with someone in your class, review their information, and critique it to make the section better.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Have your classmate review your work by critiquing it so you can enhance your education section.
+
+=================== REQUEST r000775 (6 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 2: Create a Compelling Marketing Campaign, Part I: Résumé
+Section: Skills, Additional Information, and References
+
+Learning objectives of this section:
+1. Provide your skills and additional information to offer another dimension of your candidacy, one that can resonate with your résumé reader.
+2. Communicate with your references in advance because references are a vital part of the job search process and can position you for success.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Draft this section of your résumé and include all the details mentioned in this chapter.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Qualify your computer and language skills as fluent, familiar, or having some knowledge. If you speak only one language, don’t include this information on your résumé.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Identify three or four individuals who can serve as your references, and get their permission to give their names and contact information to prospective employers.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Speak to your references in advance and let them know about your career goals and which companies you are targeting. You may also ask that they emphasize one particular skill over another (e.g., that you pay great attention to detail or have strong analytical skills).
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+When you are interviewing with a specific company, let your references know in advance that they may be contacted, and ask that they let you know if they are contacted.
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+Thank your references.
+
+=================== REQUEST r000776 (3 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 2: Create a Compelling Marketing Campaign, Part I: Résumé
+Section: Other Résumé Formats, Including Functional Résumés
+
+Learning objectives of this section:
+1. A chronological résumé has the most-expected résumé format, and while it’s good to give a résumé reader what they expect, it’s also helpful to know about other types of résumé formats.
+2. A functional résumé highlights skills versus specific work experiences.
+3. A functional résumé can be used when you think employment gaps or the lack of employment can hurt your candidacy.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Think about how you would construct your résumé in a functional format versus a chronological format.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Decide which format works best for you: chronological or functional.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Review and critique this information with a classmate.
+
+=================== REQUEST r000777 (3 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 2 (Continued): Create a Compelling Marketing Campaign, Part II: Cover Letter, Pitch, and Online Profile
+Section: Your Networking Pitch
+
+Learning objectives of this section:
+1. Learn the key components of an effective pitch.
+2. Follow a template to craft your individual pitch.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Type your pitch on a one-page document, and trim it until it’s just four or five bullets in length.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Pair up with a pitch buddy to practice with each other and critique and strengthen your pitch. Does your buddy understand your value and what you want to do? Does your buddy’s pitch give you any ideas on how to improve yours?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Practice your pitch until you can say it naturally, without any hesitation.
+
+=================== REQUEST r000778 (3 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 4: Network Effectively
+Section: The Four Stages of Networking
+
+Learning objectives of this section:
+1. Learn the four stages of networking and why you need to follow the steps sequentially.
+2. Learn why follow-up could be the most important component of all four stages of networking.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Select a company of interest and begin to research key players at that company using the company website, http://www.linkedin.com, and your networking contacts.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Think about how to contact key decision makers at the companies in which you are most interested.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Follow up quickly and effectively after meeting new people. Think about how to continue the relationship, and focus on the giving aspect of the relationship.
+
+=================== REQUEST r000779 (2 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 4: Network Effectively
+Section: Networking with Executives and Recruiters
+
+Learning objectives of this section:
+1. Understand what networking strategies work best with senior people and recruiters.
+2. Understand that networking works best when people are genuinely interested in people, versus getting to know others purely for personal gain.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+The next time you participate in a senior-level presentation of any kind, write the presenter an e-mail or a note thanking them for their speech or presentation. Mention something specific that you learned.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+If you have a mentor, create a schedule (every five to seven weeks) to touch base with them, inform them of your job search, or see what is happening with their career. If you don’t have a mentor, think about who you would like to have as a mentor. Approach that person and simply ask if they could mentor you, and set up a time to talk with them. Remember that it’s the mentee’s responsibility to maintain the relationship. Such a relationship is one of give and take, and emphasizing the give makes the relationship stronger and more fruitful.
+
+=================== REQUEST r000780 (4 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 4 (Continued): Master the Interview
+Section: Different Types of Interviews
+
+Learning objectives of this section:
+1. Understand the three types of interviews you will experience and learn strategies for succeeding at each of them.
+2. Learn the difference between behavioral and case interviews.
+3. Learn how informational interviews can lead to real interviews, and, at the very least, strong networking contacts.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Participate in mock interview workshops given by career services.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Practice answering behavioral and case interview questions.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Prepare for an informational interview by deciding who you would like to interview and preparing the questions you will ask.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Pair up with an interview buddy to practice each type of interview. Critique each other’s performance.
+
+=================== REQUEST r000781 (4 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 5: Stay Motivated and Organized and Troubleshoot Your Search
+Section: Two Types of Motivation Relating to the Job Search
+
+Learning objectives of this section:
+1. Become aware of the importance of motivation to the job search.
+2. Anticipate the areas within the job search where motivation is needed.
+3. Start thinking about how you have handled motivation in the past and what you can use from past experience or what needs to change.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Do you do better with exams or research papers? Based on this, on what areas of the job search will you pay particular attention so that nothing falls through the cracks?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Do you prefer exams or research papers? This gives you an indication of what areas you may enjoy in your job search.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+How do you currently prepare for exams or research papers? What strengths do you have in one or both areas that you can bring to your job search?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What bad habits or tendencies do you need to avoid, for example, procrastination, nervousness?
+
+=================== REQUEST r000782 (3 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: Step 6: Negotiate and Close Your Offer
+Section: How to Be More Comfortable When Negotiating for a Position
+
+Learning objectives of this section:
+1. Learn how to remove the emotional element to negotiating in order to master this skill.
+2. Understand that the more offers you have, the easier it will be to negotiate for a salary increase or any other component of the offer you would like to increase.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Pair up with a classroom buddy and create a hypothetical job and offer. Then take turns negotiating from a salary of $45,000 to $50,000. State why you think $50,000 is the most appropriate level of offer.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Switch with your same classroom buddy and negotiate once more with the answer to your salary request being no. Position yourself to ask for one other component in the offer.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+If at all possible, women should pair up with men and men should pair up with women.
+
+=================== REQUEST r000783 (2 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: From Job Search Success to Career Success
+Section: How to Secure Your Job during Difficult Economic Times
+
+Learning objectives of this section:
+1. Learn the signs of a potential layoff.
+2. Get strategies for how to handle a layoff and move on to a new job.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Start the habit of following the broad economy and your target industry. Add The Wall Street Journal, Financial Times, Fortune, BusinessWeek, or other general business publications to your reading list.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Compose a checklist for yourself with what you need in a layoff situation so that when you start your new job, you have it as a reference tool. Remind yourself to keep personal contact information somewhere other than just on your professional equipment. Remind yourself to review your organization policies and build relationships with HR before you need them.
+
+=================== REQUEST r000784 (2 exercises) ===================
+Book: Six Steps To Job Search Success, v. 1.0
+Chapter: From Job Search Success to Career Success
+Section: How to Manage Work Conflicts
+
+Learning objectives of this section:
+1. Understand potential challenges you may face in the workplace.
+2. Get strategies for how to handle problems and when to use formal channels, such as human resources (HR).
+3. Learn how to avoid burnout and maintain work and life balance.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How good are your relationship skills? Many of the scenarios listed can happen in school or another nonwork environment. Think about where you have had difficult relationships in the past, and think of helpful strategies you used. Think about areas you may need to develop, and plan how you might work on these before you start your job.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Try to find a company policy manual for the industry or type of company in which you are interested. What are the policies regarding personal e-mail and social media, working a side job, and so forth? Talk to people in the jobs you are targeting to find out what is customary.
+
+=================== REQUEST r000785 (2 exercises) ===================
+Book: Small Business Management in the 21st Century, v. 1.0
+Chapter: Foundations for Small Business
+Section: Small Business in the US Economy
+
+Learning objectives of this section:
+1. Explain the significance of small business in American history and the US economy.
+2. Define small business.
+3. Explain how small business contributes to the overall economy.
+4. Explain how small business impacts US employment.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Throughout this text, you will be given several assignments. It would be useful if these assignments had some degree of consistency. Select a type of business that interests you and plan on using it throughout some of the chapter assignments. After selecting your business, go to www.sba.gov/content/table-small-business-size-standards and determine the size of the business.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+In the United States, 50 percent of those employed are working for small businesses. There are considerable differences across states. Go to www.census.gov/econ/susb/ and compute the percentage for your state. What factors might account for the differences across states?
+
+=================== REQUEST r000786 (3 exercises) ===================
+Book: Small Business Management in the 21st Century, v. 1.0
+Chapter: Your Business Idea: The Quest for Value
+Section: Sources of Business Ideas
+
+Learning objectives of this section:
+1. Understand that creativity and innovation are critical for small businesses.
+2. Realize that innovation need not be limited to the creation of new products and services. It may involve seeing new uses for a product, new ways of packaging a product, or new ways of marketing a product.
+3. Understand that creativity and innovation must be nurtured in any organization and that there are several areas small businesses must learn to avoid in order to promote creativity.
+4. Realize that small businesses should be aware of social and consumer trends, which has been made easier because of the existence of online data sources.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Generate a new product or service idea. You should be able to describe it in two or three sentences. Work with your fellow students in groups of three to four and then ask them to review their ideas and select one for presentation in class. At the end of the presentation, everyone should write what he or she saw as occurring during the process of group decision making. Did it make the process more creative? Did it allow for the better evaluation of ideas? Do they see problems with this type of group innovation thinking?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+In Exercise 1, students were asked to develop a new product or service. Repeat this exercise but now ask students to think up an innovation for an existing product in the area of either packaging or marketing. Again, ask them the following questions after the group decision-making process: (a) Did it make the process more creative? (b) Did it allow for the better evaluation of ideas? (c) Do they see problems with this type of group innovation thinking?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Consider that you are at the gym mentioned earlier in this section. This gym is considering adding a weight-loss program. Use some of the online tracking programs with respect to the term weight loss program. What useful information could be extracted from these searches?
+
+=================== REQUEST r000787 (1 exercises) ===================
+Book: Small Business Management in the 21st Century, v. 1.0
+Chapter: Marketing Basics
+Section: What Marketing Is All About
+
+Learning objectives of this section:
+1. Define marketing.
+2. Explain why marketing is so important to small business.
+3. Explain the marketing concept, the societal marketing concept, and the holistic marketing concept.
+4. Define customer value and discuss the role of marketing and delivering it.
+5. Explain market segmentation, target market, marketing mix, differentiation, positioning, marketing environment, marketing management, and marketing strategy.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Select two different kinds of local small businesses. Ask the owners how they segment the market, who they target, and how they define their marketing mix. Compare the answers that you get. Do you notice any similarities?
+
+=================== REQUEST r000788 (1 exercises) ===================
+Book: Small Business Management in the 21st Century, v. 1.0
+Chapter: Marketing Strategy
+Section: The Importance of a Marketing Strategy
+
+Learning objectives of this section:
+1. Understand how marketing for small businesses differs from marketing for big businesses.
+2. Understand the most significant risk factor facing small businesses.
+3. Explain marketing strategy and why it is so important for small businesses.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+You just started a new job with a twenty-five-employee small business. By accident, you found out that the company does not have a clear marketing strategy. So far, the company has been lucky with its product sales, but you have a feeling that things will not continue at the same pace for much longer because a competitor has entered the marketplace. Assuming that you had the opportunity, how would you go about convincing the owner that the smart thing to do right now is to create a marketing strategy? Make the case to the owner.

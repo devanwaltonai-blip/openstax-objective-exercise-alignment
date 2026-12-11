@@ -1,0 +1,740 @@
+PACKET p026.txt: 15 requests, 119 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000516 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Applications)
+Shared instruction: Solve.
+A website that has been in decline registered 4,200 unique visitors last month and 3,600 unique visitors this month. If the number of unique visitors continues to decline exponentially, how many unique visitors would you expect next month?
+[Solution given in the book: 3,086 unique visitors]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Applications)
+Shared instruction: Solve.
+An initial population of 18 rabbits was introduced into a wildlife preserve. The number of rabbits doubled in the first year. If the rabbit population continues to grow exponentially at this rate, how many rabbits will be present 5 years after they were introduced?
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Applications)
+Shared instruction: Solve.
+The half-life of sodium-24 is about 15 hours. How long will it take a 50-milligram sample to decay to 10 milligrams?
+[Solution given in the book: 35 hours]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Applications)
+Shared instruction: Solve.
+The half-life of radium-226 is about 1,600 years. How long will it take an initial sample to decay to 30% of the original amount?
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Applications)
+Shared instruction: Solve.
+An archeologist discovered a bone tool artifact. After analysis, the artifact was found to contain 62% of the carbon-14 normally found in bone from the same animal. Given that carbon-14 has a half-life of 5,730 years, estimate the age of the artifact.
+[Solution given in the book: About 3,952 years old]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Applications)
+Shared instruction: Solve.
+The half-life of radioactive iodine-131 is about 8 days. What percentage of an initial sample accidentally released into the atmosphere do we expect to remain after 53 days?
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Given f ( x ) = x^2 − x + 3 and g ( x ) = 3 x − 1 find ( f ○ g ) ( x ) .
+[Solution given in the book: ( f ○ g ) ( x ) = 9 x^2 − 9 x + 5]
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Show that f ( x ) = root[3](7 x − 2) and g ( x ) = (x^3 + 2)/7 are inverses.
+
+=================== REQUEST r000517 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Find the inverse of the following functions:
+f ( x ) = 1/2 x − 3
+[Solution given in the book: f^(− 1) ( x ) = 2 x + 6]
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Shared instruction: Find the inverse of the following functions:
+h ( x ) = x^2 + 3 where x ≥ 0
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph.
+f ( x ) = e^x − 5
+[Solution given in the book: [image]]
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph.
+g ( x ) = 10^(− x)
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph.
+Joe invested $5,200 in an account earning 3.8% annual interest that is compounded monthly. How much will be in the account at the end of 4 years?
+[Solution given in the book: $6,052.18]
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph.
+Mary has $3,500 in a savings account earning 4 1/2 % annual interest that is compounded continuously. How much will be in the account at the end of 3 years?
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Evaluate.
+(a) log_3 81
+(b) log_2 ( 1/4 )
+(c) log 1,000
+(d) ln e
+[Solution given in the book: (a) 4
+(b) −2
+(c) 3
+(d) 1]
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Evaluate.
+(a) log_4 2
+(b) log_9 ( 1/3 )
+(c) ln e^3
+(d) log_(1 / 5) 25
+
+=================== REQUEST r000518 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph.
+f ( x ) = log_4 ( x + 5 ) + 2
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph.
+f ( x ) = − ln ( x − 2 )
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph.
+Expand: log ( (100 x^2 y)/(sqrt(z)) ) .
+[Solution given in the book: 2 + 2 log x + log y − 1/2 log z]
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Sketch the graph.
+Write as a single logarithm with coefficient 1: 2 log_2 x + 1/3 log_2 y − 3 log_2 z .
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Evaluate. Round off to the nearest tenth.
+(a) log_2 10
+(b) ln 1
+(c) log_3 ( 1/5 )
+[Solution given in the book: (a) 3.3
+(b) 0
+(c) −1.5]
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve:
+2^(3 x − 1) = 16
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve:
+3^(7 x + 1) = 5
+[Solution given in the book: (log 5 − log 3)/(7 log 3)]
+--- Exercise 8 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve:
+log_5 ( 3 x − 4 ) = log_5 ( 2 x + 7 )
+
+=================== REQUEST r000519 (7 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve:
+log_3 ( x^2 + 26 ) = 3
+[Solution given in the book: ±1]
+--- Exercise 2 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve:
+log_2 x + log_2 ( 2 x + 7 ) = 2
+--- Exercise 3 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve:
+log ( 2 x + 3 ) = 1 + log ( x + 1 )
+[Solution given in the book: − 7/8]
+--- Exercise 4 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve:
+Joe invested $5,200 in an account earning 3.8% annual interest that is compounded monthly. How long will it take to accumulate a total of $6,200 in the account?
+--- Exercise 5 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve:
+Mary has $3,500 in a savings account earning 4 1/2 % annual interest that is compounded continuously. How long will it take to double the amount in the account?
+[Solution given in the book: 15.4 years]
+--- Exercise 6 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve:
+During the exponential growth phase, certain bacteria can grow at a rate of 5.3% per hour. If 12,000 cells are initially present in a sample, construct an exponential growth model and use it to: a. Estimate the population of bacteria in 3.5 hours. b. Estimate the time it will take the population to double.
+--- Exercise 7 (placement: chapter review; group: Sample Exam)
+Shared instruction: Solve:
+The half-life of caesium-137 is about 30 years. Approximate the time it will take a 20-milligram sample of caesium-137 to decay to 8 milligrams.
+[Solution given in the book: 40 years]
+
+=================== REQUEST r000520 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Circles
+
+Learning objectives of this section:
+1. Graph a circle in standard form.
+2. Determine the equation of a circle given its graph.
+3. Rewrite the equation of a circle in standard form.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Graph: (( x − 2 ))^2 + (( y + 5 ))^2 = 16 .
+[Solution given in the book: Written in this form we can see that the center is ( 2 , − 5 ) and that the radius r = 4 units. From the center mark points 4 units up and down as well as 4 units left and right.
+[image]
+Then draw in the circle through these four points.
+[image]]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Find the intercepts: (( x − 2 ))^2 + (( y + 5 ))^2 = 16 .
+[Solution given in the book: To find the y-intercepts set x = 0 :
+[(( x − 2 ))^2 + (( y + 5 ))^2, =, 16; (( 0 − 2 ))^2 + (( y + 5 ))^2, =, 16; 4 + (( y + 5 ))^2, =, 16]
+For this equation, we can solve by extracting square roots.
+[(( y + 5 ))^2, =, 12; y + 5, =, ± sqrt(12); y + 5, =, ± 2 sqrt(3); y, =, − 5 ± 2 sqrt(3)]
+Therefore, the y-intercepts are ( 0 , − 5 − 2 sqrt(3) ) and ( 0 , − 5 + 2 sqrt(3) ) . To find the x-intercepts set y = 0 :
+[(( x − 2 ))^2 + (( y + 5 ))^2, =, 16; (( x − 2 ))^2 + (( 0 + 5 ))^2, =, 16; (( x − 2 ))^2 + 25, =, 16; (( x − 2 ))^2, =, − 9; x − 2, =, ± sqrt(− 9); x, =, 2 ± 3 i]
+And because the solut]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Graph the circle with radius r = 3 units centered at ( − 1 , 0 ) . Give its equation in standard form and determine the intercepts.
+[Solution given in the book: Given that the center is ( − 1 , 0 ) and the radius is r = 3 we sketch the graph as follows:
+[image]
+Substitute h, k, and r to find the equation in standard form. Since ( h , k ) = ( − 1 , 0 ) and r = 3 we have,
+[(( x − h ))^2 + (( y − k ))^2, =, r^2; ([ x − ( − 1 ) ])^2 + (( y − 0 ))^2, =, 3^2; (( x + 1 ))^2 + y^2, =, 9]
+The equation of the circle is (( x + 1 ))^2 + y^2 = 9 , use this to determine the y-intercepts.
+[(( x + 1 ))^2 + y^2, =, 9, S e t x = 0 t o a n d s o l v e f o r y .; (( 0 + 1 ))^2 + y^2, =, 9, ; 1 + y^2, =, 9, ; y^2, =, 8, ; y, =, ± sqrt(8), ; y, =, ± 2 sqrt(2), ]
+Therefore,]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Graph: x^2 + y^2 + 6 x − 8 y + 13 = 0 .
+[Solution given in the book: Begin by rewriting the equation in standard form.
+- Step 1: Group the terms with the same variables and move the constant to the right side. In this case, subtract 13 on both sides and group the terms involving x and the terms involving y as follows.
+
+[x^2 + y^2 + 6 x − 8 y + 13, =, 0; ( x^2 + 6 x + ___ ) + ( y^2 − 8 y + ___ ), =, − 13]
+- Step 2: Complete the square for each grouping. The idea is to add the value that completes the square, (( b/2 ))^2 , to both sides for both groupings, and then factor. For the terms involving x use (( 6/2 ))^2 = 3^2 = 9 and for the terms involving y use (( (−]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Determine the center and radius: 4 x^2 + 4 y^2 − 8 x + 12 y − 3 = 0 .
+[Solution given in the book: We can obtain the general form by first dividing both sides by 4.
+[(4 x^2 + 4 y^2 − 8 x + 12 y − 3)/4, =, 0/4; x^2 + y^2 − 2 x + 3 y − 3/4, =, 0]
+Now that we have the general form for a circle, where both terms of degree two have a leading coefficient of 1, we can use the steps for rewriting it in standard form. Begin by adding 3/4 to both sides and group variables that are the same.
+( x^2 − 2 x + ___ ) + ( y^2 + 3 y + ___ ) = 3/4
+Next complete the square for both groupings. Use (( (− 2)/2 ))^2 = (( − 1 ))^2 = 1 for the first grouping and (( 3/2 ))^2 = 9/4 for the second grouping.
+[( x^2 − 2 x]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Determine the center and radius given the equation of a circle in standard form.
+(( x − 5 ))^2 + (( y + 4 ))^2 = 64
+[Solution given in the book: Center: ( 5 , − 4 ) ; radius: r = 8]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Determine the center and radius given the equation of a circle in standard form.
+(( x + 9 ))^2 + (( y − 7 ))^2 = 121
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Determine the center and radius given the equation of a circle in standard form.
+x^2 + (( y + 6 ))^2 = 4
+[Solution given in the book: Center: ( 0 , − 6 ) ; radius: r = 2]
+
+=================== REQUEST r000521 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Circles
+
+Learning objectives of this section:
+1. Graph a circle in standard form.
+2. Determine the equation of a circle given its graph.
+3. Rewrite the equation of a circle in standard form.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Determine the center and radius given the equation of a circle in standard form.
+(( x − 1 ))^2 + y^2 = 1
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Determine the center and radius given the equation of a circle in standard form.
+(( x + 1 ))^2 + (( y + 1 ))^2 = 7
+[Solution given in the book: Center: ( − 1 , − 1 ) ; radius: r = sqrt(7)]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Determine the center and radius given the equation of a circle in standard form.
+(( x + 2 ))^2 + (( y − 7 ))^2 = 8
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Determine the standard form for the equation of the circle given its center and radius.
+Center ( 5 , 7 ) with radius r = 7 .
+[Solution given in the book: (( x − 5 ))^2 + (( y − 7 ))^2 = 49]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Determine the standard form for the equation of the circle given its center and radius.
+Center ( − 2 , 8 ) with radius r = 5 .
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Determine the standard form for the equation of the circle given its center and radius.
+Center ( 6 , − 11 ) with radius r = sqrt(2) .
+[Solution given in the book: (( x − 6 ))^2 + (( y + 11 ))^2 = 2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Determine the standard form for the equation of the circle given its center and radius.
+Center ( − 4 , − 5 ) with radius r = sqrt(6) .
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Determine the standard form for the equation of the circle given its center and radius.
+Center ( 0 , − 1 ) with radius r = 2 sqrt(5) .
+[Solution given in the book: x^2 + (( y + 1 ))^2 = 20]
+
+=================== REQUEST r000522 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Circles
+
+Learning objectives of this section:
+1. Graph a circle in standard form.
+2. Determine the equation of a circle given its graph.
+3. Rewrite the equation of a circle in standard form.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Determine the standard form for the equation of the circle given its center and radius.
+Center ( 0 , 0 ) with radius r = 3 sqrt(10) .
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Graph.
+(( x − 1 ))^2 + (( y − 2 ))^2 = 9
+[Solution given in the book: [image]]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Graph.
+(( x + 3 ))^2 + (( y − 3 ))^2 = 25
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Graph.
+(( x − 2 ))^2 + (( y + 6 ))^2 = 4
+[Solution given in the book: [image]]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Graph.
+(( x + 6 ))^2 + (( y + 4 ))^2 = 36
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Graph.
+x^2 + (( y − 4 ))^2 = 1
+[Solution given in the book: [image]]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Graph.
+(( x − 3 ))^2 + y^2 = 4
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Graph.
+x^2 + y^2 = 12
+[Solution given in the book: [image]]
+
+=================== REQUEST r000523 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Circles
+
+Learning objectives of this section:
+1. Graph a circle in standard form.
+2. Determine the equation of a circle given its graph.
+3. Rewrite the equation of a circle in standard form.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Graph.
+x^2 + y^2 = 8
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Graph.
+(( x − 7 ))^2 + (( y − 6 ))^2 = 2
+[Solution given in the book: [image]]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Graph.
+(( x + 2 ))^2 + (( y − 5 ))^2 = 5
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Graph.
+(( x + 3 ))^2 + (( y − 1 ))^2 = 18
+[Solution given in the book: [image]]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Graph.
+(( x − 3 ))^2 + (( y − 2 ))^2 = 15
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+(( x − 1 ))^2 + (( y − 2 ))^2 = 9
+[Solution given in the book: x-intercepts: ( 1 ± sqrt(5) , 0 ) ; y-intercepts: ( 0 , 2 ± 2 sqrt(2) )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+(( x + 5 ))^2 + (( y − 3 ))^2 = 25
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+x^2 + (( y − 4 ))^2 = 1
+[Solution given in the book: x-intercepts: none; y-intercepts: ( 0 , 3 ) , ( 0 , 5 )]
+
+=================== REQUEST r000524 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Circles
+
+Learning objectives of this section:
+1. Graph a circle in standard form.
+2. Determine the equation of a circle given its graph.
+3. Rewrite the equation of a circle in standard form.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+(( x − 3 ))^2 + y^2 = 18
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+x^2 + y^2 = 50
+[Solution given in the book: x-intercepts: ( ± 5 sqrt(2) , 0 ) ; y-intercepts: ( 0 , ± 5 sqrt(2) )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+x^2 + (( y + 9 ))^2 = 20
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+(( x − 4 ))^2 + (( y + 5 ))^2 = 10
+[Solution given in the book: x-intercepts: none; y-intercepts: none]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the x- and y-intercepts.
+(( x + 10 ))^2 + (( y − 20 ))^2 = 400
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the equation of the circle.
+Circle with center ( 1 , − 2 ) passing through ( 3 , − 4 ) .
+[Solution given in the book: (( x − 1 ))^2 + (( y + 2 ))^2 = 8]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the equation of the circle.
+Circle with center ( − 4 , − 1 ) passing through ( 0 , − 3 ) .
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the equation of the circle.
+Circle whose diameter is defined by ( 5 , 1 ) and ( − 1 , 7 ) .
+[Solution given in the book: (( x − 2 ))^2 + (( y − 4 ))^2 = 18]
+
+=================== REQUEST r000525 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Circles
+
+Learning objectives of this section:
+1. Graph a circle in standard form.
+2. Determine the equation of a circle given its graph.
+3. Rewrite the equation of a circle in standard form.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the equation of the circle.
+Circle whose diameter is defined by ( − 5 , 7 ) and ( − 1 , − 5 ) .
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the equation of the circle.
+Circle with center ( 5 , − 2 ) and area 9 π square units.
+[Solution given in the book: (( x − 5 ))^2 + (( y + 2 ))^2 = 9]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the equation of the circle.
+Circle with center ( − 8 , − 3 ) and circumference 12 π square units.
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the equation of the circle.
+Find the area of the circle with equation (( x + 12 ))^2 + (( x − 5 ))^2 = 7 .
+[Solution given in the book: 7 π square units]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: The Circle in Standard Form)
+Shared instruction: Find the equation of the circle.
+Find the circumference of the circle with equation (( x + 1 ))^2 + (( y + 5 ))^2 = 8 .
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 + 4 x − 2 y − 4 = 0
+[Solution given in the book: (( x + 2 ))^2 + (( y − 1 ))^2 = 9 ;
+
+[image]]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 − 10 x + 2 y + 10 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 + 2 x + 12 y + 36 = 0
+[Solution given in the book: (( x + 1 ))^2 + (( y + 6 ))^2 = 1 ;
+
+[image]]
+
+=================== REQUEST r000526 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Circles
+
+Learning objectives of this section:
+1. Graph a circle in standard form.
+2. Determine the equation of a circle given its graph.
+3. Rewrite the equation of a circle in standard form.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 − 14 x − 8 y + 40 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 + 6 y + 5 = 0
+[Solution given in the book: x^2 + (( y + 3 ))^2 = 4 ;
+
+[image]]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 − 12 x + 20 = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 + 8 x + 12 y + 16 = 0
+[Solution given in the book: (( x + 4 ))^2 + (( y + 6 ))^2 = 36 ;
+
+[image]]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 − 20 x − 18 y + 172 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+4 x^2 + 4 y^2 − 4 x + 8 y + 1 = 0
+[Solution given in the book: (( x − 1/2 ))^2 + (( y + 1 ))^2 = 1 ;
+
+[image]]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+9 x^2 + 9 y^2 + 18 x + 6 y + 1 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 + 4 x + 8 y + 14 = 0
+[Solution given in the book: (( x + 2 ))^2 + (( y − 4 ))^2 = 6 ;
+
+[image]]
+
+=================== REQUEST r000527 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Circles
+
+Learning objectives of this section:
+1. Graph a circle in standard form.
+2. Determine the equation of a circle given its graph.
+3. Rewrite the equation of a circle in standard form.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 − 2 x − 4 y − 15 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 − x − 2 y + 1 = 0
+[Solution given in the book: (( x − 1/2 ))^2 + (( y − 1 ))^2 = 1/4 ;
+
+[image]]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+x^2 + y^2 − x + y − 1/2 = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+4 x^2 + 4 y^2 + 8 x − 12 y + 5 = 0
+[Solution given in the book: (( x + 1 ))^2 + (( y − 3/2 ))^2 = 2 ;
+
+[image]]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+9 x^2 + 9 y^2 + 12 x − 36 y + 4 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+2 x^2 + 2 y^2 + 6 x + 10 y + 9 = 0
+[Solution given in the book: (( x + 3/2 ))^2 + (( y + 5/2 ))^2 = 4 ;
+
+[image]]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Rewrite in standard form and graph.
+9 x^2 + 9 y^2 − 6 x + 12 y + 4 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given a circle in general form, determine the intercepts.
+x^2 + y^2 − 5 x + 3 y + 6 = 0
+[Solution given in the book: x-intercepts: ( 2 , 0 ) , ( 3 , 0 ) ; y-intercepts: none]
+
+=================== REQUEST r000528 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Circles
+
+Learning objectives of this section:
+1. Graph a circle in standard form.
+2. Determine the equation of a circle given its graph.
+3. Rewrite the equation of a circle in standard form.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given a circle in general form, determine the intercepts.
+x^2 + y^2 + x − 2 y − 7 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given a circle in general form, determine the intercepts.
+x^2 + y^2 − 6 y + 2 = 2
+[Solution given in the book: x-intercepts: ( 0 , 0 ) ; y-intercepts: ( 0 , 0 ) , ( 0 , 6 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given a circle in general form, determine the intercepts.
+x^2 + y^2 − 6 x − 8 y + 5 = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given a circle in general form, determine the intercepts.
+2 x^2 + 2 y^2 − 3 x − 9 = 0
+[Solution given in the book: x-intercepts: ( − 3/2 , 0 ) , ( 3 , 0 ) ; y-intercepts: ( 0 , ± (3 sqrt(2))/2 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given a circle in general form, determine the intercepts.
+3 x^2 + 3 y^2 + 8 y − 16 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given a circle in general form, determine the intercepts.
+Determine the area of the circle whose equation is x^2 + y^2 − 2 x − 6 y − 35 = 0 .
+[Solution given in the book: 45 π square units]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given a circle in general form, determine the intercepts.
+Determine the area of the circle whose equation is 4 x^2 + 4 y^2 − 12 x − 8 y − 59 = 0 .
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given a circle in general form, determine the intercepts.
+Determine the circumference of a circle whose equation is x^2 + y^2 − 5 x + 1 = 0 .
+[Solution given in the book: π sqrt(21) units]
+
+=================== REQUEST r000529 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Circles
+
+Learning objectives of this section:
+1. Graph a circle in standard form.
+2. Determine the equation of a circle given its graph.
+3. Rewrite the equation of a circle in standard form.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given a circle in general form, determine the intercepts.
+Determine the circumference of a circle whose equation is x^2 + y^2 + 5 x − 2 y + 3 = 0 .
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given a circle in general form, determine the intercepts.
+Find general form of the equation of a circle centered at ( − 3 , 5 ) passing through ( 1 , − 2 ) .
+[Solution given in the book: x^2 + y^2 + 6 x − 10 y − 31 = 0]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given a circle in general form, determine the intercepts.
+Find general form of the equation of a circle centered at ( − 2 , − 3 ) passing through ( − 1 , 3 ) .
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: The Circle in General Form)
+Shared instruction: Given the graph of a circle, determine its equation in general form.
+[image]
+[Solution given in the book: x^2 + y^2 − 6 x + 10 y + 18 = 0]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Is the center of a circle part of the graph? Explain.
+[Solution given in the book: Answer may vary]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Make up your own circle, write it in general form, and graph it.
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Explain how we can tell the difference between the equation of a parabola in general form and the equation of a circle in general form. Give an example.
+[Solution given in the book: Answer may vary]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Discussion Board)
+Do all circles have intercepts? What are the possible numbers of intercepts? Illustrate your explanation with graphs.
+
+=================== REQUEST r000530 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Conic Sections
+Section: Ellipses
+
+Learning objectives of this section:
+1. Graph an ellipse in standard form.
+2. Determine the equation of an ellipse given its graph.
+3. Rewrite the equation of an ellipse in standard form.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Graph: ((( x + 3 ))^2)/4 + ((( y − 2 ))^2)/25 = 1 .
+[Solution given in the book: Written in this form we can see that the center of the ellipse is ( − 3 , 2 ) , a = sqrt(4) = 2 , and b = sqrt(25) = 5 . From the center mark points 2 units to the left and right and 5 units up and down.
+[image]
+Then draw an ellipse through these four points.
+[image]]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Find the intercepts: ((( x + 3 ))^2)/4 + ((( y − 2 ))^2)/25 = 1 .
+[Solution given in the book: To find the x-intercepts set y = 0 :
+[((( x + 3 ))^2)/4 + ((( 0 − 2 ))^2)/25, =, 1; ((( x + 3 ))^2)/4 + 4/25, =, 1; ((( x + 3 ))^2)/4, =, 1 − 4/25; ((( x + 3 ))^2)/4, =, 21/25]
+At this point we extract the root by applying the square root property.
+[(x + 3)/2, =, ± sqrt(21/25); x + 3, =, ± (2 sqrt(21))/5; x, =, − 3 ± (2 sqrt(21))/5 = (− 15 ± 2 sqrt(21))/5]
+Setting x = 0 and solving for y leads to complex solutions, therefore, there are no y-intercepts. This is left as an exercise.
+Answer: x-intercepts: ( (− 15 ± 2 sqrt(21))/5 , 0 ) ; y-intercepts: none.]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Graph and label the intercepts: (( x − 2 ))^2 + 9 (( y − 1 ))^2 = 9 .
+[Solution given in the book: To obtain standard form, with 1 on the right side, divide both sides by 9.
+[((( x − 2 ))^2 + 9 (( y − 1 ))^2)/9, =, 9/9; ((( x − 2 ))^2)/9 + (9 (( y − 1 ))^2)/9, =, 9/9; ((( x − 2 ))^2)/9 + ((( y − 1 ))^2)/1, =, 1]
+Therefore, the center of the ellipse is ( 2 , 1 ) , a = sqrt(9) = 3 , and b = sqrt(1) = 1 . The graph follows:
+[image]
+To find the intercepts we can use the standard form ((( x − 2 ))^2)/9 + (( y − 1 ))^2 = 1 :
+
+x-intercepts set y = 0 | y-intercepts set x = 0
+
+[((( x − 2 ))^2)/9 + (( 0 − 1 ))^2, =, 1; ((( x − 2 ))^2)/9 + 1, =, 1; (( x − 2 ))^2, =, 0; x − 2, =, 0; x, =, 2] | [((( 0 −]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Graph: 2 x^2 + 9 y^2 + 16 x − 90 y + 239 = 0 .
+[Solution given in the book: Begin by rewriting the equation in standard form.
+- Step 1: Group the terms with the same variables and move the constant to the right side. Factor so that the leading coefficient of each grouping is 1.
+
+[2 x^2 + 9 y^2 + 16 x − 90 y + 239, =, 0; ( 2 x^2 + 16 x + ___ ) + ( 9 y^2 − 90 y + ___ ), =, − 239; 2 ( x^2 + 8 x + ___ ) + 9 ( y^2 − 10 y + ___ ), =, − 239]
+- Step 2: Complete the square for each grouping. In this case, for the terms involving x use (( 8/2 ))^2 = 4^2 = 16 and for the terms involving y use (( (− 10)/2 ))^2 = (( − 5 ))^2 = 25 . The factor in front of the grouping affects the v]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Determine the center of the ellipse as well as the lengths of the major and minor axes: 5 x^2 + y^2 − 3 x + 40 = 0 .
+[Solution given in the book: In this example, we only need to complete the square for the terms involving x.
+[5 x^2 + y^2 − 30 x + 40, =, 0; ( 5 x^2 − 30 x + ___ ) + y^2, =, − 40; 5 ( x^2 − 6 x + ___ ) + y^2, =, − 40]
+Use (( (− 6)/2 ))^2 = (( − 3 ))^2 = 9 for the first grouping to be balanced by 5 ⋅ 9 = 45 on the right side.
+[5 ( x^2 − 6 x + 9 ) + y^2, =, − 40 + 45; 5 (( x − 3 ))^2 + y^2, =, 5; (5 (( x − 3 ))^2 + y^2)/5, =, 5/5; ((( x − 3 ))^2)/1 + (y^2)/5, =, 1]
+Here, the center is ( 3 , 0 ) , a = sqrt(1) = 1 , and b = sqrt(5) . Because b is larger than a, the length of the major axis is 2b and the length of the minor ax]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Given the equation of an ellipse in standard form, determine its center, orientation, major radius, and minor radius.
+((( x − 1 ))^2)/4 + ((( y + 2 ))^2)/49 = 1
+[Solution given in the book: Center: ( 1 , − 2 ) ; orientation: vertical; major radius: 7 units; minor radius: 2 units; a = 2 ; b = 7]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Given the equation of an ellipse in standard form, determine its center, orientation, major radius, and minor radius.
+((( x + 3 ))^2)/64 + ((( y − 2 ))^2)/9 = 1
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: The Ellipse in Standard Form)
+Shared instruction: Given the equation of an ellipse in standard form, determine its center, orientation, major radius, and minor radius.
+(x^2)/3 + (( y + 9 ))^2 = 1
+[Solution given in the book: Center: ( 0 , − 9 ) ; orientation: horizontal; major radius: sqrt(3) units; minor radius: 1 unit; a = sqrt(3) ; b = 1]

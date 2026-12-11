@@ -1,0 +1,578 @@
+PACKET p041.txt: 20 requests, 118 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000878 (8 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: Movies
+Section: The Influence of New Technology
+
+Learning objectives of this section:
+1. Identify the impact of home-entertainment technology on the motion picture industry.
+2. Recognize the role the DVD market plays in the economics of moviemaking.
+3. Describe the impact of digital cinematography on the film industry.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Imagine you work for a major Hollywood studio and you are negotiating a contract with a large theater chain to switch to a digital projection system. Consider the following:
+What are of the pros and cons of this switch?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Imagine you work for a major Hollywood studio and you are negotiating a contract with a large theater chain to switch to a digital projection system. Consider the following:
+How have digital projection systems affected the motion picture industry?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Imagine you work for a major Hollywood studio and you are negotiating a contract with a large theater chain to switch to a digital projection system. Consider the following:
+How has digital film affected the DVD market?
+--- Exercise 4 (placement: end of chapter practice; group: End-of-Chapter Assessment > Review Questions)
+Questions for Section 8.1 "The History of Movies"
+
+(a) Explain the importance of Georges Méliès’ work in the development of cinematography?
+(b) Why was the MPPC formed?
+(c) What caused the movie industry to move to Hollywood?
+(d) Describe the factors that led to the rise and fall of the Hollywood studio system.
+(e) What impact did the HUAC investigations have on Hollywood?
+--- Exercise 5 (placement: end of chapter practice; group: End-of-Chapter Assessment > Review Questions)
+Questions for Section 8.2 "Movies and Culture"
+
+(a) Explain audience reactions to The Birth of a Nation. How did this film reflect the culture of its time?
+(b) Explain the role Frank Capra’s Why We Fight films played in World War II cinema.
+(c) What does The Graduate reflect about the culture of the late 1960s?
+(d) Explain how American individualism is reinforced in popular films.
+(e) Name some films that have had an impact on social issues.
+--- Exercise 6 (placement: end of chapter practice; group: End-of-Chapter Assessment > Review Questions)
+Questions for Section 8.3 "Issues and Trends in Film"
+
+(a) Why might studios invest nearly half of their budgets in marketing efforts?
+(b) List the six major Hollywood studios today and explain their influence on the film industry.
+(c) What economic factors have led to the blockbuster standard?
+(d) Explain the influence of foreign films on American cinema.
+(e) What factors have led to the increase of film piracy?
+--- Exercise 7 (placement: end of chapter practice; group: End-of-Chapter Assessment > Review Questions)
+Questions for Section 8.4 "The Influence of New Technology"
+
+(a) Explain the significance of the Sony Corp. of America v. Universal City Studios case.
+(b) Why are some movies released direct to DVD?
+(c) Explain the reluctance of major theater chains to switch to the digital system.
+(d) What are some advantages of digital cinematography?
+(e) Why did the 3-D movie trend fizzle out in the 1950s?
+--- Exercise 8 (placement: end of section practice; group: Critical Thinking Questions)
+Imagine you are a film studies teacher and you choose to show excerpts from The Birth of a Nation in your class to illustrate its significance in film history. One student is highly offended by the film and stops to voice her concerns to you after class. Taking into consideration the things you have learned about the history of cinema and the relationship between film and culture, how would you explain your choice to this student?
+
+=================== REQUEST r000879 (5 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: Movies
+Section: The Influence of New Technology
+
+Learning objectives of this section:
+1. Identify the impact of home-entertainment technology on the motion picture industry.
+2. Recognize the role the DVD market plays in the economics of moviemaking.
+3. Describe the impact of digital cinematography on the film industry.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Critical Thinking Questions)
+Assume you want to create a documentary to raise awareness about a social issue that concerns you. What issue would you address and what would you choose to document? Whom would you interview, where would you go, and so on?
+--- Exercise 2 (placement: end of section practice; group: Critical Thinking Questions)
+How would you respond to a visitor from another country who accuses the United States of cultural imperialism through the export of American movies?
+--- Exercise 3 (placement: end of section practice; group: Critical Thinking Questions)
+Imagine you want to produce a remake of a movie from the 1980s. Choose a movie that you think would be a blockbuster. Create a marketing plan that includes merchandise tie-ins and sources of revenue beyond the box office.
+--- Exercise 4 (placement: end of section practice; group: Critical Thinking Questions)
+After its decline in the 1950s, 3-D experienced a brief comeback in the 1980s. Based on what you know about the movie industry of the time and the culture of the 1980s, why might this have occurred?
+--- Exercise 5 (placement: end of section practice; group: Career Connection)
+Research the career of a Hollywood producer. In this career, identify the different types of producers involved in a production. What tasks are these producers expected to perform? Do people in this career specialize in a certain genre of film? If so, which genre would you specialize in and why?
+
+=================== REQUEST r000880 (4 exercises) ===================
+Book: Understanding Media and Culture: An Introduction to Mass Communication, v. 1.0
+Chapter: Economics of Mass Media
+Section: The Internet’s Effects on Media Economies
+
+Learning objectives of this section:
+1. Recognize the ways synergy is used on the Internet.
+2. Summarize the purpose and impact of the Digital Millennium Copyright Act.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Shared instruction: Navigate to a traditional media outlet’s online portal, such as NYTtimes.com or FoxNews.com. Print out a hard copy of the home page and write on it, or save it to your computer and open it in a document editor such as Microsoft Word to annotate it. Note items such as these:
+Are there any media formats on the page aside from the outlet’s normal ones? Why might this traditional media outlet choose to produce different media formats on the Internet?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Shared instruction: Navigate to a traditional media outlet’s online portal, such as NYTtimes.com or FoxNews.com. Print out a hard copy of the home page and write on it, or save it to your computer and open it in a document editor such as Microsoft Word to annotate it. Note items such as these:
+Does the media outlet promote its other products? If so, how? How does the Internet enable this type of synergy?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Shared instruction: Navigate to a traditional media outlet’s online portal, such as NYTtimes.com or FoxNews.com. Print out a hard copy of the home page and write on it, or save it to your computer and open it in a document editor such as Microsoft Word to annotate it. Note items such as these:
+What types of personalization options are there? Does social networking show any influence?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Shared instruction: Navigate to a traditional media outlet’s online portal, such as NYTtimes.com or FoxNews.com. Print out a hard copy of the home page and write on it, or save it to your computer and open it in a document editor such as Microsoft Word to annotate it. Note items such as these:
+Under the DMCA, what recourse would this media outlet have if its copyrighted content were being hosted elsewhere without its permission?
+
+=================== REQUEST r000881 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: Introduction to the World
+Section: The Environment and Human Activity
+
+Learning objectives of this section:
+1. Explain how climate and human habitation are related and distinguish between the main climate types.
+2. Explain the dynamics of tectonic plates and their relationship to earthquakes and volcanic activity.
+3. Outline the main causes of and problems with deforestation. Explain the relationship between deforestation and climate change.
+4. Point out where the rain shadow effect takes place and explain why it occurs in those places and how it may influence human activity.
+5. Understand how climate change occurs and the relationship between greenhouse gasses such as carbon dioxide and the planet’s temperature regulation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What climate type do you live in?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What are the main attributes of each climate type?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+What two main climatic qualities do humans gravitate toward?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What is the difference between weather and climate?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+How can the main causes of deforestation be alleviated or diminished?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+What are tectonic plates, and how do they help shape the planet?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+How would tectonic plate movement affect human activities?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+Who is responsible for addressing the problems caused by climate change? What can you do about it?
+
+=================== REQUEST r000882 (5 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: Introduction to the World
+Section: The Environment and Human Activity
+
+Learning objectives of this section:
+1. Explain how climate and human habitation are related and distinguish between the main climate types.
+2. Explain the dynamics of tectonic plates and their relationship to earthquakes and volcanic activity.
+3. Outline the main causes of and problems with deforestation. Explain the relationship between deforestation and climate change.
+4. Point out where the rain shadow effect takes place and explain why it occurs in those places and how it may influence human activity.
+5. Understand how climate change occurs and the relationship between greenhouse gasses such as carbon dioxide and the planet’s temperature regulation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What causes a rain shadow effect? Name some examples of this phenomenon.
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+Which regions of the planet are being affected the most by deforestation?
+--- Exercise 3 (placement: end of section practice; group: Activities)
+Research and determine when the last three earthquakes nearest where you live occurred. What damage did they cause?
+--- Exercise 4 (placement: end of section practice; group: Activities)
+Chart the annual average temperature for where you live for the past one hundred years to illustrate any trend in climate change.
+--- Exercise 5 (placement: end of section practice; group: Activities)
+Determine the nearest location to where you live that is impacted by a rain shadow effect.
+
+=================== REQUEST r000883 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: Introduction to the World
+Section: Globalization and Development
+
+Learning objectives of this section:
+1. Recognize that globalization has been a human activity since the era of European colonialism and that more recent globalization has been evident in the post–Cold War era through an increase in global activities by multinational corporations.
+2. Explain how the concepts of opportunity and advantage create a stronger rural-to-urban shift and fuel migration in various regions of the world.
+3. Understand the dynamics of the core-periphery spatial relationship and determine whether a country is a part of the core or periphery by its respective attributes.
+4. Determine how countries gain national income and which activities are renewable or have value-added profits. Understand the vital roles that labor and resources play in the economic situation for each country.
+5. Comprehend the patterns illustrated in the index of economic development—especially in terms of how it illustrates a country’s development status in regard to family size and economic indicators. Learn the relationship between the concepts of rural-to-urban shift, core-periphery spatial relationships, opportunity and advantage, and haves and have-nots.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What prompted the first major wave of rural-to-urban migration in modern history?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What human economic activities would you find in a core region? What human economic activities would you encounter in the periphery?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+What is meant by the terms opportunity and advantage? How can they help us understand world geography?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What are the three main traditional methods through which a country can gain national income? Of the three, which has traditionally provided the highest value-added profits?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+What are the three main economic core areas of the world that have dominated the global economy?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+What are the main elements of business that global corporations seek in terms of a geographic location to make the highest profits?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+What is the main human migration pattern between the core and the periphery?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+What does each stage of the index of economic development represent or illustrate?
+
+=================== REQUEST r000884 (5 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: Introduction to the World
+Section: Globalization and Development
+
+Learning objectives of this section:
+1. Recognize that globalization has been a human activity since the era of European colonialism and that more recent globalization has been evident in the post–Cold War era through an increase in global activities by multinational corporations.
+2. Explain how the concepts of opportunity and advantage create a stronger rural-to-urban shift and fuel migration in various regions of the world.
+3. Understand the dynamics of the core-periphery spatial relationship and determine whether a country is a part of the core or periphery by its respective attributes.
+4. Determine how countries gain national income and which activities are renewable or have value-added profits. Understand the vital roles that labor and resources play in the economic situation for each country.
+5. Comprehend the patterns illustrated in the index of economic development—especially in terms of how it illustrates a country’s development status in regard to family size and economic indicators. Learn the relationship between the concepts of rural-to-urban shift, core-periphery spatial relationships, opportunity and advantage, and haves and have-nots.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Would minimum wage tend to go up or down for countries moving from stage 4 to stage 5 of the index of economic development?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+How is it that countries with strong or stable economies run up a high national debt?
+--- Exercise 3 (placement: end of section practice; group: Activities)
+Compare the main opportunities and advantages for the place you live with another place either in the same country or in another country with a similar population pyramid profile.
+--- Exercise 4 (placement: end of section practice; group: Activities)
+Determine the main economic activities for your city or country and check if they coincide with any of the methods listed in the explanation in Section 1.1.4 "World Regional Geography" on how a country gains national income.
+--- Exercise 5 (placement: end of section practice; group: Activities)
+Outline the main migration pattern for people moving into or out of your current location.
+
+=================== REQUEST r000885 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: North America
+Section: Introducing the Realm
+
+Learning objectives of this section:
+1. Define the physiographic regions of North America.
+2. Explain the two dominant climate patterns in North America.
+3. Find out which three European countries had the most significant early influence on North America, what parts of the region they dominated, and what their long-term impacts have been.
+4. Determine the population distribution of the United States and Canada.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Who were the three main European colonizers of what became the United States and Canada?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+Where was each European colonizer most influential?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+Describe long-term impacts of each European power in North America.
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What is a main reason the Great Plains and the western part of the United States are so arid?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+What three states had the highest population growth since 2000?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+What segment of the population has doubled in the past fifty years?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+What are the current populations of the United States and Canada?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+What problems have been caused by urbanization in North America?
+
+=================== REQUEST r000886 (3 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: North America
+Section: Introducing the Realm
+
+Learning objectives of this section:
+1. Define the physiographic regions of North America.
+2. Explain the two dominant climate patterns in North America.
+3. Find out which three European countries had the most significant early influence on North America, what parts of the region they dominated, and what their long-term impacts have been.
+4. Determine the population distribution of the United States and Canada.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Why do about forty million people move within the United States each year?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+Why do most Canadians live near the US border?
+--- Exercise 3 (placement: end of section practice; group: Geography Exercise)
+Identify the following key places on a map:
+- Appalachian Highlands
+- Canadian Shield
+- Great Lakes
+- Great Plains
+- Gulf-Atlantic Coastal Plain
+- Interior Lowlands
+- Intermontane Basins and Plateaus
+- Mississippi River
+- Pacific Mountains and Valleys
+- Rocky Mountains
+
+=================== REQUEST r000887 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: North America
+Section: United States: Population and Religion
+
+Learning objectives of this section:
+1. Explain the concepts of the cultural melting pot and the American Dream and how they have contributed to American society and culture.
+2. Describe the current demographic profile of the United States.
+3. Identify the size, distribution, and other characteristics of the Hispanic population in the United States.
+4. Explain the two most significant processes that led to the spatial distribution of African Americans in the United States.
+5. Describe the distribution of the dominant religious affiliations in the United States.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Why has the United States been called a melting pot? What are the largest minority groups in the country?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What parts of the United States have the highest representation of the four largest minority groups?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+How did the US Hispanic population change in size and location from 2000 to 2010? Why is the Hispanic population growing faster than other ethnic groups in the United States?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What two states have about 50 percent of the Hispanic population?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+What have been the push-pull factors for Hispanic immigration to the United States?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+What is a remittance, and how are remittances significant for immigrants to the United States?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+Describe the spatial pattern of the African American population. Why do so many blacks live in the Southeast?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+What was the Great Migration, and what were some of its long-term impacts on the United States?
+
+=================== REQUEST r000888 (2 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: North America
+Section: United States: Population and Religion
+
+Learning objectives of this section:
+1. Explain the concepts of the cultural melting pot and the American Dream and how they have contributed to American society and culture.
+2. Describe the current demographic profile of the United States.
+3. Identify the size, distribution, and other characteristics of the Hispanic population in the United States.
+4. Explain the two most significant processes that led to the spatial distribution of African Americans in the United States.
+5. Describe the distribution of the dominant religious affiliations in the United States.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+List three of the main Protestant religious denominations in the United States, describe their spatial patterns, and explain what caused these patterns.
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+Name the states or provinces that have high percentages of Catholics.
+
+=================== REQUEST r000889 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: South America
+Section: Urban North and Andean West
+
+Learning objectives of this section:
+1. Understand the dynamics of Venezuela’s urban society and why Venezuela has not experienced a robust rural-to-urban shift to the extent that other countries have.
+2. Summarize the production of the three main export products of Colombia and explain the US role in their export.
+3. Compare the three main countries in the Andean West region of South America and understand how they gained their wealth and who has benefited the most over the years from that wealth.
+4. Outline how Paraguay’s geographical setting has allowed it to gain wealth and provide opportunities for its people.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+How intense is the current rural-to-urban shift in Venezuela? What accounts for this unique situation?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What are the three main export products of Colombia? How is the United States involved in each of them?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+Why is coffee not grown in the continental United States? Where are the main types of coffee grown?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What three groups vie for control of the various regions of Colombia? How does the United States directly or indirectly support all three groups?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+What environmental problems result from the cocaine production process?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+How did colonial activity assist in determining which ethnic group or groups would be at the top or bottom of the socioeconomic hierarchy in the Andean West region of South America?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+What are some of the common difficulties with the political systems of the countries in the Andean West?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+What does Paraguay have in common with Bolivia? How have the two countries each addressed this common situation?
+
+=================== REQUEST r000890 (3 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: South America
+Section: Urban North and Andean West
+
+Learning objectives of this section:
+1. Understand the dynamics of Venezuela’s urban society and why Venezuela has not experienced a robust rural-to-urban shift to the extent that other countries have.
+2. Summarize the production of the three main export products of Colombia and explain the US role in their export.
+3. Compare the three main countries in the Andean West region of South America and understand how they gained their wealth and who has benefited the most over the years from that wealth.
+4. Outline how Paraguay’s geographical setting has allowed it to gain wealth and provide opportunities for its people.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Where has socialism been promoted or supported in the countries of South America?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What types of agriculture are found in the north and western regions of South America?
+--- Exercise 3 (placement: end of section practice; group: Geography Exercise)
+Identify the following key places on a map:
+- Angel Falls
+- Machu Picchu
+- Pacific Rim
+
+=================== REQUEST r000891 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: Subsaharan Africa
+Section: Human Geography of Subsaharan Africa
+
+Learning objectives of this section:
+1. Summarize how the core-periphery spatial relationship applies to Subsaharan Africa. Analyze how the concept of rural-to-urban shift applies to the development pattern.
+2. Distinguish between the formal and informal sectors of the economy and understand how each would apply to the various core and peripheral regions of the realm.
+3. Explain how countries fit into the index of economic development model and the relationship between family size, urbanization rates and income levels.
+4. Understand the diversity of languages and religions in the realm. Develop a theory about why, with the increasing population, the number of languages spoken decreases. Explain why many former European colonies still retain the language of their colonizer as their lingua franca, or official language.
+5. Identify the various areas in Subsaharan Africa that have experienced devastating civil wars or political conflict in recent years.
+6. Outline the general pattern of HIV infections in the realm. Understand why it is difficult to contain and prevent the spread of AIDS.
+7. Explain why Subsaharan Africa has such great potential for economic development through tourism. Articulate the difficulties in creating a tourism market.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+How does the core-peripheral spatial relationship apply to Subsaharan Africa?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What is the difference between the formal and informal sectors of the economy?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+How do the countries of Subsaharan Africa fit into the index of economic development model?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What roles do women play in the realm’s socioeconomic environment?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+Approximately how many languages are spoken in Africa? How many are spoken in Nigeria alone?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+Why would a former colony under European imperialism agree to use the language of its colonizer as its national language when dozens or hundreds of languages are already spoken in the country?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+How are Christianity and Islam distributed across Subsaharan Africa?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+How are the armed conflicts in Rwanda, The Congo (Zaire), and Somalia different from each other?
+
+=================== REQUEST r000892 (5 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: Subsaharan Africa
+Section: Human Geography of Subsaharan Africa
+
+Learning objectives of this section:
+1. Summarize how the core-periphery spatial relationship applies to Subsaharan Africa. Analyze how the concept of rural-to-urban shift applies to the development pattern.
+2. Distinguish between the formal and informal sectors of the economy and understand how each would apply to the various core and peripheral regions of the realm.
+3. Explain how countries fit into the index of economic development model and the relationship between family size, urbanization rates and income levels.
+4. Understand the diversity of languages and religions in the realm. Develop a theory about why, with the increasing population, the number of languages spoken decreases. Explain why many former European colonies still retain the language of their colonizer as their lingua franca, or official language.
+5. Identify the various areas in Subsaharan Africa that have experienced devastating civil wars or political conflict in recent years.
+6. Outline the general pattern of HIV infections in the realm. Understand why it is difficult to contain and prevent the spread of AIDS.
+7. Explain why Subsaharan Africa has such great potential for economic development through tourism. Articulate the difficulties in creating a tourism market.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Why is the HIV/AIDS situation so difficult to combat or address?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What are some of the obstacles in increasing tourism development in Subsaharan Africa?
+--- Exercise 3 (placement: end of section practice; group: Activities)
+Determine the ten largest cities of Subsaharan Africa and locate them on a map.
+--- Exercise 4 (placement: end of section practice; group: Activities)
+Select a country in this realm that is indicated to have a higher percentage of people who do not follow Christianity or Islam. Research and then outline the variance in the indigenous religions that are adhered to by the people who live there.
+--- Exercise 5 (placement: end of section practice; group: Activities)
+On a map of Africa, locate the tourist attractions mentioned in this section.
+
+=================== REQUEST r000893 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: North Africa and Southwest Asia
+Section: Introducing the Realm
+
+Learning objectives of this section:
+1. Understand three basic traits the countries of the realm shares in common.
+2. Outline the two cultural hearths and explain why they developed where they did.
+3. Describe how the people of this realm gain access to fresh water.
+4. Understand how the events of the 2011 Arab Spring have affected the realm.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+Why does this realm include parts of three continents?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+Which countries have territory on more than one continent?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+What common traits are shared by most people in this realm?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What might have prompted the first rural-to-urban shift for human settlements?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+Why is the Middle East called by that term? What is it in the “middle” of?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+What did the two cultural hearths contribute to the advancement of human culture?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+Why did the cultural hearths develop where they did?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+What are some of the methods Israel has used to address their fresh water requirements?
+
+=================== REQUEST r000894 (3 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: North Africa and Southwest Asia
+Section: Introducing the Realm
+
+Learning objectives of this section:
+1. Understand three basic traits the countries of the realm shares in common.
+2. Outline the two cultural hearths and explain why they developed where they did.
+3. Describe how the people of this realm gain access to fresh water.
+4. Understand how the events of the 2011 Arab Spring have affected the realm.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What prompted the Arab Spring of 2011? Which country was the first to see change?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What were some of the common issues that people protested across the realm?
+--- Exercise 3 (placement: end of section practice; group: Geography Exercise)
+Identify the following key places on a map:
+- Arabian Peninsula
+- Asia Minor
+- Atlas Mountains
+- Elburz Mountains
+- Empty Quarter
+- Euphrates River
+- Fertile Crescent
+- Giza Plateau
+- Levant
+- Libyan Desert
+- Mesopotamia
+- Middle East
+- Nile River
+- Nubian Desert
+- Tigris River
+- Turkestan
+
+=================== REQUEST r000895 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: North Africa and Southwest Asia
+Section: North Africa and the African Transition Zone
+
+Learning objectives of this section:
+1. Summarize the historical geography of North Africa, identify the major physical features and the main cities, and understand who the people are and where most of the population lives in the region.
+2. Understand the unique geographic qualities of the Maghreb and explain how this region is connected to Europe.
+3. Outline the political issues in North Africa and understand the transitions and conflicts occurring in the governments of the region.
+4. Describe the main qualities of the African Transition Zone and explain how the dynamics of this zone are affecting the country of Sudan.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+What is the name of the majority ethnic group that resides in the Maghreb? What is the main physical feature there?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What have been the main ties between North Africa and European continent?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+How did the construction of the Aswan High Dam change the way crops are grown along the Nile River?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What political changes have been occurring in North Africa? Why are they occurring?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+Why has there been a civil war in Libya? How was the country divided in this civil war?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+Where is the African Transition Zone? What does it transition between?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+What centripetal force brought villagers together in Timbuktu?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+Name the country in the Sahel where slavery has become prominent. Why did no one step in to stop it?
+
+=================== REQUEST r000896 (3 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: North Africa and Southwest Asia
+Section: North Africa and the African Transition Zone
+
+Learning objectives of this section:
+1. Summarize the historical geography of North Africa, identify the major physical features and the main cities, and understand who the people are and where most of the population lives in the region.
+2. Understand the unique geographic qualities of the Maghreb and explain how this region is connected to Europe.
+3. Outline the political issues in North Africa and understand the transitions and conflicts occurring in the governments of the region.
+4. Describe the main qualities of the African Transition Zone and explain how the dynamics of this zone are affecting the country of Sudan.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+How has the African Transition Zone divided Sudan? What are the main groups on each side?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What are the most serious problems in the Darfur region of Sudan? Who is conducting ethnic cleansing and why?
+--- Exercise 3 (placement: end of section practice; group: Geography Exercise)
+Identify the following key places on a map:
+- African Transition Zone
+- Atlas Mountains
+- Blue Nile
+- Darfur
+- Iberian Peninsula
+- Lake Tana
+- Lake Victoria
+- Maghreb
+- Nile River
+- Strait of Gibraltar
+- Western Sahara
+- White Nile
+
+=================== REQUEST r000897 (8 exercises) ===================
+Book: World Regional Geography: People, Places and Globalization, v. 1.0
+Chapter: North Africa and Southwest Asia
+Section: Israel and Its Neighbors
+
+Learning objectives of this section:
+1. Summarize how the region of Palestine has evolved into the current Jewish State of Israel. Identify and locate the territories that have been annexed to Israel over the years.
+2. Understand the division between the West Bank and the Gaza Strip and the Jewish State of Israel. Outline the complications of the one-state and two-state solutions to this division.
+3. Describe the differences between the governments of Jordan and Syria.
+4. Outline the political arrangements of the government leadership positions in Lebanon.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Discussion and Study Questions)
+How did the UN divide Palestine? Why was the division a problem for the Palestinians?
+--- Exercise 2 (placement: end of section practice; group: Discussion and Study Questions)
+What happened to the Palestinians that lived in the Jewish-controlled areas after Israel was divided?
+--- Exercise 3 (placement: end of section practice; group: Discussion and Study Questions)
+What was the Camp David Accord about? Which country’s leaders were involved?
+--- Exercise 4 (placement: end of section practice; group: Discussion and Study Questions)
+What was so important about the Golan Heights? What is the issue with this territory?
+--- Exercise 5 (placement: end of section practice; group: Discussion and Study Questions)
+Why would Israel move its capital to Jerusalem and establish it as a forward capital?
+--- Exercise 6 (placement: end of section practice; group: Discussion and Study Questions)
+How are the governments of Israel, Jordan, Syria, and Lebanon different?
+--- Exercise 7 (placement: end of section practice; group: Discussion and Study Questions)
+Why were there massive protests and demonstrations in Syria in 2011?
+--- Exercise 8 (placement: end of section practice; group: Discussion and Study Questions)
+Why was the United Arab Republic created in 1958? Why was it dissolved?

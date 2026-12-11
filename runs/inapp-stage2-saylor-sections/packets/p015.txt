@@ -1,0 +1,649 @@
+PACKET p015.txt: 15 requests, 116 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000351 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the GCF of the given expressions.
+12 x^7 y^2 , 36 x^4 y^2 , 18 x^3 y
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the GCF of the given expressions.
+15 a^7 b^2 c^5 , 75 a^7 b^3 c , 45 a b^4 c^3
+[Solution given in the book: 15 a b^2 c]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the GCF of the given expressions.
+12 a^6 b^3 c^2 , 48 a b c^3 , 125 a^2 b^3 c
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the GCF of the given expressions.
+60 x^2 (( 2 x − 1 ))^3 , 42 x (( 2 x − 1 ))^3 , 6 x^3 ( 2 x − 1 )
+[Solution given in the book: 6 x ( 2 x − 1 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the GCF of the given expressions.
+14 y^5 (( y − 8 ))^2 , 28 y^2 ( y − 8 ) , 35 y (( y − 8 ))^3
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the GCF of the given expressions.
+10 a^2 b^3 (( a + b ))^5 , 48 a^5 b^2 (( a + b ))^2 , 26 a b^5 (( a + b ))^3
+[Solution given in the book: 2 a b^2 (( a + b ))^2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the GCF of the given expressions.
+45 a b^7 (( a − b ))^7 , 36 a^2 b^2 (( a − b ))^3 , 63 a^4 b^3 (( a − b ))^2
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the missing factor.
+18 x^4 − 6 x^3 + 2 x^2 = 2 x^2 ( ? )
+[Solution given in the book: ( 9 x^2 − 3 x + 1 )]
+
+=================== REQUEST r000352 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the missing factor.
+6 x^5 − 9 x^3 − 3 x = 3 x ( ​ ​ ​ ​ ​ ? )
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the missing factor.
+− 10 y^6 + 6 y^4 − 4 y^2 = − 2 y^2 ( ? )
+[Solution given in the book: ( 5 y^4 − 3 y^2 + 2 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the missing factor.
+− 27 y^9 − 9 y^6 + 3 y^3 = − 3 y^3 ( ? )
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the missing factor.
+12 x^3 y^2 − 8 x^2 y^3 + 8 x y = 4 x y ( ? )
+[Solution given in the book: ( 3 x^2 y − 2 x y^2 + 2 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the missing factor.
+10 x^4 y^3 − 50 x^3 y^2 + 15 x^2 y^2 = 5 x y ( ? )
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the missing factor.
+14 a^4 b^5 − 21 a^3 b^4 − 7 a^2 b^3 = 7 a^2 b^3 ( ? )
+[Solution given in the book: ( 2 a^2 b^2 − 3 a b − 1 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the missing factor.
+15 a^5 b^4 + 9 a^4 b^2 − 3 a^2 b = 3 a^2 b ( ? )
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the missing factor.
+x^(3 n) + x^(2 n) + x^n = x^n ( ? )
+[Solution given in the book: ( x^(2 n) + x^n + 1 )]
+
+=================== REQUEST r000353 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Determine the missing factor.
+y^(4 n) + y^(3 n) − y^(2 n) = y^(2 n) ( ? )
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+12 x^4 − 16 x^3 + 4 x^2
+[Solution given in the book: 4 x^2 ( 3 x^2 − 4 x + 1 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+15 x^5 − 10 x^4 − 5 x^3
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+20 y^8 + 28 y^6 + 40 y^3
+[Solution given in the book: 4 y^3 ( 5 y^5 + 7 y^3 + 10 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+18 y^7 − 24 y^5 − 30 y^3
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+2 a^4 b^3 − 6 a^3 b^2 + 8 a^2 b
+[Solution given in the book: 2 a^2 b ( a^2 b^2 − 3 a b + 4 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+28 a^3 b^3 − 21 a^2 b^4 − 14 a b^5
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+2 x^3 y^5 − 4 x^4 y^4 + x^2 y^3
+[Solution given in the book: x^2 y^3 ( 2 x y^2 − 4 x^2 y + 1 )]
+
+=================== REQUEST r000354 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+3 x^5 y − 2 x^4 y^2 + x^3 y^3
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+5 x^2 ( 2 x + 3 ) − 3 ( 2 x + 3 )
+[Solution given in the book: ( 2 x + 3 ) ( 5 x^2 − 3 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+y^2 ( y − 1 ) + 9 ( y − 1 )
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+9 x^2 ( 3 x − 1 ) + ( 3 x − 1 )
+[Solution given in the book: ( 3 x − 1 ) ( 9 x^2 + 1 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+7 y^2 ( 5 y + 2 ) − ( 5 y + 2 )
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+x^(5 n) − x^(3 n) + x^n
+[Solution given in the book: x^n ( x^(4 n) − x^(2 n) + 1 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Factoring out the GCF)
+Shared instruction: Factor out the GCF.
+y^(6 n) − y^(3 n) − y^(2 n)
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+2 x^3 + 3 x^2 + 2 x + 3
+[Solution given in the book: ( 2 x + 3 ) ( x^2 + 1 )]
+
+=================== REQUEST r000355 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+5 x^3 + 25 x^2 + x + 5
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+6 x^3 − 3 x^2 + 4 x − 2
+[Solution given in the book: ( 2 x − 1 ) ( 3 x^2 + 2 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+3 x^3 − 2 x^2 − 15 x + 10
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+x^3 − x^2 − 3 x + 3
+[Solution given in the book: ( x − 1 ) ( x^2 − 3 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+6 x^3 − 15 x^2 − 2 x + 5
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+2 x^3 + 7 x^2 − 10 x − 35
+[Solution given in the book: ( 2 x + 7 ) ( x^2 − 5 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+3 x^3 − x^2 + 24 x − 8
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+14 y^4 + 10 y^3 − 7 y − 5
+[Solution given in the book: ( 7 y + 5 ) ( 2 y^3 − 1 )]
+
+=================== REQUEST r000356 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+5 y^4 + 2 y^3 + 20 y + 8
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+x^(4 n) + x^(3 n) + 2 x^n + 2
+[Solution given in the book: ( x^n + 1 ) ( x^(3 n) + 2 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+x^(5 n) + x^(3 n) + 3 x^(2 n) + 3
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+x^3 − x^2 y + x y^2 − y^3
+[Solution given in the book: ( x − y ) ( x^2 + y^2 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+x^3 + x^2 y − 2 x y^2 − 2 y^3
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+3 x^3 y^2 + 9 x^2 y^3 − x − 3 y
+[Solution given in the book: ( x + 3 y ) ( 3 x^2 y^2 − 1 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+2 x^3 y^3 − x^2 y^3 + 2 x − y
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+a^2 b − 4 a b^2 − 3 a + 12 b
+[Solution given in the book: ( a − 4 b ) ( a b − 3 )]
+
+=================== REQUEST r000357 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+a^2 b + 3 a b^2 + 5 a + 15 b
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+a^4 + a^2 b^3 + a^2 b + b^4
+[Solution given in the book: ( a^2 + b ) ( a^2 + b^3 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+a^3 b + 2 a^2 + 3 a b^4 + 6 b^3
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+3 a x + 10 b y − 5 a y − 6 b x
+[Solution given in the book: ( a − 2 b ) ( 3 x − 5 y )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+a^2 x − 5 b^2 y − 5 a^2 y + b^2 x
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+x^4 y^2 − x^3 y^3 + x^2 y^4 − x y^5
+[Solution given in the book: x y^2 ( x − y ) ( x^2 + y^2 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+2 x^5 y^2 + 4 x^4 y^2 + 18 x^3 y + 36 x^2 y
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+a^5 b^2 + a^4 b^4 + a^3 b^3 + a^2 b^5
+[Solution given in the book: a^2 b^2 ( a^2 + b ) ( a + b^2 )]
+
+=================== REQUEST r000358 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Factoring by Grouping)
+Shared instruction: Factor by grouping.
+3 a^6 b + 3 a^5 b^2 + 9 a^4 b^2 + 9 a^3 b^3
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^2 − 64
+[Solution given in the book: ( x + 8 ) ( x − 8 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^2 − 100
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+9 − 4 y^2
+[Solution given in the book: ( 3 + 2 y ) ( 3 − 2 y )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+25 − y^2
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^2 − 81 y^2
+[Solution given in the book: ( x + 9 y ) ( x − 9 y )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^2 − 49 y^2
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+a^2 b^2 − 4
+[Solution given in the book: ( a b + 2 ) ( a b − 2 )]
+
+=================== REQUEST r000359 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+1 − 9 a^2 b^2
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+a^2 b^2 − c^2
+[Solution given in the book: ( a b + c ) ( a b − c )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+4 a^2 − b^2 c^2
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^4 − 64
+[Solution given in the book: ( x^2 + 8 ) ( x^2 − 8 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+36 − y^4
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+(( 2 x + 5 ))^2 − x^2
+[Solution given in the book: ( 3 x + 5 ) ( x + 5 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+(( 3 x − 5 ))^2 − x^2
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+y^2 − (( y − 3 ))^2
+[Solution given in the book: 3 ( 2 y − 3 )]
+
+=================== REQUEST r000360 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+y^2 − (( 2 y + 1 ))^2
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+(( 2 x + 5 ))^2 − (( x − 3 ))^2
+[Solution given in the book: ( 3 x + 2 ) ( x + 8 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+(( 3 x − 1 ))^2 − (( 2 x − 3 ))^2
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+81 x^4 − 1
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^4 y^4 − 1
+[Solution given in the book: ( x^2 y^2 + 1 ) ( x y + 1 ) ( x y − 1 )]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^8 − y^8
+[Solution given in the book: ( x^4 + y^4 ) ( x^2 + y^2 ) ( x + y ) ( x − y )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+y^8 − 1
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^(2 n) − y^(2 n)
+[Solution given in the book: ( x^n + y^n ) ( x^n − y^n )]
+
+=================== REQUEST r000361 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^(2 n) y^(2 n) − 4
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^(4 n) − y^(4 n)
+[Solution given in the book: ( x^(2 n) + y^(2 n) ) ( x^n + y^n ) ( x^n − y^n )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^(4 n) y^(4 n) − 16
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+8 y^3 + 27
+[Solution given in the book: ( 2 y + 3 ) ( 4 y^2 − 6 y + 9 )]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+64 x^3 + 343
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^3 − y^3
+[Solution given in the book: ( x − y ) ( x^2 + x y + y^2 )]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+8 a^3 b^3 + 1
+[Solution given in the book: ( 2 a b + 1 ) ( 4 a^2 b^2 − 2 a b + 1 )]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+27 a^3 − 8 b^3
+
+=================== REQUEST r000362 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^3 y^3 − 125
+[Solution given in the book: ( x y − 5 ) ( x^2 y^2 + 5 x y + 25 )]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+216 x^3 + y^3
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^3 + (( x + 3 ))^3
+[Solution given in the book: ( 2 x + 3 ) ( x^2 + 3 x + 9 )]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+y^3 − (( 2 y − 1 ))^3
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+(( 2 x + 1 ))^3 − x^3
+[Solution given in the book: ( x + 1 ) ( 7 x^2 + 5 x + 1 )]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+(( 3 y − 5 ))^3 − y^3
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^(3 n) − y^(3 n)
+[Solution given in the book: ( x^n − y^n ) ( x^(2 n) + x^n y^n + y^(2 n) )]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+a^6 + 64
+[Solution given in the book: ( a^2 + 4 ) ( a^4 − 4 a^2 + 16 )]
+
+=================== REQUEST r000363 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+64 a^6 − 1
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^6 − y^6
+[Solution given in the book: ( x + y ) ( x^2 − x y + y^2 ) ( x − y ) ( x^2 + x y + y^2 )]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+x^(6 n) − y^(6 n)
+[Solution given in the book: [( x^n + y^n ) ( x^(2 n) − x^n y^n + y^(2 n) ); × ( x^n − y^n ) ( x^(2 n) + x^n y^n + y^(2 n) )]]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+Given f ( x ) = 2 x − 1 , show that ( f + f ) ( x ) = 2 f ( x ) .
+[Solution given in the book: Answer may vary]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+Given f ( x ) = x^2 − 3 x + 2 , show that ( f + f ) ( x ) = 2 f ( x ) .
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+Given f ( x ) = m x + b , show that ( f + f ) ( x ) = 2 f ( x ) .
+[Solution given in the book: Answer may vary]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+Given f ( x ) = a x^2 + b x + c , show that ( f + f ) ( x ) = 2 f ( x ) .
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+Given f ( x ) = a x^2 + b x + c , show that ( f − f ) ( x ) = 0 .
+[Solution given in the book: Answer may vary]
+
+=================== REQUEST r000364 (4 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Polynomials
+
+Learning objectives of this section:
+1. Determine the greatest common factor (GCF) of monomials.
+2. Factor out the GCF of a polynomial.
+3. Factor a four-term polynomial by grouping.
+4. Factor special binomials.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part C: Factoring Special Binomials)
+Shared instruction: Factor.
+Given f ( x ) = m x + b , show that ( f − f ) ( x ) = 0 .
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board)
+What can be said about the degree of a factor of a polynomial? Give an example.
+[Solution given in the book: Answer may vary]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board)
+If a binomial falls into both categories, difference of squares and difference of cubes, which would be best to use for factoring, and why? Create an example that illustrates this situation and factor it using both formulas.
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part D: Discussion Board)
+Write your own examples for each of the three special types of binomial. Factor them and share your results.
+[Solution given in the book: Answer may vary]
+
+=================== REQUEST r000365 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Polynomial and Rational Functions
+Section: Factoring Trinomials
+
+Learning objectives of this section:
+1. Factor trinomials of the form x^2 + b x + c .
+2. Factor trinomials of higher degree.
+3. Factor trinomials of the form a x^2 + b x + c .
+4. Factor trinomials using the AC method.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 1)
+Factor: x^2 + 12 x + 20 .
+[Solution given in the book: We begin by writing two sets of blank parentheses. If a trinomial of this form factors, then it will factor into two linear binomial factors.
+x^2 + 12 x + 20 = ( ) ( )
+Write the factors of the first term in the first space of each set of parentheses. In this case, factor x^2 = x ⋅ x .
+x^2 + 12 x + 20 = ( x ) ( x )
+Determine the factors of the last term whose sum equals the coefficient of the middle term. To do this, list all of the factorizations of 20 and search for factors whose sum equals 12.
+[20, =, 1 ⋅ 20, , , , → 1 + 20, =, 21; , =, 2 ⋅ 10, , , , → 2 + 10, =, 12; , =, 4 ⋅ 5, , , , → 4 + ]
+--- Exercise 2 (placement: worked example; group: Example 2)
+Factor: x^2 y^2 − 7 x y + 12 .
+[Solution given in the book: First, factor x^2 y^2 = x y ⋅ x y .
+x^2 y^2 − 7 x y + 12 = ( x y ? ) ( x y ? )
+Next, search for factors of 12 whose sum is −7.
+[12, =, 1 ⋅ 12, , , , → − 1 + ( − 12 ), =, − 13; , =, 2 ⋅ 6, , , , → − 2 + ( − 6 ), =, − 8; , =, 3 ⋅ 4, , , , → − 3 + ( − 4 ), =, − 7]
+In this case, choose −3 and −4 because ( − 3 ) ( − 4 ) = + 12 and − 3 + ( − 4 ) = − 7 .
+[x^2 y^2 − 7 x y + 12, =, ( x y ? ) ( x y ? ); , =, ( x y − 3 ) ( x y − 4 )]
+Check.
+[( x y − 3 ) ( x y − 4 ), =, x^2 y^2 − 4 x y − 3 x y + 12; , =, x^2 y^2 − 7 x y + 12 ✓]
+Answer: ( x y − 3 ) ( x y − 4 )]
+--- Exercise 3 (placement: worked example; group: Example 3)
+Factor: x^2 − 4 x y − 12 y^2 .
+[Solution given in the book: Begin by factoring the first term x^2 = x ⋅ x .
+x^2 − 4 x y − 12 y^2 = ( x ? ) ( x ? )
+The factors of 12 are listed below. In this example, we are looking for factors whose sum is −4.
+[12, =, 1 ⋅ 12, , , , → 1 + ( − 12 ), =, − 11; , =, 2 ⋅ 6, , , , → 2 + ( − 6 ), =, − 4; , =, 3 ⋅ 4, , , , → 3 + ( − 4 ), =, − 1]
+Therefore, the coefficient of the last term can be factored as − 12 = 2 ( − 6 ) , where 2 + ( − 6 ) = − 4 . Because the last term has a variable factor of y^2 , use − 12 y^2 = 2 y ( − 6 y ) and factor the trinomial as follows:
+[x^2 − 4 x y − 12 y^2, =, ( x ? ) ( x ? ); , =, ( x + 2 y ) ]
+--- Exercise 4 (placement: worked example; group: Example 4)
+Factor: a^2 + 10 a − 24 .
+[Solution given in the book: The first term of this trinomial, a^2 , factors as a ⋅ a .
+a^2 + 10 a − 24 = ( a ? ) ( a ? )
+Consider the factors of 24:
+[24, =, 1 ⋅ 24; , =, 2 ⋅ 12; , =, 3 ⋅ 8; , =, 4 ⋅ 6]
+Suppose we choose the factors 4 and 6 because 4 + 6 = 10, the coefficient of the middle term. Then we have the following incorrect factorization:
+a^2 + 10 a − 24 =[?] ( a + 4 ) ( a + 6 ) I n c o r r e c t F a c t o r i z a t i o n
+When we multiply to check, we find the error.
+[( a + 4 ) ( a + 6 ), =, a^2 + 6 a + 4 a + 24; , =, a^2 + 10 a + 24 ✗]
+In this case, the middle term is correct but the last term is not. Since the l]
+--- Exercise 5 (placement: worked example; group: Example 5)
+Factor: x^4 + 6 x^2 + 5 .
+[Solution given in the book: Begin by factoring the first term x^4 = x^2 ⋅ x^2 .
+x^4 + 6 x^2 + 5 = ( x^2 ? ) ( x^2 ? )
+Since 5 is prime and the coefficient of the middle term is positive, choose +1 and +5 as the factors of the last term.
+[x^4 + 6 x^2 + 5, =, ( x^2 ? ) ( x^2 ? ); , =, ( x^2 + 1 ) ( x^2 + 5 )]
+Notice that the variable part of the middle term is x^2 and the factorization checks out.
+[( x^2 + 1 ) ( x^2 + 5 ), =, x^4 + 5 x^2 + x^2 + 5; , =, x^4 + 6 x^2 + 5 ✓]
+Answer: ( x^2 + 1 ) ( x^2 + 5 )]
+--- Exercise 6 (placement: worked example; group: Example 6)
+Factor: x^(2 n) + 4 x^n − 21 where n is a positive integer.
+[Solution given in the book: Begin by factoring the first term x^(2 n) = x^n ⋅ x^n .
+x^(2 n) + 4 x^n − 21 = ( x^n ? ) ( x^n ? )
+Factor − 21 = 7 ( − 3 ) because 7 + ( − 3 ) = + 4 and write
+[x^(2 n) + 4 x^n − 21, =, ( x^n ? ) ( x^n ? ); , =, ( x^n + 7 ) ( x^n − 3 )]
+Answer: ( x^n + 7 ) ( x^n − 3 ) The check is left to the reader.]
+--- Exercise 7 (placement: worked example; group: Example 7)
+Factor: 5 x^2 + 16 x y + 3 y^2 .
+[Solution given in the book: Since the leading coefficient and the last term are both prime, there is only one way to factor each.
+5 = 1 ⋅ 5 and 3 = 1 ⋅ 3
+Begin by writing the factors of the first term, 5 x^2 , as follows:
+5 x^2 + 16 x y + 3 y^2 = ( x ? ) ( 5 x ? )
+The middle and last term are both positive; therefore, the factors of 3 are chosen as positive numbers. In this case, the only choice is in which grouping to place these factors.
+( x + y ) ( 5 x + 3 y ) or ( x + 3 y ) ( 5 x + y )
+Determine which grouping is correct by multiplying each expression.
+[[( x + y ) ( 5 x + 3 y ), =, 5 x^2 + 3 x y + 5 x y + 3 y^2; , =,]
+--- Exercise 8 (placement: worked example; group: Example 8)
+Factor: 18 a^2 b^2 − a b − 4 .
+[Solution given in the book: First, consider the factors of the coefficients of the first and last terms.
+[18, =, 1 ⋅ 18, , , , 4, =, 1 ⋅ 4; , =, 2 ⋅ 9, , , , , =, 2 ⋅ 2; , =, 3 ⋅ 6, , , , , , ]
+We are searching for products of factors whose sum equals the coefficient of the middle term, −1. After some thought, we can see that the sum of 8 and −9 is −1 and the combination that gives this follows:
+2 ( 4 ) + 9 ( − 1 ) = 8 − 9 = − 1
+Factoring begins at this point with two sets of blank parentheses.
+18 a^2 b^2 − a b − 4 = ( ) ( )
+Use 2 a b and 9 a b as factors of 18 a^2 b^2 .
+18 a^2 b^2 − a b − 4 = ( 2 a b ? ) ( 9 a b ? )
+Nex]

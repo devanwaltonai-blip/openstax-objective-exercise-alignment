@@ -1,0 +1,873 @@
+PACKET p025.txt: 15 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000501 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Composition and Inverse Functions)
+Shared instruction: Find the inverses of each function defined as follows:
+g ( x ) = 2/(x − 1)
+[Solution given in the book: g^(− 1) ( x ) = (x + 2)/x]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Composition and Inverse Functions)
+Shared instruction: Find the inverses of each function defined as follows:
+h ( x ) = (x + 5)/(x − 5)
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Composition and Inverse Functions)
+Shared instruction: Find the inverses of each function defined as follows:
+h ( x ) = (3 x − 1)/x
+[Solution given in the book: h^(− 1) ( x ) = − 1/(x − 3)]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Composition and Inverse Functions)
+Shared instruction: Find the inverses of each function defined as follows:
+p ( x ) = root[3](5 x) + 3
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Composition and Inverse Functions)
+Shared instruction: Find the inverses of each function defined as follows:
+h ( x ) = root[3](2 x − 7) + 2
+[Solution given in the book: h^(− 1) ( x ) = ((( x − 2 ))^3 + 7)/2]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Composition and Inverse Functions)
+Shared instruction: Find the inverses of each function defined as follows:
+h ( x ) = root[5](x + 2) − 3
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Evaluate.
+f ( x ) = 5^x ; find f ( − 1 ) , f ( 0 ) , and f ( 3 ) .
+[Solution given in the book: f ( − 1 ) = 1/5 , f ( 0 ) = 1 , f ( 3 ) = 125]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Evaluate.
+f ( x ) = (( 1/2 ))^x ; find f ( − 4 ) , f ( 0 ) , and f ( − 3 ) .
+
+=================== REQUEST r000502 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Evaluate.
+g ( x ) = 10^(− x) ; find g ( − 5 ) , g ( 0 ) , and g ( 2 ) .
+[Solution given in the book: g ( − 5 ) = 100,000 , g ( 0 ) = 1 , g ( 2 ) = 1/100]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Evaluate.
+g ( x ) = 1 − 3^x ; find g ( − 2 ) , g ( 0 ) , and g ( 3 ) .
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the exponential function. Draw the horizontal asymptote with a dashed line.
+f ( x ) = 5^x + 10
+[Solution given in the book: [image]]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the exponential function. Draw the horizontal asymptote with a dashed line.
+f ( x ) = 5^(x − 4)
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the exponential function. Draw the horizontal asymptote with a dashed line.
+f ( x ) = − 3^x − 9
+[Solution given in the book: [image]]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the exponential function. Draw the horizontal asymptote with a dashed line.
+f ( x ) = 3^(x + 2) + 6
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the exponential function. Draw the horizontal asymptote with a dashed line.
+f ( x ) = (( 1/3 ))^x
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the exponential function. Draw the horizontal asymptote with a dashed line.
+f ( x ) = (( 1/2 ))^x − 4
+
+=================== REQUEST r000503 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the exponential function. Draw the horizontal asymptote with a dashed line.
+f ( x ) = 2^(− x) + 3
+[Solution given in the book: [image]]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Use a calculator to evaluate the following. Round off to the nearest hundredth.
+f ( x ) = e^x + 1 ; find f ( − 3 ) , f ( − 1 ) , and f ( 1/2 ) .
+[Solution given in the book: f ( − 3 ) ≈ 1.05 , f ( − 1 ) ≈ 1.37 , f ( 1/2 ) ≈ 2.65]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Use a calculator to evaluate the following. Round off to the nearest hundredth.
+g ( x ) = 2 − 3 e^x ; find g ( − 1 ) , g ( 0 ) , and g ( 2/3 ) .
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Use a calculator to evaluate the following. Round off to the nearest hundredth.
+p ( x ) = 1 − 5 e^(− x) ; find p ( − 4 ) , p ( − 1/2 ) , and p ( 0 ) .
+[Solution given in the book: p ( − 4 ) ≈ − 271.99 , p ( − 1/2 ) ≈ − 7.24 , p ( 0 ) = − 4]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Use a calculator to evaluate the following. Round off to the nearest hundredth.
+r ( x ) = e^(− 2 x) − 1 ; find r ( − 1 ) , r ( 1/4 ) , and r ( 2 ) .
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the function. Draw the horizontal asymptote with a dashed line.
+f ( x ) = e^x + 4
+[Solution given in the book: [image]]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the function. Draw the horizontal asymptote with a dashed line.
+f ( x ) = e^(x + 3) + 2
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the function. Draw the horizontal asymptote with a dashed line.
+f ( x ) = e^(− x) + 5
+
+=================== REQUEST r000504 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the function. Draw the horizontal asymptote with a dashed line.
+Jerry invested $6,250 in an account earning 3 5/8 % annual interest that is compounded monthly. How much will be in the account after 4 years?
+[Solution given in the book: $7,223.67]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the function. Draw the horizontal asymptote with a dashed line.
+Jose invested $7,500 in an account earning 4 1/4 % annual interest that is compounded continuously. How much will be in the account after 3 1/2 years?
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the function. Draw the horizontal asymptote with a dashed line.
+A 14-gram sample of radioactive iodine is accidently released into the atmosphere. The amount of the substance in grams is given by the formula P ( t ) = 14 e^(− 0.087 t) , where t represents the time in days after the sample was released. How much radioactive iodine will be present in the atmosphere 30 days after it was released?
+[Solution given in the book: Approximately 1 gram]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Exponential Functions and Their Graphs)
+Shared instruction: Sketch the function. Draw the horizontal asymptote with a dashed line.
+The number of cells in a bacteria sample is given by the formula N ( t ) = (2.4 × 10^5)/(1 + 9 e^(− 0.28 t)) , where t represents the time in hours since the initial placement of 24,000 cells. Use the formula to calculate the number of cells in the sample 20 hours later.
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+log_4 16
+[Solution given in the book: 2]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+log_3 27
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+log_2 ( 1/32 )
+[Solution given in the book: −5]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+log ( 1/10 )
+
+=================== REQUEST r000505 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+log_(1 / 3) 9
+[Solution given in the book: −2]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+log_3 ( − 3 )
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+log_4 0
+[Solution given in the book: Undefined]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+log_3 81
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+log_6 sqrt(6)
+[Solution given in the book: 1/2]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+log_5 root[3](25)
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+ln e^8
+[Solution given in the book: 8]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+ln ( 1/(e^5) )
+
+=================== REQUEST r000506 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+log ( 0.00001 )
+[Solution given in the book: −5]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Evaluate.
+log 1,000,000
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Find x.
+log_(2 / 3) x = 3
+[Solution given in the book: 8/27]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Find x.
+log_3 x = 2/5
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Find x.
+log x = − 3
+[Solution given in the book: 0.001]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Find x.
+ln x = 1/2
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Sketch the graph of the logarithmic function. Draw the vertical asymptote with a dashed line.
+f ( x ) = log_2 ( x − 5 )
+[Solution given in the book: [image]]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Sketch the graph of the logarithmic function. Draw the vertical asymptote with a dashed line.
+g ( x ) = log_3 ( x + 5 ) + 15
+[Solution given in the book: [image]]
+
+=================== REQUEST r000507 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Sketch the graph of the logarithmic function. Draw the vertical asymptote with a dashed line.
+g ( x ) = log_3 ( x − 5 ) − 5
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Sketch the graph of the logarithmic function. Draw the vertical asymptote with a dashed line.
+h ( x ) = log_4 ( − x ) + 1
+[Solution given in the book: [image]]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Sketch the graph of the logarithmic function. Draw the vertical asymptote with a dashed line.
+h ( x ) = 3 − log_4 x
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Sketch the graph of the logarithmic function. Draw the vertical asymptote with a dashed line.
+g ( x ) = ln ( x − 2 ) + 3
+[Solution given in the book: [image]]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Sketch the graph of the logarithmic function. Draw the vertical asymptote with a dashed line.
+g ( x ) = ln ( x + 3 ) − 1
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Sketch the graph of the logarithmic function. Draw the vertical asymptote with a dashed line.
+The population of a certain small town is growing according to the function P ( t ) = 89,000 (( 1.035 ))^t , where t represents time in years since the last census. Use the function to estimate the population 8 1/2 years after the census was taken.
+[Solution given in the book: 119,229 people]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Logarithmic Functions and Their Graphs)
+Shared instruction: Sketch the graph of the logarithmic function. Draw the vertical asymptote with a dashed line.
+The volume of sound L in decibels (dB) is given by the formula L = 10 log ( I / 10^(− 12) ) , where I represents the intensity of the sound in watts per square meter. Determine the volume of a sound with an intensity of 0.5 watts per square meter.
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Evaluate without using a calculator.
+log_9 9
+[Solution given in the book: 1]
+
+=================== REQUEST r000508 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Evaluate without using a calculator.
+log_8 1
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Evaluate without using a calculator.
+log_(1 / 3) 3
+[Solution given in the book: −1]
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Evaluate without using a calculator.
+log ( 1/10 )
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Evaluate without using a calculator.
+e^(ln 17)
+[Solution given in the book: 17]
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Evaluate without using a calculator.
+10^(log 27)
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Evaluate without using a calculator.
+ln e^63
+[Solution given in the book: 63]
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Evaluate without using a calculator.
+log 10^33
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Expand completely.
+log_5 ( 5 x^3 )
+
+=================== REQUEST r000509 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Expand completely.
+log_3 ( (3 x^5)/5 )
+[Solution given in the book: 1 + 5 log_3 x − log_3 5]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Expand completely.
+ln ( 10/(3 x^2) )
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Expand completely.
+log_2 ( (8 x^2)/(y^2 z) )
+[Solution given in the book: 3 + 2 log_2 x − 2 log_2 y − log_2 z]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Expand completely.
+log ( (x^10)/(10 y^3 z^4) )
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Expand completely.
+ln ( (3 b sqrt(a))/(c^4) )
+[Solution given in the book: ln 3 + ln b + 1/2 ln a − 4 ln c]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Expand completely.
+log ( (20 y^3)/(root[3](x^2)) )
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Write as a single logarithm with coefficient 1.
+log x + 2 log y − 3 log z
+[Solution given in the book: log ( (x y^2)/(z^3) )]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Write as a single logarithm with coefficient 1.
+log_2 5 − 3 log_2 x + 4 log_2 y
+
+=================== REQUEST r000510 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Write as a single logarithm with coefficient 1.
+− 2 log_5 x + log_5 y − 5 log_5 ( x − 1 )
+[Solution given in the book: log_5 ( y/(x^2 (( x − 1 ))^5) )]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Write as a single logarithm with coefficient 1.
+ln x − ln ( x − 1 ) − ln ( x + 1 )
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Write as a single logarithm with coefficient 1.
+3 log_2 x + 1/2 log_2 y − 2/3 log_2 z
+[Solution given in the book: log_2 ( (x^3 sqrt(y))/(root[3](z^2)) )]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Write as a single logarithm with coefficient 1.
+1/3 log x − 3 log y − 3/5 log z
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Write as a single logarithm with coefficient 1.
+log_5 4 + 5 log_5 x − 1/3 ( log_5 y + 2 log_5 z )
+[Solution given in the book: log_5 ( (4 x^5)/(root[3](y z^2)) )]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Properties of the Logarithm)
+Shared instruction: Write as a single logarithm with coefficient 1.
+ln x − 1/2 ( ln y − 4 ln z )
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+5^(2 x + 1) = 125
+[Solution given in the book: 1]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+10^(3 x − 2) = 100
+
+=================== REQUEST r000511 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+9^(x − 3) = 81
+[Solution given in the book: 5]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+16^(2 x + 3) = 8
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+5^x = 7
+[Solution given in the book: (log ( 7 ))/(log ( 5 )) ≈ 1.21]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+3^(2 x) = 5
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+10^(x + 2) − 3 = 7
+[Solution given in the book: − 1]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+e^(2 x − 1) + 2 = 3
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+7^(4 x − 1) − 2 = 9
+[Solution given in the book: (log 7 + log 11)/(4 log 7) ≈ 0.56]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+3^(5 x − 2) + 5 = 7
+
+=================== REQUEST r000512 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+3 − e^(4 x) = 2
+[Solution given in the book: 0]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+5 + e^(3 x) = 4
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+4/(1 + e^(5 x)) = 2
+[Solution given in the book: 0]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve. Give the exact answer and the approximate answer rounded to the nearest hundredth where appropriate.
+100/(1 + e^(3 x)) = 1/2
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Use the change of base formula to approximate the following to the nearest tenth.
+log_5 13
+[Solution given in the book: 1.6]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Use the change of base formula to approximate the following to the nearest tenth.
+log_2 27
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Use the change of base formula to approximate the following to the nearest tenth.
+log_4 5
+[Solution given in the book: 1.2]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Use the change of base formula to approximate the following to the nearest tenth.
+log_9 0.81
+
+=================== REQUEST r000513 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Use the change of base formula to approximate the following to the nearest tenth.
+log_(1 / 4) 21
+[Solution given in the book: −2.2]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Use the change of base formula to approximate the following to the nearest tenth.
+log_2 root[3](5)
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+log_2 ( 3 x − 5 ) = log_2 ( 2 x + 7 )
+[Solution given in the book: 12]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+ln ( 7 x ) = ln ( x + 8 )
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+log_5 8 − 2 log_5 x = log_5 2
+[Solution given in the book: 2]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+log_3 ( x + 2 ) + log_3 ( x ) = log_3 8
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+log_5 ( 2 x − 1 ) = 2
+[Solution given in the book: 13]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+2 log_4 ( 3 x − 2 ) = 4
+
+=================== REQUEST r000514 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+2 = log_2 ( x^2 − 4 ) − log_2 3
+[Solution given in the book: ±4]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+log_2 ( x − 1 ) + log_2 ( x + 1 ) = 3
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+log_2 x + log_2 ( x − 1 ) = 1
+[Solution given in the book: 2]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+log_4 ( x + 5 ) + log_4 ( x + 11 ) = 2
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+log ( 2 x + 5 ) − log ( x − 1 ) = 1
+[Solution given in the book: 15/8]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+ln x − ln ( 2 x − 1 ) = 1
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+2 log_2 ( x + 4 ) = log_2 ( x + 2 ) + 3
+[Solution given in the book: 0]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+2 log_3 x = 1 + log_3 ( x + 6 )
+
+=================== REQUEST r000515 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Exponential and Logarithmic Functions
+Section: Review Exercises and Sample Exam
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Perform function composition.
+2. Determine whether or not given functions are inverses.
+3. Use the horizontal line test.
+4. Find the inverse of a one-to-one function algebraically.
+5. Identify and evaluate exponential functions.
+6. Sketch the graph of exponential functions and determine the domain and range.
+7. Identify and graph the natural exponential function.
+8. Apply the formulas for compound interest.
+9. Define and evaluate logarithms.
+10. Identify the common and natural logarithm.
+11. Sketch the graph of logarithmic functions.
+12. Apply the inverse properties of the logarithm.
+13. Expand logarithms using the product, quotient, and power rule for logarithms.
+14. Combine logarithms into a single logarithm with coefficient 1.
+15. Solve exponential equations.
+16. Use the change of base formula to approximate logarithms.
+17. Solve logarithmic equations.
+18. Use the compound and continuous interest formulas.
+19. Calculate doubling time.
+20. Use the exponential growth/decay model.
+21. Calculate the rate of decay given half-life.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+log_3 ( x + 1 ) − 2 log_3 x = 1
+[Solution given in the book: (1 + sqrt(13))/6]
+--- Exercise 2 (placement: chapter review; group: Review Exercises > Solving Exponential and Logarithmic Equations)
+Shared instruction: Solve.
+log_5 ( 2 x ) + log_5 ( x − 1 ) = 1
+--- Exercise 3 (placement: chapter review; group: Review Exercises > Applications)
+Shared instruction: Solve.
+An amount of $3,250 is invested in an account that earns 4.6% annual interest that is compounded monthly. Estimate the number of years for the amount in the account to reach $4,000.
+[Solution given in the book: 4.5 years]
+--- Exercise 4 (placement: chapter review; group: Review Exercises > Applications)
+Shared instruction: Solve.
+An amount of $2,500 is invested in an account that earns 5.5% annual interest that is compounded continuously. Estimate the number of years for the amount in the account to reach $3,000.
+--- Exercise 5 (placement: chapter review; group: Review Exercises > Applications)
+Shared instruction: Solve.
+How long does it take to double an investment made in an account that earns 6 3/4 % annual interest that is compounded continuously?
+[Solution given in the book: 10.27 years]
+--- Exercise 6 (placement: chapter review; group: Review Exercises > Applications)
+Shared instruction: Solve.
+How long does it take to double an investment made in an account that earns 6 3/4 % annual interest that is compounded semi-annually?
+--- Exercise 7 (placement: chapter review; group: Review Exercises > Applications)
+Shared instruction: Solve.
+In the year 2000 a certain small town had a population of 46,000 people. In the year 2010 the population was estimated to have grown to 92,000 people. If the population continues to grow exponentially at this rate, estimate the population in the year 2016.
+[Solution given in the book: About 139,446 people]
+--- Exercise 8 (placement: chapter review; group: Review Exercises > Applications)
+Shared instruction: Solve.
+A fleet van was purchased new for $28,000 and 2 years later it was valued at $20,000. If the value of the van continues to decrease exponentially at this rate, determine its value 7 years after it is purchased new.

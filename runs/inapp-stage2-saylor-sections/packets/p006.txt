@@ -1,0 +1,1109 @@
+PACKET p006.txt: 30 requests, 115 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000173 (2 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: What Should Decision-makers Know So That Good Decisions Can Be Made about an Organization?
+Section: End-of-Chapter Exercises
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Explain the comparison of financial accounting to the painting of a portrait.
+2. Understand the reasons why financial accounting information does not need to be exact.
+3. Define the term “material” and describe its fundamental role in financial accounting.
+4. Define the term “misstatement” and differentiate between the two types of misstatements.
+5. Discuss the challenge created for financial accountants by the presence of uncertainty.
+6. List examples of uncertainty that a financial accountant might face in reporting financial information.
+7. Explain how financial accounting resembles a language.
+8. Describe the purpose of U.S. generally accepted accounting principles (U.S. GAAP) and the benefits that these rules provide.
+9. Explain the importance of U.S. GAAP to the development of a capitalistic economy.
+10. Understand the role played by the Financial Accounting Standards Board (FASB) in the ongoing evolution of U.S. GAAP.
+11. Discuss the advantages and the possibility of switching from U.S. GAAP to International Financial Reporting Standards (IFRS).
+12. Define “asset” and provide examples in financial reporting.
+13. Define “liability” and provide examples in financial reporting.
+14. Define “revenue” and provide examples in financial reporting.
+15. Define “expense” and provide examples in financial reporting.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Research)
+The chapter introduces the Financial Accounting Standards Board (FASB) as the body that has primary responsibility for determining U.S. GAAP. You can learn more about this organization at http://www.fasb.org. On the menu to the left, click on “Facts about FASB.”
+
+(a) How long has FASB been in existence?
+(b) From which organization does FASB get its power?
+(c) Why do you think it is important that FASB be independent?
+(d) What role does the Financial Accounting Foundation play?
+(e) Name two current members of FASB.
+(f) What is the EITF?
+--- Exercise 2 (placement: end of chapter practice; group: Research)
+Four fundamental accounting terms were introduced in Chapter 2 "What Should Decision-makers Know So That Good Decisions Can Be Made about an Organization?": assets, liabilities, revenues, and expenses. We will explore these items further by examining the financial statements of Starbucks. You can access their financial statements by visiting http://www.starbucks.com. You will need to click “about us” at the top and then “investor relations” on the left. Click on “annual reports” in the menu on the left. Select the 2007 Annual Report—Financials. On the left side menu, select Item 8 (financial statements).
+
+(a) The first page contains a statement showing the revenues and expenses for the year. What is this statement called?
+(b) What was Starbucks’ total net revenue for the year?
+(c) Based on your understanding of Chapter 2 "What Should Decision-makers Know So That Good Decisions Can Be Made about an Organization?", can you say that this revenue number reported is the exact revenue earned by Starbucks in 2007? If not, what can you say about this revenue number?
+(d) List two expenses reported by Starbucks.
+(e) The statement on the next page reports Starbucks’ assets and liabilities. What is this statement called?
+(f) Name two assets and two liabilities reported by Starbucks.
+
+=================== REQUEST r000174 (2 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: How Does an Organization Accumulate and Organize the Information Necessary to Prepare Financial Statements?
+Section: Preparing Journal Entries
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Describe the purpose and structure of a journal entry.
+2. Identify the purpose of a journal.
+3. Define “trial balance” and indicate the source of its monetary balances.
+4. Prepare journal entries to record the effect of acquiring inventory, paying salary, borrowing money, and selling merchandise.
+5. Define “accrual accounting” and list its two components.
+6. Explain the purpose of the revenue realization principle.
+7. Explain the purpose of the matching principle.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092610.html
+--- Exercise 2 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092642.html
+
+=================== REQUEST r000175 (2 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: In a Set of Financial Statements, What Information Is Conveyed about Receivables?
+Section: Accounts Receivable and Net Realizable Value
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Understand that accounts receivable are reported at net realizable value.
+2. Know that net realizable value is an estimation of the amount of cash to be collected from a particular asset.
+3. Appreciate the challenge that uncertainty poses in the reporting of accounts receivable.
+4. List the factors to be considered by company officials when estimating the net realizable value of accounts receivable.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092914.html
+--- Exercise 2 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092898.html
+
+=================== REQUEST r000176 (1 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: In a Set of Financial Statements, What Information Is Conveyed about Property and Equipment?
+Section: The Reporting of Property and Equipment
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Recognize that tangible operating assets with lives of over one year (such as property and equipment) are initially reported at historical cost.
+2. Understand the rationale for assigning the cost of these operating assets to expense over time if the item has a finite life.
+3. Recognize that these assets are reported on the balance sheet at book value, which is cost less accumulated depreciation.
+4. Explain the reason for not reporting property and equipment at fair value except in specified circumstances.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092935.html
+
+=================== REQUEST r000177 (5 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: In a Set of Financial Statements, What Information Is Conveyed about Intangible Assets?
+Section: Acquiring an Asset with Future Cash Payments
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Realize that if payments for an asset are delayed into the future, part of that cash amount is attributed to the purchase of the asset with the rest deemed to be interest.
+2. Recognize that a reasonable rate of interest can be stated explicitly and paid when payment for a purchase is delayed so that no present value computation is needed.
+3. Determine the allocation of cash flows between principal and interest using a present value computation when a reasonable interest rate is not paid.
+4. Record the acquisition of an intangible asset when a present value computation has been required.
+5. Define the term “compounding.”
+6. Compute interest to be recognized each period when a transaction was recorded using a present value computation.
+7. Understand the difference in an annuity due and an ordinary annuity.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092946.html
+--- Exercise 2 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092965.html
+--- Exercise 3 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092947.html
+--- Exercise 4 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092966.html
+--- Exercise 5 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092910.html
+
+=================== REQUEST r000178 (3 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: In a Set of Financial Statements, What Information Is Conveyed about Equity Investments?
+Section: Accounting for Investments in Securities That Are Available for Sale
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Identify the types of investments classified as available-for-sale.
+2. Record the receipt of dividends from an investment that is viewed as available-for-sale.
+3. Explain the handling of changes in the fair value of investments in available-for-sale securities.
+4. Calculate the gain or loss to be reported when available-for-sale securities are eventually sold.
+5. Understand the need for reporting comprehensive income as well as net income.
+6. Explain the adjustment of net income utilized to arrive at comprehensive income.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092972.html
+--- Exercise 2 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092950.html
+--- Exercise 3 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092951.html
+
+=================== REQUEST r000179 (1 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: In a Set of Financial Statements, What Information Is Conveyed about Shareholders’ Equity?
+Section: Selecting a Legal Form for a Business
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Describe the three primary legal forms available for a business.
+2. List and discuss the advantages and disadvantages of incorporating a business rather than maintaining a sole proprietorship or partnership.
+3. Explain the double taxation that is inherent in operating a corporate organization.
+4. Describe the impact that the possibility of issuing capital stock has on a corporation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092983.html
+
+=================== REQUEST r000180 (5 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: In a Set of Financial Statements, What Information Is Conveyed about Shareholders’ Equity?
+Section: The Issuance of Cash and Stock Dividends
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Identify the various dates associated with a dividend distribution.
+2. Prepare all journal entries to report a cash dividend payment.
+3. Define the characteristics of a cumulative dividend.
+4. Explain the rationale for a stock dividend or stock split.
+5. Record the issuance of a stock dividend.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2093030.html
+--- Exercise 2 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092987.html
+--- Exercise 3 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2093009.html
+--- Exercise 4 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2092989.html
+--- Exercise 5 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2093010.html
+
+=================== REQUEST r000181 (2 exercises) ===================
+Book: Financial Accounting, v. 1.0
+Chapter: In a Set of Financial Statements, What Information Is Conveyed about Shareholders’ Equity?
+Section: The Computation of Earnings per Share
+
+Learning objectives of this section:
+(The book introduces them with: "At the end of this section, students should be able to meet the following objectives:")
+1. Compute and explain return on equity.
+2. Discuss the reasons that earnings per share (EPS) figures are so closely watched by investors.
+3. Calculate basic EPS with or without the existence of preferred stock.
+4. Explain the relevance of the P/E ratio.
+5. Identify the informational benefit provided by diluted EPS.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2093052.html
+--- Exercise 2 (placement: end of section practice; group: Exercise)
+Link to multiple-choice question for practice purposes: http://www.quia.com/quiz/2093034.html
+
+=================== REQUEST r000182 (5 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Rhythm: Sound, Symbol, and Time
+Section: Durational Values: Symbols Representing Time in Music
+
+Learning objectives of this section:
+1. Describing durational values orthographically: how they are drawn.
+2. Defining durational values in proportional relationship to one another.
+3. Defining durational values in musical time and space.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Practice drawing durational values and rests following the model below. Make sure to draw noteheads correctly (no “stick figures” please!).
+
+Figure 1.10 Durations and Rests
+
+[image]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+For each value given, draw three lower divisions: for example, given a whole-note, draw two half-notes, four quarter-notes, eight eighth-notes. Use flags and beams (ligatures). Make sure to align and space properly. See sample solution.
+
+Figure 1.11 Duration Divisions
+
+[image]
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+For each value given below, draw the appropriate equivalent rest.
+
+Figure 1.12 Equivalent Rests
+
+[image]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+For each dotted value:
+
+(a) Draw the appropriate dotted lower divisions, for example, a dotted half-note dividing into two dotted quarter-notes.
+(b) Draw the appropriate non-dotted lower divisions, for example, a dotted half-note dividing into three quarter-notes.
+(c) Draw the appropriate durational values that represent the addition of half the basic value. For example, a dotted half-note is a half-note plus a quarter-note (“half again as much”).
+
+Figure 1.13 Dotted Values
+
+[image]
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+For each incomplete example below, add the appropriate durational value that will complete the background value.
+
+Figure 1.14 Incomplete Values
+
+[image]
+
+=================== REQUEST r000183 (4 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Rhythm: Sound, Symbol, and Time
+Section: Pulse, Tempo, and Meter
+
+Learning objectives of this section:
+1. Definitions of the elements of rhythmic organization.
+2. Perception of Tempo and commonly used terms.
+3. Mapping out meter (time signatures): the perception of Simple and Compound Time.
+4. How these elements interact in music.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Using the Time Signature Table, map out all examples of:
+
+(a) Simple Duple and Compound Duple.
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+(b) Simple Triple and Compound Triple.
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+(c) Simple Quadruple and Compound Quadruple.
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+
+Note: At the Subdivision level, draw one layer of subdivisions only.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Using the Time Signature Table map out the following time signatures as both Simple and Compound Meters:
+
+(a) 3/16
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+(b) 3/8
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+(c) 6/8
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+(d) 9/8
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+In class (or some group), practice tapping a slow beat with your left foot. Against that beat tap two equal (“even”) divisions with your right hand (simple division). Next, keeping that same slow beat in your left foot, practice tapping three equal (“even”) divisions with your right hand (compound division). Lastly, switch hands and feet. Good luck.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+The following exercises alternate between simple duple and compound duple. Tap these rhythms while keeping the same constant background pulse. Practice each segment separately at first: then practice in sequence, switching from simple to compound time as you go.
+
+Figure 1.26 Rhythm Drill
+
+[image]
+
+=================== REQUEST r000184 (4 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Rhythm: Sound, Symbol, and Time
+Section: Music Notation Practices
+
+Learning objectives of this section:
+1. Defining and understanding measures and bar lines.
+2. Defining and recognizing sectional directions: “Roadmaps” in music.
+3. Learning basic conducting patterns.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Using a metronome to provide a background pulse, practice conducting patterns in 2, 3, 4, 6. Vary the tempo.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Incomplete rhythms are given in each of the following measures. Add the appropriate durational value to complete the measure. See example.
+
+Figure 1.38 Incomplete Measures
+
+[image]
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+For each of the following examples write in the missing time signature and label the meter type.
+
+Figure 1.39 Identify Meter
+
+[image]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+In each example below using “roadmaps”, draw arrows to indicate what segment is repeated and how the segment concludes. See example.
+
+Figure 1.40 “Roadmaps”
+
+[image]
+
+=================== REQUEST r000185 (4 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Rhythm: Sound, Symbol, and Time
+Section: Additional Information
+
+Learning objectives of this section:
+1. Slurs, phrase markings and ties.
+2. Dynamics and common articulations.
+3. Artificial division (“tuplets”).
+4. Syncopation
+5. Introduction to Asymmetrical Meter
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+List the six basic dynamics markings and give their relative volumes.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Using the Time Signature Table, graph the following asymmetrical meters. List each written time signature in the First Division row, sum to find component Pulses, then provide one level of Subdivision.
+
+(a) 5/16
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+(b) 5/8
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+(c) 7/8
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+(d) 11/8
+
+Pulse |
+
+First Division |
+
+Subdivisions |
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+List three possible division groupings for each of the following time signatures:
+
+7/8 9/8 10/8 10/8 11/8 13/8
+
+See example.
+
+Figure 1.57 Asymmetrical Division Groupings
+
+[image]
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Sum the divisions you’ve created in order to determine pulse values. See example.
+
+Figure 1.58 Asymmetrical Pulse Values
+
+[image]
+
+=================== REQUEST r000186 (3 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Pitch:Sound, Symbol, and Tone
+Section: Pitch and Pitch-Class
+
+Learning objectives of this section:
+1. Defining and understanding pitch versus pitch class.
+2. Understanding the staff (staves) and the Grand Staff.
+3. Understanding the use of clefs.
+4. Understanding the use of ledger lines.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Define pitch and pitch-class.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+On the example provided, practice drawing Treble and Bass Clefs.
+
+Figure 2.6 Clef Samples
+
+[image]
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+On the example provided, practice drawing notes above and below the staves using ledger lines.
+
+Figure 2.7 Ledger Lines Samples
+
+[image]
+
+=================== REQUEST r000187 (2 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Pitch:Sound, Symbol, and Tone
+Section: Chromatic Alteration: Accidentals
+
+Learning objectives of this section:
+1. Defining diatonic pitches and chromatic alteration.
+2. Defining musica ficta, accidentals, precautionary accidentals.
+3. Understanding enharmonic equivalence.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+On the example provided, practice drawing notes with accidentals.
+
+Figure 2.10 Accidental Samples
+
+[image]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+On the example provided, draw the enharmonic equivalent for each note listed.
+
+Figure 2.11 Enharmonic Equivalents
+
+[image]
+
+=================== REQUEST r000188 (3 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Pitch:Sound, Symbol, and Tone
+Section: The Keyboard as a Visual Tool
+
+Learning objectives of this section:
+1. Familiarization with the layout of the keyboard.
+2. Recognition of note placement on the keyboard.
+3. Understanding the use of the keyboard as a visual tool.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Define whole steps and half steps in the context of the piano keyboard. Define diatonic and chromatic half steps.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+On the keyboard diagram provided, label all pitches. Give enharmonic spellings for all black keys.
+
+Figure 2.16 Keyboard
+
+[image]
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+As an Aural Skills drill, perform the following:
+
+(a) At the piano, play adjacent pitches (half steps) at random. Match and sing.
+(b) Play whole steps at random. Match and sing.
+(c) Repeat both tasks descending.
+(d) Play single notes at random. Sing a half step above and a whole step above.
+(e) Repeat this task descending.
+
+=================== REQUEST r000189 (3 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Pitch:Sound, Symbol, and Tone
+Section: Register Designation, The Octave, 8va, and 8vb
+
+Learning objectives of this section:
+1. Understanding the use of register designations and labeling specific pitches.
+2. Understanding the term octave and its use.
+3. Understanding 8va and 8vb as notation conventions.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Define octave. Define register designation.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+On the keyboard diagram provided, label octave designations.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+On the example provided:
+
+(a) Re-write 8va and 8vb segments at pitch.
+(b) Re-write segments employing 8va and 8vb.
+
+Figure 2.22 8va, 8vb
+
+[image]
+
+=================== REQUEST r000190 (3 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Pitch:Sound, Symbol, and Tone
+Section: Pitch Notation: Nomenclature and Solfége
+
+Learning objectives of this section:
+1. Understanding how pitches may be labeled.
+2. Understanding solfége syllables as pitch labels and aural reference.
+3. Understand scale degree number notation.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Define solfége and list the syllables in order. Include original syllables as well as replacements and additions.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+As an Aural Skills drill:
+
+(a) Sing the solfége syllables ascending and descending.
+(b) Concentrate upon and sing Mi-Fa and Ti-Do (diatonic half steps).
+(c) Concentrate upon and sing Do-Re, Re-Mi; Sol-La, La-Ti (whole steps).
+
+(Sing in a comfortable register for now. Do not pronounce the “L” when singing Sol).
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Explain the use of the caret placed above a number.
+
+=================== REQUEST r000191 (3 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Elements of Pitch:Sound, Symbol, and Tone
+Section: Moveable C-Clef; Other Clefs
+
+Learning objectives of this section:
+1. Understanding Moveable C-Clef.
+2. Understanding Alto Clef and Tenor Clef.
+3. Other Clefs.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+On the example provided, practice drawing Alto and Tenor Clefs.
+
+Figure 2.34 Drawing Alto and Tenor Clefs
+
+[image]
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+For each example in Treble or Bass Clef, re-write in Alto or Tenor Clef as directed. Label pitches by letter name and by register designation.
+
+Figure 2.35 Re-write to Alto and Tenor Clefs
+
+[image]
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Examples of Octave Tenor Clef are given. Re-write these in Tenor Clef.
+
+Figure 2.36 Octave Tenor Clef to Tenor Clef
+
+[image]
+
+=================== REQUEST r000192 (2 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Foundations Scale-Steps and Scales
+Section: Scales and Scale-Steps
+
+Learning objectives of this section:
+1. Define scales and foundation scale-steps.
+2. Define scale types.
+3. The Chromatic Scale.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Obtain a three-ring binder and fill with staff paper. If you wish, purchase a music manuscript notebook, at least 8.5 x 11. This will become your Scale Thesaurus.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Draw the ascending and descending Chromatic scale. Use half notes. Use the appropriate accidentals and enharmonic equivalents ascending and descending.
+
+=================== REQUEST r000193 (3 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Foundations Scale-Steps and Scales
+Section: Heptatonic Scales: The Major Scale, The Three Forms of the Minor Scale
+
+Learning objectives of this section:
+1. The Major scale and its attributes.
+2. The Minor scale and its attributes.
+3. Relative and Parallel Major/Minor.
+4. Scale degree nomenclature.
+5. The evolution of Minor scales: the three forms of the Minor scale
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+In your Scale Thesaurus:
+
+(a) Construct Major scales on C, G, F, D, Bb.
+(b) Use half notes, ascending only. Use appropriate stem direction.
+(c) Label each scale step by scale degree number and mark the half steps.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+In your Scale Thesaurus:
+
+(a) Construct Natural Minor scales on a, e, d, b, g.
+(b) Use half notes, ascending only. Use appropriate stem direction.
+(c) Label each scale step by scale degree number and mark the half steps.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+In your Scale Thesaurus:
+
+(a) Construct the Harmonic and Melodic Minor forms for each Natural Minor scale in Exercise 2.
+(b) Harmonic Minor, ascending only; Melodic Minor, ascending and descending.
+(c) Make sure to use the appropriate accidentals and mark the half steps.
+
+=================== REQUEST r000194 (4 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Foundations Scale-Steps and Scales
+Section: Solfége Revisited
+
+Learning objectives of this section:
+1. Solfége systems: a comparison.
+2. The audio-acoustic “trigger.”
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+In a comfortable register, practice singing a Major scale using syllables, ascending and descending. Gradually increase your tempo.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+From your Do, sing down, “Do-Ti-La.” Now sing the Natural Minor scale in La-based Minor, ascending and descending. Increase your tempo.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Next, sing the same Natural Minor scale, but use Do–based Minor syllables.
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+As an audio-acoustic exercise, think of the patterns, Ti-Do, Do-Re-Do, Do-Mi-Sol, Do-Mi-Sol-Mi-Do-Sol-Do, Sol-Ti-Re-Ti-Sol-Do. Sing what you hear. Confirm at the piano.
+
+=================== REQUEST r000195 (2 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Foundations Scale-Steps and Scales
+Section: Heptatonic Scales: Introduction to Modes
+
+Learning objectives of this section:
+1. Defining Modes as heptatonic scales and in historical context.
+2. Identifying Modes.
+3. Constructing Modes.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+In your Scale Thesaurus:
+
+(a) Construct a revolving Major Scale from C.
+(b) Label each revolution with its proper mode name.
+(c) Perform the same task from G and Bb.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+In your Scale Thesaurus, using the Associative Method, construct the following modes:
+
+(a) D Lydian, F Mixolydian, E Lydian, Eb Mixolydian, Gb Ionian
+(b) D Dorian, A Phrygian, E Locrian, Bb Aeolian, G Dorian
+
+=================== REQUEST r000196 (2 exercises) ===================
+Book: Foundations of Music Theory, v. 1.0
+Chapter: The Foundations Scale-Steps and Scales
+Section: Other Commonly Used Scales
+
+Learning objectives of this section:
+1. Introduction to other commonly used scales.
+2. Pentatonic, Whole Tone, “Augmented,” Octatonic, Lydian-Mixolydian and “Nearly” Whole Tone.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+In your Scale Thesaurus:
+
+(a) Construct Pentatonic on C.
+(b) Using this as a model, construct the same on F, G, Eb, A, and B.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+In your Scale Thesaurus:
+
+(a) Construct WT I and WT II from F.
+(b) Oct I and Oct II from G.
+(c) Augmented I and II from Eb.
+
+=================== REQUEST r000197 (8 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Introduction to Chemistry
+Section: Essential Skills 1
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. To recognize the breadth, depth, and scope of chemistry.
+2. To identify the components of the scientific method.
+3. To classify matter.
+4. To understand the development of the atomic model.
+5. To become familiar with the components and structure of the atom.
+6. To know the meaning of isotopes and atomic masses.
+7. To become familiar with the organization of the periodic table.
+8. To understand the importance of elements to nutrition.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Skill Builder ES1)
+Convert each number to scientific notation.
+(a) 637.8
+(b) 0.0479
+(c) 7.86
+(d) 12,378
+(e) 0.00032
+(f) 61.06700
+(g) 2002.080
+(h) 0.01020
+[Solution given in the book: (a) To convert 637.8 to a number from 1 to 10, we move the decimal point two places to the left:
+
+6 3[↖] 7[↖] .8
+
+Because the decimal point was moved two places to the left, n = 2. In scientific notation, 637.8 = 6.378 × 10^2.
+(b) To convert 0.0479 to a number from 1 to 10, we move the decimal point two places to the right:
+
+0. 0[↗] 4[↗] 79
+
+Because the decimal point was moved two places to the right, n = −2. In scientific notation, 0.0479 = 4.79 × 10^−2.
+(c) 7.86 × 10^0: this is usually expressed simply as 7.86. (Recall that 10^0 = 1.)
+(d) 1.2378 × 10^4; because the decimal point was moved fo]
+--- Exercise 2 (placement: end of section practice; group: Skill Builder ES2)
+Carry out the appropriate operation on each number and then express the answer in scientific notation.
+(a) (1.36 × 10^2) + (4.73 × 10^3)
+(b) (6.923 × 10^−3) − (8.756 × 10^−4)
+[Solution given in the book: (a) Both exponents must have the same value, so these numbers are converted to either (1.36 × 10^2) + (47.3 × 10^2) or (0.136 × 10^3) + (4.73 × 10^3). Choosing either alternative gives the same answer, reported to two decimal places:
+
+(1.36 × 10^2) + (47.3 × 10^2) = (1.36 + 47.3) × 10^2 = 48.66 × 10^2 = 4.87 × 10^3
+
+(0.136 × 10^3) + (4.73 × 10^3) = (0.136 + 4.73) × 10^3 = 4.87 × 10^3
+
+In converting 48.66 × 10^2 to scientific notation, n has become more positive by 1 because the value of N has decreased.
+(b) Converting the exponents to the same value gives either (6.923 × 10^−3) − (0.8756 × 10^]
+--- Exercise 3 (placement: end of section practice; group: Skill Builder ES3)
+Perform the appropriate operation on each expression and express your answer in scientific notation.
+(a) (6.022 × 10^23)(6.42 × 10^−2)
+(b) (1.67 × 10^(− 24))/(9.12 × 10^(− 28))
+(c) (( 6.63 × 10^(− 34) ) ( 6.0 × 10 ))/(8.52 × 10^(− 2))
+[Solution given in the book: (a) In multiplication, we add the exponents:
+
+( 6 .0 22 × 1 0^23 ) ( 6 . 42 × 1 0^(− 2) ) = (6 .022)(6 .42) × 1 0^([ 23 + ( − 2 ) ]) = 38 . 7 × 1 0^21 = 3 . 87 × 1 0^22
+(b) In division, we subtract the exponents:
+
+(1.67 × 10^(− 24))/(9.12 × 10^(− 28)) = 1.67/9.12 × 10^([ − 24 − ( − 28 ) ]) = 0.183 × 10^4 = 1.83 × 10^3
+(c) This problem has both multiplication and division:
+
+(( 6.63 × 10^(− 34) ) ( 6.0 × 10 ))/(( 8.52 × 10^(− 2) )) = 39.78/8.52 × 10^([ − 34 + 1 − ( − 2 ) ]) = 4.7 × 10^(− 31)]
+--- Exercise 4 (placement: end of section practice; group: Skill Builder ES4)
+Give the number of significant figures in each. Identify the rule for each.
+(a) 5.87
+(b) 0.031
+(c) 52.90
+(d) 00.2001
+(e) 500
+(f) 6 atoms
+[Solution given in the book: (a) three (rule 1)
+(b) two (rule 3); in scientific notation, this number is represented as 3.1 × 10^−2, showing that it has two significant figures.
+(c) four (rule 3)
+(d) four (rule 2); this number is 2.001 × 10^−1 in scientific notation, showing that it has four significant figures.
+(e) one, two, or three (rule 4)
+(f) infinite (rule 5)]
+--- Exercise 5 (placement: end of section practice; group: Skill Builder ES5)
+Which measuring apparatus would you use to deliver 9.7 mL of water as accurately as possible? To how many significant figures can you measure that volume of water with the apparatus you selected?
+[image]
+[Solution given in the book: Use the 10 mL graduated cylinder, which will be accurate to two significant figures.]
+--- Exercise 6 (placement: end of section practice; group: Skill Builder ES6)
+Complete the calculations and report your answers using the correct number of significant figures.
+(a) 87.25 mL + 3.0201 mL
+(b) 26.843 g + 12.23 g
+(c) 6 × 12.011
+(d) 2(1.008) g + 15.99 g
+(e) 137.3 + 2(35.45)
+(f) (118 . 7)/2 g − 35 . 5 g
+(g) 47 . 23 g − (2 0 7 . 2)/(5 . 92) g
+(h) (77 . 6 0 4)/(6 . 467) − 4 . 8
+(i) (24 . 86)/(2 .0) − 3 . 26( 0. 98 )
+(j) (15.9994 × 9) + 2.0158
+[Solution given in the book: (a) 90.27 mL
+(b) 39.07 g
+(c) 72.066 (See rule 5 under “Significant Figures.”)
+(d) 2(1.008) g + 15.99 g = 2.016 g + 15.99 g = 18.01 g
+(e) 137.3 + 2(35.45) = 137.3 + 70.90 = 208.2
+(f) 59.35 g − 35.5 g = 23.9 g
+(g) 47.23 g − 35.0 g = 12.2 g
+(h) 12.00 − 4.8 = 7.2
+(i) 12 − 3.2 = 9
+(j) 143.9946 + 2.0158 = 146.0104]
+--- Exercise 7 (placement: end of section practice; group: Skill Builder ES7)
+The following archery targets show marks that represent the results of four sets of measurements. Which target shows
+(a) a precise but inaccurate set of measurements?
+(b) an accurate but imprecise set of measurements?
+(c) a set of measurements that is both precise and accurate?
+(d) a set of measurements that is neither precise nor accurate?
+[image]
+[Solution given in the book: (a) (c)
+(b) (a)
+(c) (b)
+(d) (d)]
+--- Exercise 8 (placement: end of section practice; group: Skill Builder ES8)
+(a) A 1-carat diamond has a mass of 200.0 mg. When a jeweler repeatedly weighed a 2-carat diamond, he obtained measurements of 450.0 mg, 459.0 mg, and 463.0 mg. Were the jeweler’s measurements accurate? Were they precise?
+(b) A single copper penny was tested three times to determine its composition. The first analysis gave a composition of 93.2% zinc and 2.8% copper, the second gave 92.9% zinc and 3.1% copper, and the third gave 93.5% zinc and 2.5% copper. The actual composition of the penny was 97.6% zinc and 2.4% copper. Were the results accurate? Were they precise?
+[Solution given in the book: (a) The expected mass of a 2-carat diamond is 2 × 200.0 mg = 400.0 mg. The average of the three measurements is 457.3 mg, about 13% greater than the true mass. These measurements are not particularly accurate.
+
+The deviations of the measurements are 7.3 mg, 1.7 mg, and 5.7 mg, respectively, which give an average deviation of 4.9 mg and a precision of
+
+(4 .9 mg)/(457 .3 mg) × 100 = 1 .1%
+
+These measurements are rather precise.
+(b) The average values of the measurements are 93.2% zinc and 2.8% copper versus the true values of 97.6% zinc and 2.4% copper. Thus these measurements are not very accur]
+
+=================== REQUEST r000198 (8 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Reactions in Aqueous Solution
+Section: Solution Concentrations
+
+Learning objectives of this section:
+1. To describe the concentrations of solutions quantitatively.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 2)
+Calculate the number of moles of sodium hydroxide (NaOH) in 2.50 L of 0.100 M NaOH.
+[Solution given in the book: Given: identity of solute and volume and molarity of solution
+Asked for: amount of solute in moles
+Use either Equation 4.5 or Equation 4.6, depending on the units given in the problem.
+Because we are given the volume of the solution in liters and are asked for the number of moles of substance, Equation 4.5 is more useful:
+moles NaOH = V_L M_(mol/L) = (2 .50 L ) ( (0 .100 mol)/L ) = 0 .250 mol NaOH]
+--- Exercise 2 (placement: in text check; group: Example 2 > Exercise)
+Calculate the number of millimoles of alanine, a biologically important molecule, in 27.2 mL of 1.53 M alanine.
+[Solution given in the book: 41.6 mmol]
+--- Exercise 3 (placement: worked example; group: Example 3)
+The solution in Figure 4.6 "Preparation of a Solution of Known Concentration Using a Solid Solute" contains 10.0 g of cobalt(II) chloride dihydrate, CoCl_2·2H_2O, in enough ethanol to make exactly 500 mL of solution. What is the molar concentration of CoCl_2·2H_2O?
+[Solution given in the book: Given: mass of solute and volume of solution
+Asked for: concentration (M)
+To find the number of moles of CoCl_2·2H_2O, divide the mass of the compound by its molar mass. Calculate the molarity of the solution by dividing the number of moles of solute by the volume of the solution in liters.
+The molar mass of CoCl_2·2H_2O is 165.87 g/mol. Therefore,
+(moles CoCl)_2 (•2H)_2 O = ( (10 .0 g)/(165 .87 g /mol) ) = 0 .0603 mol
+The volume of the solution in liters is
+volume = 500 mL ( (1 L)/(1000 mL) ) = 0 .500 L
+Molarity is the number of moles of solute per liter of solution, so the molarity of the so]
+--- Exercise 4 (placement: in text check; group: Example 3 > Exercise)
+The solution shown in Figure 4.7 "Preparation of 250 mL of a Solution of (NH" contains 90.0 g of (NH_4)_2Cr_2O_7 in enough water to give a final volume of exactly 250 mL. What is the molar concentration of ammonium dichromate?
+[Solution given in the book: (NH_4)_2Cr_2O_7 = 1.43 M]
+--- Exercise 5 (placement: worked example; group: Example 4)
+The so-called D5W solution used for the intravenous replacement of body fluids contains 0.310 M glucose. (D5W is an approximately 5% solution of dextrose [the medical name for glucose] in water.) Calculate the mass of glucose necessary to prepare a 500 mL pouch of D5W. Glucose has a molar mass of 180.16 g/mol.
+[Solution given in the book: Given: molarity, volume, and molar mass of solute
+Asked for: mass of solute
+A Calculate the number of moles of glucose contained in the specified volume of solution by multiplying the volume of the solution by its molarity.
+B Obtain the mass of glucose needed by multiplying the number of moles of the compound by its molar mass.
+A We must first calculate the number of moles of glucose contained in 500 mL of a 0.310 M solution:
+[V_L M_(mol/L) = moles; 500 mL ( (1 L)/(1000 mL) ) ( (0 .310 mol glucose)/(1 L) ) = 0 .155 mol glucose]
+B We then convert the number of moles of glucose to the required m]
+--- Exercise 6 (placement: in text check; group: Example 4 > Exercise)
+Another solution commonly used for intravenous injections is normal saline, a 0.16 M solution of sodium chloride in water. Calculate the mass of sodium chloride needed to prepare 250 mL of normal saline solution.
+[Solution given in the book: 2.3 g NaCl]
+--- Exercise 7 (placement: worked example; group: Example 5)
+What volume of a 3.00 M glucose stock solution is necessary to prepare 2500 mL of the D5W solution in Example 4?
+[Solution given in the book: Given: volume and molarity of dilute solution
+Asked for: volume of stock solution
+A Calculate the number of moles of glucose contained in the indicated volume of dilute solution by multiplying the volume of the solution by its molarity.
+B To determine the volume of stock solution needed, divide the number of moles of glucose by the molarity of the stock solution.
+A The D5W solution in Example 4 was 0.310 M glucose. We begin by using Equation 4.7 to calculate the number of moles of glucose contained in 2500 mL of the solution:
+moles glucose = 2500 mL ( (1 L)/(1000 mL) ) ( (0 .310 mol glucose)/(]
+--- Exercise 8 (placement: in text check; group: Example 5 > Exercise)
+What volume of a 5.0 M NaCl stock solution is necessary to prepare 500 mL of normal saline solution (0.16 M NaCl)?
+[Solution given in the book: 16 mL]
+
+=================== REQUEST r000199 (8 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Reactions in Aqueous Solution
+Section: Solution Concentrations
+
+Learning objectives of this section:
+1. To describe the concentrations of solutions quantitatively.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 6)
+What are the concentrations of all species derived from the solutes in these aqueous solutions?
+(a) 0.21 M NaOH
+(b) 3.7 M (CH_3)CHOH
+(c) 0.032 M In(NO_3)_3
+[Solution given in the book: Given: molarity
+Asked for: concentrations
+A Classify each compound as either a strong electrolyte or a nonelectrolyte.
+B If the compound is a nonelectrolyte, its concentration is the same as the molarity of the solution. If the compound is a strong electrolyte, determine the number of each ion contained in one formula unit. Find the concentration of each species by multiplying the number of each ion by the molarity of the solution.
+(a) Sodium hydroxide is an ionic compound that is a strong electrolyte (and a strong base) in aqueous solution:
+
+NaOH(s) →[H_2 O(l)] Na^(+) (aq) + OH^(–) (aq)
+
+B Be]
+--- Exercise 2 (placement: in text check; group: Example 6 > Exercise)
+What are the concentrations of all species derived from the solutes in these aqueous solutions?
+(a) 0.0012 M Ba(OH)_2
+(b) 0.17 M Na_2SO_4
+(c) 0.50 M (CH_3)_2CO, commonly known as acetone
+[image]
+[Solution given in the book: (a) [Ba^2+] = 0.0012 M; [OH^−] = 0.0024 M
+(b) [Na^+] = 0.34 M; [SO_4^2−] = 0.17 M
+(c) [(CH_3)_2CO] = 0.50 M]
+--- Exercise 3 (placement: end of section practice; group: Conceptual Problems)
+Which of the representations best corresponds to a 1 M aqueous solution of each compound? Justify your answers.
+
+(a) NH_3
+(b) HF
+(c) CH_3CH_2CH_2OH
+(d) Na_2SO_4
+
+[image]
+--- Exercise 4 (placement: end of section practice; group: Conceptual Problems)
+Which of the representations shown in Problem 1 best corresponds to a 1 M aqueous solution of each compound? Justify your answers.
+
+(a) CH_3CO_2H
+(b) NaCl
+(c) Na_2S
+(d) Na_3PO_4
+(e) acetaldehyde
+--- Exercise 5 (placement: end of section practice; group: Conceptual Problems)
+Would you expect a 1.0 M solution of CaCl_2 to be a better conductor of electricity than a 1.0 M solution of NaCl? Why or why not?
+--- Exercise 6 (placement: end of section practice; group: Conceptual Problems)
+An alternative way to define the concentration of a solution is molality, abbreviated m. Molality is defined as the number of moles of solute in 1 kg of solvent. How is this different from molarity? Would you expect a 1 M solution of sucrose to be more or less concentrated than a 1 m solution of sucrose? Explain your answer.
+--- Exercise 7 (placement: end of section practice; group: Conceptual Problems)
+What are the advantages of using solutions for quantitative calculations?
+[Solution given in the book: If the amount of a substance required for a reaction is too small to be weighed accurately, the use of a solution of the substance, in which the solute is dispersed in a much larger mass of solvent, allows chemists to measure the quantity of the substance more accurately.]
+--- Exercise 8 (placement: end of section practice; group: Numerical Problems)
+Calculate the number of grams of solute in 1.000 L of each solution.
+
+(a) 0.2593 M NaBrO_3
+(b) 1.592 M KNO_3
+(c) 1.559 M acetic acid
+(d) 0.943 M potassium iodate
+
+=================== REQUEST r000200 (8 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Reactions in Aqueous Solution
+Section: Solution Concentrations
+
+Learning objectives of this section:
+1. To describe the concentrations of solutions quantitatively.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Numerical Problems)
+Calculate the number of grams of solute in 1.000 L of each solution.
+
+(a) 0.1065 M BaI_2
+(b) 1.135 M Na_2SO_4
+(c) 1.428 M NH_4Br
+(d) 0.889 M sodium acetate
+--- Exercise 2 (placement: end of section practice; group: Numerical Problems)
+If all solutions contain the same solute, which solution contains the greater mass of solute?
+
+(a) 1.40 L of a 0.334 M solution or 1.10 L of a 0.420 M solution
+(b) 25.0 mL of a 0.134 M solution or 10.0 mL of a 0.295 M solution
+(c) 250 mL of a 0.489 M solution or 150 mL of a 0.769 M solution
+--- Exercise 3 (placement: end of section practice; group: Numerical Problems)
+Complete the following table for 500 mL of solution.
+
+Compound | Mass (g) | Moles | Concentration (M)
+
+calcium sulfate | 4.86 | |
+
+acetic acid | | 3.62 |
+
+hydrogen iodide dihydrate | | | 1.273
+
+barium bromide | 3.92 | |
+
+glucose | | | 0.983
+
+sodium acetate | | 2.42 |
+--- Exercise 4 (placement: end of section practice; group: Numerical Problems)
+What is the concentration of each species present in the following aqueous solutions?
+
+(a) 0.489 mol of NiSO_4 in 600 mL of solution
+(b) 1.045 mol of magnesium bromide in 500 mL of solution
+(c) 0.146 mol of glucose in 800 mL of solution
+(d) 0.479 mol of CeCl_3 in 700 mL of solution
+--- Exercise 5 (placement: end of section practice; group: Numerical Problems)
+What is the concentration of each species present in the following aqueous solutions?
+
+(a) 0.324 mol of K_2MoO_4 in 250 mL of solution
+(b) 0.528 mol of potassium formate in 300 mL of solution
+(c) 0.477 mol of KClO_3 in 900 mL of solution
+(d) 0.378 mol of potassium iodide in 750 mL of solution
+--- Exercise 6 (placement: end of section practice; group: Numerical Problems)
+What is the molar concentration of each solution?
+
+(a) 8.7 g of calcium bromide in 250 mL of solution
+(b) 9.8 g of lithium sulfate in 300 mL of solution
+(c) 12.4 g of sucrose (C_12H_22O_11) in 750 mL of solution
+(d) 14.2 g of iron(III) nitrate hexahydrate in 300 mL of solution
+--- Exercise 7 (placement: end of section practice; group: Numerical Problems)
+What is the molar concentration of each solution?
+
+(a) 12.8 g of sodium hydrogen sulfate in 400 mL of solution
+(b) 7.5 g of potassium hydrogen phosphate in 250 mL of solution
+(c) 11.4 g of barium chloride in 350 mL of solution
+(d) 4.3 g of tartaric acid (C_4H_6O_6) in 250 mL of solution
+--- Exercise 8 (placement: end of section practice; group: Numerical Problems)
+Give the concentration of each reactant in the following equations, assuming 20.0 g of each and a solution volume of 250 mL for each reactant.
+
+(a) BaCl_2(aq) + Na_2SO_4(aq) →
+(b) Ca(OH)_2(aq) + H_3PO_4(aq) →
+(c) Al(NO_3)_3(aq) + H_2SO_4(aq) →
+(d) Pb(NO_3)_2(aq) + CuSO_4(aq) →
+(e) Al(CH_3CO_2)_3(aq) + NaOH(aq) →
+
+=================== REQUEST r000201 (5 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Reactions in Aqueous Solution
+Section: Solution Concentrations
+
+Learning objectives of this section:
+1. To describe the concentrations of solutions quantitatively.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Numerical Problems)
+An experiment required 200.0 mL of a 0.330 M solution of Na_2CrO_4. A stock solution of Na_2CrO_4 containing 20.0% solute by mass with a density of 1.19 g/cm^3 was used to prepare this solution. Describe how to prepare 200.0 mL of a 0.330 M solution of Na_2CrO_4 using the stock solution.
+--- Exercise 2 (placement: end of section practice; group: Numerical Problems)
+Calcium hypochlorite [Ca(OCl)_2] is an effective disinfectant for clothing and bedding. If a solution has a Ca(OCl)_2 concentration of 3.4 g per 100 mL of solution, what is the molarity of hypochlorite?
+[Solution given in the book: 0.48 M ClO^−]
+--- Exercise 3 (placement: end of section practice; group: Numerical Problems)
+Phenol (C_6H_5OH) is often used as an antiseptic in mouthwashes and throat lozenges. If a mouthwash has a phenol concentration of 1.5 g per 100 mL of solution, what is the molarity of phenol?
+--- Exercise 4 (placement: end of section practice; group: Numerical Problems)
+If a tablet containing 100 mg of caffeine (C_8H_10N_4O_2) is dissolved in water to give 10.0 oz of solution, what is the molar concentration of caffeine in the solution?
+[Solution given in the book: 1.74 × 10^−3 M caffeine]
+--- Exercise 5 (placement: end of section practice; group: Numerical Problems)
+A certain drug label carries instructions to add 10.0 mL of sterile water, stating that each milliliter of the resulting solution will contain 0.500 g of medication. If a patient has a prescribed dose of 900.0 mg, how many milliliters of the solution should be administered?
+
+=================== REQUEST r000202 (8 exercises) ===================
+Book: General Chemistry: Principles, Patterns, and Applications, v. 1.0
+Chapter: Energy Changes in Chemical Reactions
+Section: End-of-Chapter Material
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. To understand the concept of energy and its various forms.
+2. To know the relationship between energy, work, and heat.
+3. To know the key features of a state function.
+4. To use Hess’s law and thermochemical cycles to calculate enthalpy changes of chemical reactions.
+5. To use calorimetric data to calculate enthalpy changes.
+6. To understand the relationship between thermochemistry and nutrition.
+7. To use thermochemical concepts to solve environmental issues.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: Application Problems)
+Palm trees grow on the coast of southern England even though the latitude is the same as that of Winnipeg, Canada. What is a plausible explanation for this phenomenon? (Hint: the Gulf Stream current is a factor.)
+--- Exercise 2 (placement: end of chapter practice; group: Application Problems)
+During intense exercise, your body cannot provide enough oxygen to allow the complete combustion of glucose to carbon dioxide. Under these conditions, an alternative means of obtaining energy from glucose is used in which glucose (C_6H_12O_6) is converted to lactic acid (C_3H_5O_3H). The equation for this reaction is as follows:
+
+C_6H_12O_6 → 2C_3H_5O_3H
+
+[image]
+
+(a) Calculate the energy yield for this reaction per mole of glucose.
+(b) How does this energy yield compare with that obtained per mole of glucose for the combustion reaction?
+(c) Muscles become sore after intense exercise. Propose a chemical explanation for this.
+--- Exercise 3 (placement: end of chapter practice; group: Application Problems)
+♦ During the late spring, icebergs in the North Atlantic pose a hazard to shipping. To avoid them, ships travel routes that are about 30% longer. Many attempts have been made to destroy icebergs, including using explosives, torpedoes, and bombs. How much heat must be generated to melt 15% of a 1.9 × 10^8 kg iceberg? How many kilograms of TNT (trinitrotoluene, C_7H_5N_3O_6) would be needed to provide enough energy to melt the ice? (The ΔH for explosive decomposition of TNT is −1035.8 kJ/mol.)
+--- Exercise 4 (placement: end of chapter practice; group: Application Problems)
+Many biochemical processes occur through sequences of reactions called pathways. The total energy released by many of these pathways is much more than the energy a cell could handle if it were all released in a single step. For example, the combustion of glucose in a single step would release enough energy to kill a cell. By using a series of smaller steps that release less energy per reaction, however, the cell can extract the maximum energy from glucose without being destroyed. Referring to Equation 5.30, calculate how many grams of glucose would need to be metabolized to raise the temperature of a liver cell from an average body temperature of 37°C to 100°C, if the cell has a volume of 5000 μm^3. Although the cell is only 69% water, assume that the density of the cell is 1.00 and that its C_s is the same as that of water.
+--- Exercise 5 (placement: end of chapter practice; group: Application Problems)
+♦ During smelting, naturally occurring metal oxides are reduced by carbon at high temperature. For copper(II) oxide, this process includes the following series of chemical equations:
+
+CuO(s) + C(s) → Cu(l) + CO(g)
+
+2C(s) + O_2(g) → 2CO(g)
+
+CuO(l) + CO(g) → Cu(s) + CO_2(g)
+
+The final products are CO_2 and Cu. The discovery of this process led to the increasing use of ores as sources of metals in ancient cultures. In fact, between 3000 BC and 2000 BC, the smelting of copper was well established, and beads made from copper are some of the earliest known metal artifacts.
+
+(a) Write a balanced chemical equation for the overall reaction of CuO, C, and O_2 to give only CO_2 and Cu.
+(b) Using Hess’s law and the data in Chapter 25 "Appendix A: Standard Thermodynamic Quantities for Chemical Substances at 25°C", calculate ΔH_rxn for the smelting of CuO ore to give Cu and CO_2.
+(c) Assuming complete reaction, how much heat was released if 23 g of Cu metal was produced from its ore?
+--- Exercise 6 (placement: end of chapter practice; group: Application Problems)
+♦ The earliest known Egyptian artifacts made from tin metal date back to approximately 1400 BC. If the smelting process for SnO_2 occurs via the reaction sequence
+
+SnO_2(s) + 2C(s) → Sn(s) + 2CO(g)
+
+SnO_2(s) + 2CO(g) → Sn(s) + 2CO_2(g)
+
+what is ΔH_rxn for the conversion of SnO_2 to Sn (s, white) by this smelting process? How much heat was released or required if 28 g of Sn metal was produced from its ore, assuming complete reaction?
+--- Exercise 7 (placement: end of chapter practice; group: Application Problems)
+♦ An average American consumes approximately 10^6 kJ of energy per day. The average life expectancy of an American is 77.9 years.
+
+(a) How much coal would need to be burned to provide enough energy to meet a person’s energy demands if the efficiency of energy production from coal is 38%?
+(b) If the coal contains 0.6% by mass FeS_2, how many kilograms of sulfuric acid are produced during the time in part (a)?
+--- Exercise 8 (placement: end of chapter practice; group: Application Problems)
+Several theories propose that life on Earth evolved in the absence of oxygen. One theory is that primitive organisms used fermentation processes, in which sugars are decomposed in an oxygen-free environment, to obtain energy. Many kinds of fermentation processes are possible, including the conversion of glucose to lactic acid (a), to CO_2 and ethanol (b), and to ethanol and acetic acid (c):
+
+(a) C_6H_12O_6(s) → 2C_3H_6O_3(s)
+(b) C_6H_12O_6(s) → 2C_2H_5OH(l) + 2CO_2(g)
+(c) C_6H_12O_6(s) + H_2O(l) → C_2H_5OH(l) + CH_3CO_2H(l) + 2H_2(g) + 2CO_2(g)
+
+Reaction (a) occurs in rapidly exercising muscle cells, reaction (b) occurs in yeast, and reaction (c) occurs in intestinal bacteria. Using Chapter 25 "Appendix A: Standard Thermodynamic Quantities for Chemical Substances at 25°C", calculate which reaction gives the greatest energy yield (most negative Δ H_rxn^ο ) per mole of glucose.

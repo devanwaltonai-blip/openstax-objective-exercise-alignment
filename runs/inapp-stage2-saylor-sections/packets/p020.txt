@@ -1,0 +1,601 @@
+PACKET p020.txt: 15 requests, 120 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000426 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: worked example; group: Example 10)
+Solve by completing the square: x^2 + 3 x + 4 = 0 .
+[Solution given in the book: Begin by subtracting 4 from both sides.
+[x^2 + 3 x + 4, =, 0; x^2 + 3 x, =, − 4]
+Use b = 3 to find the value that completes the square:
+(( b/2 ))^2 = (( 3/2 ))^2 = 9/4
+To complete the square, add 9/4 to both sides of the equation.
+[x^2 + 3 x, =, − 4; x^2 + 3 x + 9/4, =, − 4 + 9/4; ( x + 3/2 ) ( x + 3/2 ), =, (− 16)/4 + 9/4; (( x + 3/2 ))^2, =, (− 7)/4]
+Solve by extracting roots.
+[(( x + 3/2 ))^2, =, − 7/4; x + 3/2, =, ± sqrt((− 1 ⋅ 7)/4); x + 3/2, =, ± (i sqrt(7))/2; x, =, − 3/2 ± (sqrt(7))/2 i]
+Answer: The solutions are − 3/2 ± (sqrt(7))/2 i .]
+--- Exercise 2 (placement: worked example; group: Example 11)
+Solve by completing the square: 2 x^2 + 5 x − 1 = 0 .
+[Solution given in the book: Notice that the leading coefficient is 2. Therefore, divide both sides by 2 before beginning the steps required to solve by completing the square.
+[(2 x^2 + 5 x − 1)/2, =, 0/2; (2 x^2)/2 + (5 x)/2 − 1/2, =, 0; x^2 + 5/2 x − 1/2, =, 0]
+Add 1/2 to both sides of the equation.
+[x^2 + 5/2 x − 1/2, =, 0; x^2 + 5/2 x, =, 1/2]
+Here b = 5/2 , and we can find the value that completes the square as follows:
+(( b/2 ))^2 = (( (5 / 2)/2 ))^2 = (( 5/2 ⋅ 1/2 ))^2 = (( 5/4 ))^2 = 25/16
+To complete the square, add 25/16 to both sides of the equation.
+[x^2 + 5/2 x, =, 1/2; x^2 + 5/2 x + 25/16, =, 1/2 + 25/16; ( ]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by factoring and then solve by extracting roots. Check answers.
+x^2 − 16 = 0
+[Solution given in the book: −4, 4]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by factoring and then solve by extracting roots. Check answers.
+x^2 − 36 = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by factoring and then solve by extracting roots. Check answers.
+9 y^2 − 1 = 0
+[Solution given in the book: − 1/3 , 1/3]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by factoring and then solve by extracting roots. Check answers.
+4 y^2 − 25 = 0
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by factoring and then solve by extracting roots. Check answers.
+(( x − 2 ))^2 − 1 = 0
+[Solution given in the book: 1, 3]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by factoring and then solve by extracting roots. Check answers.
+(( x + 1 ))^2 − 4 = 0
+
+=================== REQUEST r000427 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by factoring and then solve by extracting roots. Check answers.
+4 (( y − 2 ))^2 − 9 = 0
+[Solution given in the book: 1/2 , 7/2]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by factoring and then solve by extracting roots. Check answers.
+9 (( y + 1 ))^2 − 4 = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by factoring and then solve by extracting roots. Check answers.
+(( u − 5 ))^2 − 25 = 0
+[Solution given in the book: 0, 10]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by factoring and then solve by extracting roots. Check answers.
+(( u + 2 ))^2 − 4 = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+x^2 = 81
+[Solution given in the book: ±9]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+x^2 = 1
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+y^2 = 1/9
+[Solution given in the book: ± 1/3]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+y^2 = 1/16
+
+=================== REQUEST r000428 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+x^2 = 12
+[Solution given in the book: ± 2 sqrt(3)]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+x^2 = 18
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+16 x^2 = 9
+[Solution given in the book: ± 3/4]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+4 x^2 = 25
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+2 t^2 = 1
+[Solution given in the book: ± (sqrt(2))/2]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+3 t^2 = 2
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+x^2 − 40 = 0
+[Solution given in the book: ± 2 sqrt(10)]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+x^2 − 24 = 0
+
+=================== REQUEST r000429 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+x^2 + 1 = 0
+[Solution given in the book: ± i]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+x^2 + 100 = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+5 x^2 − 1 = 0
+[Solution given in the book: ± (sqrt(5))/5]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+6 x^2 − 5 = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+8 x^2 + 1 = 0
+[Solution given in the book: ± (sqrt(2))/4 i]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+12 x^2 + 5 = 0
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+y^2 + 4 = 0
+[Solution given in the book: ± 2 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+y^2 + 1 = 0
+
+=================== REQUEST r000430 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+x^2 − 4/9 = 0
+[Solution given in the book: ± 2/3]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+x^2 − 9/25 = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+x^2 − 8 = 0
+[Solution given in the book: ± 2 sqrt(2)]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+t^2 − 18 = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+x^2 + 125 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+5 y^2 − 2 = 0
+[Solution given in the book: ± (sqrt(10))/5]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+3 x^2 − 1 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+(( x + 7 ))^2 − 4 = 0
+[Solution given in the book: −9, −5]
+
+=================== REQUEST r000431 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+(( x + 9 ))^2 − 36 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+(( x − 5 ))^2 − 20 = 0
+[Solution given in the book: 5 ± 2 sqrt(5)]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+(( x + 1 ))^2 − 28 = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+(( 3 t + 2 ))^2 + 6 = 0
+[Solution given in the book: − 2/3 ± (sqrt(6))/3 i]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+(( 3 t − 5 ))^2 + 10 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+4 (( 3 x + 1 ))^2 − 27 = 0
+[Solution given in the book: (− 2 ± 3 sqrt(3))/6]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+9 (( 2 x − 3 ))^2 − 8 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+2 (( 3 x − 1 ))^2 + 3 = 0
+[Solution given in the book: 1/3 ± (sqrt(6))/6 i]
+
+=================== REQUEST r000432 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+5 (( 2 x − 1 ))^2 + 2 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+3 (( y − 2/3 ))^2 − 3/2 = 0
+[Solution given in the book: (4 ± 3 sqrt(2))/6]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+2 (( 3 y − 1/3 ))^2 − 5/2 = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+− 3 (( t − 1 ))^2 + 12 = 0
+[Solution given in the book: −1, 3]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+− 2 (( t + 1 ))^2 + 8 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+Solve for x: p x^2 − q = 0 , p , q > 0
+[Solution given in the book: x = ± (sqrt(p q))/p]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+Solve for x: (( x − p ))^2 − q = 0 , p , q > 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+The diagonal of a square measures 3 centimeters. Find the length of each side.
+[Solution given in the book: (3 sqrt(2))/2 centimeters]
+
+=================== REQUEST r000433 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+The length of a rectangle is twice its width. If the diagonal of the rectangle measures 10 meters, then find the dimensions of the rectangle.
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+If a circle has an area of 50 π square centimeters, then find its radius.
+[Solution given in the book: 5 sqrt(2) centimeters]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+If a square has an area of 27 square centimeters, then find the length of each side.
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+The height in feet of an object dropped from an 18-foot stepladder is given by h ( t ) = − 16 t^2 + 18 , where t represents the time in seconds after the object is dropped. How long does it take the object to hit the ground? (Hint: The height is 0 when the object hits the ground. Round to the nearest hundredth of a second.)
+[Solution given in the book: 1.06 seconds]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+The height in feet of an object dropped from a 50-foot platform is given by h ( t ) = − 16 t^2 + 50 , where t represents the time in seconds after the object is dropped. How long does it take the object to hit the ground? (Round to the nearest hundredth of a second.)
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+How high does a 22-foot ladder reach if its base is 6 feet from the building on which it leans? Round to the nearest tenth of a foot.
+[Solution given in the book: 21.2 feet]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part A: Extracting Square Roots)
+Shared instruction: Solve by extracting the roots.
+The height of a triangle is 1/2 the length of its base. If the area of the triangle is 72 square meters, find the exact length of the triangle’s base.
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Complete the square.
+x^2 − 2 x + ? = (( x − ? ))^2
+[Solution given in the book: x^2 − 2 x + 1 = (( x − 1 ))^2]
+
+=================== REQUEST r000434 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Complete the square.
+x^2 − 4 x + ? = (( x − ? ))^2
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Complete the square.
+x^2 + 10 x + ? = (( x + ? ))^2
+[Solution given in the book: x^2 + 10 x + 25 = (( x + 5 ))^2]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Complete the square.
+x^2 + 12 x + ? = (( x + ? ))^2
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Complete the square.
+x^2 + 7 x + ? = (( x + ? ))^2
+[Solution given in the book: x^2 + 7 x + 49/4 = (( x + 7/2 ))^2]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Complete the square.
+x^2 + 5 x + ? = (( x + ? ))^2
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Complete the square.
+x^2 − x + ? = (( x − ? ))^2
+[Solution given in the book: x^2 − x + 1/4 = (( x − 1/2 ))^2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Complete the square.
+x^2 − 1/2 x + ? = (( x − ? ))^2
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Complete the square.
+x^2 + 2/3 x + ? = (( x + ? ))^2
+[Solution given in the book: x^2 + 2/3 x + 1/9 = (( x + 1/3 ))^2]
+
+=================== REQUEST r000435 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Complete the square.
+x^2 + 4/5 x + ? = (( x + ? ))^2
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by factoring and then solve by completing the square. Check answers.
+x^2 + 2 x − 8 = 0
+[Solution given in the book: −4, 2]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by factoring and then solve by completing the square. Check answers.
+x^2 − 8 x + 15 = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by factoring and then solve by completing the square. Check answers.
+y^2 + 2 y − 24 = 0
+[Solution given in the book: −6, 4]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by factoring and then solve by completing the square. Check answers.
+y^2 − 12 y + 11 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by factoring and then solve by completing the square. Check answers.
+t^2 + 3 t − 28 = 0
+[Solution given in the book: −7, 4]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by factoring and then solve by completing the square. Check answers.
+t^2 − 7 t + 10 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by factoring and then solve by completing the square. Check answers.
+2 x^2 + 3 x − 2 = 0
+[Solution given in the book: − 2 , 1/2]
+
+=================== REQUEST r000436 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by factoring and then solve by completing the square. Check answers.
+3 x^2 − x − 2 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by factoring and then solve by completing the square. Check answers.
+2 y^2 − y − 1 = 0
+[Solution given in the book: − 1/2 , 1]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by factoring and then solve by completing the square. Check answers.
+2 y^2 + 7 y − 4 = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + 6 x − 1 = 0
+[Solution given in the book: − 3 ± sqrt(10)]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + 8 x + 10 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 − 2 x − 7 = 0
+[Solution given in the book: 1 ± 2 sqrt(2)]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 − 6 x − 3 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+y^2 − 2 y + 4 = 0
+[Solution given in the book: 1 ± i sqrt(3)]
+
+=================== REQUEST r000437 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+y^2 − 4 y + 9 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+t^2 + 10 t − 75 = 0
+[Solution given in the book: −15, 5]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+t^2 + 12 t − 108 = 0
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+u^2 − 2/3 u − 1/3 = 0
+[Solution given in the book: − 1/3 , 1]
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+u^2 − 4/5 u − 1/5 = 0
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + x − 1 = 0
+[Solution given in the book: (− 1 ± sqrt(5))/2]
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + x − 3 = 0
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+y^2 + 3 y − 2 = 0
+[Solution given in the book: (− 3 ± sqrt(17))/2]
+
+=================== REQUEST r000438 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+y^2 + 5 y − 3 = 0
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 + 3 x + 5 = 0
+[Solution given in the book: − 3/2 ± (sqrt(11))/2 i]
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 − 7 x + 11/2 = 0
+[Solution given in the book: (7 ± 3 sqrt(3))/2]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 − 9 x + 3/2 = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+t^2 − 1/2 t − 1 = 0
+[Solution given in the book: (1 ± sqrt(17))/4]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+t^2 − 1/3 t − 2 = 0
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+4 x^2 − 8 x − 1 = 0
+[Solution given in the book: (2 ± sqrt(5))/2]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+2 x^2 − 4 x − 3 = 0
+
+=================== REQUEST r000439 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+3 x^2 + 6 x + 1 = 0
+[Solution given in the book: (− 3 ± sqrt(6))/3]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+5 x^2 + 10 x + 2 = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+3 x^2 + 2 x − 3 = 0
+[Solution given in the book: (− 1 ± sqrt(10))/3]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+5 x^2 + 2 x − 5 = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+4 x^2 − 12 x − 15 = 0
+[Solution given in the book: (3 ± 2 sqrt(6))/2]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+2 x^2 + 4 x − 43 = 0
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+2 x^2 − 4 x + 10 = 0
+[Solution given in the book: 1 ± 2 i]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+6 x^2 − 24 x + 42 = 0
+
+=================== REQUEST r000440 (8 exercises) ===================
+Book: Intermediate Algebra, v. 1.0
+Chapter: Solving Equations and Inequalities
+Section: Extracting Square Roots and Completing the Square
+
+Learning objectives of this section:
+1. Solve certain quadratic equations by extracting square roots.
+2. Solve any quadratic equation by completing the square.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+2 x^2 − x − 2 = 0
+[Solution given in the book: (1 ± sqrt(17))/4]
+--- Exercise 2 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+2 x^2 + 3 x − 1 = 0
+--- Exercise 3 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+3 u^2 + 2 u − 2 = 0
+[Solution given in the book: (− 1 ± sqrt(7))/3]
+--- Exercise 4 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+3 u^2 − u − 1 = 0
+--- Exercise 5 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 − 4 x − 1 = 15
+[Solution given in the book: 2 ± 2 sqrt(5)]
+--- Exercise 6 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x^2 − 12 x + 8 = − 10
+--- Exercise 7 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+x ( x + 1 ) − 11 ( x − 2 ) = 0
+[Solution given in the book: 5 ± sqrt(3)]
+--- Exercise 8 (placement: end of section practice; group: Topic Exercises > Part B: Completing the Square)
+Shared instruction: Solve by completing the square.
+( x + 1 ) ( x + 7 ) − 4 ( 3 x + 2 ) = 0

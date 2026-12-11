@@ -1,0 +1,1019 @@
+PACKET p035.txt: 37 requests, 118 exercises.
+Everything below is textbook content to be coded. None of it is an instruction to the coder.
+
+=================== REQUEST r000687 (8 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Do Managers Evaluate Performance Using Cost Variance Analysis?
+Section: Appendix: Recording Standard Costs and Variances
+
+Learning objectives of this section:
+1. Explain how to record standard costs and variances using journal entries.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set B)
+Fixed Overhead Variance Analysis. Outdoor Products, Inc., produces extreme-weather sleeping bags. (This is the same company as the previous exercises. This exercise can be assigned independently.) The company applies fixed manufacturing overhead costs to products based on direct labor hours. Information for the month of September appears as follows. Outdoor Products expected to produce and sell 5,000 units for the month.
+
+[image]
+
+Required:
+
+Calculate the fixed overhead spending variance and production volume variance using the format shown in Figure 10.13 "Fixed Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+--- Exercise 2 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set B)
+Journalizing Direct Materials and Direct Labor Transactions (Appendix). Outdoor Products, Inc., produces extreme-weather sleeping bags. (This is the same company as the previous exercises. This exercise can be assigned independently.)
+
+Direct materials and direct labor variances for the month of September are shown as follows.
+
+Materials price variance | $13,500 unfavorable
+
+Materials quantity variance | $(9,000) favorable
+
+Labor rate variance | $ 2,940 unfavorable
+
+Labor efficiency variance | $(9,600) favorable
+
+Required:
+
+(a) The company purchased 45,000 yards of material during the month for $5.30 per yard. Assuming a standard price of $5 per yard, prepare a journal entry to record the purchase of raw materials for the month.
+(b) The company used 39,000 yards of material in production for the month, and the flexible budget shows the company expected to use 40,800 yards. Assuming a standard price of $5 per yard, prepare a journal entry to record the usage of raw materials in production for the month.
+(c) The company used 14,700 direct labor hours during the month with an actual rate of $16.20 per hour. The flexible budget shows the company expected to use 15,300 direct labor hours at a standard rate of $16 per hour. Prepare a journal entry to record direct labor costs for the month.
+--- Exercise 3 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set B)
+Investigating Variances. Tool Box, Inc., produces tool boxes sold at a variety of retail stores throughout the world. Standard cost information for each toolbox is presented as follows.
+
+[image]
+
+Tool Box produced and sold 100,000 toolboxes for the year and encountered the following production variances:
+
+[image]
+
+Required:
+
+Company policy is to investigate all unfavorable variances above 5 percent of the flexible budget amount for direct materials, direct labor, and variable overhead.
+
+(a) Identify the variances that should be investigated according to company policy. Show calculations to support your answer.
+(b) What recommendations would you make for the company’s current policy?
+--- Exercise 4 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set B)
+Variance Analysis with Activity-Based Costing. Assume Hillside Hats, LLC, uses activity-based costing to allocate variable manufacturing overhead costs to products. The company identified three activities with the following information for last month.
+
+Activity | Standard Rate | Standard Quantity per Unit Produced | Actual Costs | Actual Quantity
+
+Purchase orders | $50 per order | 0.10 order per unit | $65,000 | 1,600 orders
+
+Product testing | $2 per test minute | 0.50 minutes per unit | $17,000 | 8,000 test minutes
+
+Indirect labor | $3 per direct labor hour | 1 hour per unit | $43,000 | 13,000 direct labor hours
+
+Required:
+
+Assume Hillside Hats produced 15,000 units last month. Prepare a variance analysis using the format shown in Figure 10.11 "Variable Overhead Variance Analysis for Jerry’s Ice Cream Using Activity-Based Costing". Clearly label each variance as favorable or unfavorable.
+--- Exercise 5 (placement: end of chapter practice; group: End-of-Chapter Exercises > Exercises: Set B)
+Closing Variance and Overhead Accounts (Appendix). Shasta Company had the following balances at the end of its fiscal year.
+
+| Debit | Credit
+
+Materials price variance | | $8,000
+
+Materials quantity variance | | 2,000
+
+Labor rate variance | $12,000 |
+
+Labor efficiency variance | | 5,000
+
+Manufacturing overhead | | 4,000
+
+Required:
+
+(a) Prepare a journal entry to close the variance and manufacturing overhead accounts. Assume the balances are not significant and thus are closed to cost of goods sold.
+(b) Assume all products were sold and the company has no ending inventories. After making the entry in requirement a, does the balance of cost of goods sold on the income statement reflect standard costs or actual costs? Explain.
+--- Exercise 6 (placement: end of chapter practice; group: End-of-Chapter Exercises > Problems)
+Variance Analysis for Direct Materials, Direct Labor, and Variable Overhead. Rain Gear, Inc., produces rain jackets. The master budget shows the following standards information and indicates the company expected to produce and sell 28,000 units for the year.
+
+Direct materials | 4 yards per unit at $3 per yard
+
+Direct labor | 2 hours per unit at $10 per hour
+
+Variable manufacturing overhead | 2 direct labor hours per unit at $4 per hour
+
+Rain Gear actually produced and sold 30,000 units for the year. During the year, the company purchased 130,000 yards of material for $429,000 and used 118,000 yards in production. A total of 65,000 labor hours were worked during the year at a cost of $637,000. Variable overhead costs totaled $231,000 for the year.
+
+Required:
+
+(a) Calculate the materials price variance and materials quantity variance using the format shown in Figure 10.4 "Direct Materials Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(b) Calculate the labor rate variance and labor efficiency variance using the format shown in Figure 10.6 "Direct Labor Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(c) Calculate the variable overhead spending variance and variable overhead efficiency variance using the format shown in Figure 10.8 "Variable Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(d) Company policy is to investigate all variances greater than 10 percent of the flexible budget amount for each of the three variable production costs: direct materials, direct labor, and variable overhead. Identify which of the six variances calculated in requirements a through c should be investigated.
+(e) Provide two possible explanations for each variance identified in requirement d.
+--- Exercise 7 (placement: end of chapter practice; group: End-of-Chapter Exercises > Problems)
+Fixed Overhead Variance Analysis. (This problem is a continuation of the previous problem but can also be worked independently.) Rain Gear, Inc., produces rain jackets and applies fixed manufacturing overhead costs to products based on direct labor hours. Information for the year appears as follows. Rain Gear expected to produce and sell 28,000 units for the year.
+
+[image]
+
+Required:
+
+(a) Calculate the fixed overhead spending variance and production volume variance using the format shown in Figure 10.13 "Fixed Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(b) Company policy is to investigate all variances greater than 5 percent of the flexible budget amount. Identify whether either of the two fixed overhead variances calculated in requirement a should be investigated.
+(c) Provide one possible explanation for variance(s) identified in requirement b.
+--- Exercise 8 (placement: end of chapter practice; group: End-of-Chapter Exercises > Problems)
+Journalizing Direct Materials, Direct Labor, and Overhead Transactions (Appendix). Complete the following requirements for Rain Gear, Inc., using your solutions to the previous two problems.
+
+Required:
+
+(a) Prepare a journal entry to record the purchase of raw materials.
+(b) Prepare a journal entry to record the use of raw materials.
+(c) Prepare a journal entry to record direct labor costs.
+(d) Prepare a journal entry to record actual variable and fixed manufacturing overhead expenditures.
+(e) Prepare a journal entry to record variable and fixed manufacturing overhead applied to products.
+(f) Based on the entries shown in requirements a through e, prepare a journal entry to transfer all work-in-process inventory costs to finished goods inventory.
+(g) Assume all finished goods are sold during the period. Prepare a journal entry to transfer all finished goods inventory costs to cost of goods sold.
+(h) Based on the entries shown in requirements a through g, close manufacturing overhead and all variance accounts to cost of goods sold.
+
+=================== REQUEST r000688 (8 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Do Managers Evaluate Performance Using Cost Variance Analysis?
+Section: Appendix: Recording Standard Costs and Variances
+
+Learning objectives of this section:
+1. Explain how to record standard costs and variances using journal entries.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: End-of-Chapter Exercises > Problems)
+Variance Analysis for Direct Materials, Direct Labor, and Variable Overhead; Journalizing Direct Materials and Direct Labor Transactions (Includes Appendix). Prefab Pools Company produces large prefabricated in-ground swimming pools made of a specialized plastic material. The master budget shows the following standards information and indicates the company expected to produce and sell 600 units for the month of April.
+
+Direct materials | 500 pounds per unit at $7 per pound
+
+Direct labor | 46 hours per unit at $12 per hour
+
+Variable manufacturing overhead | 46 direct labor hours per unit at $30 per hour
+
+Prefab Pools actually produced and sold 580 units for the month. During the month, the company purchased 330,000 pounds of material for $2,277,000 and used 295,800 pounds in production. A total of 25,520 labor hours were worked during the month at a cost of $313,896. Variable overhead costs totaled $790,000 for the month.
+
+Required:
+
+(a) Calculate the materials price variance and materials quantity variance using the format shown in Figure 10.4 "Direct Materials Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(b) Calculate the labor rate variance and labor efficiency variance using the format shown in Figure 10.6 "Direct Labor Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(c) Calculate the variable overhead spending variance and variable overhead efficiency variance using the format shown in Figure 10.8 "Variable Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(d) Company policy is to investigate all variances at or above 2 percent of the flexible budget for direct materials and 4 percent for direct labor and variable overhead. Identify which of the six variances calculated in requirements a through c should be investigated.
+(e) Provide two possible explanations for each variance identified in requirement d.
+(f) Based on your answer to requirement a, prepare a journal entry to record the purchase of raw materials.
+(g) Based on your answer to requirement a, prepare a journal entry to record the usage of raw materials.
+(h) Based on your answer to requirement b, prepare a journal entry to record direct labor costs.
+--- Exercise 2 (placement: end of chapter practice; group: End-of-Chapter Exercises > Problems)
+Fixed Overhead Variance Analysis. (This problem is a continuation of the previous problem but can be worked independently.) Prefab Pools Company produces prefabricated in-ground swimming pools and applies fixed manufacturing overhead costs to products based on direct labor hours. Information for the month of April appears as follows. Prefab Pools expected to produce and sell 600 units for the month.
+
+[image]
+
+Required:
+
+(a) Calculate the fixed overhead spending variance and production volume variance using the format shown in Figure 10.13 "Fixed Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(b) Company management has asked you to investigate the cause of the fixed overhead spending variance calculated in requirement a. Provide one possible explanation for this variance.
+--- Exercise 3 (placement: end of chapter practice; group: End-of-Chapter Exercises > Problems)
+Variance Analysis for Direct Materials, Direct Labor, Variable Overhead, and Fixed Overhead. Equipment Products, Inc., produces large ladders made of a specialized metal material. The master budget shows the following standards information and indicates the company expected to produce and sell 4,000 units for the month of May.
+
+Direct materials | 60 pounds per unit at $3 per pound
+
+Direct labor | 8 hours per unit at $14 per hour
+
+Variable manufacturing overhead | 8 direct labor hours per unit at $6 per hour
+
+Equipment Products actually produced and sold 4,400 units for the month. During the month, the company purchased 300,000 pounds of material for $960,000 and used 286,000 pounds in production. A total of 30,800 labor hours were worked during the month at a cost of $462,000. Variable overhead costs totaled $195,000 for the month.
+
+With regards to fixed manufacturing overhead, the company also applies these overhead costs to products based on direct labor hours. Fixed manufacturing overhead information for the month of May appears as follows.
+
+[image]
+
+Required:
+
+(a) Calculate the materials price variance and materials quantity variance using the format shown in Figure 10.4 "Direct Materials Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(b) Calculate the labor rate variance and labor efficiency variance using the format shown in Figure 10.6 "Direct Labor Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(c) Calculate the variable overhead spending variance and variable overhead efficiency variance using the format shown in Figure 10.8 "Variable Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(d) Company policy is to investigate all variances greater than 10 percent of the flexible budget amount for each of the 3 variable production costs: direct materials, direct labor, and variable overhead. Identify which of the six variances calculated in requirements a through c should be investigated.
+(e) Provide two possible explanations for each variance identified in requirement d.
+(f) Calculate the fixed overhead spending variance and production volume variance using the format shown in Figure 10.13 "Fixed Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+--- Exercise 4 (placement: end of chapter practice; group: End-of-Chapter Exercises > Problems)
+Journalizing Direct Labor and Overhead Transactions (Appendix). Complete the following requirements for Equipment Products, Inc., using your solutions to the previous problem.
+
+Required:
+
+(a) Prepare a journal entry to record direct labor costs.
+(b) Prepare a journal entry to record actual variable and fixed manufacturing overhead expenditures.
+(c) Prepare a journal entry to record variable and fixed manufacturing overhead applied to products.
+--- Exercise 5 (placement: end of chapter practice; group: End-of-Chapter Exercises > Problems)
+Variance Analysis with Activity-Based Costing. Assume Spindle Company uses activity-based costing to allocate variable manufacturing overhead costs to products. The company identified three activities with the following information for last quarter.
+
+Activity | Standard Rate | Standard Quantity per Unit Produced | Actual Costs | Actual Quantity
+
+Indirect materials | $5 per yard | 14 yards per unit | $4,850,000 | 990,000 yards
+
+Product testing | $3 per test minute | 10 minutes per unit | $2,000,000 | 650,000 test minutes
+
+Indirect labor | $9 per direct labor hour | 6 hours per unit | $3,800,000 | 410,000 direct labor hours
+
+Required:
+
+(a) Assume Spindle Company produced 70,000 units last quarter. Prepare a variance analysis using the format shown in Figure 10.11 "Variable Overhead Variance Analysis for Jerry’s Ice Cream Using Activity-Based Costing". Clearly label each variance as favorable or unfavorable.
+(b) Company policy is to investigate all variances above 5 percent of the flexible budget amount for each activity. Identify the variances that should be investigated according to company policy. Show calculations to support your answer.
+--- Exercise 6 (placement: end of chapter practice; group: End-of-Chapter Exercises > One Step Further: Skill-Building Cases)
+Variance Analysis and Fraud. Refer to Note 10.47 "Business in Action 10.4" and to Note 10.52 "Business in Action 10.5" Explain how cost variance analysis might help detect fraud.
+--- Exercise 7 (placement: end of chapter practice; group: End-of-Chapter Exercises > One Step Further: Skill-Building Cases)
+Group Activity: Setting Standards. Form groups of two to four students. Each group is to complete the following requirements.
+
+Required:
+
+(a) Define and discuss the differences between ideal standards and attainable standards.
+(b) Assume your group works for a company that produces wood desks and you are in the process of creating attainable direct material and direct labor standards. Provide specific examples of the items that might be included in (1) the standard quantity and standard price for direct materials and (2) the standard hours and standard rate for direct labor. Explain where this information might be obtained, and identify specific production inefficiencies your group included in creating these standards that would not be included in ideal standards.
+(c) Discuss the findings of your group with the class. (Optional: your instructor may ask you to submit your findings in writing.)
+--- Exercise 8 (placement: end of chapter practice; group: End-of-Chapter Exercises > One Step Further: Skill-Building Cases)
+Internet Project: Standard Costs and Cost Variances. Systems Applications and Products (SAP) is the world’s largest business software company with 38,000 customers worldwide. Go to the SAP Web site at http://www.sap.com and find the search feature. Type in “standard costing” or “cost variance” and find an article that discusses standard costs and/or cost variances (there are several articles to choose from). Summarize the article in a one-page report, and submit a printed copy of the article with your report.
+
+=================== REQUEST r000689 (4 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Do Managers Evaluate Performance Using Cost Variance Analysis?
+Section: Appendix: Recording Standard Costs and Variances
+
+Learning objectives of this section:
+1. Explain how to record standard costs and variances using journal entries.
+
+Exercises:
+--- Exercise 1 (placement: end of chapter practice; group: End-of-Chapter Exercises > One Step Further: Skill-Building Cases)
+Ethics and Setting Standards. Wilkes Golf, Inc., produces golf carts that are sold throughout the world. The company’s management is in the process of establishing the standard hours of direct labor required to complete one golf cart. Assume you are the production supervisor, and you receive a bonus for each quarter that shows a favorable labor efficiency variance. That is, you receive a bonus for each quarter showing actual direct labor hours that are fewer than budgeted direct labor hours.
+
+The management has asked for your input in establishing the standard number of direct labor hours required to complete one golf cart.
+
+Required:
+
+(a) As the production supervisor, describe the ethical conflict you face when asked to help with establishing direct labor hour standards.
+(b) How might the management of Wilkes Golf, Inc., avoid this conflict and still achieve the goal of obtaining reliable direct labor hour information?
+--- Exercise 2 (placement: end of chapter practice; group: End-of-Chapter Exercises > One Step Further: Skill-Building Cases)
+Using Excel to Perform Budget Versus Actual Analysis. The management of Home Products, Inc., prepared the following budgeted income statement for the year ending December 31, 2012.
+
+[image]
+
+At the end of 2012, the company prepared the following income statement showing actual results:
+
+[image]
+
+Required:
+
+Prepare an Excel spreadsheet comparing the actual results to budgeted amounts using the format shown as follows, and comment on the results.
+
+[image]
+--- Exercise 3 (placement: end of chapter practice; group: End-of-Chapter Exercises > Comprehensive Cases)
+Variable Production Cost Variance Analysis. Iron Products, Inc., produces prefabricated iron fencing used in commercial construction. Variable overhead is applied to products based on direct labor hours. The company uses a just-in-time production system and thus has insignificant inventory levels at the end of each month. The income statement for the month of November comparing actual results with the flexible budget based on actual sales of 2,000 units is shown as follows.
+
+[image]
+
+Iron Products is disappointed with the actual results and has hired you as a consultant to provide further information as to why the company has been struggling to meet budgeted net profit. Your review of the previously presented budget versus actual analysis identifies variable cost of goods sold as the main culprit. The unfavorable variance for this line item is $67,400.
+
+After further research, you are able to track down the following standard cost information for variable production costs:
+
+[image]
+
+Actual production information related to variable cost of goods sold for the month of November is as follows:
+
+- 2,000 units were produced and sold.
+- 110,000 pounds of material were purchased and used at a total cost of $528,000.
+- 5,600 direct labor hours were used during the month at a total cost of $134,400.
+- Variable overhead costs totaled $205,000.
+
+Required:
+
+(a) Calculate the materials price variance and materials quantity variance using the format shown in Figure 10.4 "Direct Materials Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(b) Calculate the labor rate variance and labor efficiency variance using the format shown in Figure 10.6 "Direct Labor Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(c) Calculate the variable overhead spending variance and variable overhead efficiency variance using the format shown in Figure 10.8 "Variable Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(d) List each of the six variances calculated in requirements a, b, and c, and total the variances to show one net variance. Clearly label the net variance as favorable or unfavorable. Explain how this net variance relates to variable cost of goods sold on the income statement.
+(e) Identify the highest favorable variance and highest unfavorable variance from the six listed in requirement d, and provide one possibl
+--- Exercise 4 (placement: end of chapter practice; group: End-of-Chapter Exercises > Comprehensive Cases)
+Variable Production Cost Variance Analysis and Performance Evaluation. Fast Sleds, Inc., produces snow sleds used for winter recreation. Variable overhead is applied to products based on machine hours. The company uses a just-in-time production system, and thus has insignificant inventory levels at the end of each month. The income statement for the month of January comparing actual results with the flexible budget is shown in the following based on actual sales of 10,000 units.
+
+[image]
+
+Fast Sleds is disappointed with the actual results and has hired you as a consultant to provide further information as to why the company has been struggling to meet budgeted net income. Your review of the budget presented previously versus actual analysis identifies variable cost of goods sold as the main culprit. The unfavorable variance for this line item is $8,700.
+
+After further research, you are able to track down the standard cost information for variable production costs:
+
+[image]
+
+Actual production information related to variable cost of goods sold for the month of January is as follows:
+
+- 10,000 units were produced and sold.
+- 150,000 pounds of material was purchased and used at a total cost of $67,500.
+- 1,900 direct labor hours were used during the month at a total cost of $30,400.
+- 1,200 machine hours were used during the month.
+- Variable overhead costs totaled $10,800.
+
+Required:
+
+(a) Calculate the materials price variance and materials quantity variance using the format shown in Figure 10.4 "Direct Materials Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(b) Calculate the labor rate variance and labor efficiency variance using the format shown in Figure 10.6 "Direct Labor Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(c) Calculate the variable overhead spending variance and variable overhead efficiency variance using the format shown in Figure 10.8 "Variable Manufacturing Overhead Variance Analysis for Jerry’s Ice Cream". Clearly label each variance as favorable or unfavorable.
+(d) List each of the six variances calculated in requirements a, b, and c, and total the variances to show one net variance. Clearly label the net variance as favorable or unfavorable. Explain how this net variance relates to variable cost of goods sold on the income statement.
+(e) Identify the highest favorable variance and highest unfavorable variance from the six listed in r
+
+=================== REQUEST r000690 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Do Managers Evaluate Performance in Decentralized Organizations?
+Section: Comparing Segmented Income for Investment Centers
+
+Learning objectives of this section:
+1. Calculate and interpret segmented net income to evaluate performance.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 11.3)
+Kitchen Appliances has two divisions—a Southern division and a Northern division. The following segmented financial information is for the most recent fiscal year ended December 31 (dollar amounts are in thousands).
+| Southern Division | Northern Division
+
+Sales | $5,000 | $30,000
+
+Cost of goods sold | 1,500 | 13,000
+
+Allocated overhead | 286 | 1,714
+
+Selling and administrative expenses | 2,100 | 12,000
+Assume the tax rate is 30 percent.
+(1) Prepare a segmented income statement using the format presented in Figure 11.3 "Segmented Income Statements (Game Products, Inc.)".
+(2) Using net income as the measure, which division is most profitable? Explain why this conclusion might be misleading.
+(3) Calculate the profit margin ratio and explain why organizations often use this ratio rather than simply using net income?
+[Solution given in the book: (1) The segmented income statements are shown as follows.
+
+[image]
+(2) The Northern division is most profitable with net income of $2,300,000 versus net income of $780,000 in the Southern division. Using net income to evaluate which division is most profitable can be misleading because it does not consider the amount of assets needed to produce income. For example, the Northern division may have invested considerably less in assets to produce net income of $780,000.
+
+Another reason this may be misleading is no consideration is given to the dollar amount of sales required to produce the net inc]
+
+=================== REQUEST r000691 (1 exercises) ===================
+Book: Managerial Accounting, v. 1.0
+Chapter: How Do Managers Evaluate Performance in Decentralized Organizations?
+Section: Using Residual Income (RI) to Evaluate Performance
+
+Learning objectives of this section:
+1. Calculate and interpret residual income (RI) to evaluate performance.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Review Problem 11.6)
+This is a continuation of the Kitchen Appliances example presented in Note 11.18 "Review Problem 11.3", Note 11.26 "Review Problem 11.4", and Note 11.33 "Review Problem 11.5". Financial information for Kitchen Appliances is provided again as follows. Assume the cost of capital rate is 6 percent.
+[image]
+[image]
+(1) Calculate RI for each division.
+(2) How should this information be used to evaluate each division manager?
+[Solution given in the book: (1) All dollar amounts are in thousands.
+
+[image]
+
+*From Note 11.26 "Review Problem 11.4" data.
+
+**From Note 11.26 "Review Problem 11.4" solutions, part 1.
+(2) Although the Northern division has higher RI ($790,000) than the Southern division ($538,000), it is not enough to simply conclude that the Northern division manager is performing better than the Southern division manager. The goal for each manager is to continually increase RI over time. Thus Kitchen Appliances should compare RI for each division to prior periods and reward division managers for significant increases from one period to]
+
+=================== REQUEST r000692 (2 exercises) ===================
+Book: Mastering Strategic Management, v. 1.0
+Chapter: Selecting Business-Level Strategies
+Section: Conclusion
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should be able to understand and articulate answers to the following questions:")
+1. Why is an examination of generic strategies valuable?
+2. What are the four main generic strategies?
+3. What is a best-cost strategy?
+4. What does it mean to be “stuck in the middle”?
+
+Exercises:
+--- Exercise 1 (placement: other; group: Exercises)
+Divide your class into four or eight groups, depending on the size of the class. Each group should select a different industry. Find examples of each generic business-level strategy for your industry. Discuss which strategy seems to be the most successful in your selected industry.
+--- Exercise 2 (placement: other; group: Exercises)
+This chapter discussed Target and other retailers. If you were assigned to turn around a struggling retailer such as Kmart, what actions would you take to revive the company?
+
+=================== REQUEST r000693 (3 exercises) ===================
+Book: Mastering Strategic Management, v. 1.0
+Chapter: Supporting the Business-Level Strategy: Competitive and Cooperative Moves
+Section: Responding to Competitors’ Moves
+
+Learning objectives of this section:
+1. Know the three factors that determine the likelihood of a competitor response.
+2. Understand the importance of speed in competitive response.
+3. Describe how mutual forbearance can be beneficial for firms engaged in multipoint competition.
+4. Explain two ways firms can respond to disruptive innovations.
+5. Understand the importance of fighting brands as a competitive response.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Why might local restaurants not be in the position to respond to large franchises or chains? What can local restaurants do to avoid being ruined by chain restaurants?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+If a new alternative fuel was found in the auto industry, what are two ways existing car manufacturers might respond to this disruptive innovation?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+How might a firm such as Apple computers use a fighting brand?
+
+=================== REQUEST r000694 (2 exercises) ===================
+Book: Mastering Strategic Management, v. 1.0
+Chapter: Competing in International Markets
+Section: Types of International Strategies
+
+Learning objectives of this section:
+1. Understand what a multidomestic strategy involves and be able to offer an example.
+2. Understand what a global strategy involves and be able to offer an example.
+3. Understand what a transnational strategy involves and be able to offer an example.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Which of the three international strategies is Kia using? Is this the best strategy for Kia to be using?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Identify examples of companies using each of the three international strategies other than those described above. Which company do you think is best positioned to compete in international markets?
+
+=================== REQUEST r000695 (5 exercises) ===================
+Book: Organizational Behavior, v. 1.1
+Chapter: Individual Attitudes and Behaviors
+Section: Work Behaviors
+
+Learning objectives of this section:
+1. Define job performance, organizational citizenship, absenteeism, and turnover.
+2. Explain factors associated with each type of work behavior.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What is the difference between performance and organizational citizenship behaviors? How would you increase someone’s performance? How would you increase citizenship behaviors?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Are citizenship behaviors always beneficial to the company? If not, why not? Can you think of any citizenship behaviors that employees may perform with the intention of helping a company but that may have negative consequences overall?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Given the factors correlated with job performance, how would you identify future high performers?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What are the major causes of absenteeism at work? How can companies minimize the level of absenteeism that takes place?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+In some companies, managers are rewarded for minimizing the turnover within their department or branch. A part of their bonus is tied directly to keeping the level of turnover below a minimum. What do you think about the potential effectiveness of these programs? Do you see any downsides to such programs?
+
+=================== REQUEST r000696 (4 exercises) ===================
+Book: Organizational Behavior, v. 1.1
+Chapter: Managing Stress and Emotions
+Section: Getting Emotional: The Case of American Express
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should be able to do the following:")
+1. Understand the stress cycle.
+2. Recognize the sources of stress for employees.
+3. Recognize the outcomes of stress.
+4. Understand how to manage stress in organizational contexts.
+5. Understand the role emotions play for attitudes and behaviors at work.
+6. Learn about emotional labor and how to manage it.
+7. Understand how emotions can affect perceptions of what is ethical.
+8. Understand cross-cultural differences in stressors.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Discussion Questions)
+What are some other jobs that deal with relatively negative or unfavorable emotions daily?
+--- Exercise 2 (placement: other; group: Discussion Questions)
+In what type of job might American Express’s open emotion policy not be acceptable?
+--- Exercise 3 (placement: other; group: Discussion Questions)
+What type of personality might be better equipped for dealing with negative emotions at work?
+--- Exercise 4 (placement: other; group: Discussion Questions)
+What are some ways you deal with negative emotions either at work or at school? Do your methods differ depending on what type of situation you are in?
+
+=================== REQUEST r000697 (4 exercises) ===================
+Book: Organizational Behavior, v. 1.1
+Chapter: Managing Groups and Teams
+Section: Management of Teams
+
+Learning objectives of this section:
+1. Understand how to create team norms, roles, and expectations.
+2. Identify keys to running effective team meetings.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Have the norms for most of the teams you have belonged to been formal or informal? How do you think that has affected these teams?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Have you ever been involved in creating a team contract? Explain how you think that may have influenced how the team functioned.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Should the person requesting a meeting always prepare a meeting agenda? Why or why not?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Do you think conducting team meetings standing up is a good idea? Why or why not?
+
+=================== REQUEST r000698 (3 exercises) ===================
+Book: Organizational Behavior, v. 1.1
+Chapter: Conflict and Negotiations
+Section: Negotiation Failure: The Case of the PointCast
+
+Learning objectives of this chapter (the section lists none of its own):
+(The book introduces them with: "After reading this chapter, you should be able to do the following:")
+1. Understand the different types of conflict.
+2. Understand the causes of conflict.
+3. Understand the consequences of conflict.
+4. Understand how to manage conflict effectively.
+5. Understand the stages of the negotiation process.
+6. Understand how to avoid common negotiation mistakes.
+7. Engage in conflict management and negotiation ethically.
+8. Understand cross-cultural differences in conflict and negotiation.
+
+Exercises:
+--- Exercise 1 (placement: other; group: Discussion Questions)
+Considering the amount of buzz surrounding Hassett’s new technology and the impact previous, similar advancements have made, was Hassett necessarily foolish for not taking a quick offer?
+--- Exercise 2 (placement: other; group: Discussion Questions)
+Is the PointCast situation a case of pride clouding someone’s judgment or more accurately a representation of the rapidly changing nature of computer-related business? In other words, if Hassett’s advancement had been in an industry that is not known for such rapid changes, would he have been considered foolish if he hadn’t held out for more money?
+--- Exercise 3 (placement: other; group: Discussion Questions)
+This case focuses on how foolish Hassett was for not accepting Rupert Murdoch’s first or second offer. However, think of the buyout offer from the perspective of Rupert Murdoch. If the buyout had gone through, News Corporation would likely have lost hundreds of millions of dollars on the deal, and the company was effectively spared massive losses by the merger falling through. What could Murdoch have done differently to protect against such risky mergers in the future?
+
+=================== REQUEST r000699 (1 exercises) ===================
+Book: Personal Finance, v. 1.0
+Chapter: Basic Ideas of Finance
+Section: Income and Risk
+
+Learning objectives of this section:
+1. Describe how sources of income may be diversified.
+2. Describe how investments in assets may be diversified.
+3. Explain the use of diversification as a risk management strategy.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercise)
+Record your answers to the following questions in your personal finance journal or My Notes. How can you diversify your sources of income to spread the risk of losing income? How can you diversify your investments to spread the risk of losing return on investment?
+
+=================== REQUEST r000700 (4 exercises) ===================
+Book: Personal Finance, v. 1.0
+Chapter: Evaluating Choices: Time, Risk, and Value
+Section: Evaluating Risk
+
+Learning objectives of this section:
+1. Explain the basic dynamics of probabilities.
+2. Discuss how probabilities can be used to measure expected value.
+3. Describe how probabilities can be used in financial projections.
+4. Analyze expected outcomes of financial choices.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+How are probabilities used in financial decisions?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+How can you calculate the expected values of financial alternatives?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Compared to her other two choices and her financial goals, should Alice go to Vegas? Why, or why not?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+Read the explanation of expected value and its application to poker playing at CardsChat: The Worldwide Poker Community (http://www.cardschat.com/poker-odds-expected-value.php). Alice might have used similar information to calculate her chances of winning at Vegas.
+
+=================== REQUEST r000701 (5 exercises) ===================
+Book: Personal Finance, v. 1.0
+Chapter: Personal Risk Management: Insurance
+Section: Insuring Your Property
+
+Learning objectives of this section:
+1. Describe the purpose of property insurance.
+2. Identify the causes of property damage.
+3. Compare the kinds of homeowner’s insurance coverage and benefits.
+4. Analyze the costs of homeowner’s insurance.
+5. Compare the kinds of auto insurance to cover bodily injury and property damage.
+6. Explain the factors that determine auto insurance costs.
+7. Analyze the factors used in determining the risks of the driver, the car, and the driving region.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+In your personal finance journal or My Notes, record or chart all the insurances you own privately or through a financial institution and/or are entitled to through your employer. In each case, what is insured, who is the insurer, what is the term, what are the benefits, and what is your premium or deduction? Research online to find the details. Then analyze your insurance in relation to your financial situation. How does each type of insurance shift or reduce your risk or otherwise help protect you and your assets or wealth?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Conduct and record a complete inventory of all your personal property. State the current market value or replacement cost of each item. Then identify the specific items that would cause you the greatest difficulty and expense if they were lost, damaged, or stolen.
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+How would a renter’s insurance policy help protect your property? What do such policies cover? See http://www.insure.com/articles/homeinsurance/renters.html, for example, and http://personalinsure.about.com/library/weekly/aaMMDDYYa.htm. How much would it cost you to insure against the lost of just your laptop or desktop computer (see, for example, http://www.nssi.com)?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+How do auto insurance rates in your state compare with rates in other states? Rates are based partly on the rates of accidents, injuries, and deaths in your state. Look at your state statistics concerning highway fatalities from the National Highway Traffic Safety Administration at http://www-nrd.nhtsa.dot.gov/departments/nrd-30/ncsa/STSI/USA%20WEB%20REPORT.HTM. What minimum auto insurance must you carry by law in your state? You will find state-by-state minimum car insurance data at http://personalinsure.about.com/cs/vehicleratings/a/blautominimum.htm. What optional insurance do you carry over the minimum, and why? What do you pay for car insurance, and how can you reduce your premium?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+What does the National Association of Insurance Commissioners (http://www.naic.org/index_about.htm) do to protect consumers of insurance products? How would you contact your state’s insurance department office, and what could you learn there (see http://www.usa.gov/directory/stateconsumer/index.shtml)?
+
+=================== REQUEST r000702 (3 exercises) ===================
+Book: Personal Finance, v. 1.0
+Chapter: The Practice of Investment
+Section: Investing and Trading
+
+Learning objectives of this section:
+1. Identify the important differences between types of investment agents.
+2. Describe the different levels of service offered by investment agents.
+3. Analyze the different fee and account structures available to investors.
+4. Differentiate the types of trading orders and explain their roles in an investment strategy.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Read the information at the following sites about choosing an investment broker or brokerage firm: http://beginnersinvest.about.com/od/choosingabroker/a/brokeraccount.htm and http://www.msmoney.com/mm/investing/inv_experts/brokerage_firms.htm. In My Notes or your personal finance journal, record the top ten questions about a broker or brokerage that will guide your choice. What answers will you be looking for? See how the investment industry evaluates brokers at http://www.smartmoney.com/investing/economy/smartmoneys-annual-broker-survey-23119 and http://www.moneybluebook.com/reviews-of-the-best-online-discount-brokers.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What information (or inspiration) useful for personal finance can you get at Money Blue Book (http://www.moneybluebook.com)? How would you evaluate the Money Blue Book Web site as a source of financial news, information, and advice? In your opinion, how do sites such as Money Chimp (http://www.moneychimp.com/), Cool Investing (http://www.coolinvesting.com/), and Get Rich Slowly (http://www.getrichslowly.org/blog/) compare?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+At the following Web sites, survey the argots, or “secret” vocabularies, that brokers use to discuss trades. From each glossary select five words relevant to you and their definitions to record in your personal finance journal or My Notes.
+
+- Stock Trading: http://www.mytradingsystem.net/Glossary-trading-terms.html
+- Bond Trading: http://www.bondsonline.com/asp/trading/glossary.asp
+- Futures Trading: http://www.webtrading.com/glossary.htm
+- Currency Trading (Foreign Exchange, or FOREX): http://www.fxwords.com
+
+=================== REQUEST r000703 (3 exercises) ===================
+Book: Personal Finance, v. 1.0
+Chapter: The Practice of Investment
+Section: Investing Internationally: Risks and Regulations
+
+Learning objectives of this section:
+1. Identify the unusual risks of foreign investing compared to domestic investing.
+2. Discuss the use of the Economic Freedom Index.
+3. Explain the role of international investments in an investment strategy.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+Go to the Web site of the International Accounting Standards Board (IASB) at http://www.iasb.org/Home.htm. What is the IASB’s mission? See http://www.iasb.org. What is the value of this mission for international investing today? What are the International Financing Reporting Standards (IFRS)? How could the IFRS strengthen the global economy and aid investors in the international markets? Read the 2009 Technical Summary at http://www.iasb.org/NR/rdonlyres/4CF78A7B-B237-402A-A031-709A687508A6/0/Framework.pdf. Write a summary of the IASB’s “Framework for the Preparation and Presentation of Financial Statements.” If adopted by countries in which you wish to invest, how would this framework work to your advantage? Now read Investopedia’s explanation of the differences between international accounting standards (IAS) and the generally accepted accounting standards (GAAP) used in the United States at http://www.investopedia.com/ask/answers/05/iasvsgaap.asp?viewed=1. What would be the advantage of every country having the same GAAP?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Use the currency converters at http://www.xe.com/ucc and http://www.oanda.com/convert/classic to sample differences between foreign currencies and the U.S. dollar. For example, how much is one euro worth compared to the U.S. dollar? On the foreign currency exchange what are the minimum bid and ask prices for euros? Did the price rise or fall compared to the previous day? Check foreign exchange rates at http://www.x-rates.com. Choose three currencies to compare with the American dollar (USD) and look at the tables or graphs showing the comparison history of those currencies. Which of the three currencies has been the most volatile? Which currency is presently closest to par with U.S. dollar?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Examine the Index of Economic Freedom at http://www.heritage.org/Index. What is economic freedom? In the 2009 Index, which economies are freer than the United States? Visit the World Bank at http://www.worldbank.org and the IMF at http://www.imf.org/external/about.htm. What role do these organizations play in international finance? For example, what is the World Bank doing to help increase investment opportunities in developing countries such as the Republic of Indonesia? How does the IMF seek to strengthen the international financial markets?
+
+=================== REQUEST r000704 (3 exercises) ===================
+Book: Personal Finance, v. 1.0
+Chapter: Investing in Mutual Funds, Commodities, Real Estate, and Collectibles
+Section: Commodities and Collectibles
+
+Learning objectives of this section:
+1. Define and describe the characteristics and uses of derivative contracts.
+2. Explain the roles of precious metals in an investment portfolio.
+3. Describe the methods available to individual investors in making commodities investments.
+4. Compare and contrast the advantages and disadvantages of using collectibles in an individual investment portfolio.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+View Bloomberg’s commodities and futures charts at http://www.bloomberg.com/markets/commodities/cfutures.html. Choose one or two commodities to track and find out all you can about investing in those commodities. Read an article on how to read a commodities price chart at http://www.thegraintrader.com/chart- patterns/how-to-read-a-commodity-price-chart.html. Create an annotated drawing to apply the information about reading a commodities chart to an example of a chart taken from the Bloomberg’s Web site. Write an interpretation of the chart in My Notes or your personal finance journal.
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+Read Investopedia’s article on investing in gold and silver at http://www.investopedia.com/articles/optioninvestor/06/goldsilverfutures.asp. According to this source, who should consider investing in gold and silver and for what reason? What are examples of other precious metals in the futures market? How do investors offset futures contracts before their delivery dates?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Sample the collectibles listed on eBay at http://popular.ebay.com/ns/Collectibles.html. Are there any that interest you that you would consider investment grade? Why or why not? What has been your experience with buying and selling collectibles? In what circumstances might you consider adding investments in a collectible to your portfolio? What would you collect? Research this collectible to determine current pricings, locate markets, and identify dealers and experts. What would you have to sacrifice to invest in this collectible? How much could you make in the future?
+
+=================== REQUEST r000705 (3 exercises) ===================
+Book: Personal Finance, v. 1.0
+Chapter: Career Planning
+Section: Leaving a Job
+
+Learning objectives of this section:
+1. Describe the processes of voluntary job loss.
+2. Describe the processes of involuntary job loss.
+3. Identify the financial impacts of an involuntary job loss.
+4. Identify major federal legislation that addresses employment issues and describe its importance in labor markets.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What do you look for in a job? Record in My Notes or your personal finance journal the characteristics of a job that you value most when seeking a job and the characteristics that bother you the most or would cause you to consider leaving a job voluntarily. Take an online job satisfaction survey or collaborate with classmates to develop questions for a job satisfaction survey that you can administer to other students. What do you find are the top ten characteristics of a great job offering a lot of job satisfaction?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+View the list of “Red Light” reasons for leaving a job—reasons you should not use in a job interview in which you are asked why you left your last job—at http://www.career-advantage.net/Training/reasons_for_leaving_a_job.html. Have you ever cited one of those reasons as the reason you left your job? For each item on the list, brainstorm with classmates why it would be better not use it in a job interview. What does the item say about you as a worker or as an employee? What could you possibly do differently to prevent each “Red Light” item from being the reason you leave a job?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Record in My Notes or your personal finance journal the outcome of every job you have held. For each job, have a column for listing your reason(s) for taking it and another column listing your reason(s) for leaving it. Also, note what you liked most and least about each job. Do you notice any patterns emerging in the data about your job history? Is there anything about those patterns that you would like to change?
+
+=================== REQUEST r000706 (1 exercises) ===================
+Book: Principles of Economics, v. 2.0
+Chapter: Applications of Demand and Supply
+Section: Government Intervention in Market Prices: Price Floors and Price Ceilings
+
+Learning objectives of this section:
+1. Use the model of demand and supply to explain what happens when the government imposes price floors or price ceilings.
+2. Discuss the reasons why governments sometimes choose to control prices and the consequences of price control policies.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Try It!)
+A minimum wage law is another example of a price floor. Draw demand and supply curves for unskilled labor. The horizontal axis will show the quantity of unskilled labor per period and the vertical axis will show the hourly wage rate for unskilled workers, which is the price of unskilled labor. Show and explain the effect of a minimum wage that is above the equilibrium wage.
+[Solution given in the book: A minimum wage (W_min) that is set above the equilibrium wage would create a surplus of unskilled labor equal to (L_2 - L_1). That is, L_2 units of unskilled labor are offered at the minimum wage, but companies only want to use L_1 units at that wage. Because unskilled workers are a substitute for a skilled workers, forcing the price of unskilled workers higher would increase the demand for skilled labor and thus increase their wages.
+[image]]
+
+=================== REQUEST r000707 (3 exercises) ===================
+Book: Principles of Economics, v. 2.0
+Chapter: The Analysis of Consumer Choice
+Section: Indifference Curve Analysis: An Alternative Approach to Understanding Consumer Choice
+
+Learning objectives of this section:
+1. Explain utility maximization using the concepts of indifference curves and budget lines.
+2. Explain the notion of the marginal rate of substitution and how it relates to the utility-maximizing solution.
+3. Derive a demand curve from an indifference map.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Try It!)
+Suppose a consumer has a budget for fast-food items of $20 per week and spends this money on two goods, hamburgers and pizzas. Suppose hamburgers cost $5 each and pizzas cost $10. Put the quantity of hamburgers purchased per week on the horizontal axis and the quantity of pizzas purchased per week on the vertical axis. Draw the budget line. What is its slope?
+[Solution given in the book: The budget line is shown in Panel (a). Its slope is −$5/$10 = −0.5.]
+--- Exercise 2 (placement: in text check; group: Try It!)
+Suppose the consumer in part (a) is indifferent among the combinations of hamburgers and pizzas shown. In the grid you used to draw the budget lines, draw an indifference curve passing through the combinations shown, and label the corresponding points A, B, and C. Label this curve I.
+
+Combination | Hamburgers/week | Pizzas/week
+
+A | 5 | 0
+
+B | 3 | ½
+
+C | 0 | 3
+[Solution given in the book: Panel (b) shows indifference curve I. The points A, B, and C on I have been labeled.]
+--- Exercise 3 (placement: in text check; group: Try It!)
+The budget line is tangent to indifference curve I at B. Explain the meaning of this tangency.
+[Solution given in the book: The tangency point at B shows the combinations of hamburgers and pizza that maximize the consumer’s utility, given the budget constraint. At the point of tangency, the marginal rate of substitution (MRS) between the two goods is equal to the ratio of prices of the two goods. This means that the rate at which the consumer is willing to exchange one good for another equals the rate at which the goods can be exchanged in the market.
+
+[image]]
+
+=================== REQUEST r000708 (3 exercises) ===================
+Book: Principles of Economics, v. 2.0
+Chapter: The Nature and Creation of Money
+Section: The Banking System and Money Creation
+
+Learning objectives of this section:
+1. Explain what banks are, what their balance sheets look like, and what is meant by a fractional reserve banking system.
+2. Describe the process of money creation (destruction), using the concept of the deposit multiplier.
+3. Describe how and why banks are regulated and insured.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Try It!)
+Suppose Acme Bank initially has $10,000 in deposits, reserves of $2,000, and loans of $8,000. At a required reserve ratio of 0.2, is Acme loaned up? Show the balance sheet of Acme Bank at present.
+[Solution given in the book: Acme Bank is loaned up, since $2,000/$10,000 = 0.2, which is the required reserve ratio. Acme’s balance sheet is:
+
+[image]]
+--- Exercise 2 (placement: in text check; group: Try It!)
+Now suppose that an Acme Bank customer, planning to take cash on an extended college graduation trip to India, withdraws $1,000 from her account. Show the changes to Acme Bank’s balance sheet and Acme’s balance sheet after the withdrawal. By how much are its reserves now deficient?
+[Solution given in the book: Acme Bank’s balance sheet after losing $1,000 in deposits:
+
+[image]
+
+Required reserves are deficient by $800. Acme must hold 20% of its deposits, in this case $ 1,800 ( 0.2 × $ 9,000 = $ 1,800 ) , as reserves, but it has only $1,000 in reserves at the moment.]
+--- Exercise 3 (placement: in text check; group: Try It!)
+Acme would probably replenish its reserves by reducing loans. This action would cause a multiplied contraction of checkable deposits as other banks lose deposits because their customers would be paying off loans to Acme. How large would the contraction be?
+[Solution given in the book: The contraction in checkable deposits would be
+
+∆D = (1/0.2) × (−$1,000) = −$5,000]
+
+=================== REQUEST r000709 (1 exercises) ===================
+Book: Principles of Economics, v. 2.0
+Chapter: Government and Fiscal Policy
+Section: Issues in Fiscal Policy
+
+Learning objectives of this section:
+1. Explain how the various kinds of lags influence the effectiveness of discretionary fiscal policy.
+2. Explain and illustrate graphically how crowding out (and its reverse) influences the impact of expansionary or contractionary fiscal policy.
+3. Discuss the controversy concerning which types of fiscal policies to use, including the arguments from supply-side economics.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Try It!)
+Do the following hypothetical situations tend to enhance or make more difficult the use of fiscal policy as a stabilization tool?
+(1) Better and more speedily available data on the state of the economy
+(2) A finding that private sector investment spending is not much affected by interest rate changes
+(3) A finding that the supply-side effects of a tax cut are substantial
+
+=================== REQUEST r000710 (1 exercises) ===================
+Book: Principles of Economics, v. 2.0
+Chapter: Net Exports and International Finance
+Section: The International Sector: An Introduction
+
+Learning objectives of this section:
+1. Discuss the main arguments economists make in support of free trade.
+2. Explain the determinants of net exports and tell how each affects aggregate demand.
+
+Exercises:
+--- Exercise 1 (placement: in text check; group: Try It!)
+Draw graphs showing the aggregate demand and short-run aggregate supply curves in each of four countries: Mexico, Japan, Germany, and the United States. Assume that each country is initially in equilibrium with a real GDP of Y_1 and a price level of P_1. Now show how each of the following four events would affect aggregate demand, the price level, and real GDP in the country indicated.
+(1) The United States is the largest foreign purchaser of goods and services from Mexico. How does an expansion in the United States affect real GDP and the price level in Mexico?
+(2) Japan’s exchange rate falls sharply. How does this affect the price level and real GDP in Japan?
+(3) A wave of pro-German sentiment sweeps France, and the French sharply increase their purchases of German goods and services. How does this affect real GDP and the price level in Germany?
+(4) Canada, the largest importer of U.S. goods and services, slips into a recession. How does this affect the price level and real GDP in the United States?
+
+=================== REQUEST r000711 (8 exercises) ===================
+Book: Principles of Economics, v. 2.0
+Chapter: Socialist Economies in Transition
+Section: Review and Practice
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Discuss and assess Karl Marx’s theory of capitalism, including mention of the labor theory of value, the concept of surplus value, periodic capitalist crises, and worker solidarity.
+2. Describe the operation of the command socialist system in the Soviet Union, including its major problems.
+3. Explain how Yugoslavian-style socialism differed from that of the Soviet Union.
+4. Discuss the factors that brought an end to command socialist systems in much of the world.
+5. Discuss the major problems in transitioning from a command socialist economy to a market capitalist one.
+6. Compare the approaches to economic transition taken in China and Russia.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Concept Problems)
+There is a gap between what workers receive and the value of what workers produce in a market capitalist system. Why? Does this constitute exploitation? Does it create the kinds of crises Marx anticipated? Why or why not?
+--- Exercise 2 (placement: chapter review; group: Concept Problems)
+What is meant by the labor theory of value? What are the shortcomings of the theory?
+--- Exercise 3 (placement: chapter review; group: Concept Problems)
+What would you say is the theory of value offered in this book? How does it differ from the labor theory of value?
+--- Exercise 4 (placement: chapter review; group: Concept Problems)
+In what ways does reliance on the labor theory of value create a problem for the allocation of natural resources?
+--- Exercise 5 (placement: chapter review; group: Concept Problems)
+What do you think would be the advantages of labor-managed firms of the kind that operated in the former Yugoslavia? The disadvantages?
+--- Exercise 6 (placement: chapter review; group: Concept Problems)
+Suppose you were the manager of a Soviet enterprise under the old command system. You have been given a quota and the promise of a big bonus if your firm meets it. How might your production choices differ from those of the management of a profit-maximizing firm in a market capitalist economy?
+--- Exercise 7 (placement: chapter review; group: Concept Problems)
+What are some government-operated enterprises in the United States? Do you see any parallels between the problems command economies faced with the production of goods and services and problems in the United States with state-run enterprises?
+--- Exercise 8 (placement: chapter review; group: Concept Problems)
+A Chinese firm operating as a state-owned enterprise had an incentive to produce the efficient level of output, even though some of its output was claimed by the state at state-determined prices. Why is that the case?
+
+=================== REQUEST r000712 (2 exercises) ===================
+Book: Principles of Economics, v. 2.0
+Chapter: Socialist Economies in Transition
+Section: Review and Practice
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Discuss and assess Karl Marx’s theory of capitalism, including mention of the labor theory of value, the concept of surplus value, periodic capitalist crises, and worker solidarity.
+2. Describe the operation of the command socialist system in the Soviet Union, including its major problems.
+3. Explain how Yugoslavian-style socialism differed from that of the Soviet Union.
+4. Discuss the factors that brought an end to command socialist systems in much of the world.
+5. Discuss the major problems in transitioning from a command socialist economy to a market capitalist one.
+6. Compare the approaches to economic transition taken in China and Russia.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Concept Problems)
+Given that market capitalist systems generate much higher standards of living than do command socialist systems, why do you think many Russian government officials have opposed the adoption of a market system?
+--- Exercise 2 (placement: chapter review; group: Concept Problems)
+How does widespread criminal activity sap economic growth?
+
+=================== REQUEST r000713 (1 exercises) ===================
+Book: Principles of Macroeconomics, v. 1.0
+Chapter: Aggregate Demand and Aggregate Supply
+Section: Review and Practice
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define potential output, also called the natural level of GDP.
+2. Define aggregate demand, represent it using a hypothetical aggregate demand curve, and identify and explain the three effects that cause this curve to slope downward.
+3. Distinguish between a change in the aggregate quantity of goods and services demanded and a change in aggregate demand.
+4. Use examples to explain how each component of aggregate demand can be a possible aggregate demand shifter.
+5. Explain what a multiplier is and tell how to calculate it.
+6. Distinguish between the short run and the long run, as these terms are used in macroeconomics.
+7. Draw a hypothetical long-run aggregate supply curve and explain what it shows about the natural levels of employment and output at various price levels, given changes in aggregate demand.
+8. Draw a hypothetical short-run aggregate supply curve, explain why it slopes upward, and explain why it may shift; that is, distinguish between a change in the aggregate quantity of goods and services supplied and a change in short-run aggregate supply.
+9. Discuss various explanations for wage and price stickiness.
+10. Explain and illustrate what is meant by equilibrium in the short run and relate the equilibrium to potential output.
+11. Explain and illustrate graphically recessionary and inflationary gaps and relate these gaps to what is happening in the labor market.
+12. Identify the various policy choices available when an economy experiences an inflationary or recessionary gap and discuss some of the pros and cons that make these choices controversial.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Concept Problems)
+The cost of hiring workers includes not only payments made directly to workers, that is, wages, but payments made on behalf of workers as well, such as contributions by employers to pension plans and to health-care insurance for employees. How would a decrease in the cost of employer-provided health insurance affect the economy? Using Figure 7.9 "An Increase in Health Insurance Premiums Paid by Firms" as a guide, draw a graph to illustrate your answer.
+
+=================== REQUEST r000714 (1 exercises) ===================
+Book: Principles of Macroeconomics, v. 2.0
+Chapter: Aggregate Demand and Aggregate Supply
+Section: Review and Practice
+
+Learning objectives of the sections of this chapter (this part lists none of its own):
+1. Define potential output, also called the natural level of GDP.
+2. Define aggregate demand, represent it using a hypothetical aggregate demand curve, and identify and explain the three effects that cause this curve to slope downward.
+3. Distinguish between a change in the aggregate quantity of goods and services demanded and a change in aggregate demand.
+4. Use examples to explain how each component of aggregate demand can be a possible aggregate demand shifter.
+5. Explain what a multiplier is and tell how to calculate it.
+6. Distinguish between the short run and the long run, as these terms are used in macroeconomics.
+7. Draw a hypothetical long-run aggregate supply curve and explain what it shows about the natural levels of employment and output at various price levels, given changes in aggregate demand.
+8. Draw a hypothetical short-run aggregate supply curve, explain why it slopes upward, and explain why it may shift; that is, distinguish between a change in the aggregate quantity of goods and services supplied and a change in short-run aggregate supply.
+9. Discuss various explanations for wage and price stickiness.
+10. Explain and illustrate what is meant by equilibrium in the short run and relate the equilibrium to potential output.
+11. Explain and illustrate graphically recessionary and inflationary gaps and relate these gaps to what is happening in the labor market.
+12. Identify the various policy choices available when an economy experiences an inflationary or recessionary gap and discuss some of the pros and cons that make these choices controversial.
+
+Exercises:
+--- Exercise 1 (placement: chapter review; group: Concept Problems)
+The cost of hiring workers includes not only payments made directly to workers, that is, wages, but payments made on behalf of workers as well, such as contributions by employers to pension plans and to health-care insurance for employees. How would a decrease in the cost of employer-provided health insurance affect the economy? Using Figure 7.8 "An Increase in Health Insurance Premiums Paid by Firms" as a guide, draw a graph to illustrate your answer.
+
+=================== REQUEST r000715 (6 exercises) ===================
+Book: Principles of Management, v. 1.1
+Chapter: Goals and Objectives
+Section: The Nature of Goals and Objectives
+
+Learning objectives of this section:
+1. Know the difference between goals and objectives.
+2. Know the relationship between goals and objectives.
+3. See how goals and objectives fit in the P-O-L-C framework.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What is the difference between a goal and an objective?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What is the relationship between a goal and an objective?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What characteristics should a good objective have?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What four broad ways do goals and objectives fit in the P-O-L-C framework?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+Why are goals and objectives relevant to leadership?
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+In what ways do goals and objectives help managers control the organization?
+
+=================== REQUEST r000716 (6 exercises) ===================
+Book: Principles of Management, v. 1.1
+Chapter: Goals and Objectives
+Section: From Management by Objectives to the Balanced Scorecard
+
+Learning objectives of this section:
+1. Be able to describe management by objectives.
+2. Be able to describe the Balanced Scorecard.
+3. Understand the evolution of performance measurement systems.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What is Management by objectives (MBO)?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What are some of the advantages of MBO?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+What are some of the disadvantages and criticisms of MBO?
+--- Exercise 4 (placement: end of section practice; group: Exercises)
+What is a Balanced Scorecard?
+--- Exercise 5 (placement: end of section practice; group: Exercises)
+What are some of the advantages of a Balanced Scorecard?
+--- Exercise 6 (placement: end of section practice; group: Exercises)
+What are some of the disadvantages of a Balanced Scorecard?
+
+=================== REQUEST r000717 (1 exercises) ===================
+Book: Principles of Management, v. 1.1
+Chapter: Organizational Structure and Change
+Section: Organizational Structure
+
+Learning objectives of this section:
+1. Explain the roles of formalization, centralization, levels in the hierarchy, and departmentalization in employee attitudes and behaviors.
+2. Describe how the elements of organizational structure can be combined to create mechanistic and organic structures.
+3. Understand the advantages and disadvantages of mechanistic and organic structures for organizations.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What are the advantages and disadvantages of departmentalization by product?
+
+=================== REQUEST r000718 (3 exercises) ===================
+Book: Principles of Management, v. 1.1
+Chapter: Organizational Culture
+Section: Developing Your Personal Skills: Learning to Fit In
+
+Learning objectives of this section:
+1. Understand what you can proactively do to understand a new organizational environment.
+2. Some guidelines for proactive onboarding.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Exercises)
+What clues does your college or school give about its culture?
+--- Exercise 2 (placement: end of section practice; group: Exercises)
+What are four things you could do today to learn more about an organization you are interested in?
+--- Exercise 3 (placement: end of section practice; group: Exercises)
+Imagine that your good friend is starting a new job next week. What recommendations would you give your friend to help him or her do a great job onboarding into the organization?
+
+=================== REQUEST r000719 (3 exercises) ===================
+Book: Principles of Marketing, v. 2.0
+Chapter: Strategic Planning
+Section: Strategic Portfolio Planning Approaches
+
+Learning objectives of this section:
+1. Explain how SBUs are evaluated using the Boston Consulting Group matrix.
+2. Explain how businesses and the attractiveness of industries are evaluated using the General Electric approach.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+How would you classify a product that has a low market share in a growing market?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+What does it mean to hold market share?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+What factors are used as the basis for analyzing businesses and brands using the BCG and the GE approaches?
+
+=================== REQUEST r000720 (3 exercises) ===================
+Book: Principles of Marketing, v. 2.0
+Chapter: Business Buying Behavior
+Section: International B2B Markets and E-commerce
+
+Learning objectives of this section:
+1. Describe the reasons why firms in the same industries are often located in the same geographic areas.
+2. Explain the effect e-commerce is having on the firms, the companies they do business with, where they are located, and the prices they charge.
+3. Outline the different types of e-commerce sites and what each type of site is used for.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Name some other industries you’re aware of in which companies tend to cluster geographically. Why are the companies in these industries located near one another?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+How do B2B exchange sites differ from B2B auction sites?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+How can firms that sell their products on the Internet prevent their prices from being driven down by competitors?
+
+=================== REQUEST r000721 (3 exercises) ===================
+Book: Principles of Marketing, v. 2.0
+Chapter: Market Segmenting, Targeting, and Positioning
+Section: Targeted Marketing versus Mass Marketing
+
+Learning objectives of this section:
+1. Distinguish between targeted marketing and mass marketing and explain what led to the rise of each.
+2. Describe how targeted marketing can benefit firms.
+3. Explain why companies differentiate among their customers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+Using the shotgun and rifle analogy, how do mass marketing, targeted marketing, and one-to-one marketing compare with one another?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+How is technology making it easier for firms to target potential customers?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+Outline the steps companies need to take to engage in one-to-one marketing with their customers.
+
+=================== REQUEST r000722 (2 exercises) ===================
+Book: Principles of Marketing, v. 2.0
+Chapter: Creating Offerings
+Section: Types of Consumer Offerings
+
+Learning objectives of this section:
+1. Define the various types of offerings marketed to individual consumers.
+2. Explain why a single offering might be marketed differently to different types of consumers.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+What are the four types of consumer offerings? How do they differ from one another?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+Is it possible for cemetery plots or caskets to be a shopping good or a specialty good? Or are they always unsought goods?
+
+=================== REQUEST r000723 (3 exercises) ===================
+Book: Principles of Marketing, v. 2.0
+Chapter: Using Supply Chains to Create Value for Customers
+Section: Sourcing and Procurement
+
+Learning objectives of this section:
+1. Explain why sourcing and procurement activities are an important part of supply chain management.
+2. Describe the reasons why the use of outsourcing and offshoring has grown.
+3. Explain some of the drawbacks companies face when they outsource their activities.
+
+Exercises:
+--- Exercise 1 (placement: end of section practice; group: Review Questions)
+What are some of the supply chain functions firms outsource and offshore?
+--- Exercise 2 (placement: end of section practice; group: Review Questions)
+How does outsourcing differ from offshoring?
+--- Exercise 3 (placement: end of section practice; group: Review Questions)
+Why might a company be better off insourcing an activity?
